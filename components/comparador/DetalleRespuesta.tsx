@@ -79,7 +79,7 @@ function Conversion({ m }: { m: Multa }) {
         )}
         {m.montoLocal != null && m.moneda && !enDolares && (
           <li>
-            Monto original: {numero(m.montoLocal)} {m.moneda}
+            Monto en moneda local: {numero(m.montoLocal)} {m.moneda}
           </li>
         )}
         {c ? (

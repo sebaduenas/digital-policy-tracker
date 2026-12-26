@@ -99,7 +99,8 @@ export const RESULTADOS: Record<
   "no-regula": {
     titulo: "La norma no lo regula",
     corto: "No lo regula",
-    definicion: "Se leyó la ley de datos y su reglamento, y no tratan el tema.",
+    definicion:
+      "Se leyó la ley de datos y su reglamento, y no fijan una regla sobre esto.",
   },
   "sin-norma": {
     titulo: "Sin ley general",
@@ -146,7 +147,7 @@ export function numero(n: number, decimales = 0): string {
   return limpio ? `${miles},${limpio}` : miles;
 }
 
-export const usd = (n: number) => `US$ ${numero(n)}`;
+export const usd = (n: number) => `US$\u00a0${numero(n)}`;
 
 export function agruparPorPais(respuestas: Respuesta[]): FilaPais[] {
   const filas: FilaPais[] = [];
