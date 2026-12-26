@@ -7,7 +7,6 @@ import {
   type CountryCode,
 } from "@/lib/taxonomy";
 import { formatDate } from "@/lib/utils";
-import { CONFIDENCE, muestraConfianza } from "@/lib/confianza";
 import { Flag } from "@/components/ui/Flag";
 import { ExternalLink, BookOpen } from "lucide-react";
 import Link from "next/link";
@@ -151,19 +150,6 @@ export function RegulationDetailSidebar({ reg }: { reg: Regulation }) {
       <Block title="Ficha">
         <Row label="Versión">{reg.version}</Row>
         <Row label="Actualizada">{formatDate(reg.lastUpdated)}</Row>
-        {muestraConfianza(reg.lastUpdated) && (
-          <Row label="Nivel de confianza">
-            <Link
-              href="/metodologia#confianza"
-              className="text-accent hover:underline"
-            >
-              {CONFIDENCE[reg.confidenceLevel].label}
-            </Link>
-            <span className="block text-xs text-fg-muted">
-              {CONFIDENCE[reg.confidenceLevel].short}
-            </span>
-          </Row>
-        )}
       </Block>
     </aside>
   );
