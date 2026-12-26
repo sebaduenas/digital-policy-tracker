@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { AREAS, COUNTRIES, type CountryCode } from "@/lib/taxonomy";
 import { FUENTES_OFICIALES } from "@/lib/fuentes";
-import { CONFIDENCE } from "@/lib/confianza";
 import { hayRevisiones } from "@/lib/novedades";
 
 export const metadata: Metadata = {
@@ -23,8 +22,8 @@ export default function MetodologiaPage() {
         </h1>
         <p className="mt-3 text-fg-muted leading-relaxed">
           Este documento explica cómo construimos y mantenemos el catálogo:
-          criterios de inclusión, taxonomía, fuentes oficiales, búsqueda y
-          revisión, y niveles de confianza.
+          criterios de inclusión, taxonomía, fuentes oficiales, y búsqueda
+          y revisión de las normas.
         </p>
       </header>
 
@@ -85,8 +84,8 @@ export default function MetodologiaPage() {
           base legislativa del Estado, congreso o regulador. Cuando ese sitio no
           se puede leer, usamos otra publicación oficial de la misma norma, por
           ejemplo WIPO Lex u OEA. Si tampoco existe, la ficha se apoya en fuentes
-          secundarias (prensa especializada, estudios), quedan indicadas como
-          tales y su nivel de confianza baja.
+          secundarias (prensa especializada, estudios), indicadas como tales en
+          su lista de fuentes.
         </p>
         <details>
           <summary>Publicaciones oficiales por país</summary>
@@ -119,8 +118,7 @@ export default function MetodologiaPage() {
           prensa especializada, que sirve de pista y no de fuente. Cada norma
           candidata se incluye solo si cumple los criterios de la sección 1 y se
           confirma en una publicación oficial. Si el sitio oficial no se puede
-          leer, exigimos dos fuentes independientes y la ficha queda con un
-          nivel de confianza menor.
+          leer, exigimos dos fuentes independientes.
         </p>
         <p>
           <strong>Con qué frecuencia.</strong> No hay una frecuencia fija. El
@@ -148,20 +146,7 @@ export default function MetodologiaPage() {
           <a href="mailto:sebastian.duenas@uc.cl">escríbenos</a>.
         </p>
 
-        <h2 id="confianza">7. Niveles de confianza</h2>
-        <p>
-          Las fichas revisadas desde el 26 de diciembre de 2026 muestran su nivel
-          en el recuadro «Ficha». Las anteriores aún no lo tienen.
-        </p>
-        <ul>
-          {Object.values(CONFIDENCE).map((c) => (
-            <li key={c.label}>
-              <strong>{c.label}</strong>: {c.description}
-            </li>
-          ))}
-        </ul>
-
-        <h2>8. Texto oficial integrado</h2>
+        <h2>7. Texto oficial integrado</h2>
         <p>
           Cuando es técnicamente posible, cada ficha incluye una sección{" "}
           <strong>Texto oficial</strong> con la versión íntegra del documento
@@ -181,7 +166,7 @@ export default function MetodologiaPage() {
           ficha muestra solo el enlace a la fuente oficial.
         </p>
 
-        <h2>9. Licencias</h2>
+        <h2>8. Licencias</h2>
         <p>
           El contenido editorial (resúmenes, análisis editoriales, taxonomía) se
           publica bajo licencia <strong>Creative Commons BY 4.0</strong>. El
@@ -190,7 +175,7 @@ export default function MetodologiaPage() {
           origen.
         </p>
 
-        <h2 id="limitaciones">10. Limitaciones</h2>
+        <h2 id="limitaciones">9. Limitaciones</h2>
         <p>
           Este tracker no constituye asesoría legal. La información publicada
           puede no estar actualizada respecto a modificaciones recientes. Los
@@ -198,7 +183,7 @@ export default function MetodologiaPage() {
           oficial correspondiente.
         </p>
 
-        <h2>11. Cómo contribuir</h2>
+        <h2>10. Cómo contribuir</h2>
         <p>
           Aceptamos contribuciones externas mediante pull request en el
           repositorio público. Las fichas propuestas son revisadas por el editor
