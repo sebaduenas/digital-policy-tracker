@@ -1,0 +1,169 @@
+{
+ "sitemap": 864,
+ "vistas": 1267,
+ "malos": {
+  "https://policytracker.lat/novedades/rss.xml": {
+   "st": 404,
+   "kb": 0,
+   "s": 0.04,
+   "desde": []
+  },
+  "https://policytracker.lat/tags/miner%C3%ADa-datos": {
+   "st": 404,
+   "kb": 0,
+   "s": 0.08,
+   "desde": [
+    "https://policytracker.lat/regulaciones/cl/ley-17336-propiedad-intelectual",
+    "https://policytracker.lat/tags"
+   ]
+  },
+  "https://policytracker.lat/novedades": {
+   "st": 404,
+   "kb": 0,
+   "s": 0.03,
+   "desde": []
+  },
+  "https://policytracker.lat/no-existe-xyz": {
+   "st": 404,
+   "kb": 0,
+   "s": 0.03,
+   "desde": []
+  }
+ },
+ "raros": {},
+ "h1": {},
+ "titulos_repetidos": {
+  "Regulaciones · Digital Policy Tracker LATAM": 158,
+  "Digital Policy Tracker LATAM": 2
+ },
+ "lentas": [
+  [
+   1.75,
+   "https://policytracker.lat/regulaciones?country=BO&area=propiedad-intelectual"
+  ],
+  [
+   1.41,
+   "https://policytracker.lat/regulaciones?country=CL&area=menores-online"
+  ],
+  [
+   1.25,
+   "https://policytracker.lat/regulaciones?country=EC&area=plataformas"
+  ],
+  [
+   1.25,
+   "https://policytracker.lat/regulaciones?country=BO&area=pdp"
+  ],
+  [
+   1.22,
+   "https://policytracker.lat/regulaciones?country=CL&area=plataformas"
+  ],
+  [
+   1.21,
+   "https://policytracker.lat/regulaciones?country=NI&area=pdp"
+  ],
+  [
+   1.21,
+   "https://policytracker.lat/regulaciones?country=EC&area=telecom"
+  ],
+  [
+   1.2,
+   "https://policytracker.lat/regulaciones?country=MX&area=ia"
+  ]
+ ],
+ "pesadas": [
+  [
+   941,
+   "https://policytracker.lat/texts/ec/coip-ciberdelitos-2014.txt"
+  ],
+  [
+   724,
+   "https://policytracker.lat/texts/hn/codigo-penal-decreto-130-2017-delitos-informaticos.txt"
+  ],
+  [
+   594,
+   "https://policytracker.lat/regulaciones?analysis=1"
+  ],
+  [
+   562,
+   "https://policytracker.lat/regulaciones"
+  ],
+  [
+   555,
+   "https://policytracker.lat/areas/ciberseguridad"
+  ],
+  [
+   551,
+   "https://policytracker.lat/"
+  ],
+  [
+   551,
+   "https://policytracker.lat"
+  ],
+  [
+   531,
+   "https://policytracker.lat/texts/bo/ley-393-servicios-financieros.txt"
+  ]
+ ],
+ "fuera_sitemap": [
+  "https://policytracker.lat/",
+  "https://policytracker.lat/api/comparador",
+  "https://policytracker.lat/api/indice",
+  "https://policytracker.lat/apple-icon.png",
+  "https://policytracker.lat/flags/ar.svg",
+  "https://policytracker.lat/flags/bo.svg",
+  "https://policytracker.lat/flags/br.svg",
+  "https://policytracker.lat/flags/cl.svg",
+  "https://policytracker.lat/flags/co.svg",
+  "https://policytracker.lat/flags/cr.svg",
+  "https://policytracker.lat/flags/cu.svg",
+  "https://policytracker.lat/flags/do.svg",
+  "https://policytracker.lat/flags/ec.svg",
+  "https://policytracker.lat/flags/gt.svg",
+  "https://policytracker.lat/flags/hn.svg",
+  "https://policytracker.lat/flags/ht.svg",
+  "https://policytracker.lat/flags/mx.svg",
+  "https://policytracker.lat/flags/ni.svg",
+  "https://policytracker.lat/flags/pa.svg",
+  "https://policytracker.lat/flags/pe.svg",
+  "https://policytracker.lat/flags/py.svg",
+  "https://policytracker.lat/flags/sv.svg",
+  "https://policytracker.lat/flags/uy.svg",
+  "https://policytracker.lat/flags/ve.svg",
+  "https://policytracker.lat/icon.png",
+  "https://policytracker.lat/opengraph-image",
+  "https://policytracker.lat/robots.txt",
+  "https://policytracker.lat/sitemap.xml",
+  "https://policytracker.lat/texts/_manifest.json",
+  "https://policytracker.lat/texts/ar/aaip-161-2023-programa-ia-pdp.txt",
+  "https://policytracker.lat/texts/ar/aaip-47-2018-medidas-seguridad-pdp.txt",
+  "https://policytracker.lat/texts/ar/agencia-federal-ciberseguridad-2024.txt",
+  "https://policytracker.lat/texts/ar/comunicacion-bcra-a-7783-ciberresiliencia.txt",
+  "https://policytracker.lat/texts/ar/decreto-165-1994-software-bases-datos.txt",
+  "https://policytracker.lat/texts/ar/decreto-182-2019-reglamento-firma-digital.txt",
+  "https://policytracker.lat/texts/ar/decreto-577-2017-comite-ciberseguridad.txt",
+  "https://policytracker.lat/texts/ar/decreto-743-2024-firma-digital-biometrica.txt",
+  "https://policytracker.lat/texts/ar/disposicion-11-aaip-medidas-seguridad.txt",
+  "https://policytracker.lat/texts/ar/disposicion-ssti-2-2023-ia-fiable.txt",
+  "https://policytracker.lat/texts/ar/ley-11723-derecho-autor.txt",
+  "https://policytracker.lat/texts/ar/ley-24240-defensa-consumidor.txt",
+  "https://policytracker.lat/texts/ar/ley-25036-software-bases-datos.txt",
+  "https://policytracker.lat/texts/ar/ley-25326-proteccion-datos-personales.txt",
+  "https://policytracker.lat/texts/ar/ley-25506-firma-digital.txt",
+  "https://policytracker.lat/texts/ar/ley-25520-inteligencia-nacional.txt",
+  "https://policytracker.lat/texts/ar/ley-26032-internet-libertad-expresion.txt",
+  "https://policytracker.lat/texts/ar/ley-26388-delitos-informaticos.txt",
+  "https://policytracker.lat/texts/ar/ley-26522-servicios-comunicacion-audiovisual.txt",
+  "https://policytracker.lat/texts/ar/ley-26904-grooming.txt",
+  "https://policytracker.lat/texts/ar/ley-26951-registro-no-llame.txt",
+  "https://policytracker.lat/texts/ar/ley-27078-argentina-digital.txt",
+  "https://policytracker.lat/texts/ar/ley-27275-acceso-informacion.txt",
+  "https://policytracker.lat/texts/ar/ley-27411-convencion-budapest.txt",
+  "https://policytracker.lat/texts/ar/ley-27436-tenencia-material-abuso.txt",
+  "https://policytracker.lat/texts/ar/resolucion-1523-2019-infraestructuras-criticas.txt",
+  "https://policytracker.lat/texts/ar/resolucion-829-2019-estrategia-ciberseguridad.txt",
+  "https://policytracker.lat/texts/ar/resolucion-cnv-717-2017-crowdfunding.txt",
+  "https://policytracker.lat/texts/bo/anteproyecto-ley-proteccion-datos-personales.txt",
+  "https://policytracker.lat/texts/bo/decreto-supremo-1391-reglamento-ley-164.txt",
+  "https://policytracker.lat/texts/bo/decreto-supremo-1793-firma-digital.txt"
+ ]
+}
