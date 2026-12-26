@@ -12,7 +12,6 @@ Reglas fijas, para que nadie tenga que recordarlas al agregar una fuente:
 from __future__ import annotations
 
 import http.client
-import re
 import threading
 import time
 import urllib.error
@@ -61,14 +60,26 @@ def leer_reglas(txt: str) -> tuple[list[tuple[bool, str]], float]:
     return reglas, demora
 
 
+def coincide(patron: str, ruta: str) -> bool:
+    """Comodines de robots.txt sin expresiones regulares: hay sitios cuyos
+    patrones con muchos asteriscos dejan a `re` probando para siempre."""
+    final = patron.endswith("$")
+    trozos = (patron[:-1] if final else patron).split("*")
+    if not ruta.startswith(trozos[0]):
+        return False
+    pos = len(trozos[0])
+    for i, trozo in enumerate(trozos[1:], 1):
+        if final and i == len(trozos) - 1:
+            return len(ruta) - len(trozo) >= pos and ruta.endswith(trozo)
+        pos = ruta.find(trozo, pos)
+        if pos < 0:
+            return False
+        pos += len(trozo)
+    return not final or pos == len(ruta)
+
+
 def permitido(reglas: list[tuple[bool, str]], ruta: str) -> bool:
-    aciertos = []
-    for permite, patron in reglas:
-        exp = re.escape(patron).replace(r"\*", ".*")
-        if exp.endswith(r"\$"):
-            exp = exp[:-2] + "$"
-        if re.match(exp, ruta):
-            aciertos.append((len(patron), permite))
+    aciertos = [(len(p), permite) for permite, p in reglas if coincide(p, ruta)]
     return max(aciertos)[1] if aciertos else True
 
 
