@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
-import { AREAS, COUNTRIES } from "@/lib/taxonomy";
+import Link from "next/link";
+import { AREAS, COUNTRIES, type CountryCode } from "@/lib/taxonomy";
+import { FUENTES_OFICIALES } from "@/lib/fuentes";
+import { CONFIDENCE } from "@/lib/confianza";
 
 export const metadata: Metadata = {
   title: "Metodología",
@@ -71,49 +74,83 @@ export default function MetodologiaPage() {
           Cubrimos {Object.keys(COUNTRIES).length} jurisdicciones LATAM. La
           profundidad de cobertura varía según la madurez del ecosistema
           regulatorio nacional y la disponibilidad de fuentes oficiales
-          digitalizadas. Priorizamos en MVP: Chile, Brasil, Argentina, México,
-          Colombia y Perú.
+          digitalizadas. Los países con más fichas no son necesariamente los que
+          más regulan.
         </p>
 
         <h2>5. Fuentes oficiales</h2>
         <p>
-          Cada ficha cita su fuente oficial primaria (texto consolidado o
-          versión publicada en el órgano oficial del Estado correspondiente).
-          Las fuentes secundarias (doctrina, prensa especializada, jurisprudencia)
-          se referencian de forma adicional cuando aportan contexto sustantivo.
+          Cada ficha enlaza la publicación oficial de la norma: diario oficial,
+          base legislativa del Estado, congreso o regulador. Cuando el sitio
+          oficial no se puede leer, usamos otra publicación oficial de la misma
+          norma, por ejemplo WIPO Lex u OEA. Las fuentes secundarias (doctrina,
+          prensa especializada) solo apoyan y quedan indicadas como tales en la
+          lista de fuentes de la ficha.
         </p>
+        <details>
+          <summary>Publicaciones oficiales por país</summary>
+          <ul>
+            {(Object.keys(COUNTRIES) as CountryCode[]).map((code) => (
+              <li key={code}>
+                <strong>{COUNTRIES[code].name}</strong>:{" "}
+                {FUENTES_OFICIALES[code].map((f, i) => (
+                  <span key={f.name}>
+                    {i > 0 && ", "}
+                    {f.url ? (
+                      <a href={f.url} target="_blank" rel="noopener noreferrer">
+                        {f.name}
+                      </a>
+                    ) : (
+                      f.name
+                    )}
+                    {f.nota && ` (${f.nota})`}
+                  </span>
+                ))}
+              </li>
+            ))}
+          </ul>
+        </details>
 
-        <h2>6. Política editorial</h2>
-        <ul>
-          <li>Cada ficha tiene un curador identificable.</li>
-          <li>Conflictos de interés se declaran en la sección de cada ficha.</li>
-          <li>
-            Los cambios sustantivos se versionan según semver de la ficha.
-          </li>
-          <li>
-            Los errores reportados se atienden en plazos de 7 días hábiles para
-            confirmación y 30 días para corrección.
-          </li>
-        </ul>
-
-        <h2>7. Niveles de confianza</h2>
+        <h2 id="revision">6. Búsqueda y revisión</h2>
         <p>
-          Cada ficha declara explícitamente su nivel de confianza:
+          <strong>Cómo encontramos normas.</strong> Buscamos por país y por
+          materia en las publicaciones oficiales de la sección anterior y en
+          prensa especializada, que sirve de pista y no de fuente. Cada norma
+          candidata se incluye solo si cumple los criterios de la sección 1 y se
+          confirma en una publicación oficial. Si el sitio oficial no se puede
+          leer, exigimos dos fuentes independientes y la ficha queda con un
+          nivel de confianza menor.
         </p>
+        <p>
+          <strong>Con qué frecuencia.</strong> No hay una frecuencia fija. El
+          catálogo se cargó entre el 22 de mayo y el 3 de junio de 2026 y tuvo
+          una revisión general el 26 de diciembre de 2026, en la que se
+          contrastaron las fichas existentes y se agregaron normas que faltaban.
+          La fecha de la última revisión de cada país aparece en{" "}
+          <Link href="/paises">Países</Link> y los cambios publicados en{" "}
+          <Link href="/novedades">Novedades</Link>.
+        </p>
+        <p>
+          <strong>Cómo se redactan.</strong> Las fichas se preparan con
+          asistencia de inteligencia artificial, que busca, resume y contrasta
+          con la publicación enlazada. Puede haber errores: por eso cada ficha
+          muestra su fuente y su nivel de confianza.
+        </p>
+        <p>
+          <strong>Cómo se versionan.</strong> Los cambios de una ficha suben su
+          número de versión y su fecha de actualización. Desde diciembre de 2026
+          cada ficha corregida muestra qué decía antes. Si encuentras un error,{" "}
+          <a href="mailto:sebastian.duenas@uc.cl">escríbenos</a>.
+        </p>
+
+        <h2 id="confianza">7. Niveles de confianza</h2>
+        <p>Cada ficha muestra su nivel en el recuadro «Ficha»:</p>
         <ul>
-          <li>
-            <strong>Alto</strong>: revisión por el editor principal, validación
-            cruzada con doctrina o jurisprudencia y verificación reciente de la
-            URL oficial.
-          </li>
-          <li>
-            <strong>Medio</strong>: revisión por el editor principal y
-            validación con al menos una fuente secundaria.
-          </li>
-          <li>
-            <strong>Bajo</strong>: ficha preliminar pendiente de revisión más
-            exhaustiva.
-          </li>
+          {Object.values(CONFIDENCE).map((c) => (
+            <li key={c.label}>
+              <strong>{c.label}</strong>: {c.description}
+            </li>
+          ))}
         </ul>
 
         <h2>8. Texto oficial integrado</h2>
@@ -145,7 +182,7 @@ export default function MetodologiaPage() {
           origen.
         </p>
 
-        <h2>10. Limitaciones</h2>
+        <h2 id="limitaciones">10. Limitaciones</h2>
         <p>
           Este tracker no constituye asesoría legal. La información publicada
           puede no estar actualizada respecto a modificaciones recientes. Los

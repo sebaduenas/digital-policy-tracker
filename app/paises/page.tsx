@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getIndex } from "@/lib/index";
-import { COUNTRIES } from "@/lib/taxonomy";
+import { COUNTRIES, type CountryCode } from "@/lib/taxonomy";
 import { Flag } from "@/components/ui/Flag";
+import { getRevision } from "@/lib/novedades";
+import { formatShortDate } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Países",
@@ -32,7 +34,8 @@ export default async function CountriesIndex() {
         </h1>
         <p className="mt-2 text-fg-muted max-w-2xl">
           {withFichas.length} de {all.length} jurisdicciones de América Latina
-          con fichas publicadas. Listado por región y orden alfabético.
+          con fichas publicadas. Listado por región y orden alfabético, con la
+          fecha en que se revisaron sus fichas por última vez.
         </p>
       </header>
 
@@ -68,6 +71,7 @@ export default async function CountriesIndex() {
                           ? `${c.count} ficha${c.count === 1 ? "" : "s"}`
                           : "Próximamente"}
                       </p>
+                      <LastReview code={c.code as CountryCode} />
                     </div>
                   </Link>
                 ))}
@@ -77,5 +81,16 @@ export default async function CountriesIndex() {
         })}
       </div>
     </div>
+  );
+}
+
+function LastReview({ code }: { code: CountryCode }) {
+  const revision = getRevision(code);
+  if (!revision) return null;
+  return (
+    <p className="text-xs text-fg-muted">
+      Revisado el{" "}
+      <time dateTime={revision.fecha}>{formatShortDate(revision.fecha)}</time>
+    </p>
   );
 }

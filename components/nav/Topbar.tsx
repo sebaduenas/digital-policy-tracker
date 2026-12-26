@@ -25,6 +25,7 @@ export function Topbar({ onOpenSearch }: Props) {
   ];
 
   const NAV_SECONDARY = [
+    { href: "/novedades", label: t("nav.news") },
     { href: "/tags", label: t("nav.tags") },
     { href: "/metodologia", label: t("nav.methodology") },
     { href: "/glosario", label: t("nav.glossary") },

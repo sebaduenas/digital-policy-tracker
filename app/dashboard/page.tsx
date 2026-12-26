@@ -17,8 +17,8 @@ export default async function DashboardPage() {
           Dashboard
         </h1>
         <p className="mt-2 text-fg-muted max-w-2xl">
-          Visión panorámica del estado regulatorio en América Latina, con datos
-          actualizados al cierre editorial vigente.
+          Estado de la regulación tecnológica en América Latina según las fichas
+          publicadas.
         </p>
       </header>
       <Dashboard data={data} />

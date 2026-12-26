@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { Mail, Linkedin } from "lucide-react";
 import { useLocale } from "@/lib/i18n";
+import { ANALYTICS_ON } from "@/components/Analytics";
 
 export function MainFooter() {
   const { t, locale } = useLocale();
@@ -24,6 +25,9 @@ export function MainFooter() {
           )}
         </div>
         <nav className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-fg-muted md:col-span-1">
+          <Link className="hover:text-fg" href="/novedades">
+            {t("nav.news")}
+          </Link>
           <Link className="hover:text-fg" href="/metodologia">
             {t("nav.methodology")}
           </Link>
@@ -36,6 +40,11 @@ export function MainFooter() {
           <Link className="hover:text-fg" href="/tags">
             {t("nav.tags")}
           </Link>
+          {ANALYTICS_ON && (
+            <Link className="hover:text-fg" href="/privacidad">
+              {t("nav.privacy")}
+            </Link>
+          )}
         </nav>
         <div className="flex md:justify-end gap-3 items-center text-fg-muted text-xs md:col-span-1">
           <a
