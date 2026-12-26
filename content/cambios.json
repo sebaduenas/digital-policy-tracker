@@ -1,4 +1,1421 @@
 {
+ "ar/agencia-federal-ciberseguridad-2024": [
+  {
+   "cambios": [
+    {
+     "ahora": "Decreto DNU 614/2024",
+     "antes": "Decreto de 2024 sin número",
+     "campo": "Norma"
+    },
+    {
+     "ahora": "16-jul-2024",
+     "antes": "15-sep-2024",
+     "campo": "Publicación y entrada en vigor"
+    },
+    {
+     "ahora": "Órgano de la Secretaría de Inteligencia de Estado (SIDE)",
+     "antes": "Autoridad nacional especializada en ciberseguridad",
+     "campo": "Naturaleza del organismo"
+    },
+    {
+     "ahora": "Desde el 2-ene-2026 es Agencia Federal de Ciberinteligencia; la ciberseguridad civil pasó al Centro Nacional de Ciberseguridad (DNU 941/2025)",
+     "antes": "Sin cambios posteriores",
+     "campo": "Estado actual"
+    },
+    {
+     "ahora": "Nivel 4 (20 a 55 puntos); se quitó el puntaje exacto por no estar en el informe",
+     "antes": "Puntaje 51,5/100",
+     "campo": "Índice UIT 2024"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/comunicacion-bcra-a-7783-ciberresiliencia": [
+  {
+   "cambios": [
+    {
+     "ahora": "29-nov-2023",
+     "antes": "29-sep-2023",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Entidades financieras y PSP; las normas generales se extienden a cuatro sistemas de pago",
+     "antes": "Incluía infraestructuras de mercados financieros",
+     "campo": "Sujetos alcanzados"
+    },
+    {
+     "ahora": "Comunicación 'A' 8398 de febrero de 2026",
+     "antes": "Sin mención",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/decreto-165-1994-software-bases-datos": [
+  {
+   "cambios": [
+    {
+     "ahora": "Otra dirección del mismo texto en argentina.gob.ar",
+     "antes": "Página que hoy devuelve error",
+     "campo": "Enlace oficial"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/decreto-182-2019-reglamento-firma-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "También Decreto 774/2019",
+     "antes": "Solo Decreto 743/2024",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Secretaría de Innovación, Ciencia y Tecnología",
+     "antes": "Secretaría de Innovación Pública",
+     "campo": "Autoridad"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/decreto-577-2017-comite-ciberseguridad": [
+  {
+   "cambios": [
+    {
+     "ahora": "31-jul-2017",
+     "antes": "28-jul-2017 (fecha de firma)",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Texto completo en el Boletín Oficial",
+     "antes": "Página de resumen",
+     "campo": "Enlace oficial"
+    },
+    {
+     "ahora": "Encomienda la presidencia del Comité",
+     "antes": "Presentada como modificación",
+     "campo": "Resolución JGM 50/2024"
+    },
+    {
+     "ahora": "Desde enero de 2026 la autoridad es el Centro Nacional de Ciberseguridad",
+     "antes": "Sin mención",
+     "campo": "Estado actual"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/decreto-892-2017-firma-digital-remota": [
+  {
+   "cambios": [
+    {
+     "ahora": "Secretaría de Innovación, Ciencia y Tecnología",
+     "antes": "Secretaría de Innovación Pública",
+     "campo": "Autoridad"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/disposicion-11-aaip-medidas-seguridad": [
+  {
+   "cambios": [
+    {
+     "ahora": "Derogado (25-jul-2018, Resolución AAIP 47/2018)",
+     "antes": "Vigente",
+     "campo": "Estado"
+    },
+    {
+     "ahora": "22-sep-2006",
+     "antes": "19-sep-2006 (fecha de firma)",
+     "campo": "Publicación"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/disposicion-ssti-2-2023-ia-fiable": [
+  {
+   "cambios": [
+    {
+     "ahora": "2-jun-2023",
+     "antes": "1-jun-2023 (fecha de firma)",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "2-jun-2023",
+     "antes": "Sin dato",
+     "campo": "Entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-11723-derecho-autor": [
+  {
+   "cambios": [
+    {
+     "ahora": "Ley 27.588, publicada el 16-dic-2020",
+     "antes": "Atribuidas al Tratado de Marrakech, \"2018\"",
+     "campo": "Excepciones por discapacidad"
+    },
+    {
+     "ahora": "Se agregan Leyes 24.870, 26.570 y 27.588, y el Decreto 138/2025 sobre gestión colectiva",
+     "antes": "Solo Ley 25.036",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-24240-defensa-consumidor": [
+  {
+   "cambios": [
+    {
+     "ahora": "Multas de 0,5 a 2.100 canastas básicas (Ley 27.701) y demás sanciones del art. 47",
+     "antes": "Sin dato",
+     "campo": "Sanciones"
+    },
+    {
+     "ahora": "Leyes 26.993, 26.994 y 27.701, y Decreto 377/2026 (pago voluntario con 50 % de descuento)",
+     "antes": "Solo Ley 26.361/2008",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "10 días corridos",
+     "antes": "Sin plazo",
+     "campo": "Derecho de retracto"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-25036-software-bases-datos": [
+  {
+   "cambios": [
+    {
+     "ahora": "20-nov-1998",
+     "antes": "Sin dato",
+     "campo": "Entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-25326-proteccion-datos-personales": [
+  {
+   "cambios": [
+    {
+     "ahora": "11-nov-2000 (cálculo: ocho días desde la publicación)",
+     "antes": "30-abr-2001",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "El de 2023 perdió estado parlamentario; hay nuevos proyectos de 2026 (1751-D-2026 y 3397-D-2026)",
+     "antes": "\"Se discute en el Congreso desde 2022\"",
+     "campo": "Proyecto de reforma"
+    },
+    {
+     "ahora": "Corte Suprema, \"Torres Abad\" (30-abr-2026): inconstitucionales para el caso los arts. 5 inc. 2.b y 11 inc. 3.b y 3.c",
+     "antes": "Sin mención",
+     "campo": "Jurisprudencia"
+    },
+    {
+     "ahora": "Los montos legales siguen en $1.000 a $100.000; escala fijada por la Resolución AAIP 126/2024",
+     "antes": "\"Se actualizan periódicamente\"",
+     "campo": "Sanciones"
+    },
+    {
+     "ahora": "Ley 27.275; el Decreto 746/2017 le asignó protección de datos",
+     "antes": "Decreto 746/2017",
+     "campo": "Creación de la AAIP"
+    },
+    {
+     "ahora": "Criterios sobre videovigilancia, tratamiento automatizado, disociación, biometría y consentimiento",
+     "antes": "Sobre inteligencia artificial",
+     "campo": "Resolución AAIP 4/2019"
+    },
+    {
+     "ahora": "Texto actualizado en InfoLEG",
+     "antes": "Texto original",
+     "campo": "Enlace oficial"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-25506-firma-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "Ley 27.446 (BO 18-jun-2018) y reglamento vigente",
+     "antes": "DNU 27/2018 y \"reformas posteriores\"",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Secretaría de Innovación, Ciencia y Tecnología; auditoría de SIGEN",
+     "antes": "Secretaría de Innovación Pública",
+     "campo": "Autoridad"
+    },
+    {
+     "ahora": "23-dic-2001 (cálculo: ocho días desde la publicación)",
+     "antes": "14-dic-2001",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Texto actualizado",
+     "antes": "Texto original",
+     "campo": "Enlace oficial"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-25520-inteligencia-nacional": [
+  {
+   "cambios": [
+    {
+     "ahora": "Secretaría de Inteligencia de Estado (SIDE)",
+     "antes": "Agencia Federal de Inteligencia (AFI)",
+     "campo": "Autoridad"
+    },
+    {
+     "ahora": "DNU 614/2024 (disuelve la AFI) y DNU 941/2025 (nueva organización y facultades)",
+     "antes": "Ley 27.126/2015 y DNU sin identificar",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "15-dic-2001 (cálculo: ocho días desde la publicación)",
+     "antes": "6-dic-2001",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Texto actualizado en InfoLEG",
+     "antes": "Texto original de 2001",
+     "campo": "Enlace oficial"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-26032-internet-libertad-expresion": [
+  {
+   "cambios": [
+    {
+     "ahora": "18-jun-2005 (día siguiente a la publicación, art. 2)",
+     "antes": "17-jun-2005",
+     "campo": "Entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-26388-delitos-informaticos": [
+  {
+   "cambios": [
+    {
+     "ahora": "5-jun-2018 (la ley aprobatoria es de 2017)",
+     "antes": "2017",
+     "campo": "Adhesión al Convenio de Budapest"
+    },
+    {
+     "ahora": "Ley 27.436 sustituyó el art. 128 del Código Penal",
+     "antes": "Sin mención",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "4-jul-2008 (cálculo: ocho días desde la publicación)",
+     "antes": "25-jun-2008",
+     "campo": "Entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-26522-servicios-comunicacion-audiovisual": [
+  {
+   "cambios": [
+    {
+     "ahora": "Eliminados en su mayor parte por el DNU 70/2023",
+     "antes": "Presentados como vigentes",
+     "campo": "Límites a la concentración"
+    },
+    {
+     "ahora": "Se agregan DNU 70/2023 y Decreto 433/2025",
+     "antes": "Solo DNU 267/2015",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "ENACOM, intervenido hasta el 4-ene-2027 (Decreto 938/2025)",
+     "antes": "ENACOM",
+     "campo": "Autoridad"
+    },
+    {
+     "ahora": "19-oct-2009 (cálculo: ocho días desde la publicación)",
+     "antes": "10-oct-2009",
+     "campo": "Entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-26904-grooming": [
+  {
+   "cambios": [
+    {
+     "ahora": "20-dic-2013 (cálculo: ocho días desde la publicación)",
+     "antes": "11-dic-2013",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Ley 27.590 de prevención del grooming",
+     "antes": "Sin mención",
+     "campo": "Normas relacionadas"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-26951-registro-no-llame": [
+  {
+   "cambios": [
+    {
+     "ahora": "Decreto 746/2017 (autoridad: AAIP) y Resolución AAIP 126/2024 (sanciones y denuncias)",
+     "antes": "Sin mención",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-27078-argentina-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "19-dic-2014 (art. 97: día de la publicación)",
+     "antes": "20-dic-2014",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Derogado por el Decreto 6/2025; sigue el aporte del 1 %",
+     "antes": "Vigente",
+     "campo": "Fondo fiduciario del servicio universal"
+    },
+    {
+     "ahora": "Precios libres desde el DNU 302/2024, que derogó el DNU 690/2020",
+     "antes": "Sin mención",
+     "campo": "Precios y servicio público"
+    },
+    {
+     "ahora": "Detalle de DNU 267/2015, 690/2020, 70/2023 y 302/2024 y Decretos 6/2025 y 433/2025",
+     "antes": "Genéricas",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Texto actualizado",
+     "antes": "Texto original",
+     "campo": "Enlace oficial"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-27275-acceso-informacion": [
+  {
+   "cambios": [
+    {
+     "ahora": "Decreto 746/2017 y Decreto 780/2024 (nueva reglamentación restrictiva)",
+     "antes": "Sin mención",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Ley 27.275; el decreto le sumó protección de datos",
+     "antes": "Ley 27.275 y Decreto 746/2017",
+     "campo": "Creación de la AAIP"
+    },
+    {
+     "ahora": "Texto actualizado",
+     "antes": "Texto original",
+     "campo": "Enlace oficial"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/ley-27411-convencion-budapest": [
+  {
+   "cambios": [
+    {
+     "ahora": "Se agrega el art. 22.1.d y el retiro, en julio de 2018, de la reserva al art. 9.1.e",
+     "antes": "Faltaban dos",
+     "campo": "Reservas"
+    },
+    {
+     "ahora": "5-jun-2018",
+     "antes": "Sin fecha",
+     "campo": "Adhesión"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/resolucion-1523-2019-infraestructuras-criticas": [
+  {
+   "cambios": [
+    {
+     "ahora": "Centro Nacional de Ciberseguridad (desde enero de 2026)",
+     "antes": "Secretaría de Innovación Pública",
+     "campo": "Autoridad"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/resolucion-829-2019-estrategia-ciberseguridad": [
+  {
+   "cambios": [
+    {
+     "ahora": "Derogado en lo principal: la Estrategia de 2019 fue reemplazada en septiembre de 2023",
+     "antes": "Vigente",
+     "campo": "Estado"
+    },
+    {
+     "ahora": "Segunda Estrategia, Resolución 44/2023",
+     "antes": "Sin mención",
+     "campo": "Reemplazada por"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ar/resolucion-cnv-717-2017-crowdfunding": [
+  {
+   "cambios": [
+    {
+     "ahora": "65.350 UVA",
+     "antes": "$250.000",
+     "campo": "Patrimonio mínimo"
+    },
+    {
+     "ahora": "10 % o 150.000 UVA, lo menor",
+     "antes": "5 % del proyecto o $20.000",
+     "campo": "Límite por inversor"
+    },
+    {
+     "ahora": "RG 942/2022 y RG 1125/2026",
+     "antes": "Sin mención",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/anteproyecto-ley-proteccion-datos-personales": [
+  {
+   "cambios": [
+    {
+     "ahora": "No consta ingreso formal",
+     "antes": "Decía que se presentó a la Asamblea en abril de 2023",
+     "campo": "Presentación"
+    },
+    {
+     "ahora": "Nuevo proyecto de la Vicepresidencia en elaboración (dic. 2026) y PL 538/2025-2026 en Diputados",
+     "antes": "Anuncio de mayo de 2026",
+     "campo": "Estado actual"
+    },
+    {
+     "ahora": "Sin fecha: la anterior no tenía respaldo",
+     "antes": "2023-04-01",
+     "campo": "Ingreso"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/decreto-supremo-1391-reglamento-ley-164": [
+  {
+   "cambios": [
+    {
+     "ahora": "DS 4286 (2020), DS 4669 (2022), DS 5666 (27-jul-2026) y norma de sanciones propia, DS 4326 (2020)",
+     "antes": "No se mencionaban",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/decreto-supremo-1793-firma-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "AGETIC, desde el 15-ene-2026 (DS 5519); la ADSIB cerró el 27-feb-2026",
+     "antes": "ADSIB",
+     "campo": "Entidad certificadora pública"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/decreto-supremo-2514-creacion-agetic": [
+  {
+   "cambios": [
+    {
+     "ahora": "DS 3900 (2019) y DS 5519 (13-ene-2026)",
+     "antes": "No se mencionaban",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Desde enero de 2026 suma firma digital, dominio .bo y repositorio de software",
+     "antes": "Sin las de la ADSIB",
+     "campo": "Funciones"
+    },
+    {
+     "ahora": "24 horas al CGII",
+     "antes": "No indicado",
+     "campo": "Reporte de incidentes"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/decreto-supremo-3251-plan-gobierno-electronico": [
+  {
+   "cambios": [
+    {
+     "ahora": "DS 4307 de 10-ago-2020",
+     "antes": "No se mencionaban",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "DS 5367 de 2-abr-2025, Agenda Digital 2030",
+     "antes": "No se mencionaba",
+     "campo": "Plan posterior"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/decreto-supremo-4861-cedula-identidad-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "SEGIP, que administra la aplicación",
+     "antes": "SEGIP y AGETIC",
+     "campo": "Autoridad"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/decreto-supremo-5384-fintech": [
+  {
+   "cambios": [
+    {
+     "ahora": "Ampliado otra vez por la Resolución ASFI 373/2026",
+     "antes": "Hasta el 30-abr-2026",
+     "campo": "Plazo de adecuación"
+    },
+    {
+     "ahora": "Modificado por las Resoluciones ASFI 1203/2025 y 373/2026",
+     "antes": "Solo la Resolución ASFI 540/2025",
+     "campo": "Reglamento"
+    },
+    {
+     "ahora": "Se quitó la duración: no está en el decreto",
+     "antes": "«12 meses, prorrogable a 36»",
+     "campo": "Entorno de pruebas"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/ley-1322-derecho-autor": [
+  {
+   "cambios": [
+    {
+     "ahora": "La ley lo protege y lo regula el DS 24582 de 1997",
+     "antes": "Decía que no tiene reglas para software",
+     "campo": "Software"
+    },
+    {
+     "ahora": "A cargo de sociedades de autores (art. 64)",
+     "antes": "A cargo del SENAPI",
+     "campo": "Gestión colectiva"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/ley-164-telecomunicaciones-tic": [
+  {
+   "cambios": [
+    {
+     "ahora": "Estado 33%, comercial 33%, social comunitario 17%, pueblos indígenas y afines 17%; solo para radiodifusión",
+     "antes": "17% para el Estado y comunidades indígenas",
+     "campo": "Reparto de frecuencias"
+    },
+    {
+     "ahora": "La ley le cambia el nombre y fija sus atribuciones",
+     "antes": "Decía que la ley la crea",
+     "campo": "Creación de la ATT"
+    },
+    {
+     "ahora": "DS 1391, 1793, 4326, 5509 y 5666",
+     "antes": "No se mencionaban",
+     "campo": "Reglamentos"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/ley-1768-codigo-penal-delitos-informaticos": [
+  {
+   "cambios": [
+    {
+     "ahora": "10-mar-1997 (promulgación)",
+     "antes": "11-mar-1997",
+     "campo": "Fecha"
+    },
+    {
+     "ahora": "Desde 2025 también la Ley 1636",
+     "antes": "«Única fuente» de delitos informáticos",
+     "campo": "Alcance"
+    },
+    {
+     "ahora": "Se aclara que el Código del Sistema Penal de 2017 fue abrogado por la Ley 1027 (25-ene-2018)",
+     "antes": "Sin explicación",
+     "campo": "Vigencia"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/ley-264-seguridad-ciudadana": [
+  {
+   "cambios": [
+    {
+     "ahora": "1-ago-2012",
+     "antes": "31-jul-2012 (promulgación)",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Ley 836 de 2016; reglamento modificado por el DS 1617 de 2013",
+     "antes": "No se mencionaban",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Se precisa la obligación de instalar cámaras (art. 50)",
+     "antes": "Mención general",
+     "campo": "Videovigilancia"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/ley-393-servicios-financieros": [
+  {
+   "cambios": [
+    {
+     "ahora": "19-nov-2013 (90 días desde la promulgación)",
+     "antes": "No indicada",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Artículo 19.IV, agregado por la Ley 1543 de 22-nov-2023",
+     "antes": "Mención general",
+     "campo": "Base legal fintech"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/proyecto-ley-178-inteligencia-artificial": [
+  {
+   "cambios": [
+    {
+     "ahora": "Sigue en revisión en la nueva Cámara de Diputados (2025-2030), sin informe de comisión publicado",
+     "antes": "En la Cámara de Diputados",
+     "campo": "Estado del trámite"
+    },
+    {
+     "ahora": "Lista de proyectos en revisión de Diputados",
+     "antes": "Lista general del Senado",
+     "campo": "Enlace oficial"
+    },
+    {
+     "ahora": "Sin fecha: la anterior no tenía respaldo",
+     "antes": "2025-04-01",
+     "campo": "Ingreso"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/proyecto-ley-estrategia-nacional-ciberseguridad": [
+  {
+   "cambios": [
+    {
+     "ahora": "Sin trámite activo: no aparece en la lista de proyectos en revisión de 2026",
+     "antes": "Pendiente en Diputados",
+     "campo": "Estado del trámite"
+    },
+    {
+     "ahora": "Sin fecha: la anterior no tenía respaldo",
+     "antes": "2017-01-12",
+     "campo": "Ingreso"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "bo/resolucion-bcb-082-2024-activos-virtuales": [
+  {
+   "cambios": [
+    {
+     "ahora": "La resolución deja sin efecto la prohibición de 2020; la regulación vino después",
+     "antes": "Decía que la resolución habilita las operaciones",
+     "campo": "Alcance"
+    },
+    {
+     "ahora": "DS 5384 y Reglamento ETF de la ASFI",
+     "antes": "No se mencionaban",
+     "campo": "Normas posteriores"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/anpd-resolucao-2-2022-empresas-pequeno-porte": [
+  {
+   "cambios": [
+    {
+     "ahora": "28-01-2022",
+     "antes": "27-01-2022",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "28-01-2022",
+     "antes": "Sin dato",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Modificada por la Resolución CD/ANPD 15/2024",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/anpd-resolucao-4-2023-sancoes": [
+  {
+   "cambios": [
+    {
+     "ahora": "El procedimiento lo rige la Resolución CD/ANPD 1/2021",
+     "antes": "Decía que detalla el procedimiento sancionador",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "27-02-2023",
+     "antes": "Sin dato",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "En revisión por la ANPD desde 2026",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Medio",
+     "antes": "Alto",
+     "campo": "Nivel de confianza"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/decreto-10222-estrategia-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "Derogado",
+     "antes": "Vigente",
+     "campo": "Estado"
+    },
+    {
+     "ahora": "06-02-2020",
+     "antes": "05-02-2020",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Decreto 12.573, de 4 de agosto de 2025 (publicado el 5)",
+     "antes": "No indicaba",
+     "campo": "Derogación"
+    },
+    {
+     "ahora": "Aclara que fue reemplazada en 2025",
+     "antes": "La presentaba como estrategia vigente",
+     "campo": "Resumen"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/decreto-10278-digitalizacao": [
+  {
+   "cambios": [
+    {
+     "ahora": "Conarq (el decreto no menciona a ningún ministerio)",
+     "antes": "Ministério da Economia y Conarq",
+     "campo": "Autoridad"
+    },
+    {
+     "ahora": "Obligatorio cuando interviene una entidad pública (art. 5)",
+     "antes": "Uso de ICP-Brasil sin distinguir",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "19-03-2020",
+     "antes": "Sin dato",
+     "campo": "Entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/decreto-9637-politica-nacional-seguranca-informacao": [
+  {
+   "cambios": [
+    {
+     "ahora": "Derogado",
+     "antes": "Vigente",
+     "campo": "Estado"
+    },
+    {
+     "ahora": "Decreto 12.572, de 4 de agosto de 2025 (publicado el 5)",
+     "antes": "No indicaba",
+     "campo": "Derogación"
+    },
+    {
+     "ahora": "Aclara que fue reemplazada en 2025",
+     "antes": "La presentaba como política vigente",
+     "campo": "Resumen"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/decreto-9854-plano-nacional-iot": [
+  {
+   "cambios": [
+    {
+     "ahora": "Solo define esos sistemas para la norma tributaria de la Lei 12.715/2012",
+     "antes": "«Articula desoneração de M2M»",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "26-06-2019",
+     "antes": "Sin dato",
+     "campo": "Entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-12527-lai": [
+  {
+   "cambios": [
+    {
+     "ahora": "Leis 14.129/2021 y 15.141/2025",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-12654-banco-perfis-geneticos": [
+  {
+   "cambios": [
+    {
+     "ahora": "25-11-2012 (180 días desde la publicación)",
+     "antes": "29-11-2012",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Lei 15.295/2025: ADN obligatorio para todo condenado en régimen inicial cerrado",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "El caso (Tema 905) seguía pendiente a comienzos de 2026",
+     "antes": "Decía que el STF la validó en 2020",
+     "campo": "Jurisprudencia"
+    },
+    {
+     "ahora": "Medio",
+     "antes": "Alto",
+     "campo": "Nivel de confianza"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-12682-digitalizacao-documentos": [
+  {
+   "cambios": [
+    {
+     "ahora": "La ley no menciona al Conarq; los requisitos están en el Decreto 10.278/2020",
+     "antes": "Decía que el Conarq fija padrones mínimos",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "Lei 13.874/2019 (valor probatorio del documento digitalizado)",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "10-07-2012",
+     "antes": "Sin dato",
+     "campo": "Entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-12737-carolina-dieckmann": [
+  {
+   "cambios": [
+    {
+     "ahora": "02-04-2013 (120 días desde la publicación)",
+     "antes": "03-04-2013",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Lei 14.155/2021: amplió el delito de invasión de dispositivos y subió la pena a 1-4 años",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Lei 15.397/2026: sube la pena por interrumpir servicios telemáticos",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-12965-marco-civil-internet": [
+  {
+   "cambios": [
+    {
+     "ahora": "El STF lo declaró parcialmente inconstitucional en junio de 2025 y ajustó las tesis en junio de 2026",
+     "antes": "Decía que la sentencia del STF estaba pendiente",
+     "campo": "Artículo 19"
+    },
+    {
+     "ahora": "Decreto 12.975/2026: deberes de plataformas",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Se agrega la ANPD, según el Decreto 12.975/2026",
+     "antes": "CGI.br, Anatel y Senacon",
+     "campo": "Autoridad"
+    },
+    {
+     "ahora": "Medio",
+     "antes": "Alto",
+     "campo": "Nivel de confianza"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-13460-usuarios-servicos-publicos": [
+  {
+   "cambios": [
+    {
+     "ahora": "22-06-2018, escalonada para municipios menores",
+     "antes": "Sin dato",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Leis 14.015/2020, 14.129/2021 y 14.534/2023",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-13709-lgpd": [
+  {
+   "cambios": [
+    {
+     "ahora": "Agência Nacional de Proteção de Dados",
+     "antes": "Autoridade Nacional de Proteção de Dados",
+     "campo": "Autoridad"
+    },
+    {
+     "ahora": "MP 1.317/2025 y Lei 15.352/2026; se agrega la Resolução CD/ANPD 32/2026 (adecuación de la Unión Europea)",
+     "antes": "Llegaba hasta la Lei 14.460/2022",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-13853-anpd": [
+  {
+   "cambios": [
+    {
+     "ahora": "La creó como órgano de la Presidencia; fue autarquía en 2022 y agencia en 2026",
+     "antes": "Decía que la ley la creó como autarquía especial",
+     "campo": "Naturaleza de la ANPD"
+    },
+    {
+     "ahora": "Agência Nacional de Proteção de Dados",
+     "antes": "Autoridade Nacional",
+     "campo": "Autoridad"
+    },
+    {
+     "ahora": "09-07-2019",
+     "antes": "Sin dato",
+     "campo": "Entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-13879-modernizacao-telecom": [
+  {
+   "cambios": [
+    {
+     "ahora": "04-10-2019",
+     "antes": "03-10-2019",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "La ley no lo menciona; convierte el valor de la adaptación en inversiones",
+     "antes": "Mencionaba un Plan General de Concesiones actualizado",
+     "campo": "Contenido"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-14063-assinaturas-eletronicas": [
+  {
+   "cambios": [
+    {
+     "ahora": "Lei 14.620/2023 (firmas en crédito inmobiliario)",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-14129-governo-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "28-06-2021 para la Unión; después para estados y municipios",
+     "antes": "Sin dato",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Artículos 32 y 35, vetados, promulgados en junio de 2021",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-14197-crimes-contra-estado-democratico": [
+  {
+   "cambios": [
+    {
+     "ahora": "Ese delito (art. 359-O) fue vetado; sí castiga vulnerar el sistema electrónico de votación",
+     "antes": "Decía que tipifica la desinformación electoral",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "01-12-2021",
+     "antes": "Sin dato",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Lei 15.402/2026 (reducción de penas)",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-14478-ativos-virtuais": [
+  {
+   "cambios": [
+    {
+     "ahora": "20-06-2023",
+     "antes": "Sin dato",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Se quitó: la ley no la establece",
+     "antes": "Afirmaba aplicación extraterritorial",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "Resoluções BCB 519, 520 y 521 de 2025",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "PL 4932/2023, aprobado por el Congreso y a la espera de sanción",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-14811-bullying-cyberbullying": [
+  {
+   "cambios": [
+    {
+     "ahora": "Lista real: inducción al suicidio en internet, secuestro de menores y trata de menores",
+     "antes": "Decía que los ataques a escuelas son crímenes hediondos",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "Ciberacoso: 2 a 4 años de prisión y multa",
+     "antes": "No indicaba",
+     "campo": "Penas"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-14852-jogos-eletronicos": [
+  {
+   "cambios": [
+    {
+     "ahora": "06-05-2024",
+     "antes": "03-05-2024",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "No las trata; las prohíbe para menores la Lei 15.211/2025",
+     "antes": "Decía que regula las loot boxes",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "Reglamentada por el Decreto 13.138/2026",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Se agregan el Ministério da Cultura y Ancine",
+     "antes": "Solo el ministerio de Industria",
+     "campo": "Autoridad"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-8069-estatuto-crianca-adolescente": [
+  {
+   "cambios": [
+    {
+     "ahora": "16-07-1990",
+     "antes": "13-07-1990",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "14-10-1990",
+     "antes": "13-10-1990",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Leis 14.811/2024 y 15.487/2026, y el Estatuto Digital (Lei 15.211/2025)",
+     "antes": "Llegaba hasta 2017",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-8078-codigo-defesa-consumidor": [
+  {
+   "cambios": [
+    {
+     "ahora": "11-03-1991 (180 días desde la publicación)",
+     "antes": "12-03-1991",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Lei 14.181/2021 (sobreendeudamiento)",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-9472-lei-geral-telecomunicacoes": [
+  {
+   "cambios": [
+    {
+     "ahora": "La precedió: es de 1997 y Telebrás se privatizó en 1998",
+     "antes": "Decía que la ley siguió a la privatización",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "Leis 15.181/2025, 15.324/2026 y 15.570/2026 (esta última rige desde junio de 2027)",
+     "antes": "Llegaba hasta 2019",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-9610-direitos-autorais": [
+  {
+   "cambios": [
+    {
+     "ahora": "Se quitó: la ley no lo menciona; queda el Ministério da Cultura",
+     "antes": "Incluía al Conselho Nacional de Direitos Autorais",
+     "campo": "Autoridad"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-9883-sisbin-abin": [
+  {
+   "cambios": [
+    {
+     "ahora": "ABIN en el Ministério da Justiça desde diciembre de 2026",
+     "antes": "ABIN bajo el Gabinete de Segurança Institucional",
+     "campo": "Autoridad"
+    },
+    {
+     "ahora": "Decreto 11.426/2023 (Casa Civil) y MP 1.405/2026 (Ministério da Justiça)",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/lei-complementar-182-marco-fintech": [
+  {
+   "cambios": [
+    {
+     "ahora": "La ley no crea incentivos tributarios; el artículo 7 fue vetado",
+     "antes": "Prometía beneficios tributarios",
+     "campo": "Contenido"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/medida-provisoria-2200-icp-brasil": [
+  {
+   "cambios": [
+    {
+     "ahora": "27-08-2001",
+     "antes": "24-08-2001",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "27-08-2001",
+     "antes": "24-08-2001",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Lei 14.063/2020",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/pl-2338-marco-da-ia": [
+  {
+   "cambios": [
+    {
+     "ahora": "Proyecto en discusión",
+     "antes": "Aprobado, pendiente de promulgación",
+     "campo": "Estado"
+    },
+    {
+     "ahora": "Página del Congreso, que sigue ambas cámaras",
+     "antes": "Página del Senado, cerrada en marzo de 2025",
+     "campo": "Enlace oficial"
+    },
+    {
+     "ahora": "Urgencia aprobada el 16-12-2026; votación postergada a 2027",
+     "antes": "En la Cámara, sin detalle",
+     "campo": "Tramitación"
+    },
+    {
+     "ahora": "2026-12-21",
+     "antes": "2026-12-16",
+     "campo": "Último movimiento"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/pl-2630-fake-news": [
+  {
+   "cambios": [
+    {
+     "ahora": "Sin votación; última acción legislativa del 02-05-2023",
+     "antes": "«Obstrucción política intermitente»",
+     "campo": "Tramitación"
+    },
+    {
+     "ahora": "Sentencia del STF ya dictada (2025, ajustada en 2026)",
+     "antes": "Sentencia del STF pendiente",
+     "campo": "Contexto"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "br/resolucao-conjunta-bcb-cmn-1-2020-open-banking": [
+  {
+   "cambios": [
+    {
+     "ahora": "Seis resoluciones conjuntas, la última la 21, de 22-10-2026",
+     "antes": "No indicaba",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Aclara que hoy se llama Open Finance y quiénes deben participar",
+     "antes": "Open Banking",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "Se agrega el PDF consolidado",
+     "antes": "Solo el buscador del Banco Central",
+     "campo": "Enlace oficial"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
  "cl/decreto-100-norma-tecnica-sitios-web": [
   {
    "cambios": [
@@ -673,6 +2090,11 @@
      "ahora": "La Agencia no funciona aún (vigencia al 15-oct-2027); el artículo de sandbox no se aprobó en la Cámara",
      "antes": "La Agencia \"recién parte\"; sandbox incluido",
      "campo": "Comentario editorial (solo hechos)"
+    },
+    {
+     "ahora": "Compara el texto de la Cámara con la indicación sustitutiva: fiscalización, usos prohibidos y responsabilidad",
+     "antes": "Modelo europeo, agencia supervisora, sandbox y modelos fundacionales",
+     "campo": "Comentario editorial"
     }
    ],
    "fecha": "2026-12-26"
@@ -734,6 +2156,1533 @@
      "ahora": "Se indica que fue revocada en enero de 2025",
      "antes": "Orden ejecutiva 14110 de EE.UU. citada como vigente",
      "campo": "Referencia comparada"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/conpes-3975-politica-nacional-ia": [
+  {
+   "cambios": [
+    {
+     "ahora": "Su ejecución terminó en 2022; la política de IA vigente es el CONPES 4144, del 14-feb-2025",
+     "antes": "Vigente y complementado por el CONPES 4144 \"de 2024\"",
+     "campo": "Estado actual"
+    },
+    {
+     "ahora": "CONPES 4144 de 2025",
+     "antes": "(vacío)",
+     "campo": "Reemplazada por"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/decreto-1377-reglamento-pdp": [
+  {
+   "cambios": [
+    {
+     "ahora": "Compilado en el Decreto Único 1074 de 2015, salvo el artículo 25",
+     "antes": "No se mencionaba",
+     "campo": "Compilación"
+    },
+    {
+     "ahora": "Ese registro lo regula el Decreto 886 de 2014",
+     "antes": "Decía que regula el registro de bases de datos",
+     "campo": "Resumen"
+    },
+    {
+     "ahora": "48.834 del 27-jun-2013",
+     "antes": "(vacío)",
+     "campo": "Diario Oficial"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/decreto-338-2022-csirt-gobierno": [
+  {
+   "cambios": [
+    {
+     "ahora": "Título del decreto, que adiciona el Título 21 al Decreto 1078 de 2015",
+     "antes": "Título resumido",
+     "campo": "Título oficial"
+    },
+    {
+     "ahora": "51.970 del 8-mar-2022, vigente desde ese día",
+     "antes": "(vacío)",
+     "campo": "Diario Oficial y entrada en vigor"
+    },
+    {
+     "ahora": "Cinco instancias de gobernanza e infraestructuras críticas",
+     "antes": "Modelo de gobernanza sin detalle",
+     "campo": "Disposiciones clave"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/decreto-620-2020-servicios-ciudadanos-digitales": [
+  {
+   "cambios": [
+    {
+     "ahora": "Título del decreto, que sustituye el título 17 del Decreto 1078 de 2015",
+     "antes": "Título resumido",
+     "campo": "Título oficial"
+    },
+    {
+     "ahora": "51.302 del 2-may-2020, vigente desde ese día",
+     "antes": "(vacío)",
+     "campo": "Diario Oficial y entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/decreto-767-2022-gobierno-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "Fija los lineamientos de la política y reemplaza un capítulo del Decreto 1078 de 2015",
+     "antes": "Descrito como una compilación de reglamentos",
+     "campo": "Naturaleza"
+    },
+    {
+     "ahora": "Habilitadores, líneas de acción e iniciativas que sí contiene",
+     "antes": "Listaba interoperabilidad y datos abiertos como capítulos propios",
+     "campo": "Disposiciones clave"
+    },
+    {
+     "ahora": "52.036 del 16-may-2022",
+     "antes": "(vacío)",
+     "campo": "Diario Oficial y entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/estrategia-nacional-seguridad-digital-2025-2027": [
+  {
+   "cambios": [
+    {
+     "ahora": "24-jun-2025",
+     "antes": "15-jun-2025",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "CONPES 3701 de 2011, 3854 de 2016 y 3995 de 2020",
+     "antes": "Solo la de 2016",
+     "campo": "Política que continúa"
+    },
+    {
+     "ahora": "Los cuatro objetivos del documento",
+     "antes": "Incluía un consejo público-privado y un proyecto de ley de agencia",
+     "campo": "Contenido"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/ley-1273-delitos-informaticos": [
+  {
+   "cambios": [
+    {
+     "ahora": "47.223 del 5-ene-2009",
+     "antes": "(vacío)",
+     "campo": "Diario Oficial"
+    },
+    {
+     "ahora": "De 36 a 120 meses y de 100 a 1.500 salarios mínimos, con agravantes",
+     "antes": "\"Hasta 120 meses y multas significativas\"",
+     "campo": "Penas"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/ley-1341-tic": [
+  {
+   "cambios": [
+    {
+     "ahora": "Renombró el Ministerio de Comunicaciones y la CRT; lo que creó fue la Agencia Nacional del Espectro",
+     "antes": "Decía que creó el MinTIC y la CRC",
+     "campo": "Resumen"
+    },
+    {
+     "ahora": "También las leyes 2108 de 2021, 2294 de 2023 y 2489 de 2025",
+     "antes": "Solo la Ley 1978 de 2019",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "La ANTV fue suprimida y sus competencias se repartieron",
+     "antes": "Decía que fusionó la ANTV con la CRC",
+     "campo": "Reforma de 2019"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/ley-1581-proteccion-datos-personales": [
+  {
+   "cambios": [
+    {
+     "ahora": "Vigente; el proyecto 282 de 2026 Cámara busca reformarla",
+     "antes": "No mencionaba reformas en trámite",
+     "campo": "Estado actual"
+    },
+    {
+     "ahora": "Ley Estatutaria, Diario Oficial 48.587 del 18-oct-2012",
+     "antes": "Ley, sin Diario Oficial",
+     "campo": "Título y Diario Oficial"
+    },
+    {
+     "ahora": "También el Decreto 886 de 2014, sobre el registro de bases de datos",
+     "antes": "Solo el Decreto 1377 de 2013",
+     "campo": "Reglamentos"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/ley-1915-derecho-autor": [
+  {
+   "cambios": [
+    {
+     "ahora": "La ley no contiene ese régimen; se describió su contenido real",
+     "antes": "Decía que establece un régimen de \"safe harbor\" para prestadores de internet",
+     "campo": "Resumen"
+    },
+    {
+     "ahora": "Obras huérfanas y plazo de 70 años para personas jurídicas",
+     "antes": "Régimen safe harbor para ISP",
+     "campo": "Disposiciones clave"
+    },
+    {
+     "ahora": "Título de la ley",
+     "antes": "Título reformulado",
+     "campo": "Título oficial"
+    },
+    {
+     "ahora": "Decreto 370 de 2026: indemnizaciones tarifadas",
+     "antes": "No se mencionaba",
+     "campo": "Desarrollo reglamentario"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/ley-1928-convenio-budapest": [
+  {
+   "cambios": [
+    {
+     "ahora": "Adhesión del 16-mar-2020; rige para Colombia desde el 1-jul-2020",
+     "antes": "No se indicaba",
+     "campo": "Vigencia del Convenio"
+    },
+    {
+     "ahora": "Reserva sobre los artículos 14, 20 y 21",
+     "antes": "(vacío)",
+     "campo": "Reservas"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/ley-1978-modernizacion-tic": [
+  {
+   "cambios": [
+    {
+     "ahora": "Hasta 20 años, renovables por hasta 20",
+     "antes": "Hasta 30 años",
+     "campo": "Permisos de espectro"
+    },
+    {
+     "ahora": "51.025",
+     "antes": "50.991",
+     "campo": "Diario Oficial"
+    },
+    {
+     "ahora": "Suprimida y liquidada",
+     "antes": "Absorbida por la CRC",
+     "campo": "ANTV"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/ley-2157-borron-cuenta-nueva": [
+  {
+   "cambios": [
+    {
+     "ahora": "51.842",
+     "antes": "51.836",
+     "campo": "Diario Oficial"
+    },
+    {
+     "ahora": "Título de la ley, con su carácter estatutario",
+     "antes": "Nombre coloquial",
+     "campo": "Título oficial"
+    },
+    {
+     "ahora": "El doble de la mora, máximo 4 años; caducidad a los 8 años si no se paga",
+     "antes": "\"4 años máximo\"",
+     "campo": "Permanencia del dato negativo"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/ley-23-1982-derecho-autor": [
+  {
+   "cambios": [
+    {
+     "ahora": "La Ley 1915 de 2018 no contiene esas reglas",
+     "antes": "Decía que reguló la responsabilidad de prestadores de internet y el \"notice and takedown\"",
+     "campo": "Reforma de 2018"
+    },
+    {
+     "ahora": "También 70 años desde la publicación si el titular es persona jurídica",
+     "antes": "Vida del autor más 80 años",
+     "campo": "Plazo de protección"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/ley-2300-dejen-fregar": [
+  {
+   "cambios": [
+    {
+     "ahora": "10-jul-2023",
+     "antes": "4-jul-2023",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "10-oct-2023",
+     "antes": "(vacío)",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "A cargo de MinTIC y la CRC",
+     "antes": "A cargo de la SIC",
+     "campo": "Registro de exclusión"
+    },
+    {
+     "ahora": "SIC y Superintendencia Financiera",
+     "antes": "Solo la SIC",
+     "campo": "Autoridades"
+    },
+    {
+     "ahora": "Declarada exequible por la Corte Constitucional (C-278 de 2024)",
+     "antes": "(vacío)",
+     "campo": "Estado actual"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "co/proyecto-ley-043-2025-ia": [
+  {
+   "cambios": [
+    {
+     "ahora": "Archivado sin aprobarse (art. 190 de la Ley 5 de 1992)",
+     "antes": "Pendiente de debate",
+     "campo": "Estado del trámite"
+    },
+    {
+     "ahora": "043 de 2025 Senado y 324 de 2025 Cámara",
+     "antes": "Solo Senado 043",
+     "campo": "Título y número"
+    },
+    {
+     "ahora": "Niveles de riesgo, MinCiencias como autoridad, sandboxes y sanciones del texto real",
+     "antes": "Generalidades y una \"Comisión Reguladora de IA independiente\"",
+     "campo": "Disposiciones clave"
+    },
+    {
+     "ahora": "La propuesta fue presentada de nuevo como PL 025 de 2026 Cámara",
+     "antes": "(vacío)",
+     "campo": "Continuidad"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/adhesion-convenio-budapest": [
+  {
+   "cambios": [
+    {
+     "ahora": "Entró en vigor el 1-abr-2025; adhesión depositada el 12-dic-2024",
+     "antes": "\"Entra en vigor en abril 2025\"",
+     "campo": "Resumen"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/codigo-economia-social-conocimientos-ingenios": [
+  {
+   "cambios": [
+    {
+     "ahora": "Creado en 2018 por el Decreto Ejecutivo 356",
+     "antes": "Creado por el Código",
+     "campo": "SENADI"
+    },
+    {
+     "ahora": "Reformas de 2022 y 2023",
+     "antes": "(vacío)",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Artículo 39; ese decreto está derogado",
+     "antes": "Decía que eleva a ley el Decreto 1014",
+     "campo": "Software libre"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/coip-ciberdelitos-2014": [
+  {
+   "cambios": [
+    {
+     "ahora": "Reformas digitales del 30-ago-2021 y del 22-may-2026",
+     "antes": "(vacío)",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Interceptación ilegal de datos",
+     "antes": "Interceptación, fraude y suplantación",
+     "campo": "Artículo 230"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/decreto-1014-software-libre": [
+  {
+   "cambios": [
+    {
+     "ahora": "Derogado desde el 1-jun-2017",
+     "antes": "Vigente",
+     "campo": "Estado"
+    },
+    {
+     "ahora": "El Decreto 1425 de 2017 lo derogó expresamente",
+     "antes": "Decía que el Código Ingenios lo consolidó",
+     "campo": "Reemplazado por"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/estrategia-fomento-ia-2026": [
+  {
+   "cambios": [
+    {
+     "ahora": "El primer proyecto fue archivado en septiembre de 2026; sigue otro",
+     "antes": "Proyecto en trámite",
+     "campo": "Relación con la ley de IA"
+    },
+    {
+     "ahora": "19-ene-2026",
+     "antes": "(vacío)",
+     "campo": "Entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/estrategia-nacional-ciberseguridad-2022": [
+  {
+   "cambios": [
+    {
+     "ahora": "16-jun-2022",
+     "antes": "15-jun-2022",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "La estrategia solo propone crearlo",
+     "antes": "Creado con la estrategia",
+     "campo": "Centro de operaciones (SOC)"
+    },
+    {
+     "ahora": "2022-2025, ya concluido",
+     "antes": "No se indicaba",
+     "campo": "Periodo"
+    },
+    {
+     "ahora": "Lista del Consejo de Europa a julio de 2026; ambos figuran solo como invitados",
+     "antes": "Incluía a México y Uruguay",
+     "campo": "Países parte del Convenio de Budapest"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/ley-comercio-electronico-firmas-mensajes-datos": [
+  {
+   "cambios": [
+    {
+     "ahora": "Reformas de 2014, 2020, 2021 y 2023",
+     "antes": "(vacío)",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Derogadas desde 2014",
+     "antes": "Figuraban como contenido de la ley",
+     "campo": "Infracciones informáticas"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/ley-organica-comunicacion-2013": [
+  {
+   "cambios": [
+    {
+     "ahora": "El artículo 4 excluye las opiniones personales en internet",
+     "antes": "Decía que regula contenidos en internet y plataformas",
+     "campo": "Alcance en internet"
+    },
+    {
+     "ahora": "Desde 2019: hasta 34% comunitario y máximo 10% público",
+     "antes": "33% público, 33% privado, 34% comunitario",
+     "campo": "Distribución de frecuencias"
+    },
+    {
+     "ahora": "Mecanismo de autorregulación desde 2019",
+     "antes": "Obligatorio",
+     "campo": "Defensor de audiencias"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/ley-organica-proteccion-datos-personales": [
+  {
+   "cambios": [
+    {
+     "ahora": "26-may-2021; las sanciones, desde el 26-may-2023",
+     "antes": "26-may-2023",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Leves 0,1% a 0,7%; graves 0,7% a 1%; otra escala para servidores públicos",
+     "antes": "\"Leves, graves y muy graves\", hasta 1%",
+     "campo": "Multas"
+    },
+    {
+     "ahora": "Dicta resoluciones desde 2025 y ya impuso sanciones",
+     "antes": "Superintendencia en consolidación",
+     "campo": "Estado actual"
+    },
+    {
+     "ahora": "Suma las otras ocho normas que la Superintendencia dictó en 2026",
+     "antes": "Citaba solo la norma de gran escala de 2026",
+     "campo": "Estado actual"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/ley-organica-telecomunicaciones-2015": [
+  {
+   "cambios": [
+    {
+     "ahora": "Reforma del 13-jun-2025 y cambio de las reglas sobre satélites del 22-may-2026",
+     "antes": "\"Reformada en 2025\", sin datos",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Artículo 92, para el servicio universal",
+     "antes": "Artículo 91, conectividad rural",
+     "campo": "Contribución del 1%"
+    },
+    {
+     "ahora": "No está en la ley; se reemplazó por el pago por concentración de mercado (art. 34)",
+     "antes": "Figuraba como obligación",
+     "campo": "Aporte del 0,5% al FODETEL"
+    },
+    {
+     "ahora": "Ministerio de Infraestructura y Tecnología, que absorbió al MINTEL en junio de 2026",
+     "antes": "MINTEL",
+     "campo": "Autoridad"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/ley-organica-transparencia-acceso-informacion": [
+  {
+   "cambios": [
+    {
+     "ahora": "Derogada desde el 7-feb-2023",
+     "antes": "Vigente",
+     "campo": "Estado"
+    },
+    {
+     "ahora": "LOTAIP de 2023 (ficha nueva)",
+     "antes": "(vacío)",
+     "campo": "Reemplazada por"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/plan-nacional-telecomunicaciones-2024-2025": [
+  {
+   "cambios": [
+    {
+     "ahora": "13-ago-2024",
+     "antes": "1-sep-2024",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "MINTEL-MINTEL-2024-0021 del 29-jul-2024",
+     "antes": "Sin número",
+     "campo": "Acuerdo"
+    },
+    {
+     "ahora": "Su cronograma terminó en septiembre de 2025",
+     "antes": "Vigente sin aclaración",
+     "campo": "Estado actual"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/politica-transformacion-digital-2025-2030": [
+  {
+   "cambios": [
+    {
+     "ahora": "8-abr-2025",
+     "antes": "1-mar-2025",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Primer Suplemento 15 del 8-abr-2025",
+     "antes": "\"RO 2025\"",
+     "campo": "Registro Oficial"
+    },
+    {
+     "ahora": "Ministerio de Infraestructura y Tecnología, que absorbió al MINTEL en junio de 2026",
+     "antes": "MINTEL",
+     "campo": "Autoridad"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/proyecto-ley-organica-ia": [
+  {
+   "cambios": [
+    {
+     "ahora": "Archivado por el Pleno en primer debate el 15-sep-2026 (88 votos)",
+     "antes": "En revisión por la comisión",
+     "campo": "Estado del trámite"
+    },
+    {
+     "ahora": "20-jun-2024",
+     "antes": "1-sep-2024",
+     "campo": "Presentación"
+    },
+    {
+     "ahora": "Era uno de varios proyectos; el debate sigue en otro de 2026",
+     "antes": "Decía que consolidaba todas las iniciativas previas",
+     "campo": "Contenido"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ec/reglamento-ley-organica-proteccion-datos-personales": [
+  {
+   "cambios": [
+    {
+     "ahora": "Tercer Suplemento 435 del 13-nov-2023",
+     "antes": "\"Suplemento de 13/11/2023\"",
+     "campo": "Registro Oficial"
+    },
+    {
+     "ahora": "Resoluciones de la Superintendencia de 2025 y 2026",
+     "antes": "(vacío)",
+     "campo": "Desarrollo posterior"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/decreto-legislativo-1182-geolocalizacion": [
+  {
+   "cambios": [
+    {
+     "ahora": "Se explica la Ley 31284 (16-jul-2021) y se agrega el DL 1744 (8-nov-2026), que suma los delitos informáticos a los supuestos de acceso",
+     "antes": "Solo mencionaba la Ley 31284",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "12 meses en línea más 24 meses en archivo",
+     "antes": "3 años",
+     "campo": "Conservación de datos"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/decreto-legislativo-1412-gobierno-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "Lo creó el Decreto de Urgencia 006-2020",
+     "antes": "Decía que lo creó esta norma",
+     "campo": "Sistema Nacional de Transformación Digital"
+    },
+    {
+     "ahora": "Se quitó: el decreto no la menciona",
+     "antes": "Decía que la regula esta norma",
+     "campo": "Plataforma gob.pe"
+    },
+    {
+     "ahora": "Se aclara que varios artículos rigen solo desde el Reglamento de 2021",
+     "antes": "Todo el decreto desde el 14-sep-2018",
+     "campo": "Entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/decreto-legislativo-1614-modifica-delitos-informaticos": [
+  {
+   "cambios": [
+    {
+     "ahora": "Ley 32183 (2024) y DL 1744 (2026)",
+     "antes": "No se mencionaban",
+     "campo": "Modificaciones posteriores"
+    },
+    {
+     "ahora": "Se agregan los rangos de prisión",
+     "antes": "Sin cifras",
+     "campo": "Penas"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/decreto-supremo-016-2024-reglamento-pdp": [
+  {
+   "cambios": [
+    {
+     "ahora": "Designación del oficial de datos entre noviembre de 2025 y noviembre de 2028",
+     "antes": "No se mencionaban",
+     "campo": "Plazos escalonados"
+    },
+    {
+     "ahora": "Artículo 76",
+     "antes": "No se mencionaba",
+     "campo": "Portabilidad"
+    },
+    {
+     "ahora": "Publicada el 31-dic-2025",
+     "antes": "No se mencionaba",
+     "campo": "Directiva del oficial de datos"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/decreto-supremo-029-2021-reglamento-gobierno-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "DS 098-2025-PCM de 31-jul-2025",
+     "antes": "No se mencionaban",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/decreto-supremo-052-2008-reglamento-firma-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "Se agregan el DS 026-2016-PCM y el DS 029-2021-PCM",
+     "antes": "Faltaban dos",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "PCM, desde el DS 029-2021-PCM",
+     "antes": "RENIEC",
+     "campo": "Entidad de Certificación Nacional"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/decreto-supremo-082-2024-firma-digital-sector-publico": [
+  {
+   "cambios": [
+    {
+     "ahora": "Las autorizaciones transitorias vencen el 31-dic-2026",
+     "antes": "No lo indicaba",
+     "campo": "Vencimiento de las medidas"
+    },
+    {
+     "ahora": "Garantías de la ECERNEP (art. 27) y certificados raíz (art. 46)",
+     "antes": "«Validación y verificación de firmas»",
+     "campo": "Artículos modificados"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/decreto-supremo-098-2025-modifica-reglamento-gobierno-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "Se agrega el Coordinador Nacional de la Identidad Digital y se precisa el plazo de un año de RENIEC",
+     "antes": "No mencionaba el artículo 12-A",
+     "campo": "Contenido"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/decreto-supremo-115-2025-reglamento-ia": [
+  {
+   "cambios": [
+    {
+     "ahora": "Uso indebido, riesgo alto y riesgo aceptable",
+     "antes": "«Prohibidos, alto, etc.»",
+     "campo": "Niveles de riesgo"
+    },
+    {
+     "ahora": "Plazos por sector; el primero venció en septiembre de 2026",
+     "antes": "Solo la fecha final",
+     "campo": "Calendario"
+    },
+    {
+     "ahora": "Aprobada el 1-may-2026 (RM 152-2026-PCM)",
+     "antes": "No se mencionaba",
+     "campo": "Estrategia nacional de IA"
+    },
+    {
+     "ahora": "Directiva de octubre de 2026 sobre el oficial de IA",
+     "antes": "No se mencionaba",
+     "campo": "Desarrollo"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/decreto-supremo-126-2025-reglamento-marco-confianza-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "Dirección de la edición extraordinaria, que sí abre",
+     "antes": "Dirección que no abre",
+     "campo": "Enlace oficial"
+    },
+    {
+     "ahora": "48 horas para los incidentes críticos",
+     "antes": "Sin plazo",
+     "campo": "Notificación de incidentes"
+    },
+    {
+     "ahora": "Se agregan",
+     "antes": "No los indicaba",
+     "campo": "Sujetos obligados"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/decreto-urgencia-007-2020-marco-confianza-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "DS 126-2025-PCM, vigente desde febrero de 2026",
+     "antes": "No se mencionaba",
+     "campo": "Reglamento"
+    },
+    {
+     "ahora": "Lista de sectores obligados",
+     "antes": "«Entidades públicas y privadas»",
+     "campo": "Obligados"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/ley-29733-proteccion-datos-personales": [
+  {
+   "cambios": [
+    {
+     "ahora": "DS 016-2024-JUS, que reemplazó al anterior en marzo de 2025",
+     "antes": "DS 003-2013-JUS",
+     "campo": "Reglamento"
+    },
+    {
+     "ahora": "DL 1700 de enero de 2026 (delito de tráfico de datos)",
+     "antes": "No se mencionaban",
+     "campo": "Normas posteriores"
+    },
+    {
+     "ahora": "DL 1353 de 7-ene-2017",
+     "antes": "No se mencionaban",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/ley-30096-delitos-informaticos": [
+  {
+   "cambios": [
+    {
+     "ahora": "Se agregan diez normas más, hasta el DL 1744 de 8-nov-2026",
+     "antes": "Solo la Ley 30171 de 2014",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Nuevo art. 12-A, de enero de 2026",
+     "antes": "Figuraba el art. 6, derogado en 2014",
+     "campo": "Tráfico de datos"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/ley-30999-ciberdefensa": [
+  {
+   "cambios": [
+    {
+     "ahora": "La ley no lo crea; el reglamento encarga las operaciones al COCID",
+     "antes": "Decía que la ley lo crea",
+     "campo": "Comando de Ciberdefensa"
+    },
+    {
+     "ahora": "La ley habla de operaciones militares y de respuesta en legítima defensa",
+     "antes": "Decía que la ley las regula",
+     "campo": "Operaciones ofensivas"
+    },
+    {
+     "ahora": "DS 017-2024-PCM (13-feb-2024) y DL 1639 (4-sep-2024)",
+     "antes": "No lo mencionaba",
+     "campo": "Reglamento"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "pe/ley-31814-promocion-ia": [
+  {
+   "cambios": [
+    {
+     "ahora": "Se quitó: el texto de la ley no menciona a la OCDE",
+     "antes": "Decía que la ley cita la Recomendación de la OCDE",
+     "campo": "Referencia a la OCDE"
+    },
+    {
+     "ahora": "Los seis principios del Título Preliminar",
+     "antes": "Lista que no coincidía con la ley",
+     "campo": "Principios"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "py/estrategia-nacional-ciberseguridad-2025-2028": [
+  {
+   "cambios": [
+    {
+     "ahora": "23-may-2025",
+     "antes": "15-mar-2025",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Decreto N° 3900 de 2025",
+     "antes": "No figuraba",
+     "campo": "Norma que la aprueba"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "py/ley-1328-derecho-autor": [
+  {
+   "cambios": [
+    {
+     "ahora": "27-ago-1998; promulgada el 15-oct-1998",
+     "antes": "15-oct-1998 (era la promulgación)",
+     "campo": "Sanción"
+    },
+    {
+     "ahora": "Ley 5247/2014 (arts. 126 y 130)",
+     "antes": "Ley 4046/2010",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "py/ley-4017-firma-electronica-derogada": [
+  {
+   "cambios": [
+    {
+     "ahora": "30-abr-2022, al entrar en vigor la Ley 6822",
+     "antes": "No figuraba",
+     "campo": "Fecha de derogación"
+    },
+    {
+     "ahora": "Enlazada a la ficha de la Ley 6822",
+     "antes": "Solo en el texto",
+     "campo": "Reemplazada por"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "py/ley-4439-delitos-informaticos": [
+  {
+   "cambios": [
+    {
+     "ahora": "3-oct-2011",
+     "antes": "No figuraba",
+     "campo": "Promulgación"
+    },
+    {
+     "ahora": "Agregados",
+     "antes": "Faltaba el art. 140 y las penas",
+     "campo": "Contenido"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "py/ley-5282-acceso-informacion-publica": [
+  {
+   "cambios": [
+    {
+     "ahora": "18-sep-2015 (un año desde la promulgación, art. 32)",
+     "antes": "No figuraba",
+     "campo": "Entrada en vigor"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "py/ley-6207-mitic": [
+  {
+   "cambios": [
+    {
+     "ahora": "22-oct-2018; rige desde el día siguiente",
+     "antes": "23-oct-2018",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "El MITIC alojará la Agencia de Protección de Datos de la Ley 7593",
+     "antes": "No figuraba",
+     "campo": "Relación con la ley de datos"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "py/ley-642-telecomunicaciones": [
+  {
+   "cambios": [
+    {
+     "ahora": "27-jul-1995",
+     "antes": "14-dic-1995",
+     "campo": "Sanción"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "py/ley-6534-proteccion-datos-crediticios": [
+  {
+   "cambios": [
+    {
+     "ahora": "27-oct-2020",
+     "antes": "30-oct-2020",
+     "campo": "Publicación y vigencia"
+    },
+    {
+     "ahora": "Existe la Ley 7593/2025, que derogará parte de esta ley el 27-nov-2027",
+     "antes": "Decía que Paraguay no tiene",
+     "campo": "Ley general de datos"
+    },
+    {
+     "ahora": "Banco Central y SEDECO (luego, la Agencia de datos)",
+     "antes": "Solo el Banco Central",
+     "campo": "Autoridad"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "py/ley-6822-servicios-confianza": [
+  {
+   "cambios": [
+    {
+     "ahora": "30-abr-2022 (cuatro meses desde la promulgación)",
+     "antes": "4-may-2022",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Dirección General de Comercio Electrónico (la propia ley le cambió el nombre)",
+     "antes": "Dirección General de Firma Digital y Comercio Electrónico",
+     "campo": "Autoridad"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "py/ley-7593-proteccion-datos-personales": [
+  {
+   "cambios": [
+    {
+     "ahora": "27-nov-2025",
+     "antes": "15-jun-2025",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "27-nov-2027",
+     "antes": "15-jun-2027",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Diputados el 14-oct-2025 y Senado el 5-nov-2025",
+     "antes": "Senado en mayo de 2025",
+     "campo": "Tramitación"
+    },
+    {
+     "ahora": "20 a 2.500 jornales mínimos; hasta 10.000 en casos agravados",
+     "antes": "Por definir en el reglamento",
+     "campo": "Multas"
+    },
+    {
+     "ahora": "Agencia dentro del MITIC, con autonomía funcional",
+     "antes": "Agencia por crearse",
+     "campo": "Autoridad"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/convenio-marco-consejo-europa-ia": [
+  {
+   "cambios": [
+    {
+     "ahora": "2-sep-2025 en Estrasburgo (la de Vilnius fue la apertura a la firma)",
+     "antes": "5-sep-2024 en Vilnius",
+     "campo": "Fecha de firma de Uruguay"
+    },
+    {
+     "ahora": "Nota del Consejo de Europa en inglés, leída",
+     "antes": "Versión en español no comprobada",
+     "campo": "Enlace oficial"
+    },
+    {
+     "ahora": "Firmado, sin ratificación conocida al 26-dic-2026",
+     "antes": "Pendiente de aprobación parlamentaria",
+     "campo": "Resumen"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/decreto-414-2009-reglamento-pdp": [
+  {
+   "cambios": [
+    {
+     "ahora": "15-sep-2009",
+     "antes": "9-sep-2009",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Decreto 308/014 y Decreto 64/020 (este derogó los arts. 7 y 8)",
+     "antes": "No figuraban",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Se quitó: el decreto no tiene un capítulo de transferencias; están en el art. 23 de la ley",
+     "antes": "Decía que regula las transferencias internacionales",
+     "campo": "Resumen"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/decreto-66-2025-marco-ciberseguridad": [
+  {
+   "cambios": [
+    {
+     "ahora": "Lo fija AGESIC según el perfil de cada entidad; el decreto no dice tres años",
+     "antes": "Tres años",
+     "campo": "Plazo de implementación"
+    },
+    {
+     "ahora": "Define los cometidos de una dirección que ya existía",
+     "antes": "\"Crea\" la Dirección de Seguridad de la Información",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "Decreto 168/026 (jul-2026) agrega el art. 20 bis",
+     "antes": "No figuraban",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/estrategia-nacional-ciberseguridad-2024-2030": [
+  {
+   "cambios": [
+    {
+     "ahora": "27-feb-2025 (aprobada por el CAHSI en diciembre de 2024)",
+     "antes": "15-ene-2025",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Ocho pilares; la obligación nace de la Ley 20.212 y del Decreto 66/025",
+     "antes": "\"Marco de Ciberseguridad 5.0\" y obligación de cumplir",
+     "campo": "Contenido"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/estrategia-nacional-ia-2024-2030": [
+  {
+   "cambios": [
+    {
+     "ahora": "21-nov-2024",
+     "antes": "15-nov-2024",
+     "campo": "Aprobación"
+    },
+    {
+     "ahora": "Tres: gobernanza, capacidades y desarrollo sostenible",
+     "antes": "Cuatro",
+     "campo": "Ejes"
+    },
+    {
+     "ahora": "Firmado el 2-sep-2025",
+     "antes": "Firmado, sin fecha",
+     "campo": "Convenio del Consejo de Europa"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/ley-17616-derecho-autor-reforma": [
+  {
+   "cambios": [
+    {
+     "ahora": "70 años desde la Ley 19.857 de 2019; los 50 años fueron el plazo de 2003",
+     "antes": "50 años",
+     "campo": "Plazo de protección"
+    },
+    {
+     "ahora": "Solo el Consejo de Derechos de Autor; AGADU es una entidad de gestión colectiva",
+     "antes": "Incluía a AGADU",
+     "campo": "Autoridad"
+    },
+    {
+     "ahora": "Ley 19.924 (art. 22) y Ley 20.212 (art. 24)",
+     "antes": "No figuraban",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/ley-18331-proteccion-datos-personales": [
+  {
+   "cambios": [
+    {
+     "ahora": "Alcance territorial, notificación de vulneraciones, responsabilidad proactiva y delegado; las transferencias siguen en el art. 23 de esta ley",
+     "antes": "La describía como ley de transferencias internacionales",
+     "campo": "Ley 19.670"
+    },
+    {
+     "ahora": "Multa de hasta 500.000 UI (art. 35)",
+     "antes": "Sin montos",
+     "campo": "Sanciones"
+    },
+    {
+     "ahora": "Seis leyes modificatorias entre 2010 y 2022",
+     "antes": "Solo la Ley 19.670",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Resoluciones URCDP 8, 23, 24 y 25 de 2026",
+     "antes": "Sin mención",
+     "campo": "Desarrollos de 2026"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/ley-18381-acceso-informacion-publica": [
+  {
+   "cambios": [
+    {
+     "ahora": "Leyes 18.719, 19.178 y 19.996; Decreto reglamentario 232/010",
+     "antes": "No figuraban",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/ley-18600-firma-electronica": [
+  {
+   "cambios": [
+    {
+     "ahora": "5-nov-2009",
+     "antes": "21-sep-2009 (era la promulgación)",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Se quitó: IMPO no indica una fecha propia",
+     "antes": "21-sep-2009",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Ley 19.535 de 2017: servicios de confianza e identificación digital",
+     "antes": "No figuraban",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/ley-19307-servicios-comunicacion-audiovisual": [
+  {
+   "cambios": [
+    {
+     "ahora": "Derogado",
+     "antes": "Vigente",
+     "campo": "Estado"
+    },
+    {
+     "ahora": "Ley 20.383 de 2024, art. 94 (publicada el 21-oct-2024)",
+     "antes": "No figuraba",
+     "campo": "Derogada por"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/ley-19580-violencia-genero-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "La ley solo define violencia mediática y tipifica la divulgación de imágenes íntimas (arts. 92 y 93)",
+     "antes": "Reconocía violencia tecnológica y acoso digital",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "6 meses de prisión a 2 años de penitenciaría; alcanza a sitios que no retiren el material",
+     "antes": "Sin detalle",
+     "campo": "Penas"
+    },
+    {
+     "ahora": "Proyecto sobre imágenes sexuales creadas con IA, aprobado por Diputados en dic-2025",
+     "antes": "No figuraba",
+     "campo": "Reforma en trámite"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/ley-19670-transferencias-datos": [
+  {
+   "cambios": [
+    {
+     "ahora": "Los arts. 37 a 40 tratan de alcance extraterritorial, vulneraciones de seguridad, responsabilidad proactiva y delegado; no tocan las transferencias",
+     "antes": "Transferencias internacionales, cláusulas tipo y normas corporativas",
+     "campo": "Tema"
+    },
+    {
+     "ahora": "Ley 19.670 datos personales, arts. 37-40",
+     "antes": "Ley 19.670 transferencias",
+     "campo": "Título corto"
+    },
+    {
+     "ahora": "Decreto 64/020",
+     "antes": "No figuraba",
+     "campo": "Reglamento"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/ley-19924-rendicion-cuentas-ciberseguridad": [
+  {
+   "cambios": [
+    {
+     "ahora": "Presupuesto Nacional 2020-2024",
+     "antes": "Rendición de Cuentas 2019",
+     "campo": "Qué ley es"
+    },
+    {
+     "ahora": "Cometidos de AGESIC y del CERTuy, y datos biométricos; lo anterior lo creó la Ley 20.212 de 2023",
+     "antes": "Responsable de seguridad, aviso en 24 horas y creación del RENIC",
+     "campo": "Contenido"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "uy/ley-20327-ciberdelincuencia": [
+  {
+   "cambios": [
+    {
+     "ahora": "Agregados los arts. 9 y 11",
+     "antes": "Sin plazos de la inmovilización de fondos ni campaña educativa",
+     "campo": "Contenido"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ve/decreto-constituyente-criptoactivos-petro": [
+  {
+   "cambios": [
+    {
+     "ahora": "30-ene-2019, G.O. 41.575",
+     "antes": "8-abr-2018, G.O. 41.366",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "3.196 de 2017 y 3.355 de 2018",
+     "antes": "No figuraban",
+     "campo": "Decretos derogados"
+    },
+    {
+     "ahora": "Vigente; la Asamblea estudiaba en junio de 2026 un texto para reemplazarlo",
+     "antes": "Hasta enero de 2024",
+     "campo": "Estado actual"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ve/ley-contra-el-odio": [
+  {
+   "cambios": [
+    {
+     "ahora": "Reforma parcial aprobada en primera discusión el 3-nov-2026; cambiaría prisión por multas",
+     "antes": "No figuraba",
+     "campo": "Reforma en curso"
+    },
+    {
+     "ahora": "Corregidos según el texto; los partidos están en el art. 11",
+     "antes": "Arts. 21, 22, 23 y 25 mal descritos",
+     "campo": "Artículos citados"
+    },
+    {
+     "ahora": "G.O. 41.274, reimpresa en la 41.276 del 10-nov-2017",
+     "antes": "G.O. 41.274",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Media",
+     "antes": "Alta",
+     "campo": "Confianza"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ve/ley-especial-delitos-informaticos": [
+  {
+   "cambios": [
+    {
+     "ahora": "29-nov-2001 (30 días después de publicada, art. 32)",
+     "antes": "No figuraba",
+     "campo": "Entrada en vigor"
+    },
+    {
+     "ahora": "Agregados los arts. 13 y 14",
+     "antes": "Faltaban hurto y fraude",
+     "campo": "Contenido"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ve/ley-infogobierno": [
+  {
+   "cambios": [
+    {
+     "ahora": "Comisión Nacional de las Tecnologías de Información (CONATI)",
+     "antes": "CNTI (hoy CONATI)",
+     "campo": "Organismo creado"
+    },
+    {
+     "ahora": "Arts. 30 a 32; la ley no usa la expresión \"datos abiertos\"",
+     "antes": "Arts. 51-58, con \"datos abiertos\"",
+     "campo": "Interoperabilidad"
+    },
+    {
+     "ahora": "Obligatorio en el Poder Público, con excepciones (art. 66)",
+     "antes": "\"Preferente\"",
+     "campo": "Software libre"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ve/ley-organica-telecomunicaciones-2011": [
+  {
+   "cambios": [
+    {
+     "ahora": "\"Servicio e interés público\", tras la reforma de 2010",
+     "antes": "\"Interés general\"",
+     "campo": "Artículo 5"
+    },
+    {
+     "ahora": "El 6 y el 12 no dicen eso; el 12 enumera derechos de los usuarios",
+     "antes": "Reserva estatal de redes y deber de interceptación",
+     "campo": "Artículos 6 y 12"
+    },
+    {
+     "ahora": "G.O. 6.015 Ext. del 28-dic-2010, reimpresa en la 39.610",
+     "antes": "G.O. 39.610",
+     "campo": "Publicación de la reforma"
+    },
+    {
+     "ahora": "Media",
+     "antes": "Alta",
+     "campo": "Confianza"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "ve/ley-resorte-medios-electronicos": [
+  {
+   "cambios": [
+    {
+     "ahora": "10% solo para radio y televisión; en medios electrónicos, 50 a 200 UT y hasta 4% para proveedores que no cumplan",
+     "antes": "Hasta 10% de ingresos brutos para todos",
+     "campo": "Multas"
+    },
+    {
+     "ahora": "Reimpresa en G.O. 39.610 del 7-feb-2011",
+     "antes": "G.O. 39.579",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Media",
+     "antes": "Alta",
+     "campo": "Confianza"
     }
    ],
    "fecha": "2026-12-26"

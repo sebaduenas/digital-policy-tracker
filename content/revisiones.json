@@ -1,4 +1,31 @@
 {
+ "AR": {
+  "conDatosPendientes": 26,
+  "fecha": "2026-12-26",
+  "fichas": 60,
+  "noConfirmadas": 0,
+  "oficial": 58,
+  "secundaria": 2,
+  "sinRevisar": 0
+ },
+ "BO": {
+  "conDatosPendientes": 20,
+  "fecha": "2026-12-26",
+  "fichas": 26,
+  "noConfirmadas": 0,
+  "oficial": 23,
+  "secundaria": 3,
+  "sinRevisar": 0
+ },
+ "BR": {
+  "conDatosPendientes": 26,
+  "fecha": "2026-12-26",
+  "fichas": 56,
+  "noConfirmadas": 0,
+  "oficial": 56,
+  "secundaria": 0,
+  "sinRevisar": 0
+ },
  "CL": {
   "conDatosPendientes": 21,
   "fecha": "2026-12-26",
@@ -6,6 +33,60 @@
   "noConfirmadas": 0,
   "oficial": 59,
   "secundaria": 0,
+  "sinRevisar": 0
+ },
+ "CO": {
+  "conDatosPendientes": 12,
+  "fecha": "2026-12-26",
+  "fichas": 39,
+  "noConfirmadas": 0,
+  "oficial": 36,
+  "secundaria": 3,
+  "sinRevisar": 0
+ },
+ "EC": {
+  "conDatosPendientes": 29,
+  "fecha": "2026-12-26",
+  "fichas": 36,
+  "noConfirmadas": 0,
+  "oficial": 20,
+  "secundaria": 16,
+  "sinRevisar": 0
+ },
+ "PE": {
+  "conDatosPendientes": 27,
+  "fecha": "2026-12-26",
+  "fichas": 36,
+  "noConfirmadas": 0,
+  "oficial": 35,
+  "secundaria": 1,
+  "sinRevisar": 0
+ },
+ "PY": {
+  "conDatosPendientes": 19,
+  "fecha": "2026-12-26",
+  "fichas": 19,
+  "noConfirmadas": 0,
+  "oficial": 16,
+  "secundaria": 3,
+  "sinRevisar": 0
+ },
+ "UY": {
+  "conDatosPendientes": 13,
+  "fecha": "2026-12-26",
+  "fichas": 33,
+  "noConfirmadas": 0,
+  "oficial": 33,
+  "secundaria": 0,
+  "sinRevisar": 0
+ },
+ "VE": {
+  "conDatosPendientes": 13,
+  "fecha": "2026-12-26",
+  "fichas": 14,
+  "noConfirmadas": 0,
+  "oficial": 7,
+  "secundaria": 7,
   "sinRevisar": 0
  }
 }
