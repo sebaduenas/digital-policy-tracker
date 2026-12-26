@@ -1,125 +1,96 @@
-Ley N� 20327
-Volver
-Ver Base Jurisprudencia Nacional
-Ley N� 20327
+Ley N° 20327
+
 REGULACION PARA LA PREVENCION Y REPRESION DE LA CIBERDELINCUENCIA
-Documento Actualizado
-Ver Imagen del D.O.
-Promulgaci�n: 23/08/2024
-Publicaci�n: 25/09/2024
-• El Registro Nacional de Leyes y Decretos del presente semestre a�n no fue editado.
-CAP�TULO I - TIPIFICACI�N DE CIBERDELITOS
-Art�culo 1
-(*) (*) Notas: Este art�culo agreg� a: C�digo Penal de 04/12/1933 art�culos 288 - BIS y
-288 - TER .
-Art�culo 2
-(*) (*) Notas: Este art�culo agreg� a: C�digo Penal de 04/12/1933 art�culo 277 - TER .
-Art�culo 3
-(*) (*) Notas: Este art�culo agreg� a: C�digo Penal de 04/12/1933 art�culos 347 - BIS y
-348 - BIS .
-Art�culo 4
-(*) (*) Notas: Este art�culo agreg� a: Ley N� 19.574 de 20/12/2017 art�culo 34 numeral
-34).
-Art�culo 5
-(*) (*) Notas: Este art�culo agreg� a: C�digo Penal de 04/12/1933 art�culos 358 - QUATER
-y 359 - TER .
-Art�culo 6
-(*) (*) Notas: Este art�culo agreg� a: C�digo Penal de 04/12/1933 art�culos 297 - BIS ,
-297 - TER y 297 - QUATER .
-Art�culo 7
-(*) (*) Notas: Este art�culo agreg� a: C�digo Penal de 04/12/1933 art�culos 347 - TER y
-348 - TER .
-Art�culo 8
-(*) (*) Notas: Este art�culo agreg� a: C�digo Penal de 04/12/1933 art�culo 358 -
-QUINQUIES .
-CAP�TULO II - MEDIDAS EDUCATIVAS
-Art�culo 9
-(Campa�a nacional educativa).- El Poder Ejecutivo promover� una campa�a nacional educativa sobre el manejo de finanzas personales y ciberseguridad en los centros educativos dependientes de la Direcci�n General de Educaci�n Secundaria y de la Direcci�n General de Educaci�n T�cnico-Profesional de la Administraci�n Nacional de Educaci�n P�blica, que deber� comprender, adem�s, a beneficiarios de prestaciones servidas por el Banco de Previsi�n Social, Ceibal y los programas del Instituto Nacional de Empleo y Formaci�n Profesional.
-Los conceptos a desarrollar deber�n revisarse y actualizarse peri�dicamente acompasando los avances tecnol�gicos y ser�n los siguientes:
-A) Medios de pago, (dinero electr�nico, diferencia entre subtipos de
-tarjetas, realizaci�n de operaciones en l�nea y cualquier otro medio
-de pago electr�nico que pudiere desarrollarse).
-B) Cuentas bancarias: cajas de ahorro, cuentas corrientes, (diferencias
-entre ambas y vinculaci�n a la Ley N� 19.210, de 29 de abril de 2014,
-y al Decreto-Ley N� 14.701, de 12 de setiembre de 1977).
-C) Acceso al financiamiento: pr�stamos (an�lisis de tasas de inter�s,
-plazos, c�lculo de cuota contra ingresos mensuales, consecuencias de
-incumplimientos).
-D) Instituciones financieras: diferencia entre agentes cl�sicos y nuevos
-participantes, (plataformas de comercio electr�nico y mensajer�a
-instant�nea, entre otras).
-E) Planificaci�n presupuestaria: relaci�n ahorro y consumo, costo del
-dinero.
-F) Antecedentes crediticios: clearing de informes, central de riesgos del
-Banco Central del Uruguay, implicancias e impacto en acceso al
-cr�dito.
-G) Intangibilidad del salario (l�mite para el endeudamiento, pago de
-prestaciones alimenticias, orden de deducciones).
-H) Mecanismos de defensa al usuario financiero.
-I) Canales digitales y riesgos derivados de su uso inadecuado.
-J) Ejercicio de derechos en el entorno digital y aplicaci�n de conceptos
-de autorregulaci�n, comportamiento �tico y emp�tico en el
-ciberespacio.
-K) Fraudes tendientes al acceso de datos personales y financieros, que se
-determinan seg�n las siguientes definiciones:
-1) Phishing: suplantaci�n de identidad, t�cnica de ingenier�a social que
-usan los ciberdelincuentes para obtener informaci�n confidencial de
-los usuarios de forma fraudulenta y as� apropiarse de la identidad de
-esas personas.
-2) Vishing: tipo de estafa de ingenier�a social por tel�fono en la que a
-trav�s de una llamada, se suplanta la identidad de una empresa,
-organizaci�n o persona de confianza, con el fin de obtener informaci�n
-personal y sensible de la v�ctima.
-3) Smishing: t�cnica que consiste en el env�o de un mensaje de texto por
-parte de un ciberdelincuente a un usuario simulando ser una entidad
-leg�tima (red social, banco, instituci�n p�blica u otros) con el
-objetivo de robarle informaci�n privada o causarle un perjuicio
-econ�mico.
-4) Malware: hace referencia al software malicioso, que afecte los
-intereses del usuario, entendi�ndose software al conjunto de programas
-y rutinas que permiten a una computadora realizar determinadas
-tareas.
-5) Troyano: es un programa que instala otros programas a menudo malware,
-sin consentimiento.
-6) Ingenier�a social: son las diferentes t�cnicas de manipulaci�n que
-usan los ciberdelincuentes para obtener informaci�n confidencial de
-los usuarios, enga�ando a sus v�ctimas haci�ndose pasar por otra
-persona.
-L) Buenas pr�cticas para el uso de canales digitales (riesgos asociados a
-su utilizaci�n por parte de menores de edad, relevancia de la
-supervisi�n).
-Asimismo, deber� asegurarse la igualdad en el acceso a las tecnolog�as de la informaci�n y de la comunicaci�n, as� como la equidad de g�nero en su uso y acceso por lo que las entidades competentes deber�n desarrollar campa�as de seguridad digital en todo el territorio nacional con el fin de generar espacios de formaci�n, capacitaci�n, sociabilizaci�n y accesibilidad en las tecnolog�as de la informaci�n y la educaci�n de forma equitativa a hombres y mujeres e igualitaria en materia de generaciones y discapacidad.
-CAP�TULO III - REGISTRO DE CIBERDELINCUENTES
-Art�culo 10
-(Registro de antecedentes).- Fac�ltase a las instituciones de intermediaci�n financiera y a las entidades emisoras de dinero electr�nico a crear registros interinstitucionales que contengan datos para identificar, gestionar y prevenir transacciones no consentidas, operativas fraudulentas y tomar medidas preventivas conjuntas sobre los beneficiarios de �stas.
-A los solos efectos de compartir entre s� la informaci�n a que refiere el inciso anterior, no aplicar�n a las instituciones y entidades mencionadas las limitaciones impuestas por el Decreto-Ley N� 15.322, de 17 de setiembre de 1982, quedando dichas instituciones y entidades facultadas para compartir sus registros con las autoridades jurisdiccionales, a los efectos de radicar denuncias y realizar gestiones tendientes a prevenir y mitigar los ciberdelitos tipificados en la presente ley.
-CAP�TULO IV - PREVENCI�N DE TRANSACCIONES NO CONSENTIDAS
-Art�culo 11
-(Inmovilizaci�n de fondos).- Fac�ltase a las instituciones de intermediaci�n financiera y a las entidades emisoras de dinero electr�nico a la no ejecuci�n de cualquier tipo de orden de retiro o transferencia de activos brindada por personas f�sicas o jur�dicas titulares o apoderados de cuentas, cuando hubieren tomado conocimiento, por cualquier medio de comunicaci�n fehaciente, que en las cuentas referidas ingresaron fondos de terceros a trav�s de transacciones que les fueran declaradas como desconocidas y no autorizadas por el titular de las cuentas de origen de los fondos transferidos. Lo dispuesto comprende instrucciones efectuadas directamente por los titulares de la cuenta as� como instrucciones impartidas por sus representantes o apoderados a cualquier t�tulo.
-La inmovilizaci�n de fondos referida en el inciso anterior se aplicar� a las cuentas correspondientes y comprender� los saldos actuales e ingresos futuros de fondos o valores a dichas cuentas. En cualquier caso, la inmovilizaci�n de fondos alcanzar� hasta el l�mite del monto de las transacciones denunciadas como desconocidas y no autorizadas por el titular de las cuentas de origen de los fondos transferidos, debiendo las instituciones de intermediaci�n financiera y las entidades emisoras de dinero electr�nico ejecutar toda orden que excediera dicho l�mite, salvo que las mismas no cumplan con requisitos legales o contractuales.
-La inmovilizaci�n de los fondos consecuentemente con lo dispuesto en los incisos anteriores, deber� ser comunicada dentro del plazo de un d�a h�bil al Banco Central del Uruguay (BCU), quien podr� solicitar informaci�n adicional a las instituciones de intermediaci�n financiera y a las entidades emisoras de dinero electr�nico donde se encuentran radicadas las cuentas de origen y destino vinculadas a las transacciones denunciadas como desconocidas y no autorizadas y, previo an�lisis de la informaci�n a la que acceda, podr� instruir dejar sin efecto la inmovilizaci�n de fondos.
-La inmovilizaci�n de fondos deber� dejarse sin efecto y comunicarse al BCU cuando ocurra alguna de las siguientes situaciones:
-A) La instituci�n de intermediaci�n financiera o la entidad emisora de
-dinero electr�nico donde se encuentra radicada la cuenta afectada no
-hubiere recibido dentro del plazo de cuarenta y ocho horas de
-efectuada la inmovilizaci�n, constancia de denuncia presentada por el
-titular de la cuenta origen de los fondos ante autoridad competente
-(Ministerio del Interior o Fiscal�a General de la Naci�n).
-B) La instituci�n de intermediaci�n financiera o la entidad emisora de
-dinero electr�nico donde se encuentra radicada la cuenta afectada no
-hubiere recibido, dentro del plazo de treinta d�as siguientes a la
-recepci�n de la constancia de denuncia referida en el literal A), una
-orden jurisdiccional confirmando la medida de inmovilizaci�n.
-C) La instituci�n de intermediaci�n financiera o la entidad emisora de
-dinero electr�nico donde se encuentra radicada la cuenta afectada por
-inmovilizaci�n recibiera de cualquier autoridad jurisdiccional
-competente instrucci�n de dejar sin efecto la inmovilizaci�n
-referida.
-D) La instituci�n de intermediaci�n financiera o la entidad emisora de
-dinero electr�nico donde se encuentra radicada la cuenta afectada por
-inmovilizaci�n recibiera, del titular de la misma, elementos de
-convicci�n suficiente o documentaci�n fehaciente que, a su exclusivo
-criterio, indiquen que la transacci�n denunciada fue efectivamente
-autorizada por el titular de la cuenta de origen.
-Las instituciones de intermediaci�n financiera y las entidades emisoras de dinero electr�nico podr�n radicar o ampliar denuncias ante las autoridades competentes, y realizar gestiones interinstitucionales, quedando facultadas para brindar todos los datos vinculados a las operaciones no consentidas. LACALLE POU LUIS - NICOL�S MARTINELLI - OMAR PAGANINI - AZUCENA ARBELECHE - ARMANDO CASTAINGDEBAT - PABLO DA SILVEIRA - JOS� LUIS FALERO - WALTER VERRI - MARIO ARIZTI - JOS� SATDJIAN - JUAN BUFFA - EDUARDO SANGUINETTI - RA�L LOZANO - ALEJANDRO SCIARRA - ROBERT BOUVIER
-Ayuda
+
+
+Promulgación: 23/08/2024
+
+Publicación: 25/09/2024
+
+El Registro Nacional de Leyes y Decretos del presente semestre aún no fue editado.
+
+CAPÍTULO I - TIPIFICACIÓN DE CIBERDELITOS
+
+Artículo 1
+
+(*)
+
+(*)Notas:
+
+Este artículo agregó a: Código Penal de 04/12/1933 artículos 288 - BIS y 288 - TER.
+
+Artículo 2
+
+(*)
+
+(*)Notas:
+
+Este artículo agregó a: Código Penal de 04/12/1933 artículo 277 - TER.
+
+Artículo 3
+
+(*)
+
+(*)Notas:
+
+Este artículo agregó a: Código Penal de 04/12/1933 artículos 347 - BIS y 348 - BIS.
+
+Artículo 4
+
+(*)
+
+(*)Notas:
+
+Este artículo agregó a: Ley Nº 19.574 de 20/12/2017 artículo 34 numeral 34).
+
+Artículo 5
+
+(*)
+
+(*)Notas:
+
+Este artículo agregó a: Código Penal de 04/12/1933 artículos 358 - QUATER y 359 - TER.
+
+Artículo 6
+
+(*)
+
+(*)Notas:
+
+Este artículo agregó a: Código Penal de 04/12/1933 artículos 297 - BIS, 297 - TER y 297 - QUATER.
+
+Artículo 7
+
+(*)
+
+(*)Notas:
+
+Este artículo agregó a: Código Penal de 04/12/1933 artículos 347 - TER y 348 - TER.
+
+Artículo 8
+
+(*)
+
+(*)Notas:
+
+Este artículo agregó a: Código Penal de 04/12/1933 artículo 358 - QUINQUIES.
+
+CAPÍTULO II - MEDIDAS EDUCATIVAS
+
+Artículo 9
+
+(Campaña nacional educativa).- El Poder Ejecutivo promoverá una campaña nacional educativa sobre el manejo de finanzas personales y ciberseguridad en los centros educativos dependientes de la Dirección General de Educación Secundaria y de la Dirección General de Educación Técnico-Profesional de la Administración Nacional de Educación Pública, que deberá comprender, además, a beneficiarios de prestaciones servidas por el Banco de Previsión Social, Ceibal y los programas del Instituto Nacional de Empleo y Formación Profesional. Los conceptos a desarrollar deberán revisarse y actualizarse periódicamente acompasando los avances tecnológicos y serán los siguientes: A) Medios de pago, (dinero electrónico, diferencia entre subtipos de tarjetas, realización de operaciones en línea y cualquier otro medio de pago electrónico que pudiere desarrollarse). B) Cuentas bancarias: cajas de ahorro, cuentas corrientes, (diferencias entre ambas y vinculación a la Ley N° 19.210, de 29 de abril de 2014, y al Decreto-Ley N° 14.701, de 12 de setiembre de 1977). C) Acceso al financiamiento: préstamos (análisis de tasas de interés, plazos, cálculo de cuota contra ingresos mensuales, consecuencias de incumplimientos). D) Instituciones financieras: diferencia entre agentes clásicos y nuevos participantes, (plataformas de comercio electrónico y mensajería instantánea, entre otras). E) Planificación presupuestaria: relación ahorro y consumo, costo del dinero. F) Antecedentes crediticios: clearing de informes, central de riesgos del Banco Central del Uruguay, implicancias e impacto en acceso al crédito. G) Intangibilidad del salario (límite para el endeudamiento, pago de prestaciones alimenticias, orden de deducciones). H) Mecanismos de defensa al usuario financiero. I) Canales digitales y riesgos derivados de su uso inadecuado. J) Ejercicio de derechos en el entorno digital y aplicación de conceptos de autorregulación, comportamiento ético y empático en el ciberespacio. K) Fraudes tendientes al acceso de datos personales y financieros, que se determinan según las siguientes definiciones: 1) Phishing: suplantación de identidad, técnica de ingeniería social que usan los ciberdelincuentes para obtener información confidencial de los usuarios de forma fraudulenta y así apropiarse de la identidad de esas personas. 2) Vishing: tipo de estafa de ingeniería social por teléfono en la que a través de una llamada, se suplanta la identidad de una empresa, organización o persona de confianza, con el fin de obtener información personal y sensible de la víctima. 3) Smishing: técnica que consiste en el envío de un mensaje de texto por parte de un ciberdelincuente a un usuario simulando ser una entidad legítima (red social, banco, institución pública u otros) con el objetivo de robarle información privada o causarle un perjuicio económico. 4) Malware: hace referencia al software malicioso, que afecte los intereses del usuario, entendiéndose software al conjunto de programas y rutinas que permiten a una computadora realizar determinadas tareas. 5) Troyano: es un programa que instala otros programas a menudo malware, sin consentimiento. 6) Ingeniería social: son las diferentes técnicas de manipulación que usan los ciberdelincuentes para obtener información confidencial de los usuarios, engañando a sus víctimas haciéndose pasar por otra persona. L) Buenas prácticas para el uso de canales digitales (riesgos asociados a su utilización por parte de menores de edad, relevancia de la supervisión). Asimismo, deberá asegurarse la igualdad en el acceso a las tecnologías de la información y de la comunicación, así como la equidad de género en su uso y acceso por lo que las entidades competentes deberán desarrollar campañas de seguridad digital en todo el territorio nacional con el fin de generar espacios de formación, capacitación, sociabilización y accesibilidad en las tecnologías de la información y la educación de forma equitativa a hombres y mujeres e igualitaria en materia de generaciones y discapacidad.
+
+CAPÍTULO III - REGISTRO DE CIBERDELINCUENTES
+
+Artículo 10
+
+(Registro de antecedentes).- Facúltase a las instituciones de intermediación financiera y a las entidades emisoras de dinero electrónico a crear registros interinstitucionales que contengan datos para identificar, gestionar y prevenir transacciones no consentidas, operativas fraudulentas y tomar medidas preventivas conjuntas sobre los beneficiarios de éstas. A los solos efectos de compartir entre sí la información a que refiere el inciso anterior, no aplicarán a las instituciones y entidades mencionadas las limitaciones impuestas por el Decreto-Ley N° 15.322, de 17 de setiembre de 1982, quedando dichas instituciones y entidades facultadas para compartir sus registros con las autoridades jurisdiccionales, a los efectos de radicar denuncias y realizar gestiones tendientes a prevenir y mitigar los ciberdelitos tipificados en la presente ley.
+
+CAPÍTULO IV - PREVENCIÓN DE TRANSACCIONES NO CONSENTIDAS
+
+Artículo 11
+
+(Inmovilización de fondos).- Facúltase a las instituciones de intermediación financiera y a las entidades emisoras de dinero electrónico a la no ejecución de cualquier tipo de orden de retiro o transferencia de activos brindada por personas físicas o jurídicas titulares o apoderados de cuentas, cuando hubieren tomado conocimiento, por cualquier medio de comunicación fehaciente, que en las cuentas referidas ingresaron fondos de terceros a través de transacciones que les fueran declaradas como desconocidas y no autorizadas por el titular de las cuentas de origen de los fondos transferidos. Lo dispuesto comprende instrucciones efectuadas directamente por los titulares de la cuenta así como instrucciones impartidas por sus representantes o apoderados a cualquier título. La inmovilización de fondos referida en el inciso anterior se aplicará a las cuentas correspondientes y comprenderá los saldos actuales e ingresos futuros de fondos o valores a dichas cuentas. En cualquier caso, la inmovilización de fondos alcanzará hasta el límite del monto de las transacciones denunciadas como desconocidas y no autorizadas por el titular de las cuentas de origen de los fondos transferidos, debiendo las instituciones de intermediación financiera y las entidades emisoras de dinero electrónico ejecutar toda orden que excediera dicho límite, salvo que las mismas no cumplan con requisitos legales o contractuales. La inmovilización de los fondos consecuentemente con lo dispuesto en los incisos anteriores, deberá ser comunicada dentro del plazo de un día hábil al Banco Central del Uruguay (BCU), quien podrá solicitar información adicional a las instituciones de intermediación financiera y a las entidades emisoras de dinero electrónico donde se encuentran radicadas las cuentas de origen y destino vinculadas a las transacciones denunciadas como desconocidas y no autorizadas y, previo análisis de la información a la que acceda, podrá instruir dejar sin efecto la inmovilización de fondos. La inmovilización de fondos deberá dejarse sin efecto y comunicarse al BCU cuando ocurra alguna de las siguientes situaciones: A) La institución de intermediación financiera o la entidad emisora de dinero electrónico donde se encuentra radicada la cuenta afectada no hubiere recibido dentro del plazo de cuarenta y ocho horas de efectuada la inmovilización, constancia de denuncia presentada por el titular de la cuenta origen de los fondos ante autoridad competente (Ministerio del Interior o Fiscalía General de la Nación). B) La institución de intermediación financiera o la entidad emisora de dinero electrónico donde se encuentra radicada la cuenta afectada no hubiere recibido, dentro del plazo de treinta días siguientes a la recepción de la constancia de denuncia referida en el literal A), una orden jurisdiccional confirmando la medida de inmovilización. C) La institución de intermediación financiera o la entidad emisora de dinero electrónico donde se encuentra radicada la cuenta afectada por inmovilización recibiera de cualquier autoridad jurisdiccional competente instrucción de dejar sin efecto la inmovilización referida. D) La institución de intermediación financiera o la entidad emisora de dinero electrónico donde se encuentra radicada la cuenta afectada por inmovilización recibiera, del titular de la misma, elementos de convicción suficiente o documentación fehaciente que, a su exclusivo criterio, indiquen que la transacción denunciada fue efectivamente autorizada por el titular de la cuenta de origen. Las instituciones de intermediación financiera y las entidades emisoras de dinero electrónico podrán radicar o ampliar denuncias ante las autoridades competentes, y realizar gestiones interinstitucionales, quedando facultadas para brindar todos los datos vinculados a las operaciones no consentidas.
+
+LACALLE POU LUIS - NICOLÁS MARTINELLI - OMAR PAGANINI - AZUCENA ARBELECHE - ARMANDO CASTAINGDEBAT - PABLO DA SILVEIRA - JOSÉ LUIS FALERO - WALTER VERRI - MARIO ARIZTI - JOSÉ SATDJIAN - JUAN BUFFA - EDUARDO SANGUINETTI - RAÚL LOZANO - ALEJANDRO SCIARRA - ROBERT BOUVIER
