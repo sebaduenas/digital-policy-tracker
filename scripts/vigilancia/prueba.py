@@ -74,6 +74,7 @@ assert caso("Resolución exenta número 26, de 2026.- Prohíbe circulación de v
 assert caso("Resolución CRC 8251 de 2026. Por la cual se recupera el código corto 893261", "CRC, Comisión de Regulación de Comunicaciones", "co") == "descartado"
 
 assert filtro.clasificar({"cc": "ar", "titulo": "Ley 27834. REGULACIÓN DE APUESTAS EN LÍNEA", "organismo": "", "numero": "Ley 27834"}, {"ar": [("ley", "27834", "2026", "ar-ley-27834")]})["motivo"] == "ya tiene ficha"
+assert caso("Decreto 787-26. El Gobierno aprueba el Código de Ética de la Inteligencia Artificial", cc="do") == "candidato"
 assert caso("Código de Conducta de Financiera para el Bienestar.", cc="mx") == "descartado"
 
 # El índice ecuatoriano corta los actos en varios renglones
