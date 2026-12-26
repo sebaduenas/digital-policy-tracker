@@ -55,7 +55,7 @@ export const CAMBIOS_SITIO: { fecha: string; texto: string }[] = [
   {
     fecha: "2026-12-26",
     texto:
-      "Retirados 83 textos oficiales que no contenían la norma. Esas fichas conservan el enlace a la fuente.",
+      "Textos oficiales releídos en la fuente: 25 recuperados y 25 con sus tildes y eñes corregidas. Los 58 que no contenían la norma se retiraron y esas fichas conservan el enlace oficial.",
   },
   {
     fecha: "2026-12-26",
