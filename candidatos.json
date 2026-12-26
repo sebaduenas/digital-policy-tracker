@@ -1,1 +1,338 @@
-{"candidatos": []}
+{
+ "actualizado": "2026-12-26",
+ "candidatos": [
+  {
+   "id": "pa-38f20cad41",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto Ejecutivo N° 24. QUE REGLAMENTA EL ARTÍCULO 50 DE LA LEY 82 DE 24 DE OCTUBRE DE 2013, QUE MODIFICA EL NUMERAL 2 DEL ARTÍCULO 333 DEL CÓDIGO PROCESAL PENAL, Y ESTABLECE LOS LINEAMIENTOS PARA LA IMPLEMENTACIÓN DE LA MEDIDA ESPECIAL DE PROTECCIÓN PARA VÍCTIMAS DE VIOLENCIA DOMÉSTICA Y OTROS DELITOS, MEDIANTE UN SISTEMA ELECTRÓNICO DE PROTECCIÓN DUAL",
+   "numero": "Decreto Ejecutivo N° 24",
+   "organismo": "MINISTERIO DE SEGURIDAD PÚBLICA",
+   "fecha": "2026-12-16",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30674/107014.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-c41857a80a",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto Ejecutivo N° 33. QUE ORDENA EL CIERRE EN TODO EL TERRITORIO NACIONAL DE LAS OFICINAS PÚBLICAS NACIONALES Y MUNICIPALES LOS DÍAS 24 Y 31 DE DICIEMBRE DE 2026, A PARTIR DE LAS DOCE (12) MEDIODÍA, CON MOTIVO DE LA CELEBRACIÓN DE LA NAVIDAD Y AÑO NUEVO Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Decreto Ejecutivo N° 33",
+   "organismo": "MINISTERIO DE GOBIERNO",
+   "fecha": "2026-12-16",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30674/107013.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-f99d1d08d6",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto Ejecutivo N° 25. QUE REGLAMENTA LAS TASAS, LOS COSTOS POR SERVICIO, LOS PLAZOS, LA CUSTODIA DE MARINOS Y LAS SANCIONES DE LOS TRÁMITES MIGRATORIOS MARÍTIMOS, Y DICTA OTRAS DISPOSICIONES",
+   "numero": "Decreto Ejecutivo N° 25",
+   "organismo": "MINISTERIO DE SEGURIDAD PÚBLICA",
+   "fecha": "2026-12-16",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30674/107009.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-034e4dac1c",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto N° 009. POR MEDIO DEL CUAL SE ORDENA LA SUSPENSIÓN DE ACTIVIDADES BAILABLES Y LA VENTA DE BEBIDAS ALCOHÓLICAS EN EL DISTRITO DE CHAME EL VEINTE (20) DE DICIEMBRE DE DOS MIL VEINTISEIS (2026) Y EL NUEVE (9) DE ENERO DE DOS MIL VEINTISIETE (2027), DÍAS DE DUELO EN EL PAÍS, SE MODIFICA EL DECRETO 008 DE 2026 Y SE DICTAN OTRAS DISPOSICIONES.",
+   "numero": "Decreto N° 009",
+   "organismo": "ALCALDÍA DE CHAME / PANAMÁ",
+   "fecha": "2026-12-17",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30675/106996.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-19d4065a12",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución AN N° 1498-ADM. POR LA CUAL SE FIJA LA TASA DE CONTROL, VIGILANCIA Y FISCALIZACIÓN QUE DEBEN PAGAR LOS CONCESIONARIOS DE LOS SERVICIOS BÁSICOS DE TELECOMUNICACIONES Y DEMÁS CONCESIONARIOS DE LOS SERVICIOS DE TELECOMUNICACIONES TIPO B EN EL AÑO 2027.",
+   "numero": "Resolución AN N° 1498-ADM",
+   "organismo": "AUTORIDAD NACIONAL DE LOS SERVICIOS PÚBLICOS",
+   "fecha": "2026-12-18",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30676_A/106950.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-8c06632834",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución AN N° 1497-ADM. POR LA CUAL SE FIJA LA TASA PARA CUBRIR LOS COSTOS DE OPERACIÓN Y MANTENIMIENTO DE LA IMPLEMENTACIÓN DE LA PORTABILIDAD NUMÉRICA, A FAVOR DE LA AUTORIDAD NACIONAL DE LOS SERVICIOS PÚBLICOS, QUE DEBEN PAGAR MENSUALMENTE LOS USUARIOS Y/O CLIENTES DE LOS CONCESIONARIOS DE LOS SERVICIOS BÁSICOS Y MÓVILES DE TELECOMUNICACIONES, PARA EL AÑO 2027.",
+   "numero": "Resolución AN N° 1497-ADM",
+   "organismo": "AUTORIDAD NACIONAL DE LOS SERVICIOS PÚBLICOS",
+   "fecha": "2026-12-18",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30676_A/106951.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-e0d2d16a23",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución AN N° 22374-Telco. POR LA CUAL SE ESTABLECEN LOS PERÍODOS, REQUISITOS Y PROCEDIMIENTOS PARA SOLICITAR NUEVAS CONCESIONES TIPO \"B\", CON O SIN USO DEL ESPECTRO RADIOELÉCTRICO, NUEVAS CONCESIONES TIPO \"B\" Y/O FRECUENCIAS ADICIONALES DE USO SATELITAL; ASIGNACIÓN DE FRECUENCIAS ADICIONALES A CONCESIONARIOS YA EXISTENTES DE SERVICIOS DE TELECOMUNICACIONES TIPO \"A\" Y TIPO \"B\", PARA OPERAR SERVICIOS DE TELECOMUNICACIONES; ASÍ COMO PARA SOLICITAR CAMBIOS DE PARÁMETROS TÉCNICOS EN SUS ASIGNACIONES, PARA EL AÑO 2027.",
+   "numero": "Resolución AN N° 22374-Telco",
+   "organismo": "AUTORIDAD NACIONAL DE LOS SERVICIOS PÚBLICOS",
+   "fecha": "2026-12-18",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30676_A/106938.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-781ac7760c",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley N° 572. QUE MODIFICA ARTÍCULOS DE LA LEY 58 DE 1998, QUE ESTABLECE LA DIVISIÓN POLÍTICO-ADMINISTRATIVA DE LAS PROVINCIAS DE COCLÉ, HERRERA, LOS SANTOS Y VERAGUAS",
+   "numero": "Ley N° 572",
+   "organismo": "ASAMBLEA NACIONAL",
+   "fecha": "2026-12-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30677_A/107090.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-91f0ed8db0",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley N° 570. QUE MODIFICA Y ADICIONA ARTÍCULOS A LA LEY 28 DE 2014, QUE GARANTIZA LA PROTECCIÓN SOCIAL A LA POBLACIÓN QUE PADECE ENFERMEDADES RARAS, POCO FRECUENTES Y HUÉRFANAS",
+   "numero": "Ley N° 570",
+   "organismo": "ASAMBLEA NACIONAL",
+   "fecha": "2026-12-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30677_A/107089.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-bdce8444c3",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley N° 571. QUE MODIFICA LA LEY 54 DE 2011 PARA ESTABLECER LA SUBCATEGORÍA DE RESIDENTE PERMANENTE EN CALIDAD DE PROFESIONAL DEL DEPORTE DENTRO DE LA CATEGORÍA DE RESIDENTE PERMANENTE",
+   "numero": "Ley N° 571",
+   "organismo": "ASAMBLEA NACIONAL",
+   "fecha": "2026-12-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30677_A/107088.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-05cc1cec87",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución AN N° 22373-RTV. POR LA CUAL SE ESTABLECEN LOS PERIODOS, REQUISITOS Y PROCEDIMIENTOS PARA SOLICITAR, DURANTE EL AÑO 2027, CONCESIONES TIPO B, SIN ASIGNACIÓN DE FRECUENCIAS PRINCIPALES, PARA PRESTAR SERVICIOS PÚBLICOS DE RADIO Y/O TELEVISIÓN PAGADA Y AUMENTO DE ÁREA GEOGRÁFICA DE COBERTURA, EN LOS SERVICIOS NO. 903 Y NO. 904; Y MODIFICACIONES DE LOS PARÁMETROS TÉCNICOS AUTORIZADOS A LOS CONCESIONARIOS DE LOS SERVICIOS PÚBLICOS DE RADIO Y TELEVISIÓN CON USO DEL ESPECTRO RADIOELÉCTRICO, PARA LOS SERVICIOS NO. 801, NO. 802, NO. 804, NO. 901 Y NO. 902, Y SE DICTAN OTRAS DISPOSICIONES.",
+   "numero": "Resolución AN N° 22373-RTV",
+   "organismo": "AUTORIDAD NACIONAL DE LOS SERVICIOS PÚBLICOS",
+   "fecha": "2026-12-23",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30678_A/106937.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-401d2efbbc",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución N° DM-0757-2026. POR LA CUAL SE APRUEBAN Y ADOPTAN LAS POLÍTICAS DE SEGURIDAD INFORMÁTICA, VERSIÓN 1.0, DEL MINISTERIO DE AMBIENTE.",
+   "numero": "Resolución N° DM-0757-2026",
+   "organismo": "MINISTERIO DE AMBIENTE",
+   "fecha": "2026-12-23",
+   "areas": [
+    "ciberseguridad"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30678_C/106995.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-67c5b0d74a",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo N° CSU-003-2026. POR EL CUAL SE MODIFICAN Y DEROGAN DIVERSAS DISPOSICIONES DEL ESTATUTO ORGÁNICO DE LA UNIVERSIDAD ESPECIALIZADA DE LAS AMÉRICAS (UDELAS).",
+   "numero": "Acuerdo N° CSU-003-2026",
+   "organismo": "UNIVERSIDAD ESPECIALIZADA DE LAS AMÉRICAS (UDELAS)",
+   "fecha": "2026-12-23",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30678_C/106917.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-0c6d6e4bc9",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto Ejecutivo N° 20. QUE REGLAMENTA EN MATERIA DE ACUICULTURA, LA LEY 204 DE 18 DE MARZO DE 2021, QUE REGULA LA PESCA Y ACUICULTURA EN LA REPÚBLICA DE PANAMÁ Y DICTA OTRAS DISPOSICIONES",
+   "numero": "Decreto Ejecutivo N° 20",
+   "organismo": "MINISTERIO DE DESARROLLO AGROPECUARIO",
+   "fecha": "2026-12-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30679_A/107134.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-9649061a75",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución de Gabinete N° 142. QUE MODIFICA EL ARTÍCULO 1 DE LA RESOLUCIÓN DE GABINETE N°. 113 DE 13 DE OCTUBRE DE 2026, QUE AUTORIZA AL MINISTERIO DE ECONOMÍA Y FINANZAS (MEF), EN REPRESENTACIÓN DE LA NACIÓN, PARA SUSCRIBIR EL CONTRATO DE CONCESIÓN ADMINISTRATIVA CON LA SOCIEDAD TRANS OCEAN SUBMARINE CABLE, CORP., PARA INSTALAR, OPERAR Y MANTENER, POR UN PERIODO DE VEINTE (20) AÑOS, PRORROGABLE POR IGUAL TÉRMINO, EL SISTEMA DE CABLE SUBMARINO TRANS OCEAN ONE, EN LA REPÚBLICA DE PANAMÁ, CON UN VALOR TOTAL ESTIMADO DE UN MILLÓN DOSCIENTOS VEINTICUATRO MIL TRESCIENTOS SETENTA Y DOS BALBOAS CON 0",
+   "numero": "Resolución de Gabinete N° 142",
+   "organismo": "CONSEJO DE GABINETE",
+   "fecha": "2026-12-24",
+   "areas": [
+    "telecom",
+    "soberania"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30679_A/107141.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-f694f231f2",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo Municipal N° 08-26. POR MEDIO DEL CUAL SE ESTABLECEN LAS DISPOSICIONES PARA LA VERIFICACIÓN, UTILIZACIÓN Y REPROGRAMACIÓN DE LOS REMANENTES DE FONDOS PROVENIENTES DE PROYECTOS DE VIGENCIAS ANTERIORES DEL MUNICIPIO DE SANTA FE, DISTRITO DE SANTA FE, PROVINCIA DE DARIÉN, Y SE DICTAN OTRAS DISPOSICIONES.",
+   "numero": "Acuerdo Municipal N° 08-26",
+   "organismo": "CONSEJO MUNICIPAL DE SANTA FE / DARIÉN",
+   "fecha": "2026-12-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30679/107095.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  }
+ ]
+}

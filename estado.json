@@ -1,1 +1,31 @@
-{"fuentes": {}, "corridas": []}
+{
+ "fuentes": {
+  "pa_gaceta": {
+   "leido_hasta": "2026-12-26",
+   "items": 133,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-24",
+   "con_items": "2026-12-26"
+  },
+  "br_movimientos": {
+   "leido_hasta": "2026-12-26",
+   "items": 0,
+   "error": "",
+   "error_desde": ""
+  }
+ },
+ "corridas": [
+  {
+   "fecha": "2026-12-26",
+   "paginas": 32,
+   "fuentes_ok": 2,
+   "fuentes_mal": 0,
+   "leidos": 133,
+   "nuevos": 16,
+   "seguimiento": 0,
+   "descartados": 117
+  }
+ ],
+ "primera_corrida": "2026-12-26"
+}
