@@ -32,6 +32,7 @@ const STATUS_COLORS: Record<Status, string> = {
   derogado: "#71717A",
   "veto-pendiente": "#DC2626",
   "reglamento-pendiente": "#EA580C",
+  "tramite-concluido": "#71717A",
 };
 
 export async function GET(

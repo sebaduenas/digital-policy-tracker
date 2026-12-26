@@ -47,6 +47,7 @@
     --status-reglamento-pendiente: 109 209 173;         /* mint brillante */
     --status-vigencia-diferida: 221 181 139;            /* sand (cálido único) */
     --status-veto-pendiente: 130 130 130;               /* gris medio */
+    --status-tramite-concluido: 165 165 165;            /* gris claro */
     --status-derogado: 80 80 80;                        /* gris oscuro */
 
     /* Tipografía: Inter solo (Banquee es display sans) */

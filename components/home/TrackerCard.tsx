@@ -28,6 +28,7 @@ export function TrackerCard({ reg, publicationDate, effectiveDate, authority }: 
     derogado: 4,
     "veto-pendiente": 0,
     "reglamento-pendiente": 2,
+    "tramite-concluido": 0,
   };
   const stage = statusOrder[reg.status] ?? 0;
 

@@ -9,6 +9,7 @@ const COLOR_RGB: Record<Status, string> = {
   derogado: "113 113 122",
   "veto-pendiente": "220 38 38",
   "reglamento-pendiente": "234 88 12",
+  "tramite-concluido": "113 113 122",
 };
 
 export function StatusBadge({ status }: { status: Status }) {

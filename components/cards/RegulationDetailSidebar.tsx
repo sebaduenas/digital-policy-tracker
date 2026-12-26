@@ -106,7 +106,9 @@ export function RegulationDetailSidebar({ reg }: { reg: Regulation }) {
           className="inline-flex items-center gap-1.5 text-accent hover:underline"
         >
           <ExternalLink className="h-3.5 w-3.5" />
-          Texto oficial
+          {reg.sources?.some((s) => s.url === reg.officialUrl && s.type !== "oficial")
+            ? "Fuente consultada (no oficial)"
+            : "Texto oficial"}
         </a>
         {reg.pdfUrl && (
           <div className="mt-1">

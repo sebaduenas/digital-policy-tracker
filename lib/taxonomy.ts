@@ -120,6 +120,11 @@ export const STATUSES = {
     label: "Veto pendiente",
     color: "var(--status-veto-pendiente)",
   },
+  // Proyecto que terminó su trámite: archivado, caducado o convertido en ley (con ficha propia).
+  "tramite-concluido": {
+    label: "Trámite concluido",
+    color: "var(--status-tramite-concluido)",
+  },
   "reglamento-pendiente": {
     label: "Reglamento pendiente",
     color: "var(--status-reglamento-pendiente)",
