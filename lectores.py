@@ -33,10 +33,11 @@ def renglones(s: str) -> list[str]:
     return [x for x in (limpio(r) for r in s.split("\n")) if x]
 
 
-def dias(desde: date, hasta: date, habiles: bool = True):
+def dias(desde: date, hasta: date, por_semana: int = 7):
+    """Días de la ventana; por_semana=5 deja lunes a viernes y 6 suma el sábado."""
     d = desde
     while d <= hasta:
-        if not habiles or d.weekday() < 6:
+        if d.weekday() < por_semana:
             yield d
         d += timedelta(1)
 
@@ -48,10 +49,10 @@ def pdf_a_texto(pdf: bytes, *opciones: str) -> str:
     return r.stdout.decode("utf-8", "replace")
 
 
-def intentar_dias(red: Red, desde: date, hasta: date, leer, habiles=True):
+def intentar_dias(desde: date, hasta: date, leer, por_semana: int = 5):
     """Lee día por día. Un día que falla se salta, pero si fallan todos se avisa."""
     bien, ultimo_error = 0, None
-    for d in dias(desde, hasta, habiles):
+    for d in dias(desde, hasta, por_semana):
         try:
             yield from leer(d)
             bien += 1
@@ -79,7 +80,7 @@ def ar_boletin(red: Red, desde: date, hasta: date):
             detalle = " ".join(p for p in partes[1:] if p != numero)
             yield {"titulo": f"{numero}. {partes[0]}. {re.sub(r'^[A-Z]+-[0-9A-Z#-]+ ?-? ?', '', detalle)}".strip(". "),
                    "numero": numero, "organismo": partes[0], "fecha": str(d), "url": base + ruta}
-    yield from intentar_dias(red, desde, hasta, leer)
+    yield from intentar_dias(desde, hasta, leer)
 
 
 def ar_detalle(red: Red, item: dict) -> str:
@@ -209,7 +210,7 @@ def cl_diario(red: Red, desde: date, hasta: date):
                 vistos.add(m[4])
                 yield {"titulo": titulo, "numero": titulo.split(".-")[0], "organismo": " / ".join(x for x in organismo if x),
                        "fecha": str(d), "url": m[4]}
-    yield from intentar_dias(red, desde, hasta, leer)
+    yield from intentar_dias(desde, hasta, leer, 6)
 
 
 def _cl_camara(red: Red, desde: date, hasta: date, clase: str):
@@ -260,7 +261,7 @@ def co_mintic(red: Red, desde: date, hasta: date):
     base = "https://normograma.mintic.gov.co/mintic/compilacion/"
     nombres = {v: k for k, v in MESES.items() if k != "setiembre"}
     indice = red.texto(base + "novedades.html")
-    for anio, mes in sorted({(d.year, d.month) for d in dias(desde - timedelta(31), hasta, False)}):
+    for anio, mes in sorted({(d.year, d.month) for d in dias(desde - timedelta(31), hasta)}):
         enlace = re.search(rf'href="(boletin_juridico_[^"]*_{nombres[mes]}_{anio}\.html)"', indice)
         if not enlace:
             continue
@@ -315,7 +316,7 @@ def cr_gaceta(red: Red, desde: date, hasta: date):
             organismo = "Superintendencia de Telecomunicaciones" if cabeza.startswith("RCS") else ""
             yield {"titulo": f"{cabeza}. {sigue[:320]}", "numero": cabeza[:60], "organismo": organismo, "fecha": str(d), "url": url,
                    "tipo": "proyecto" if cabeza.startswith("PROY") else "ley" if cabeza.startswith("LEY") else "resolucion" if cabeza[0] == "R" else "decreto"}
-    yield from intentar_dias(red, desde, hasta, leer)
+    yield from intentar_dias(desde, hasta, leer)
 
 
 # ------------------------------------------------------------------ Ecuador
@@ -372,7 +373,7 @@ def mx_dof(red: Red, desde: date, hasta: date):
                 if n.get("titulo"):
                     yield {"titulo": limpio(n["titulo"]), "numero": "", "organismo": limpio(n.get("codOrgaDos") or n.get("nombreCodOrgaUno")),
                            "fecha": str(d), "url": f"https://www.dof.gob.mx/nota_detalle.php?codigo={n['codNota']}&fecha={d:%d/%m/%Y}"}
-    yield from intentar_dias(red, desde, hasta, leer)
+    yield from intentar_dias(desde, hasta, leer)
 
 
 # ------------------------------------------------------------------- Panamá
@@ -390,10 +391,13 @@ def pa_gaceta(red: Red, desde: date, hasta: date):
 
 
 # --------------------------------------------------------------------- Perú
+PE_DIAS = 7
+
+
 def pe_peruano(red: Red, desde: date, hasta: date):
     inicio = desde
     while inicio <= hasta:
-        fin = inicio  # de a un día: el buscador corta las listas largas
+        fin = min(inicio + timedelta(PE_DIAS - 1), hasta)
         q = urllib.parse.urlencode({"dateparam": f"{inicio:%m/%d/%Y} 00:00:00"})
         datos = urllib.parse.urlencode({"cddesde": f"{inicio:%d/%m/%Y}", "cdhasta": f"{fin:%d/%m/%Y}", "X-Requested-With": "XMLHttpRequest"}).encode()
         t = red.texto(f"https://diariooficial.elperuano.pe/Normas/Filtro?{q}", datos)
@@ -434,7 +438,7 @@ def sv_boletin(red: Red, desde: date, hasta: date):
     """Boletín mensual de legislación de la Corte Suprema: resume cada Diario Oficial.
     Sale al mes siguiente, así que se busca el del mes anterior al final de la ventana."""
     nombres = {v: k.capitalize() for k, v in MESES.items() if k != "setiembre"}
-    meses = sorted({(d.year, d.month) for d in dias(desde - timedelta(45), hasta, False)})
+    meses = sorted({(d.year, d.month) for d in dias(desde - timedelta(45), hasta)})
     bien, ultimo = 0, None
     for anio, mes in meses:
         pub = date(anio + mes // 12, mes % 12 + 1, 1)
@@ -479,7 +483,7 @@ def uy_impo(red: Red, desde: date, hasta: date):
             mayus = [x.strip() for x in resto.splitlines() if x.strip().isupper() and len(x.strip()) > 8 and not re.search(r"\d", x)]
             if mayus:
                 organismo = " / ".join(mayus[-2:])
-    yield from intentar_dias(red, desde, hasta, leer)
+    yield from intentar_dias(desde, hasta, leer)
 
 
 def _uy_gub(red: Red, desde: date, hasta: date, unidad: str, organismo: str):
