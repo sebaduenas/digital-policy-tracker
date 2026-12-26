@@ -2,11 +2,6 @@
  "actualizado": "2026-12-26",
  "alertas": [
   {
-   "tipo": "fuente-caida",
-   "cc": "uy",
-   "texto": "Diario Oficial de Uruguay (IMPO): no se pudo leer desde el 2026-12-26 (faltaron 1 días desde el 2026-12-25 (OSError('pdftotext no pudo leer el archivo')))"
-  },
-  {
    "tipo": "proyecto-detenido",
    "cc": "br",
    "texto": "PL 2630/2020 Fake News (Brasil): proyecto sin movimiento registrado desde 2023-05-02 [br-pl-2630]"

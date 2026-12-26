@@ -58,7 +58,6 @@
 
 ## Alertas
 
-- Diario Oficial de Uruguay (IMPO): no se pudo leer desde el 2026-12-26 (faltaron 1 días desde el 2026-12-25 (OSError('pdftotext no pudo leer el archivo')))
 - PL 2630/2020 Fake News (Brasil): proyecto sin movimiento registrado desde 2023-05-02 [br-pl-2630]
 - Proyecto Ley IA Exp. 23.771 (Costa Rica): proyecto sin movimiento registrado desde 2024-09-12 [cr-proy-23771]
 - Proyecto de Ley de IA (Venezuela): proyecto sin movimiento registrado desde 2024-11-19 [ve-proyecto-ley-ia-2024]

@@ -131,10 +131,12 @@
    "con_items": "2026-12-26"
   },
   "uy_impo": {
-   "leido_hasta": "2026-12-24",
-   "items": 118,
-   "error": "faltaron 1 días desde el 2026-12-25 (OSError('pdftotext no pudo leer el archivo'))",
-   "error_desde": "2026-12-26"
+   "leido_hasta": "2026-12-26",
+   "items": 59,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-24",
+   "con_items": "2026-12-26"
   },
   "uy_urcdp": {
    "leido_hasta": "2026-12-26",
@@ -199,6 +201,16 @@
    "nuevos": 124,
    "seguimiento": 102,
    "descartados": 3328
+  },
+  {
+   "fecha": "2026-12-26",
+   "paginas": 5,
+   "fuentes_ok": 1,
+   "fuentes_mal": 0,
+   "leidos": 59,
+   "nuevos": 0,
+   "seguimiento": 0,
+   "descartados": 59
   }
  ],
  "primera_corrida": "2026-12-26"

@@ -3,155 +3,211 @@
  "nota": "Muestra al azar de lo descartado, para medir cuánto se escapa",
  "items": [
   {
-   "cc": "mx",
-   "titulo": "INSTITUTO DE SEGURIDAD SOCIAL PARA LAS FUERZAS ARMADAS MEXICANAS - REF:583838",
-   "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+   "cc": "uy",
+   "titulo": "Comunicación Nº 2026/242.- EMPRESAS DE SEGUROS - Curva de Rendimientos de Referencia para el cálculo de rentas previsionales - Art. 36.1 de la Recopilación de Normas de Seguros y Reaseguros.",
+   "organismo": "ENTES AUTÓNOMOS / BANCO CENTRAL DEL URUGUAY - BCU",
    "fecha": "2026-12-22",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808719&fecha=22/12/2026",
-   "motivo": "acto particular o de gestión interna"
-  },
-  {
-   "cc": "br",
-   "titulo": "PL 6699/2026. Altera a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para incluir a adaptação às mudanças climáticas, a prevenção de desastres socioambientais e o estímulo à redução de emissões de gases de efeito estufa entre as diretrizes gerais da política urbana e o conteúdo mínimo dos planos diretores.",
-   "organismo": "Câmara dos Deputados",
-   "fecha": "2026-12-21",
-   "url": "https://www.camara.leg.br/propostas-legislativas/2668013",
-   "motivo": "sin materia del sitio"
-  },
-  {
-   "cc": "pe",
-   "titulo": "RESOLUCIÓN N° 0010-2026/CEB-INDECOPI-ICA. Declaran barreras burocráticas ilegales diversas limitaciones y requisitos contenidos en procedimientos del Texto Único de Procedimientos Administrativos de la Municipalidad Provincial de Chincha",
-   "organismo": "INSTITUTO NACIONAL DE DEFENSA DE LA COMPETENCIA Y DE LA PROTECCIÓN DE LA PROPIEDAD INTELECTUAL",
-   "fecha": "2026-12-16",
-   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2583524-1",
-   "motivo": "acto particular o de gestión interna"
-  },
-  {
-   "cc": "mx",
-   "titulo": "COMISION FEDERAL DE ELECTRICIDAD - REF:583905",
-   "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
-   "fecha": "2026-12-22",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808713&fecha=22/12/2026",
-   "motivo": "acto particular o de gestión interna"
-  },
-  {
-   "cc": "pe",
-   "titulo": "ORDENANZA N° 039-2026-MPC. Ordenanza que aprueba la modificación de zonificación específica y desafectación de uso de recreación pública de servicios y parqueo de recreación a zona urbana de densidad media",
-   "organismo": "MUNICIPALIDAD PROVINCIAL DE CAÑETE",
-   "fecha": "2026-12-18",
-   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2584028-1",
-   "motivo": "sin materia del sitio"
-  },
-  {
-   "cc": "pe",
-   "titulo": "RESOLUCIÓN SUPREMA N° 319-2026-IN. Ascienden a Generales de Armas al grado de Teniente General de Armas de la Policía Nacional del Perú",
-   "organismo": "INTERIOR",
-   "fecha": "2026-12-16",
-   "url": "https://busquedas.elperuano.pe/dispositivo/EX/2584616-3",
-   "motivo": "acto particular o de gestión interna"
-  },
-  {
-   "cc": "mx",
-   "titulo": "COMISION FEDERAL DE ELECTRICIDAD A RUEGO Y ENCARGO - REF:583801",
-   "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
-   "fecha": "2026-12-22",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808771&fecha=22/12/2026",
-   "motivo": "acto particular o de gestión interna"
-  },
-  {
-   "cc": "pe",
-   "titulo": "RESOLUCIÓN SUPREMA N° 027-2026-MINAM. Designan miembro y presidenta del Consejo Directivo del Organismo de Evaluación y Fiscalización Ambiental (OEFA)",
-   "organismo": "AMBIENTE",
-   "fecha": "2026-12-16",
-   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2584146-3",
-   "motivo": "acto particular o de gestión interna"
-  },
-  {
-   "cc": "pa",
-   "titulo": "Decreto Ejecutivo N° 30. QUE CREA EL SISTEMA DE INFORMACIÓN DE CUENTAS DE SALUD (SICUENSA) Y EL CONSEJO EJECUTIVO NACIONAL DE CUENTAS DE SALUD EN PANAMÁ",
-   "organismo": "MINISTERIO DE SALUD",
-   "fecha": "2026-12-16",
-   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30674/107010.pdf",
-   "motivo": "sin materia del sitio"
-  },
-  {
-   "cc": "mx",
-   "titulo": "SECRETARIA DE LA DEFENSA NACIONAL - REF:583679",
-   "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
-   "fecha": "2026-12-17",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808044&fecha=17/12/2026",
-   "motivo": "acto particular o de gestión interna"
-  },
-  {
-   "cc": "ec",
-   "titulo": "MINEDEC-VD-2026-0324-R Se otorga la personería jurídica y se aprueba el estatuto del Club Deportivo Especializado Formativo “PENIEL”",
-   "organismo": "MINISTERIO DE EDUCACIÓN, DEPORTE Y CULTURA",
-   "fecha": "2026-12-21",
-   "url": "https://www.registroficial.gob.ec/suplemento-no-433/",
-   "motivo": "acto particular o de gestión interna"
-  },
-  {
-   "cc": "mx",
-   "titulo": "COMISION FEDERAL DE ELECTRICIDAD - REF:583988",
-   "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
-   "fecha": "2026-12-24",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808996&fecha=24/12/2026",
-   "motivo": "acto particular o de gestión interna"
-  },
-  {
-   "cc": "br",
-   "titulo": "PL 6562/2026. Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para conceder licença remunerada para acompanhamento de atividades escolares e consultas de filhos ou dependentes.",
-   "organismo": "Câmara dos Deputados",
-   "fecha": "2026-12-21",
-   "url": "https://www.camara.leg.br/propostas-legislativas/2667859",
-   "motivo": "sin materia del sitio"
-  },
-  {
-   "cc": "co",
-   "titulo": "Proyecto de ley 078/26. POR MEDIO DEL CUAL SE ADOPTA EL MODELO DE FORMACIÓN DUAL EN LA EDUCACIÓN MEDIA, SE FORTALECE LA ARTICULACIÓN CON EL SECTOR PRODUCTIVO Y EL SERVICIO NACIONAL DE APRENDIZAJE (SENA), Y SE DICTAN OTRAS DISPOSICIONES",
-   "organismo": "Congreso de la República",
-   "fecha": "2026-12-26",
-   "url": "https://leyes.senado.gov.co/",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/22/indice.pdf",
    "motivo": "sin materia del sitio"
   },
   {
    "cc": "uy",
-   "titulo": "Resolución 8.908/026.- Desígnase como Adjunta a la Dirección del Instituto Nacional de Reumatología, a la Lic. Carla Marina López Molina.",
+   "titulo": "Resolución 8.964/026.- Adjudícase la Licitación Abreviada N° 158/2026 “Adquisición de Licencia para Jump Server Enterprise Edition Profesional en modalidad de suscripción anual con soporte 8x5 con capacidad de hasta 5000 dispositivos”, a la firma MTZ Sistemas SRL.",
    "organismo": "SERVICIOS DESCENTRALIZADOS / ADMINISTRACIÓN DE LOS SERVICIOS DE SALUD DEL ESTADO - ASSE",
    "fecha": "2026-12-22",
    "url": "https://www.impo.com.uy/diariooficial/2026/12/22/indice.pdf",
    "motivo": "acto particular o de gestión interna"
   },
   {
-   "cc": "mx",
-   "titulo": "Aviso REF:582563",
-   "organismo": "AVISOS JUDICIALES Y GENERALES",
-   "fecha": "2026-12-17",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808034&fecha=17/12/2026",
+   "cc": "uy",
+   "titulo": "Resolución 8.767/026.- Desígnase como Adjunto a la Dirección del Hospital Especializado de Ojos, al Lic. Juan Miguel Barrero Sosa.",
+   "organismo": "SERVICIOS DESCENTRALIZADOS / ADMINISTRACIÓN DE LOS SERVICIOS DE SALUD DEL ESTADO - ASSE",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
    "motivo": "acto particular o de gestión interna"
   },
   {
-   "cc": "pe",
-   "titulo": "RESOLUCIÓN MINISTERIAL N° D000515-2026-MIDAGRI-DM. Aprueban modificación de los indicadores y fichas técnicas de la Política Nacional Agraria 2021-2030",
-   "organismo": "DESARROLLO AGRARIO Y RIEGO",
-   "fecha": "2026-12-16",
-   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2584124-1",
+   "cc": "uy",
+   "titulo": "Resolución 4.956/026.- Promúlgase el Decreto Departamental 39.546, de fecha 26 de noviembre de 2026, por el que se autoriza a la Embajada del Estado de Qatar a emplazar en el espacio libre del nodo vial de Av. Italia y Vicente Muñiz Arroyo, al norte de Av. Italia, a su entero costo, la obra escultórica donada por la referida embajada al departamento de Montevideo.",
+   "organismo": "INTENDENCIAS / INTENDENCIA DE MONTEVIDEO",
+   "fecha": "2026-12-24",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/24/indice.pdf",
    "motivo": "sin materia del sitio"
   },
   {
-   "cc": "br",
-   "titulo": "PL 5383/2025. Institui o Dia Nacional do Gestor de Frotas.",
-   "organismo": "Câmara dos Deputados",
-   "fecha": "2026-12-18",
-   "url": "https://www.camara.leg.br/propostas-legislativas/2667568",
+   "cc": "uy",
+   "titulo": "Resolución 8.325/026.- Rectifícase en el Anexo del Centro Departamental de Paysandú, de la Resolución del Directorio de A.S.S.E. N° 4839/2026, de fecha 14 de agosto de 2026, relativa a la incorporación de funcionarios al padrón presupuestal de A.S.S.E., el correlativo del Sr. Hugo Rivero.",
+   "organismo": "SERVICIOS DESCENTRALIZADOS / ADMINISTRACIÓN DE LOS SERVICIOS DE SALUD DEL ESTADO - ASSE",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Resolución 8.765/026.- Apruébase el proyecto de Convenio a suscribirse entre la Administración de los Servicios de Salud del Estado (A.S.S.E.) y la Asociación Cruz Roja Uruguay - Filial Flores, relativo a la mejora de la calidad de atención en el primer nivel de atención en la Policlínica Cruz Roja.",
+   "organismo": "SERVICIOS DESCENTRALIZADOS / ADMINISTRACIÓN DE LOS SERVICIOS DE SALUD DEL ESTADO - ASSE",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Comunicación Nº 2026/240.- EMPRESAS DE SEGUROS - Valores actuales actuariales de las jubilaciones por incapacidad total y las pensiones por fallecimiento del afiliado, Tablas de Mortalidad y Probabilidad de Dejar Beneficiarios (Art. 94.2 y 94.3 de la Recopilación de Normas de Seguros y Reaseguros).",
+   "organismo": "ENTES AUTÓNOMOS / BANCO CENTRAL DEL URUGUAY - BCU",
+   "fecha": "2026-12-22",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/22/indice.pdf",
    "motivo": "acto particular o de gestión interna"
   },
   {
-   "cc": "mx",
-   "titulo": "Amonestación Pública determinada en la Resolución del Consejo General del Instituto Nacional Electoral respecto del procedimiento administrativo sancionador oficioso en materia de fiscalización, instaurado en contra de Roberto Sánchez Hinojosa, identificado como INE/P- COF-UTF/617/2025/IND.",
-   "organismo": "INSTITUTO NACIONAL ELECTORAL",
-   "fecha": "2026-12-16",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807843&fecha=16/12/2026",
+   "cc": "uy",
+   "titulo": "Resolución 235/026.- Homológase el Convenio Colectivo de incorporación de TAMPA S.A. y sus trabajadores, a la Caja de Seguros Sociales de la Industria Química (CASSIQ).",
+   "organismo": "MINISTERIO DE TRABAJO Y SEGURIDAD SOCIAL",
+   "fecha": "2026-12-24",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/24/indice.pdf",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Notificación 735/026.- Notifícase a los propietarios de los vehículos cuyas matrículas se determinan, que se constató la contravención a las normas vigentes de tránsito, por lo que correspondería la aplicación de una multa.",
+   "organismo": "INTENDENCIA DE MALDONADO - DEPARTAMENTO DE MOVILIDAD",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Notificación 378/026.- Notifícase a los propietarios de los vehículos cuyas matrículas se detallan en planilla adjunta, que se constató la contravención a las normas vigentes de tránsito, por lo que correspondería la aplicación de una multa.",
+   "organismo": "MINISTERIO DE TRANSPORTE Y OBRAS PÚBLICAS - DIRECCIÓN / NACIONAL DE VIALIDAD",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Resolución 8.907/026.- Dispónese el cese de la reserva de los cargos del Dr. Daniel Efraín Núñez Martucho, perteneciente al Centro Departamental de Rocha.",
+   "organismo": "SERVICIOS DESCENTRALIZADOS / ADMINISTRACIÓN DE LOS SERVICIOS DE SALUD DEL ESTADO - ASSE",
+   "fecha": "2026-12-22",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/22/indice.pdf",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Resolución 8.948/026.- Desígnase como chofer del Sr. Vocal del Directorio de A.S.S.E., por el período comprendido entre el 18 de noviembre de 2026 y el 27 de noviembre de 2026 inclusive, al Sr. Adolfo Martín Sierra Arrue.",
+   "organismo": "SERVICIOS DESCENTRALIZADOS / ADMINISTRACIÓN DE LOS SERVICIOS DE SALUD DEL ESTADO - ASSE",
+   "fecha": "2026-12-22",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/22/indice.pdf",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Resolución 3.732/026.- Aplícase a los propietarios de los vehículos cuyas matrículas se detallan, las multas dispuestas en base a las infracciones constatadas.",
+   "organismo": "NOTIFICACIONES Y RESOLUCIONES / MINISTERIO DEL INTERIOR - DIRECCIÓN NACIONAL DE POLICÍA",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Resolución 157/026.- Aplícase a los propietarios de los vehículos cuyas matrículas se detallan, las multas dispuestas en base a las infracciones constatadas.",
+   "organismo": "INTENDENCIA DE PAYSANDÚ - DIRECCIÓN DE TRÁNSITO",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Indice Mensual de Documentos.- Índice de documentos publicados en el mes de NOVIEMBRE de 2026.",
+   "organismo": "DIRECCIÓN NACIONAL DE IMPRESIONES Y PUBLICACIONES / OFICIALES - IMPO",
+   "fecha": "2026-12-23",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/23/indice.pdf",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Resolución 8.940/026.- Apruébase ad referéndum del Tribunal de Cuentas de la República la Adenda al Acuerdo de Complementación asistencial a celebrarse entre la Administración de los Servicios de Salud del Estado - A.S.S.E. y la Federación de Prestadores Médicos del Interior Corporación Cooperativa - FEPREMI, por la que se prorroga el plazo del convenio.",
+   "organismo": "SERVICIOS DESCENTRALIZADOS / ADMINISTRACIÓN DE LOS SERVICIOS DE SALUD DEL ESTADO - ASSE",
+   "fecha": "2026-12-22",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/22/indice.pdf",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Notificación 66/026.- Notifícase a los propietarios de los vehículos cuyas matrículas se determinan, que se constató la contravención a las normas vigentes de tránsito, por lo que correspondería la aplicación de una multa.",
+   "organismo": "INTENDENCIA DE LAVALLEJA - DIRECCIÓN DE TRÁNSITO",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Notificación 235/026.- Notifícase a los propietarios de los vehículos cuyas matrículas se determinan, que se constató la contravención a las normas vigentes de tránsito, por lo que correspondería la aplicación de una multa.",
+   "organismo": "INTENDENCIA DE MALDONADO - DEPARTAMENTO DE MOVILIDAD",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Resolución S/n.- Promúlgase el Decreto Departamental 4.109/2026, que concede la anuencia a la Intendencia de Soriano, para otorgar la modificación del artículo 5 e incorporación del artículo 7 al Capítulo 1, según se determina.",
+   "organismo": "INTENDENCIAS / INTENDENCIA DE SORIANO",
+   "fecha": "2026-12-22",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/22/indice.pdf",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Resolución 7.113/026.- Incorpórase en el padrón presupuestal de A.S.S.E., a partir del 1º de octubre de 2026, al funcionario relacionado en el cargo que se indica, resultante de la transformación del cargo que fuera creado oportunamente a tales efectos.",
+   "organismo": "SERVICIOS DESCENTRALIZADOS / ADMINISTRACIÓN DE LOS SERVICIOS DE SALUD DEL ESTADO - ASSE",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Notificación 377/026.- Notifícase a los propietarios de los vehículos cuyas matrículas se detallan en planilla adjunta, que se constató la Nº 32.066 - diciembre 21 de 2026 | DiarioOficial contravención a las normas vigentes de tránsito, por lo que correspondería la aplicación de una multa.",
+   "organismo": "MINISTERIO DE TRANSPORTE Y OBRAS PÚBLICAS - DIRECCIÓN / NACIONAL DE VIALIDAD",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Decreto 333/026.- Fíjase el monto del Salario Mínimo Nacional, a regir a partir del 1º de enero de 2027.",
+   "organismo": "MINISTERIO DE TRABAJO Y SEGURIDAD SOCIAL",
+   "fecha": "2026-12-23",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/23/indice.pdf",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Resolución 4.954/026.- Promúlgase el Decreto Departamental 39.540, de fecha 26 de noviembre de 2026, por el que se incorpora al final del art. D.223.272.24.2 denominado “Condiciones urbanísticas especiales”, Sección II “Ciudad Vieja”, Capítulo III “Normas particulares”, Título V “De las normas de régimen patrimonial en suelo urbano”, Apartado II “Plan de Ordenamiento Territorial. Urbanismo”, Parte Legislativa, Volumen IV “Ordenamiento Territorial, Desarrollo Sostenible y Urbanismo” del Digesto Departamental.",
+   "organismo": "INTENDENCIAS / INTENDENCIA DE MONTEVIDEO",
+   "fecha": "2026-12-24",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/24/indice.pdf",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Resolución 1.915/026.- Promúlgase el Decreto Departamental 29/2026, de fecha 9 de diciembre de 2026, por el que se designa con el nombre de “Dr. Dardo Sánchez Cal”, al Centro Cultural Democrático de la ciudad de Treinta y Tres.",
+   "organismo": "INTENDENCIA DE TREINTA Y TRES",
+   "fecha": "2026-12-22",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/22/indice.pdf",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Notificación 25/026.- Notifícase a los propietarios de los vehículos cuyas matrículas se determinan, que se constató la contravención a las normas vigentes de tránsito, por lo que correspondería la aplicación de una multa.",
+   "organismo": "NOTIFICACIONES Y RESOLUCIONES / MINISTERIO DEL INTERIOR - DIRECCIÓN NACIONAL DE POLICÍA",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Resolución 3.734/026.- Aplícase a los propietarios de los vehículos cuyas matrículas se detallan, las multas dispuestas en base a las infracciones constatadas.",
+   "organismo": "NOTIFICACIONES Y RESOLUCIONES / MINISTERIO DEL INTERIOR - DIRECCIÓN NACIONAL DE POLICÍA",
+   "fecha": "2026-12-21",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
    "motivo": "sin materia del sitio"
   },
   {
@@ -163,83 +219,27 @@
    "motivo": "sin materia del sitio"
   },
   {
-   "cc": "mx",
-   "titulo": "Aviso REF:583664",
-   "organismo": "AVISOS JUDICIALES Y GENERALES",
-   "fecha": "2026-12-16",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807877&fecha=16/12/2026",
-   "motivo": "acto particular o de gestión interna"
-  },
-  {
-   "cc": "cl",
-   "titulo": "Resolución exenta número 3.700, de 2026.- Formaliza designación de integrante del Consejo Nacional de las Artes Escénicas",
-   "organismo": "MINISTERIO DE LAS CULTURAS, LAS ARTES Y EL PATRIMONIO / Subsecretaría de las Culturas y las Artes",
+   "cc": "uy",
+   "titulo": "Decreto 314/026.- Incorpórase al derecho positivo nacional las “Condiciones que deben cumplir las unidades de aislamiento de animales para la cuarentena de exportación y las disposiciones para su funcionamiento”, aprobadas por la Resolución MERCOSUR/GMC 21/24, de fecha 11 de setiembre de 2024.",
+   "organismo": "PODER EJECUTIVO / MINISTERIO DE GANADERÍA, AGRICULTURA Y PESCA",
    "fecha": "2026-12-23",
-   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2919990.pdf",
-   "motivo": "acto particular o de gestión interna"
-  },
-  {
-   "cc": "pe",
-   "titulo": "RESOLUCIÓN DIRECTORAL N° 000335-2026-DGPA-VMPCIC/MC. Determinan la Protección Provisional del Sitio Arqueológico Ishancancha ubicado en el distrito de Huayllay provincia y departamento de Pasco",
-   "organismo": "CULTURA",
-   "fecha": "2026-12-19",
-   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2584671-1",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/23/indice.pdf",
    "motivo": "sin materia del sitio"
   },
   {
-   "cc": "ec",
-   "titulo": "SEPS-IGT-IGJ-INFMR-DNILO-2026-0198 Se declara a la Cooperativa de Vivienda José Rodríguez Flores, en Liquidación, extinguida de pleno derecho",
-   "organismo": "SUPERINTENDENCIA DE ECONOMÍA POPULAR Y SOLIDARIA",
-   "fecha": "2026-12-22",
-   "url": "https://www.registroficial.gob.ec/tercer-suplemento-no-434/",
-   "motivo": "sin materia del sitio"
-  },
-  {
-   "cc": "mx",
-   "titulo": "Circular por la que se comunica a las dependencias y entidades de la Administración Pública Federal, a las entidades federativas, a los municipios, los entes públicos de unas y otros, así como a las demarcaciones territoriales de la Ciudad de México, que deberán abstenerse de aceptar propuestas y/o celebrar contratos con la empresa Labco Soluciones Médicas, S.A. de C.V.",
-   "organismo": "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO",
-   "fecha": "2026-12-24",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808916&fecha=24/12/2026",
-   "motivo": "sin materia del sitio"
-  },
-  {
-   "cc": "ar",
-   "titulo": "GENDARMERÍA NACIONAL ARGENTINA. Aviso Oficial",
-   "organismo": "GENDARMERÍA NACIONAL ARGENTINA",
+   "cc": "uy",
+   "titulo": "Decreto 338/026.- Reglaméntase la Ley 20.352, de fecha 19 de setiembre de 2024, que estableció un marco general para las actividades de alojamiento turístico en inmuebles.",
+   "organismo": "MINISTERIO DE TURISMO",
    "fecha": "2026-12-23",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352325/20261223",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/23/indice.pdf",
    "motivo": "sin materia del sitio"
   },
   {
-   "cc": "br",
-   "titulo": "PL 6689/2026. Institui diretrizes para o acolhimento pedagógico de crianças e adolescentes em situação de luto no ambiente escolar e altera as Leis nº 9.394, de 20 de dezembro de 1996, e nº 8.069, de 13 de julho de 1990.",
-   "organismo": "Câmara dos Deputados",
+   "cc": "uy",
+   "titulo": "Resolución 8.899/026.- Acéptase la donación ofrecida por el Rotary Club Paso del Molino, los Clubes Rotarios del departamento de Colonia y la Fundación Rotaria de Rotary Internacional, con destino a la RAP Colonia.",
+   "organismo": "SERVICIOS DESCENTRALIZADOS / ADMINISTRACIÓN DE LOS SERVICIOS DE SALUD DEL ESTADO - ASSE",
    "fecha": "2026-12-21",
-   "url": "https://www.camara.leg.br/propostas-legislativas/2668002",
-   "motivo": "sin materia del sitio"
-  },
-  {
-   "cc": "ar",
-   "titulo": "Decreto 1505/2026. MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO. Promociones",
-   "organismo": "MINISTERIO DE RELACIONES EXTERIORES, COMERCIO INTERNACIONAL Y CULTO",
-   "fecha": "2026-12-21",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352089/20261221",
-   "motivo": "sin materia del sitio"
-  },
-  {
-   "cc": "mx",
-   "titulo": "Convenio de Coordinación que celebran la Secretaría de Gobernación y la Fiscalía General de Justicia de la Ciudad de México, para promover la adopción, el uso y la certificación de la Clave Única de Registro de Población (CURP), entre las personas usuarias de la FGJCDMX.",
-   "organismo": "SECRETARIA DE GOBERNACION",
-   "fecha": "2026-12-17",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807939&fecha=17/12/2026",
-   "motivo": "acto particular o de gestión interna"
-  },
-  {
-   "cc": "co",
-   "titulo": "Proyecto de ley 169/26. POR MEDIO DE LA CUAL SE MODIFICA EL ARTÍCULO 12A DE LA LEY 549 DE 1999, ADICIONADO POR LA LEY 2468 DE 2025, PARA ESTABLECER UN MECANISMO EXCEPCIONAL DE DESAHORRO DE EXCEDENTES PENSIONALES POR SECTOR Y SE DICTAN OTRAS DISPOSICIONES.",
-   "organismo": "Congreso de la República",
-   "fecha": "2026-12-26",
-   "url": "https://leyes.senado.gov.co/",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/21/indice.pdf",
    "motivo": "sin materia del sitio"
   }
  ]
