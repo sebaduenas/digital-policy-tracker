@@ -2,9 +2,9 @@
  "AR": {
   "conDatosPendientes": 26,
   "fecha": "2026-12-26",
-  "fichas": 60,
+  "fichas": 61,
   "noConfirmadas": 0,
-  "oficial": 58,
+  "oficial": 59,
   "secundaria": 2,
   "sinRevisar": 0
  },
@@ -101,9 +101,9 @@
  "HT": {
   "conDatosPendientes": 9,
   "fecha": "2026-12-26",
-  "fichas": 11,
+  "fichas": 12,
   "noConfirmadas": 0,
-  "oficial": 7,
+  "oficial": 8,
   "secundaria": 4,
   "sinRevisar": 0
  },
