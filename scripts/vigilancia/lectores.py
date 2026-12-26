@@ -158,15 +158,15 @@ def br_movimientos(red: Red, desde: date, hasta: date):
     movimiento fue una votación, así que se cruzan los dos."""
     base = "https://dadosabertos.camara.leg.br/api/v2"
     aprobados: dict[str, dict] = {}
-    for pagina in range(1, 12):
-        q = urllib.parse.urlencode({"dataInicio": desde, "dataFim": hasta, "itens": 200, "pagina": pagina, "ordem": "DESC", "ordenarPor": "dataHoraRegistro"})
+    for pagina in range(1, 16):
+        q = urllib.parse.urlencode({"dataInicio": desde, "dataFim": hasta, "itens": 100, "pagina": pagina, "ordem": "DESC", "ordenarPor": "dataHoraRegistro"})
         datos = json.loads(red.texto(f"{base}/votacoes?{q}"))["dados"]
         for v in datos:
             # El id de la votación empieza con el id del proyecto votado.
             if v.get("aprovacao") == 1 and re.search(
                     r"(?i)aprovad[oa]s?,? .{0,40}(?:parecer|substitutivo|projeto|proposta|reda[cç][aã]o final|subemenda|medida provis)", v.get("descricao") or ""):
                 aprobados.setdefault(v["id"].split("-")[0], v)
-        if len(datos) < 200:
+        if len(datos) < 100:
             break
     if not aprobados:
         return
