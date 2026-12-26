@@ -5,7 +5,7 @@ import { Search, GitCompareArrows, Map, Layers } from "lucide-react";
 import { useLocale } from "@/lib/i18n";
 
 export function HelpSection() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const features = [
     {
       href: "/regulaciones",
@@ -34,7 +34,7 @@ export function HelpSection() {
   ];
 
   return (
-    <section className="border-b border-border">
+    <section lang={locale} className="border-b border-border">
       <div className="container-app py-20">
         <div className="max-w-2xl mb-12">
           <h2 className="display-tight text-[2.5rem] sm:text-[3rem] leading-[1.05]">

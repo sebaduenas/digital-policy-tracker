@@ -23,6 +23,7 @@ export async function getIndex(): Promise<IndexedRegulation[]> {
       : r.introductionDate
         ? parseInt(r.introductionDate.slice(0, 4), 10)
         : undefined,
+    sortDate: (r.publicationDate || r.introductionDate)?.slice(0, 10),
     enforcingAuthority: r.enforcingAuthority,
     tags: r.tags ?? [],
     summary: r.summary,

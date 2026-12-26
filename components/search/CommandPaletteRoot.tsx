@@ -16,14 +16,21 @@ import type { IndexedRegulation } from "@/lib/index-types";
 import { COUNTRIES, AREAS, type CountryCode } from "@/lib/taxonomy";
 import { Flag } from "@/components/ui/Flag";
 import { cn } from "@/lib/utils";
+import { useStaticJson } from "@/lib/use-static-json";
 
 interface Props {
-  index: IndexedRegulation[];
   open: boolean;
   setOpen: (open: boolean) => void;
 }
 
-export function CommandPaletteRoot({ index, open, setOpen }: Props) {
+const NO_ENTRIES: IndexedRegulation[] = [];
+
+export function CommandPaletteRoot({ open, setOpen }: Props) {
+  const { data, error } = useStaticJson<IndexedRegulation[]>(
+    "/api/indice",
+    open,
+  );
+  const index = data ?? NO_ENTRIES;
   const router = useRouter();
   const [query, setQuery] = React.useState("");
 
@@ -84,7 +91,7 @@ export function CommandPaletteRoot({ index, open, setOpen }: Props) {
               value={query}
               onValueChange={setQuery}
               placeholder="Buscar regulaciones, países, áreas…"
-              className="flex-1 h-12 bg-transparent outline-none text-sm placeholder:text-fg-muted/60"
+              className="flex-1 h-12 bg-transparent outline-none text-sm placeholder:text-fg-muted"
               autoFocus
             />
             <kbd className="hidden sm:inline-flex h-5 items-center rounded border border-border bg-bg px-1.5 font-mono text-[0.65rem] text-fg-muted">
@@ -93,7 +100,11 @@ export function CommandPaletteRoot({ index, open, setOpen }: Props) {
           </div>
           <Command.List className="max-h-[60vh] overflow-y-auto p-2 scrollbar-thin">
             <Command.Empty className="py-6 text-center text-sm text-fg-muted">
-              Sin resultados para “{query}”.
+              {error
+                ? "No se pudo cargar el índice. Prueba de nuevo o usa el catálogo."
+                : data
+                  ? `Sin resultados para “${query}”.`
+                  : "Cargando fichas…"}
             </Command.Empty>
 
             {regulations.length > 0 && (
@@ -169,7 +180,7 @@ export function CommandPaletteRoot({ index, open, setOpen }: Props) {
           </Command.List>
           <div className="border-t border-border px-3 py-2 text-[0.65rem] text-fg-muted flex justify-between">
             <span>↑↓ navegar · ↵ abrir · ESC cerrar</span>
-            <span>{index.length} fichas indexadas</span>
+            <span>{data ? `${data.length} fichas` : ""}</span>
           </div>
         </Command>
       </div>

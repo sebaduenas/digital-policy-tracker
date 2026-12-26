@@ -30,8 +30,8 @@ export function parseFilters(
     areas: split(get("area")) as Area[],
     statuses: split(get("status")) as Status[],
     types: split(get("type")) as NormType[],
-    yearFrom: get("from") ? parseInt(get("from"), 10) : undefined,
-    yearTo: get("to") ? parseInt(get("to"), 10) : undefined,
+    yearFrom: parseYear(get("from")),
+    yearTo: parseYear(get("to")),
     hasAnalysis: get("analysis") === "1" ? true : undefined,
   };
 }
@@ -47,6 +47,10 @@ export function serializeFilters(f: FilterState): string {
   if (f.yearTo) params.set("to", String(f.yearTo));
   if (f.hasAnalysis) params.set("analysis", "1");
   return params.toString();
+}
+
+function parseYear(s: string): number | undefined {
+  return /^\d{4}$/.test(s) ? Number(s) : undefined;
 }
 
 function split(s: string): string[] {
@@ -85,6 +89,24 @@ export function applyFilters(
   if (f.yearTo !== undefined) r = r.filter((x) => (x.year ?? 9999) <= f.yearTo!);
   if (f.hasAnalysis) r = r.filter((x) => x.hasCriticalAnalysis);
   return r;
+}
+
+/**
+ * Orden por fecha completa (publicación o ingreso). Las fichas sin fecha van
+ * siempre al final; a igual fecha, por título.
+ */
+export function compareByDate(
+  a: IndexedRegulation,
+  b: IndexedRegulation,
+  direction: "desc" | "asc" = "desc",
+): number {
+  if (a.sortDate !== b.sortDate) {
+    if (!a.sortDate) return 1;
+    if (!b.sortDate) return -1;
+    const c = a.sortDate < b.sortDate ? -1 : 1;
+    return direction === "asc" ? c : -c;
+  }
+  return a.shortTitle.localeCompare(b.shortTitle, "es");
 }
 
 type ReadonlyURLSearchParams = {

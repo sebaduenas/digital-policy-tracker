@@ -26,6 +26,7 @@ const config: Config = {
         bg: "rgb(var(--bg) / <alpha-value>)",
         "bg-elevated": "rgb(var(--bg-elevated) / <alpha-value>)",
         "bg-sunken": "rgb(var(--bg-sunken) / <alpha-value>)",
+        "bg-mint": "rgb(var(--bg-mint) / <alpha-value>)",
         fg: "rgb(var(--fg) / <alpha-value>)",
         "fg-muted": "rgb(var(--fg-muted) / <alpha-value>)",
         border: "rgb(var(--border) / <alpha-value>)",

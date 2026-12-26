@@ -6,6 +6,8 @@ import { GitCompare, Check, Plus, X, Search } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { CountryCode } from "@/lib/taxonomy";
 import { Flag } from "@/components/ui/Flag";
+import type { IndexedRegulation } from "@/lib/index-types";
+import { useStaticJson } from "@/lib/use-static-json";
 import { useComparator } from "./ComparatorContext";
 
 export interface CompareItem {
@@ -18,16 +20,15 @@ export interface CompareItem {
 export function AddToCompareButton({
   self,
   sameArea,
-  allItems,
 }: {
   self: CompareItem;
   sameArea: CompareItem[];
-  allItems: CompareItem[];
 }) {
   const { ids, max, isFull, has, toggle, add } = useComparator();
   const [open, setOpen] = React.useState(false);
   const [query, setQuery] = React.useState("");
   const inCart = has(self.id);
+  const { data } = useStaticJson<IndexedRegulation[]>("/api/indice", open);
 
   const openSelector = () => {
     add(self.id); // ensure the current ficha is part of the comparison
@@ -38,14 +39,15 @@ export function AddToCompareButton({
   const searching = q.length > 0;
   const visible = React.useMemo(() => {
     if (!searching) return sameArea;
-    return allItems
+    return (data ?? [])
+      .filter((r) => r.id !== self.id)
       .filter(
         (r) =>
           r.shortTitle.toLowerCase().includes(q) ||
           r.countryName.toLowerCase().includes(q),
       )
       .slice(0, 50);
-  }, [searching, q, sameArea, allItems]);
+  }, [searching, q, sameArea, data, self.id]);
 
   return (
     <div className="relative inline-flex flex-wrap items-center gap-2">
@@ -64,17 +66,15 @@ export function AddToCompareButton({
         {inCart ? "En el comparador" : "Agregar al comparador"}
       </button>
 
-      {allItems.length > 0 && (
-        <button
-          type="button"
-          onClick={() => (open ? setOpen(false) : openSelector())}
-          className="inline-flex items-center gap-1.5 rounded-md border border-border bg-bg-elevated px-3 py-1.5 text-sm text-fg-muted hover:text-fg hover:border-accent/50 transition-colors"
-          aria-expanded={open}
-        >
-          <GitCompare className="h-4 w-4" />
-          Comparar con…
-        </button>
-      )}
+      <button
+        type="button"
+        onClick={() => (open ? setOpen(false) : openSelector())}
+        className="inline-flex items-center gap-1.5 rounded-md border border-border bg-bg-elevated px-3 py-1.5 text-sm text-fg-muted hover:text-fg hover:border-accent/50 transition-colors"
+        aria-expanded={open}
+      >
+        <GitCompare className="h-4 w-4" />
+        Comparar con…
+      </button>
 
       {open && (
         <>
@@ -106,7 +106,7 @@ export function AddToCompareButton({
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Buscar por título o país…"
-                className="w-full rounded-md border border-border bg-bg-sunken py-1.5 pl-7 pr-7 text-sm text-fg placeholder:text-fg-muted/70 focus:outline-none focus:border-accent/50"
+                className="w-full rounded-md border border-border bg-bg-sunken py-1.5 pl-7 pr-7 text-sm text-fg placeholder:text-fg-muted focus:outline-none focus:border-accent/50"
                 aria-label="Buscar normas para comparar"
               />
               {query && (
@@ -124,7 +124,9 @@ export function AddToCompareButton({
               {visible.length === 0 ? (
                 <li className="px-2 py-3 text-center text-xs text-fg-muted">
                   {searching
-                    ? "Sin coincidencias."
+                    ? data
+                      ? "Sin coincidencias."
+                      : "Cargando…"
                     : "No hay sugerencias para esta área."}
                 </li>
               ) : (

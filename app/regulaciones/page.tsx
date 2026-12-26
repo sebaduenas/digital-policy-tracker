@@ -6,7 +6,7 @@ import { CatalogClient } from "@/components/catalog/CatalogClient";
 export const metadata: Metadata = {
   title: "Regulaciones",
   description:
-    "Catálogo completo de regulación tecnológica en América Latina. Filtra por país, área temática, estado y tipo normativo.",
+    "Catálogo completo de regulación tecnológica en América Latina. Filtra por país, área temática, estado, tipo normativo y año.",
 };
 
 export default async function RegulationsPage({
@@ -29,7 +29,7 @@ export default async function RegulationsPage({
         </h1>
         <p className="mt-2 text-fg-muted max-w-2xl">
           Catálogo curado de regulación tecnológica vigente y en discusión en
-          América Latina. Filtra por país, área, estado o tipo normativo.
+          América Latina. Filtra por país, área, estado, tipo normativo o año.
         </p>
       </header>
       <CatalogClient data={data} initialFilters={initialFilters} />

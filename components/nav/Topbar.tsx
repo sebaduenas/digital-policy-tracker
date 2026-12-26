@@ -9,8 +9,6 @@ import { useLocale } from "@/lib/i18n";
 
 interface Props {
   onOpenSearch?: () => void;
-  totalRegs: number;
-  totalCountries: number;
 }
 
 export function Topbar({ onOpenSearch }: Props) {
@@ -34,7 +32,10 @@ export function Topbar({ onOpenSearch }: Props) {
   ];
 
   return (
-    <header className="sticky top-0 z-40 bg-bg border-b border-border">
+    <header
+      lang={locale}
+      className="sticky top-0 z-40 bg-bg border-b border-border"
+    >
       <div className="container-app">
         <div className="h-[72px] flex items-center gap-3 md:gap-8">
           <Link

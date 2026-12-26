@@ -3,14 +3,19 @@
 import Link from "next/link";
 import { GitCompare, X } from "lucide-react";
 import type { IndexedRegulation } from "@/lib/index-types";
+import { useStaticJson } from "@/lib/use-static-json";
 import { Flag } from "@/components/ui/Flag";
 import { useComparator } from "./ComparatorContext";
 
-export function ComparatorBar({ index }: { index: IndexedRegulation[] }) {
+export function ComparatorBar() {
   const { ids, max, remove, clear } = useComparator();
+  const { data } = useStaticJson<IndexedRegulation[]>(
+    "/api/indice",
+    ids.length > 0,
+  );
   if (ids.length === 0) return null;
 
-  const byId = new Map(index.map((r) => [r.id, r]));
+  const byId = new Map((data ?? []).map((r) => [r.id, r]));
   const selected = ids.map((id) => byId.get(id)).filter(Boolean) as IndexedRegulation[];
 
   return (
@@ -29,7 +34,7 @@ export function ComparatorBar({ index }: { index: IndexedRegulation[] }) {
                 type="button"
                 onClick={() => remove(r.id)}
                 aria-label={`Quitar ${r.shortTitle} del comparador`}
-                className="shrink-0 text-fg-muted/60 hover:text-fg"
+                className="shrink-0 text-fg-muted hover:text-fg"
               >
                 <X className="h-3 w-3" />
               </button>

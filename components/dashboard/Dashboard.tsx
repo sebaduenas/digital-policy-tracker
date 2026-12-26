@@ -33,6 +33,9 @@ export function Dashboard({ data }: { data: IndexedRegulation[] }) {
     d.status.startsWith("proyecto"),
   ).length;
 
+  const areaSum = data.reduce((n, d) => n + d.areas.length, 0);
+  const multiArea = data.filter((d) => d.areas.length > 1).length;
+
   const byArea = (Object.keys(AREAS) as Area[]).map((a) => ({
     name: AREAS[a].short,
     fullName: AREAS[a].name,
@@ -91,6 +94,10 @@ export function Dashboard({ data }: { data: IndexedRegulation[] }) {
         <span className="mx-2 text-fg-muted/40">·</span>
         <span className="font-semibold text-accent">{projects}</span> proyectos en
         discusión
+      </p>
+      <p className="!mt-2 text-xs text-fg-muted max-w-3xl">
+        {total} es el total único de normas. Los conteos por área suman{" "}
+        {areaSum} porque {multiArea} fichas pertenecen a más de una materia.
       </p>
 
       {/* Country counts */}
@@ -264,7 +271,7 @@ export function Dashboard({ data }: { data: IndexedRegulation[] }) {
                           className="inline-flex items-center justify-center w-7 h-7 rounded font-medium hover:scale-110 transition-transform"
                           style={{
                             background: `rgb(var(--accent) / ${intensity})`,
-                            color: intensity > 0.55 ? "white" : "rgb(var(--accent-deep))",
+                            color: intensity > 0.85 ? "white" : "rgb(var(--fg))",
                           }}
                         >
                           {n}

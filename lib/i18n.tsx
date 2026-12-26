@@ -10,9 +10,7 @@ import {
 
 export type Locale = "es" | "en";
 
-type Dict = Record<string, string>;
-
-const ES: Dict = {
+const ES = {
   // Nav
   "nav.catalog": "Catálogo",
   "nav.countries": "Países",
@@ -64,6 +62,10 @@ const ES: Dict = {
   "home.recent": "Últimas regulaciones publicadas",
   "home.viewAll": "Ver todas",
   "home.fullCatalog": "Catálogo completo",
+  "unit.entry": "ficha",
+  "unit.entries": "fichas",
+  "hero.total.unique": "normas únicas",
+  "hero.total.countries": "países",
   // Card labels
   "card.state": "Estado",
   "card.matter": "Materia",
@@ -79,10 +81,13 @@ const ES: Dict = {
   "footer.contentNotice": "El contenido de las fichas se mantiene en su idioma fuente.",
   "footer.maintainer": "Creado y mantenido por",
   // Locale toggle
-  "locale.aria": "Cambiar idioma",
+  "locale.aria": "Cambiar idioma (inglés parcial)",
+  "locale.partial": "",
 };
 
-const EN: Dict = {
+export type MessageKey = keyof typeof ES;
+
+const EN: Record<MessageKey, string> = {
   // Nav
   "nav.catalog": "Catalog",
   "nav.countries": "Countries",
@@ -129,11 +134,15 @@ const EN: Dict = {
   "help.cards.areas.desc":
     "AI, data protection, cybersecurity, platforms, fintech and more.",
   // Sections home
-  "home.annotated": "Annotated fichas",
+  "home.annotated": "Annotated entries",
   "home.areas": "Topics",
   "home.recent": "Most recently published",
   "home.viewAll": "View all",
   "home.fullCatalog": "Full catalog",
+  "unit.entry": "entry",
+  "unit.entries": "entries",
+  "hero.total.unique": "unique regulations",
+  "hero.total.countries": "countries",
   // Card labels
   "card.state": "Status",
   "card.matter": "Topic",
@@ -146,22 +155,28 @@ const EN: Dict = {
   "footer.themeDark": "Dark theme",
   "footer.disclaimer":
     "Not legal advice. Always verify with official sources.",
-  "footer.contentNotice": "Ficha content remains in its source language.",
+  "footer.contentNotice": "Entries, filters and methodology are in Spanish.",
   "footer.maintainer": "Built and maintained by",
   // Locale toggle
-  "locale.aria": "Change language",
+  "locale.aria": "Change language (English is partial)",
+  "locale.partial":
+    "Partial English version: only the menus and most of the home page are translated. Entries, filters and methodology are in Spanish.",
 };
 
-const DICTS: Record<Locale, Dict> = { es: ES, en: EN };
+const DICTS: Record<Locale, Record<MessageKey, string>> = { es: ES, en: EN };
 
 interface LocaleContextValue {
   locale: Locale;
   setLocale: (l: Locale) => void;
-  t: (key: keyof typeof ES) => string;
+  t: (key: MessageKey) => string;
 }
 
 const LocaleContext = createContext<LocaleContextValue | null>(null);
 
+/**
+ * <html lang> queda siempre en "es": el inglés es parcial y el contenido está
+ * en español. Los bloques traducidos declaran su propio `lang`.
+ */
 export function LocaleProvider({ children }: { children: React.ReactNode }) {
   const [locale, setLocaleState] = useState<Locale>("es");
 
@@ -169,18 +184,16 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
     const saved = window.localStorage.getItem("locale");
     if (saved === "es" || saved === "en") {
       setLocaleState(saved);
-      document.documentElement.lang = saved;
     }
   }, []);
 
   const setLocale = useCallback((l: Locale) => {
     setLocaleState(l);
     window.localStorage.setItem("locale", l);
-    document.documentElement.lang = l;
   }, []);
 
   const t = useCallback(
-    (key: keyof typeof ES) => DICTS[locale][key] ?? ES[key] ?? String(key),
+    (key: MessageKey) => DICTS[locale][key] ?? ES[key] ?? String(key),
     [locale],
   );
 
@@ -198,7 +211,7 @@ export function useLocale(): LocaleContextValue {
     return {
       locale: "es",
       setLocale: () => {},
-      t: (key) => ES[key as keyof typeof ES] ?? String(key),
+      t: (key) => ES[key] ?? String(key),
     };
   }
   return ctx;

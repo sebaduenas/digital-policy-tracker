@@ -8,7 +8,7 @@ export function MainFooter() {
   const { t, locale } = useLocale();
 
   return (
-    <footer className="mt-20 border-t border-border bg-bg-sunken/40">
+    <footer lang={locale} className="mt-20 border-t border-border bg-bg-sunken/40">
       <div className="px-4 sm:px-8 lg:px-10 py-8 grid gap-6 md:grid-cols-3 text-sm">
         <div className="md:col-span-1">
           <p className="font-display text-base font-medium">
@@ -18,7 +18,7 @@ export function MainFooter() {
             {t("footer.tagline")}
           </p>
           {locale === "en" && (
-            <p className="mt-2 text-fg-muted/80 leading-relaxed text-[0.65rem] italic">
+            <p className="mt-2 text-fg-muted leading-relaxed text-[0.7rem]">
               {t("footer.contentNotice")}
             </p>
           )}

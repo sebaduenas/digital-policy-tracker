@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { AppShell } from "@/components/AppShell";
-import { getIndex } from "@/lib/index";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -55,17 +54,15 @@ export const viewport: Viewport = {
   themeColor: "#FFFFFF",
 };
 
-export default async function RootLayout({
+export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const index = await getIndex();
-
   return (
     <html lang="es" className={`${inter.variable} ${mono.variable}`}>
       <body>
-        <AppShell index={index}>{children}</AppShell>
+        <AppShell>{children}</AppShell>
       </body>
     </html>
   );

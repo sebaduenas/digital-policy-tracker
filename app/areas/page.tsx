@@ -11,6 +11,8 @@ export const metadata: Metadata = {
 
 export default async function AreasIndex() {
   const data = await getIndex();
+  const areaSum = data.reduce((n, d) => n + d.areas.length, 0);
+  const multiArea = data.filter((d) => d.areas.length > 1).length;
   const grouped = (Object.keys(AREAS) as Area[])
     .map((a) => {
       const items = data.filter((d) => d.areas.includes(a));
@@ -25,8 +27,9 @@ export default async function AreasIndex() {
           Materias
         </h1>
         <p className="mt-2 text-fg-muted max-w-2xl">
-          Diez áreas curadas que organizan la regulación. Cada ficha puede
-          pertenecer a más de una.
+          Diez áreas curadas que organizan {data.length} normas únicas. Los
+          conteos suman {areaSum} porque {multiArea} fichas pertenecen a más de
+          una materia.
         </p>
       </header>
 

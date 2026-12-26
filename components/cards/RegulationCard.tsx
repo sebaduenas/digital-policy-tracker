@@ -3,12 +3,18 @@ import type { IndexedRegulation } from "@/lib/index-types";
 import { CountryFlag } from "@/components/ui/CountryFlag";
 import { Flag } from "@/components/ui/Flag";
 import { AREAS, NORM_TYPES, STATUSES } from "@/lib/taxonomy";
+import { formatShortDate } from "@/lib/utils";
 import { ChevronRight, ExternalLink, NotebookPen } from "lucide-react";
 
 function areasLabel(r: IndexedRegulation, max = 3) {
   const names = r.areas.slice(0, max).map((a) => AREAS[a].name);
   const extra = r.areas.length - max;
   return extra > 0 ? `${names.join(", ")} (+${extra})` : names.join(", ");
+}
+
+function dateTitle(r: IndexedRegulation) {
+  if (r.publicationDate) return "Fecha de publicación";
+  return r.sortDate ? "Ingreso a tramitación" : "Sin fecha registrada";
 }
 
 export function RegulationCard({ r }: { r: IndexedRegulation }) {
@@ -50,7 +56,7 @@ export function RegulationCard({ r }: { r: IndexedRegulation }) {
         </div>
       </dl>
       <div className="mt-3 flex items-center justify-end text-xs text-fg-muted tabular-nums group-hover:text-accent transition-colors">
-        {r.year ?? "—"}
+        <span title={dateTitle(r)}>{formatShortDate(r.sortDate)}</span>
         <ChevronRight className="ml-1 h-3.5 w-3.5" />
       </div>
       {r.officialUrl && (
@@ -101,7 +107,9 @@ export function RegulationRow({ r }: { r: IndexedRegulation }) {
         </p>
       </div>
       <div className="text-right text-xs text-fg-muted shrink-0">
-        <div className="tabular-nums">{r.year ?? "—"}</div>
+        <div className="tabular-nums" title={dateTitle(r)}>
+          {formatShortDate(r.sortDate)}
+        </div>
         <div className="mt-1">{NORM_TYPES[r.normType]}</div>
       </div>
       {r.officialUrl ? (

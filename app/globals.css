@@ -13,22 +13,24 @@
 
     /* Foreground */
     --fg: 23 23 23;
-    --fg-muted: 115 115 115;
+    --fg-muted: 102 102 102;
     --border: 229 229 229;
     --border-strong: 212 212 212;
 
-    /* Accent — mint teal */
-    --accent: 79 186 148;
+    /* Accent — verde con contraste AA sobre blanco (5,6:1) y sobre mint (4,8:1).
+       El mint claro (--mint) queda solo para superficies y gráficos. */
+    --accent: 38 117 86;
+    --mint: 79 186 148;
     --accent-fg: 255 255 255;
     --accent-soft: 229 241 235;
-    --accent-deep: 59 163 125;
+    --accent-deep: 27 90 66;
 
     /* Sand (cards tertiarias) */
     --sand: 221 181 139;
 
     /* Áreas */
     --area-ia: 124 58 237;
-    --area-pdp: 79 186 148;
+    --area-pdp: 38 117 86;
     --area-ciberseguridad: 220 38 38;
     --area-propiedad-intelectual: 234 88 12;
     --area-plataformas: 14 165 233;
@@ -39,7 +41,7 @@
     --area-menores-online: 219 39 119;
 
     /* Estados — escala mint cohesiva con paleta */
-    --status-vigente: 79 186 148;                       /* mint base — dominante */
+    --status-vigente: 38 117 86;                        /* verde base — dominante */
     --status-proyecto-en-discusion: 175 232 205;        /* mint pale */
     --status-aprobado-pendiente-promulgacion: 59 163 125; /* mint deep */
     --status-reglamento-pendiente: 109 209 173;         /* mint brillante */
@@ -58,7 +60,7 @@
     --nav-fg-muted: 163 163 163;
     --hero-from: 229 241 235;
     --hero-to: 255 255 255;
-    --hero-deep: 79 186 148;
+    --hero-deep: 38 117 86;
     --navy: 23 23 23;
     --navy-fg: 255 255 255;
     --navy-muted: 163 163 163;
@@ -265,12 +267,12 @@
     --fg: 0 0 0;
     --fg-muted: 60 60 60;
     --border: 200 200 200;
-    --accent: 59 163 125;
+    --accent: 38 117 86;
   }
 
   header, footer, .sidebar, .no-print { display: none !important; }
   body { background: white !important; color: black !important; font-size: 11pt; }
-  a { color: rgb(59 163 125) !important; text-decoration: none !important; }
+  a { color: rgb(38 117 86) !important; text-decoration: none !important; }
   a[href^="http"]:after { content: " (" attr(href) ")"; font-size: 9pt; color: #555; }
   .container { max-width: 100% !important; padding: 0 !important; }
   article { page-break-inside: avoid; }

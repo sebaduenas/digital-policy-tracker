@@ -4,18 +4,19 @@ import * as React from "react";
 import { Button } from "@/components/ui/Button";
 import { Copy, Check, Download, Share2, Printer } from "lucide-react";
 import type { Regulation } from "@/lib/schemas/regulation";
-import { toAPA, toBibTeX, toRIS } from "@/lib/citations";
+import { toAPA, toBibTeX, toNormReference, toRIS } from "@/lib/citations";
 
 export function CitationButtons({ reg }: { reg: Regulation }) {
   const [copied, setCopied] = React.useState<string | null>(null);
 
-  const handleCopy = async (kind: "apa" | "bibtex" | "ris") => {
+  // La fecha de consulta es la del lector, así que solo se conoce en el
+  // navegador. Hasta entonces la cita visible se muestra sin ella.
+  const [today, setToday] = React.useState<Date | undefined>();
+  React.useEffect(() => setToday(new Date()), []);
+
+  const handleCopy = async (kind: "apa" | "norm") => {
     const text =
-      kind === "apa"
-        ? toAPA(reg)
-        : kind === "bibtex"
-          ? toBibTeX(reg)
-          : toRIS(reg);
+      kind === "apa" ? toAPA(reg, new Date()) : toNormReference(reg);
     await navigator.clipboard.writeText(text);
     setCopied(kind);
     window.setTimeout(() => setCopied(null), 1800);
@@ -62,13 +63,21 @@ export function CitationButtons({ reg }: { reg: Regulation }) {
           )}
           {copied === "apa" ? "APA copiada" : "Copiar APA"}
         </Button>
+        <Button variant="soft" size="sm" onClick={() => handleCopy("norm")}>
+          {copied === "norm" ? (
+            <Check className="h-3.5 w-3.5" />
+          ) : (
+            <Copy className="h-3.5 w-3.5" />
+          )}
+          {copied === "norm" ? "Norma copiada" : "Copiar cita de la norma"}
+        </Button>
         <Button
           variant="soft"
           size="sm"
           onClick={() =>
             handleDownload(
               "bibtex",
-              toBibTeX(reg),
+              toBibTeX(reg, new Date()),
               "bib",
               "application/x-bibtex",
             )
@@ -81,7 +90,7 @@ export function CitationButtons({ reg }: { reg: Regulation }) {
           variant="soft"
           size="sm"
           onClick={() =>
-            handleDownload("ris", toRIS(reg), "ris", "application/x-research-info-systems")
+            handleDownload("ris", toRIS(reg, new Date()), "ris", "application/x-research-info-systems")
           }
         >
           <Download className="h-3.5 w-3.5" />
@@ -101,8 +110,16 @@ export function CitationButtons({ reg }: { reg: Regulation }) {
         </Button>
       </div>
       <p className="mt-3 text-xs text-fg-muted leading-relaxed">
-        Cita sugerida:{" "}
-        <span className="text-fg font-mono text-[0.7rem]">{toAPA(reg)}</span>
+        Para citar esta ficha:{" "}
+        <span className="text-fg font-mono text-[0.7rem]">
+          {toAPA(reg, today)}
+        </span>
+      </p>
+      <p className="mt-2 text-xs text-fg-muted leading-relaxed">
+        Para citar la norma:{" "}
+        <span className="text-fg font-mono text-[0.7rem]">
+          {toNormReference(reg)}
+        </span>
       </p>
     </div>
   );
