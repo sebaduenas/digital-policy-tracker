@@ -1,52 +1,60 @@
 {
- "sitemap": 865,
- "vistas": 1267,
+ "sitemap": 947,
+ "vistas": 1369,
  "malos": {
   "https://policytracker.lat/no-existe-xyz": {
    "st": 404,
    "kb": 0,
-   "s": 0.22,
+   "s": 0.05,
    "desde": []
+  },
+  "https://policytracker.lat/calendario/norma/gt-resolucion-jm-98-2025-riesgo-tecnologico.ics": {
+   "st": 404,
+   "kb": 0,
+   "s": 0.02,
+   "desde": [
+    "https://policytracker.lat/calendario"
+   ]
   }
  },
  "raros": {},
  "h1": {},
  "titulos_repetidos": {
-  "Regulaciones · Digital Policy Tracker LATAM": 158,
-  "Digital Policy Tracker LATAM": 2
+  "Digital Policy Tracker LATAM": 2,
+  "Regulaciones · Digital Policy Tracker LATAM": 158
  },
  "lentas": [
   [
-   2.57,
-   "https://policytracker.lat/tags/crc"
+   1.51,
+   "https://policytracker.lat/regulaciones?country=MX&area=telecom"
   ],
   [
-   2.49,
-   "https://policytracker.lat/tags/expediente-electronico"
+   1.45,
+   "https://policytracker.lat/regulaciones?country=BR&area=telecom"
   ],
   [
-   2.47,
-   "https://policytracker.lat/regulaciones/pa/ley-64-derecho-autor-2012"
+   1.37,
+   "https://policytracker.lat/regulaciones?country=VE&area=telecom"
   ],
   [
-   2.46,
-   "https://policytracker.lat/tags/agadu"
+   1.34,
+   "https://policytracker.lat/regulaciones?country=MX&area=soberania"
   ],
   [
-   2.46,
-   "https://policytracker.lat/regulaciones/cr/ley-9048-delitos-informaticos"
+   1.34,
+   "https://policytracker.lat/regulaciones?country=CU&area=plataformas"
   ],
   [
-   2.45,
-   "https://policytracker.lat/tags/mineria-datos"
+   1.33,
+   "https://policytracker.lat/regulaciones?country=UY&area=ciberseguridad"
   ],
   [
-   2.44,
-   "https://policytracker.lat/tags/aaip"
+   1.33,
+   "https://policytracker.lat/regulaciones?country=BR&area=menores-online"
   ],
   [
-   2.44,
-   "https://policytracker.lat/regulaciones/cl/ley-19974-inteligencia-estado"
+   1.32,
+   "https://policytracker.lat/regulaciones?country=CR&area=soberania"
   ]
  ],
  "pesadas": [
@@ -59,28 +67,28 @@
    "https://policytracker.lat/texts/hn/codigo-penal-decreto-130-2017-delitos-informaticos.txt"
   ],
   [
-   595,
+   633,
    "https://policytracker.lat/regulaciones?analysis=1"
   ],
   [
-   562,
+   599,
    "https://policytracker.lat/regulaciones"
   ],
   [
-   555,
+   591,
    "https://policytracker.lat/areas/ciberseguridad"
   ],
   [
-   552,
+   590,
    "https://policytracker.lat/"
   ],
   [
-   552,
+   590,
    "https://policytracker.lat"
   ],
   [
-   531,
-   "https://policytracker.lat/texts/bo/ley-393-servicios-financieros.txt"
+   555,
+   "https://policytracker.lat/dashboard"
   ]
  ],
  "fuera_sitemap": [
@@ -88,6 +96,23 @@
   "https://policytracker.lat/api/comparador",
   "https://policytracker.lat/api/indice",
   "https://policytracker.lat/apple-icon.png",
+  "https://policytracker.lat/calendario",
+  "https://policytracker.lat/calendario/norma/cl-decreto-22-2026-declaracion-jurada-telecomunicaciones.ics",
+  "https://policytracker.lat/calendario/norma/cl-decreto-662-2025-modelos-prevencion-pdp.ics",
+  "https://policytracker.lat/calendario/norma/cl-ley-21180-transformacion-digital-estado.ics",
+  "https://policytracker.lat/calendario/norma/cl-ley-21521-fintec.ics",
+  "https://policytracker.lat/calendario/norma/cl-ley-21719-proteccion-datos-personales.ics",
+  "https://policytracker.lat/calendario/norma/cl-ley-21821-sistema-inteligencia-estado.ics",
+  "https://policytracker.lat/calendario/norma/cl-ley-21838-transferencia-tecnologica.ics",
+  "https://policytracker.lat/calendario/norma/cl-ley-21866-prohibicion-apuestas-en-linea.ics",
+  "https://policytracker.lat/calendario/norma/cl-ncg-514-sistema-finanzas-abiertas.ics",
+  "https://policytracker.lat/calendario/norma/ht-code-penal-2025.ics",
+  "https://policytracker.lat/calendario/norma/mx-ley-federal-derecho-autor.ics",
+  "https://policytracker.lat/calendario/norma/pe-decreto-supremo-016-2024-reglamento-pdp.ics",
+  "https://policytracker.lat/calendario/norma/pe-decreto-supremo-082-2024-firma-digital-sector-publico.ics",
+  "https://policytracker.lat/calendario/norma/pe-decreto-supremo-115-2025-reglamento-ia.ics",
+  "https://policytracker.lat/calendario/norma/py-ley-7593-proteccion-datos-personales.ics",
+  "https://policytracker.lat/calendario/vigencias.ics",
   "https://policytracker.lat/flags/ar.svg",
   "https://policytracker.lat/flags/bo.svg",
   "https://policytracker.lat/flags/br.svg",
@@ -111,6 +136,8 @@
   "https://policytracker.lat/icon.png",
   "https://policytracker.lat/novedades/rss.xml",
   "https://policytracker.lat/opengraph-image",
+  "https://policytracker.lat/privacidad",
+  "https://policytracker.lat/proyectos",
   "https://policytracker.lat/robots.txt",
   "https://policytracker.lat/sitemap.xml",
   "https://policytracker.lat/texts/_manifest.json",
@@ -124,25 +151,6 @@
   "https://policytracker.lat/texts/ar/decreto-743-2024-firma-digital-biometrica.txt",
   "https://policytracker.lat/texts/ar/disposicion-11-aaip-medidas-seguridad.txt",
   "https://policytracker.lat/texts/ar/disposicion-ssti-2-2023-ia-fiable.txt",
-  "https://policytracker.lat/texts/ar/ley-11723-derecho-autor.txt",
-  "https://policytracker.lat/texts/ar/ley-24240-defensa-consumidor.txt",
-  "https://policytracker.lat/texts/ar/ley-25036-software-bases-datos.txt",
-  "https://policytracker.lat/texts/ar/ley-25326-proteccion-datos-personales.txt",
-  "https://policytracker.lat/texts/ar/ley-25506-firma-digital.txt",
-  "https://policytracker.lat/texts/ar/ley-25520-inteligencia-nacional.txt",
-  "https://policytracker.lat/texts/ar/ley-26032-internet-libertad-expresion.txt",
-  "https://policytracker.lat/texts/ar/ley-26388-delitos-informaticos.txt",
-  "https://policytracker.lat/texts/ar/ley-26522-servicios-comunicacion-audiovisual.txt",
-  "https://policytracker.lat/texts/ar/ley-26904-grooming.txt",
-  "https://policytracker.lat/texts/ar/ley-26951-registro-no-llame.txt",
-  "https://policytracker.lat/texts/ar/ley-27078-argentina-digital.txt",
-  "https://policytracker.lat/texts/ar/ley-27275-acceso-informacion.txt",
-  "https://policytracker.lat/texts/ar/ley-27411-convencion-budapest.txt",
-  "https://policytracker.lat/texts/ar/ley-27436-tenencia-material-abuso.txt",
-  "https://policytracker.lat/texts/ar/resolucion-1523-2019-infraestructuras-criticas.txt",
-  "https://policytracker.lat/texts/ar/resolucion-829-2019-estrategia-ciberseguridad.txt",
-  "https://policytracker.lat/texts/ar/resolucion-cnv-717-2017-crowdfunding.txt",
-  "https://policytracker.lat/texts/bo/anteproyecto-ley-proteccion-datos-personales.txt",
-  "https://policytracker.lat/texts/bo/decreto-supremo-1391-reglamento-ley-164.txt"
+  "https://policytracker.lat/texts/ar/ley-11723-derecho-autor.txt"
  ]
 }
