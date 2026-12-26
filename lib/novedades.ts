@@ -45,6 +45,11 @@ export const CAMBIOS_SITIO: { fecha: string; texto: string }[] = [
   {
     fecha: "2026-12-26",
     texto:
+      "Comparador por pregunta en protección de datos: 12 preguntas en 20 países, con artículo, cita, enlace a la norma y descarga en CSV.",
+  },
+  {
+    fecha: "2026-12-26",
+    texto:
       "Calendario de vigencias con descarga y suscripción, y seguimiento de proyectos de ley con su etapa y último movimiento.",
   },
   {

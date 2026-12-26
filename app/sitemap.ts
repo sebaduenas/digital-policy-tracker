@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { loadRegulations } from "@/lib/content";
+import { getMateria, MATERIAS_COMPARADAS } from "@/lib/comparador-datos";
 import { getIndex } from "@/lib/index";
 import { AREAS, COUNTRIES } from "@/lib/taxonomy";
 
@@ -28,6 +29,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/tags`, lastModified: now, priority: 0.5 },
   ];
 
+  const comparador = MATERIAS_COMPARADAS.flatMap((m) =>
+    ["", ...getMateria(m)!.libro.preguntas.map((p) => `/${p.id}`)].map((ruta) => ({
+      url: `${SITE}/comparar/${m}${ruta}`,
+      lastModified: now,
+      priority: 0.7,
+    })),
+  );
+
   const tags = Array.from(tagSet).map((t) => ({
     url: `${SITE}/tags/${encodeURIComponent(t)}`,
     lastModified: now,
@@ -52,5 +61,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }));
 
-  return [...base, ...countries, ...areas, ...tags, ...regulations];
+  return [...base, ...comparador, ...countries, ...areas, ...tags, ...regulations];
 }

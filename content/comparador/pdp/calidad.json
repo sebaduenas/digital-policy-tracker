@@ -1,0 +1,14 @@
+{
+  "parrafos": [
+    "Se sacaron al azar 80 respuestas y se volvieron a buscar en la norma sin mirar la primera codificación, solo con las reglas de esta página.",
+    "En los países con ley general, las dos lecturas coincidieron en 63 de 64 respuestas (98 %; intervalo de confianza de 95 %: 92 % a 99,7 %). La única diferencia, la edad de consentimiento en Brasil, se resolvió con el texto de la ley.",
+    "En los países sin ley general coincidieron en 8 de 16 (50 %; intervalo de 28 % a 72 %). Por eso se precisó la regla y se releyeron completos Bolivia, Guatemala, Honduras, Paraguay y Venezuela: ahí coincidieron en 53 de 60 y las diferencias se resolvieron con la fuente. Haití quedó como no verificado en todas las preguntas.",
+    "Este acuerdo mide si las reglas dan el mismo resultado al aplicarlas dos veces. No mide si la interpretación jurídica es la correcta: falta la revisión de un especialista de cada país."
+  ],
+  "vacios": [
+    "Haití: falta leer en fuente oficial el decreto de 2018 sobre datos personales.",
+    "Cuba, Honduras y Venezuela: la multa se muestra en su unidad original, sin conversión a dólares, y se explica por qué.",
+    "Venezuela: el plazo de acceso viene de una fuente secundaria.",
+    "Ecuador: los artículos sobre multas se leyeron en documentos de la autoridad de datos que los transcriben, no en la ley publicada."
+  ]
+}

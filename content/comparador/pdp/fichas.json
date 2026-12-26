@@ -1,0 +1,61 @@
+{
+  "AR": {
+    "hoy": "ar/ley-25326-proteccion-datos"
+  },
+  "BO": {
+    "hoy": "bo/ley-164-telecomunicaciones-tic"
+  },
+  "BR": {
+    "hoy": "br/lei-13709-lgpd"
+  },
+  "CL": {
+    "hoy": "cl/ley-19628-proteccion-datos",
+    "futuro": "cl/ley-21719-proteccion-datos-personales"
+  },
+  "CO": {
+    "hoy": "co/ley-1581-proteccion-datos"
+  },
+  "CR": {
+    "hoy": "cr/ley-8968-proteccion-datos"
+  },
+  "CU": {
+    "hoy": "cu/ley-149-2022-proteccion-datos-personales"
+  },
+  "DO": {
+    "hoy": "do/ley-172-pdp"
+  },
+  "EC": {
+    "hoy": "ec/lopdp"
+  },
+  "GT": {
+    "hoy": "gt/ley-acceso-informacion-publica-2008"
+  },
+  "HN": {
+    "hoy": "hn/ley-transparencia-acceso-informacion-publica"
+  },
+  "MX": {
+    "hoy": "mx/ley-federal-proteccion-datos-particulares-2025"
+  },
+  "NI": {
+    "hoy": "ni/ley-787-proteccion-datos-personales"
+  },
+  "PA": {
+    "hoy": "pa/ley-81-pdp"
+  },
+  "PE": {
+    "hoy": "pe/ley-29733-proteccion-datos"
+  },
+  "PY": {
+    "hoy": "py/ley-6534-pdp",
+    "futuro": "py/ley-7593-pdp"
+  },
+  "SV": {
+    "hoy": "sv/ley-proteccion-datos-144"
+  },
+  "UY": {
+    "hoy": "uy/ley-18331-proteccion-datos"
+  },
+  "VE": {
+    "hoy": "ve/ley-infogobierno"
+  }
+}
