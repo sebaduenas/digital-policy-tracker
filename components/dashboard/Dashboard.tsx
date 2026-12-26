@@ -14,7 +14,7 @@ import {
   Line,
 } from "recharts";
 import Link from "next/link";
-import type { IndexedRegulation } from "@/lib/index-types";
+import type { DashboardRegulation } from "@/lib/index-types";
 import {
   AREAS,
   COUNTRIES,
@@ -26,7 +26,7 @@ import {
 import { areaColor } from "@/components/ui/AreaChip";
 import { Flag } from "@/components/ui/Flag";
 
-export function Dashboard({ data }: { data: IndexedRegulation[] }) {
+export function Dashboard({ data }: { data: DashboardRegulation[] }) {
   const total = data.length;
   const inForce = data.filter((d) => d.status === "vigente").length;
   const projects = data.filter((d) =>
@@ -64,6 +64,17 @@ export function Dashboard({ data }: { data: IndexedRegulation[] }) {
     });
     return obj;
   });
+
+  // La intensidad del mapa de calor es relativa a la celda con más fichas.
+  const maxCell = Math.max(
+    1,
+    ...countriesWithFichas.flatMap((c) =>
+      (Object.keys(AREAS) as Area[]).map(
+        (a) =>
+          data.filter((d) => d.country === c.code && d.areas.includes(a)).length,
+      ),
+    ),
+  );
 
   const byYear = (() => {
     const byYr: Record<number, number> = {};
@@ -200,6 +211,7 @@ export function Dashboard({ data }: { data: IndexedRegulation[] }) {
                   allowDecimals={false}
                 />
                 <Tooltip content={<ChartTooltip />} />
+                <Legend wrapperStyle={{ fontSize: 11 }} iconSize={10} />
                 {(Object.keys(STATUSES) as Status[]).map((s) => (
                   <Bar
                     key={s}
@@ -263,7 +275,7 @@ export function Dashboard({ data }: { data: IndexedRegulation[] }) {
                           ·
                         </td>
                       );
-                    const intensity = Math.min(1, 0.25 + n * 0.18);
+                    const intensity = 0.15 + 0.85 * (n / maxCell);
                     return (
                       <td key={a} className="p-1.5 text-center">
                         <Link
@@ -271,7 +283,7 @@ export function Dashboard({ data }: { data: IndexedRegulation[] }) {
                           className="inline-flex items-center justify-center w-7 h-7 rounded font-medium hover:scale-110 transition-transform"
                           style={{
                             background: `rgb(var(--accent) / ${intensity})`,
-                            color: intensity > 0.85 ? "white" : "rgb(var(--fg))",
+                            color: intensity > 0.88 ? "white" : "rgb(var(--fg))",
                           }}
                         >
                           {n}

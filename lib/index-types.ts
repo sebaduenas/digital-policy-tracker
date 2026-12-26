@@ -29,6 +29,12 @@ export interface IndexedRegulation {
   officialTextBytes?: number;
 }
 
+/** Campos que usa el dashboard: solo cuenta fichas, no necesita sus textos. */
+export type DashboardRegulation = Pick<
+  IndexedRegulation,
+  "country" | "areas" | "status" | "year"
+>;
+
 /** Campos que usa el comparador; se sirven aparte en /api/comparador. */
 export interface ComparableRegulation {
   id: string;

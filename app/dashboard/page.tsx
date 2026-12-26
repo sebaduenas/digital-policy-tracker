@@ -9,7 +9,12 @@ export const metadata: Metadata = {
 };
 
 export default async function DashboardPage() {
-  const data = await getIndex();
+  const data = (await getIndex()).map(({ country, areas, status, year }) => ({
+    country,
+    areas,
+    status,
+    year,
+  }));
   return (
     <div className="container py-8">
       <header className="mb-8">

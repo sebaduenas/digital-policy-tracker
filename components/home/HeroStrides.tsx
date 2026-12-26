@@ -2,18 +2,18 @@
 
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import type { IndexedRegulation } from "@/lib/index-types";
+import type { CountryCode } from "@/lib/taxonomy";
 import { LatamAbstractMap } from "@/components/home/LatamAbstractMap";
 import { useLocale } from "@/lib/i18n";
 
 interface Props {
   totalRegs: number;
-  topRegulations: IndexedRegulation[];
+  porPais: Partial<Record<CountryCode, number>>;
 }
 
-export function HeroStrides({ totalRegs, topRegulations }: Props) {
+export function HeroStrides({ totalRegs, porPais }: Props) {
   const { t, locale } = useLocale();
-  const countries = new Set(topRegulations.map((r) => r.country)).size;
+  const countries = Object.keys(porPais).length;
   return (
     <section lang={locale} className="border-b border-border">
       <div className="container-app py-16 sm:py-20 lg:py-24">
@@ -49,7 +49,7 @@ export function HeroStrides({ totalRegs, topRegulations }: Props) {
           </div>
 
           <div className="relative h-[420px] sm:h-[480px] lg:h-[520px] hidden md:block">
-            <LatamAbstractMap data={topRegulations} />
+            <LatamAbstractMap counts={porPais} />
           </div>
         </div>
       </div>
