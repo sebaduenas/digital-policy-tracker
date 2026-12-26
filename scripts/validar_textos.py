@@ -45,6 +45,7 @@ SIN_NORMA = {
     "ht/code-penal-2025": "nota de prensa",
     "ht/decret-2020-carte-identification-nationale-unique-cinu": "nota de prensa",
     "ht/decret-droit-auteur-2005": "portada de WIPO Lex",
+    "ht/loi-signature-electronique-2017": "trae el decreto de 2015, no la ley de 2017",
     "pa/decreto-709-csirt-panama": "PDF leído como texto",
     "pa/estrategia-nacional-ciberseguridad-2021-2024": "noticia sobre la estrategia",
     "pa/estrategia-nacional-ia-senacyt": "noticia sobre la estrategia",

@@ -243,6 +243,11 @@
      "ahora": "Texto actualizado en InfoLEG",
      "antes": "Texto original",
      "campo": "Enlace oficial"
+    },
+    {
+     "ahora": "Resolución AAIP 4/2019, criterios obligatorios",
+     "antes": "Sin la Resolución AAIP 4/2019",
+     "campo": "Modificaciones"
     }
    ],
    "fecha": "2026-12-26"
@@ -1065,6 +1070,11 @@
      "ahora": "MP 1.317/2025 y Lei 15.352/2026; se agrega la Resolução CD/ANPD 32/2026 (adecuación de la Unión Europea)",
      "antes": "Llegaba hasta la Lei 14.460/2022",
      "campo": "Modificaciones"
+    },
+    {
+     "ahora": "La ANPD puede exigirlo (arts. 10, 32 y 38); no es un deber general",
+     "antes": "Deber general del responsable",
+     "campo": "Informe de impacto"
     }
    ],
    "fecha": "2026-12-26"
@@ -2339,6 +2349,11 @@
      "ahora": "También el Decreto 886 de 2014, sobre el registro de bases de datos",
      "antes": "Solo el Decreto 1377 de 2013",
      "campo": "Reglamentos"
+    },
+    {
+     "ahora": "Decreto 90 de 2018: activos sobre 100.000 UVT y personas jurídicas públicas",
+     "antes": "No decía quiénes deben inscribirse",
+     "campo": "Registro de bases de datos"
     }
    ],
    "fecha": "2026-12-26"
@@ -3152,11 +3167,6 @@
      "campo": "Enlace oficial"
     },
     {
-     "ahora": "Multas de 10 a 150 salarios mínimos y prisión de seis meses a dos años",
-     "antes": "\"Régimen limitado\"",
-     "campo": "Sanciones"
-    },
-    {
      "ahora": "Proyecto 01294-2026 en el Senado desde el 19-ene-2026",
      "antes": "\"Iniciativas circulan\"",
      "campo": "Reforma"
@@ -3165,6 +3175,11 @@
      "ahora": "Instructivo de la Superintendencia de Bancos para los burós de crédito (mayo de 2026)",
      "antes": "Sin el instructivo de 2026",
      "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Administrativa: 10 a 100 salarios mínimos (art. 81). Penal: 100 a 150 salarios mínimos y prisión de seis meses a dos años (art. 88)",
+     "antes": "\"Régimen limitado\", sin montos",
+     "campo": "Sanciones"
     }
    ],
    "fecha": "2026-12-26"
@@ -3460,6 +3475,11 @@
      "ahora": "Suma las otras ocho normas que la Superintendencia dictó en 2026",
      "antes": "Citaba solo la norma de gran escala de 2026",
      "campo": "Estado actual"
+    },
+    {
+     "ahora": "A la autoridad en cinco días hábiles y al titular en tres días hábiles (arts. 43 y 46)",
+     "antes": "Solo a la autoridad, en cinco días",
+     "campo": "Aviso de vulneraciones"
     }
    ],
    "fecha": "2026-12-26"
@@ -3680,6 +3700,21 @@
      "ahora": "Diario de Centro América N° 45, 23-oct-2008",
      "antes": "Sin datos de publicación",
      "campo": "Cita"
+    },
+    {
+     "ahora": "Arts. 30 a 35",
+     "antes": "Arts. 30 a 32",
+     "campo": "Hábeas data"
+    },
+    {
+     "ahora": "29 numerales (art. 10)",
+     "antes": "30 numerales",
+     "campo": "Información de oficio"
+    },
+    {
+     "ahora": "También a privados que manejan recursos públicos o ejercen funciones públicas (art. 6)",
+     "antes": "Solo entidades públicas",
+     "campo": "A quién obliga"
     }
    ],
    "fecha": "2026-12-26"
@@ -3924,6 +3959,11 @@
      "ahora": "Decreto 64-2007 (17-jul-2007); normas de habeas data sujetas a reforma constitucional",
      "antes": "Ninguna",
      "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Decreto 60-2022 (reforma el art. 13), Decreto 10-2013 (hábeas data constitucional) y Decreto 12-2022 (deroga la ley de secretos)",
+     "antes": "Sin normas posteriores a 2007",
+     "campo": "Modificaciones"
     }
    ],
    "fecha": "2026-12-26"
@@ -4095,6 +4135,11 @@
      "ahora": "CONATEL",
      "antes": "CONATEL y Ministerio de Finanzas",
      "campo": "Autoridad"
+    },
+    {
+     "ahora": "Se retiró: no correspondía a esta ley",
+     "antes": "Mostraba el decreto de 2015",
+     "campo": "Texto guardado"
     }
    ],
    "fecha": "2026-12-26"
@@ -4962,6 +5007,11 @@
      "ahora": "Publicada el 31-dic-2025",
      "antes": "No se mencionaba",
      "campo": "Directiva del oficial de datos"
+    },
+    {
+     "ahora": "31-mar-2025, según el Ministerio de Justicia",
+     "antes": "30-mar-2025",
+     "campo": "Entrada en vigencia"
     }
    ],
    "fecha": "2026-12-26"
@@ -5502,7 +5552,7 @@
   {
    "cambios": [
     {
-     "ahora": "D.L. 659 (18-sep-2026): las empresas privadas ya no deben nombrar delegado; nuevos plazos y Director de Protección de Datos",
+     "ahora": "D.L. 659 (18-sep-2026): las empresas privadas ya no deben nombrar delegado; el sujeto obligado responde en lugar del delegado, en el mismo plazo de 20 días hábiles, y Director de Protección de Datos",
      "antes": "Ninguna",
      "campo": "Modificaciones"
     },
@@ -5913,6 +5963,11 @@
      "ahora": "Obligatorio en el Poder Público, con excepciones (art. 66)",
      "antes": "\"Preferente\"",
      "campo": "Software libre"
+    },
+    {
+     "ahora": "Arts. 25, 75 y 77 a 79: vida privada, aviso al recolectar datos y datos de menores",
+     "antes": "No se mencionaban",
+     "campo": "Datos personales"
     }
    ],
    "fecha": "2026-12-26"

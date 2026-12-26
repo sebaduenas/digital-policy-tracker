@@ -1003,13 +1003,6 @@
     "fetchedAt": "2026-06-03T05:55:30.253Z",
     "bytes": 27922
   },
-  "ht/loi-signature-electronique-2017": {
-    "source": "https://www.omrh.gouv.ht/Media/Publications/3-Decrets/Decret%20portant%20sur%20la%20signature%20%C3%A9lectronique.pdf",
-    "sourceType": "pdf",
-    "fetchedAt": "2026-06-04T05:08:16.483Z",
-    "bytes": 19098,
-    "notes": "Texto extraído por OCR"
-  },
   "mx/decreto-creacion-atdt-2024": {
     "source": "https://www.dof.gob.mx/nota_detalle.php?codigo=5744005&fecha=28/11/2024",
     "sourceType": "html",
