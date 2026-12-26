@@ -11,9 +11,25 @@
   "br_movimientos": {
    "leido_hasta": "2026-12-26",
    "items": 18,
+   "error": "<HTTPError 400: 'Bad Request'>",
+   "error_desde": "2026-12-26",
+   "ultimo_item": "2026-12-16",
+   "con_items": "2026-12-26"
+  },
+  "co_leyes": {
+   "leido_hasta": "2026-12-26",
+   "items": 38,
    "error": "",
    "error_desde": "",
-   "ultimo_item": "2026-12-16",
+   "ultimo_item": "2026-12-01",
+   "con_items": "2026-12-26"
+  },
+  "co_proyectos": {
+   "leido_hasta": "2026-12-26",
+   "items": 364,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-26",
    "con_items": "2026-12-26"
   }
  },
@@ -67,6 +83,16 @@
    "nuevos": 11,
    "seguimiento": 0,
    "descartados": 7
+  },
+  {
+   "fecha": "2026-12-26",
+   "paginas": 3,
+   "fuentes_ok": 2,
+   "fuentes_mal": 1,
+   "leidos": 402,
+   "nuevos": 37,
+   "seguimiento": 18,
+   "descartados": 347
   }
  ],
  "primera_corrida": "2026-12-26"

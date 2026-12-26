@@ -265,6 +265,746 @@
    "movimiento": "Aprovado o Parecer."
   },
   {
+   "id": "co-136a4ddf14",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2604 de 2026. POR MEDIO DEL CUAL LA NACIÓN SE ASOCIA A LA CONMEMORACIÓN DE LOS 34 AÑOS DEL DEPARTAMENTO DEL VAUPÉS, SE EXALTA SU RIQUEZA NATURAL Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2604 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-27",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-1828c9de27",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2608 de 2026. POR MEDIO DE LA CUAL SE FORTALECE LA LEGISLACIÓN FRENTE A LA LUCHA CONTRA LA TRATA DE PERSONAS, SE COMBATE EL USO DE MEDIOS DIGITALES PARA LA CONSECUCIÓN DEL DELITO Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2608 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-27",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-22b0af686d",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2611 de 2026. POR MEDIO DEL CUAL SE ESTABLECE EL CAMBIO DE, NOMENCLATURA, CLASIFICACION Y CODIGO DE EMPLEO DE LOS INSPECTORES DE TRANSITO, SE MODIFICA EL DECRETO LEY 785 DE 2005 Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2611 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-27",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-683cc55d95",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2606 de 2026. POR MEDIO DE LA CUAL SE DECLARA PATRIMONIO NACIONAL E INMATERIAL LAS TRADICIONES PROPIAS DE LA SEMANA SANTA Y EL FESTIVAL DE MÚSICA RELIGIOSA DEL MUNICIPIO DE MARINILLA, RECONOCIDO HISTÓRICAMENTE COMO SAN JOSÉ DE LA MARINILLA DEL DEPARTAMENTO DEANTIOQUIA,",
+   "numero": "Ley 2606 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-27",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-a9ac87d900",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2607 de 2026. POR MEDIO DEL CUAL SE EXALTAN LAS TRADICIONES CULTURALES DE LOS MONTES DE MARÍA, SE DECLARA EL FESTIVAL MULTICULTURAL COMO PATRIMONIO CULTURAL INMATERIAL DE LA NACIÓN, SE PROMUEVE LA ECONOMÍA REGIONAL Y SE DICTAN OTRAS DISPOSICIONES - LEY MONTES DE MARIA",
+   "numero": "Ley 2607 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-27",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-abcfb51c24",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2605 de 2026. POR MEDIO DE LA CUAL SE ESTABLECE LA CAPACITACIÓN OBLIGATORIA EN VIOLENCIAS CONTRA LAS MUJERES Y ENFOQUE DE GÉNERO A LOS SERVIDORES PÚBLICOS, PARTICULARES QUE DESEMPEÑEN FUNCIONES PÚBLICAS Y CONTRATISTAS DE ENTIDADES PÚBLICAS INVOLUCRADOS EN LA PREVENCIÓN",
+   "numero": "Ley 2605 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-27",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-ed57e440bc",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2609 de 2026. POR MEDIO DE LA CUAL SE DICTAN MEDIDAS PARA PREVENIR, ATENDER Y ERRADICAR LA ABLACIÓN O MUTILACIÓN GENITAL FEMENINA EN COLOMBIA",
+   "numero": "Ley 2609 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-27",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-473c2e2963",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2614 de 2026. POR MEDIO DEL CUAL SE RINDE HOMENAJE A LOS ARTESANOS Y LAS ARTESANAS BOYACENSES COMO. PROTECTORES DE LA HUELLA INMEMORIAL, CULTURAL Y ANCESTRAL DE COLOMBIA Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2614 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-28",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-8a308fb464",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2613 de 2026. POR MEDIO DE LA CUAL SE FORTALECEN LOS CANALES UNIVERSITARIOS",
+   "numero": "Ley 2613 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-28",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-ec8246e737",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2612 de 2026. POR MEDIO DEL CUAL SE REGLAMENTA LA PROFESIÓN DE GERONTOLOGÍA EN COLOMBIA Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2612 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-28",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-ea13adccff",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2615 de 2026. POR MEDIO DEL CUAL SE RECONOCE, PROMUEVE Y FORTALECE EL SECTOR DE LA MÚSICA EN COLOMBIA Y SE DICTAN OTRAS DISPOSICIONES - LEY DE LA MÚSICA",
+   "numero": "Ley 2615 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-29",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-b380d2809a",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2616 de 2026. POR MEDIO DE LA CUAL SE ESTABLECE UNA POLíTICA PÚBLICA DE SALUD Y PROTECCiÓN SOCIAL A FAVOR DE LAS PERSONAS AFECTADAS POR LA TUBERCULOSIS (TB) Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2616 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-30",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-b60effc21d",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2617 de 2026. POR MEDIO DEL CUAL SE DECLARA PATRIMONIO CULTURAL DE LA NACiÓN AL MUSEO ARQUEOLÓGICO DE GALAPA -MUGA- y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2617 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-30",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-60ae43f2d8",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2618 de 2026. POR MEDIO DE LA CUAL SE CREA EL PROGRAMA DE ALIMENTACIÓN UNIVERSITARIA - PAU- PARA LAS UNIVERSIDADES PÚBLICAS DE COLOMBIA",
+   "numero": "Ley 2618 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-31",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-65d5aa188f",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2619 de 2026. POR MEDIO DEL CUAL SE RECONOCE COMO PATRIMONIO NACIONAL INMATERIAL LA LOA DE LOS SANTOS REYES MAGOS DEL MUNICIPIO DE BARANOA, DEPARTAMENTO DE ATLANTICO, Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2619 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-31",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-a6f69c59b1",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2620 de 2026. POR MEDIO DE LA CUAL SE MODIFICA LA ESTRUCTURA NACIONAL DE DONACIÓN, TRASPLANTE DE ÓRGANOS, TEJIDOS Y CÉLULAS, LA LEY 9 DE 1979, LA LEY 1805 DE 2016 Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2620 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-07-31",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-e9661852b1",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2621 de 2026. POR MEDIO DEL CUAL SE FOMENTA LA PARTICIPACIÓN DE LAS MUJERES EN LOS ESPECTÁCULOS PÚBLICOS MUSICALES Y SE DICTAN OTRAS DISPOSICIONES - SUBELES A ELLAS",
+   "numero": "Ley 2621 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-08-05",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-097e9b5d29",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2623 de 2026. POR MEDIO DE LA CUAL SE RINDE HONORES A POPAYÁN (CAUCA) POR LA CELEBRACIÓN DE SUS QUINIENTOS (500) AÑOS, SE RINDE HOMENAJE A LOS PRÓCERES DE COLOMBIA, A SUS HABITANTES Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2623 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-08-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-1fd716a825",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2624 de 2026. POR LA CUAL SE ELIMINAN BARRERAS PARA ACCEDER AL BENEFICIO DE EXCEPCIÓN DE LAS MEDIDAS DE PICO Y PLACA PARA PERSONAS ·CON DISCAPACIDAD Y SE DICTAN OTRAS DISPOSICIONES.",
+   "numero": "Ley 2624 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-08-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-9ff4a89e65",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2622 de 2026. POR MEDIO DE LA CUAL SE DECLARA PATRIMONIO HISTÓRICO, ÉTNICO Y CULTURAL DE LA NACIÓN EL FESTIVAL NACIONAL SON DE NEGRO DE SANTA LUCÍA ATLÁNTICO Y SE DICTAN OTRAS DIPOSICIONES",
+   "numero": "Ley 2622 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-08-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-c3b32c136c",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2625 de 2026. POR MEDIO DEL CUAL SE ESTABLECE EL DERECHO A FIJAR EL AVISO DE TRASLADO DE LOCAL COMERCIAL, A TRAVÉS DE LA ADICIÓN DE UN INCISO AL ARTÍCULO 518 DEL DECRETO 410 DE 1971, CÓDIGO DE COMERCIO",
+   "numero": "Ley 2625 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-08-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-c5374abddb",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2627 de 2026. POR MEDIO DE LA CUAL SE CREA EL TIPO PENAL DE ACCESO CARNAL A ANIMALES, SE MODIFICA LA LEY 599 DE 2000 Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2627 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-08-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-6142658ede",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2629 de 2026. POR MEDIO DE LA CUAL SE CREA UN SISTEMA ESPECÍFICO DE CARRERA ADMINISTRATIVA PARA EL CUERPO DE GUARDAPARQUES DE PARQUES NACIONALES NATURALES DE COLOMBIA, FORTALECIENDO LA CONSERVACIÓN EFECTIVA DE LAS ÁREAS PROTEGIDAS A CARGO DE LA ENTIDAD Y SE DICTAN OTRA",
+   "numero": "Ley 2629 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-08-26",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-9a59bf02cd",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2628 de 2026. POR MEDIO DEL CUAL SE ESTABLECEN MEDIDAS, SERVICIOS Y MECANISMOS DE ATENCIÓN INTEGRAL, PARA LA PROTECCIÓN E INCLUSIÓN DE LAS PERSONAS CON TRASTORNO DEL ESPECTRO AUTISTA (TEA), TRASTORNO DEL NEURODESARROLLO Y EN CONDICIONES SIMILARES Y SE DICTAN OTRAS DISP",
+   "numero": "Ley 2628 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-08-26",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-c7bddbfe5f",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2630 de 2026. POR MEDIO DEL CUAL SE CREA LA POLÍTICA PÚBLICA NACIONAL EN MULTILINGÜISMO (PPNM) RECONOCIENDO LA RIQUEZA CULTURAL Y LINGüíSTICA DEL PAÍS Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2630 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-08-27",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-b8a472063b",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2631 de 2026. POR MEDIO DE LA CUAL SE PROMUEVE UNA CULTURA DE APERTURA DE LA INFORMACIÓN; TRANSPARENCIA Y DIÁLOGO ENTRE El CONGRESO DE LA REPÚBLICA Y LA CIUDADANÍA, SE ESTABLECEN MECANISMOS PARA INFORMAR, EXPLICAR Y DAR A CONOCER LA GESTIÓN DE LOS CONGRESISTAS, Y SE DI",
+   "numero": "Ley 2631 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-08-28",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-b46274299a",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2632 de 2026. POR MEDIO DE LA CUAL SE ESTABLECE LA CUOTA DE FOMENTO DEL COCO Y SE CREA EL FONDO DE FOMENTO A LA COCO CULTURA",
+   "numero": "Ley 2632 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-09-03",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-4906d905e6",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2633 de 2026. POR MEDIO DE LA CUAL SE MODIFICA El ARTÍCULO 88 DE LA LEY 1801 DE 2016 GARANTIZANDO EL ACCESO A BAÑOS PÚBLICOS A PERSONAS EN SÍTUACIÓN DE DISCAPACIDAD",
+   "numero": "Ley 2633 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-09-14",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-b093441857",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2634 de 2026. POR MEDIO DE LA CUAL LA NACIÓN SE VINCULA Y RINDE HONORES AL MUNICIPIO DE TITIRIBí, EN EL DEPARTAMENTO DE ANTIOQUIA, CON MOTIVO DE LA CONMEMORACIÓN DE LOS DOSCIENTOS CINCUENTA (250) AÑOS DE SU FUNDACIÓN, SE EXALTA A LA MULA DE SILLA COMO EMBLEMA DE LA CUL",
+   "numero": "Ley 2634 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-09-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-d8215e5543",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2635 de 2026. POR MEDIO DE LA CUAL SE ADOPTAN MEDIDAS PARA LA PROTECCIÓN DE LOS CICLISTAS Y PEATONES Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2635 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-09-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-da21099fb1",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2637 de 2026. POR MEDIO DE LA CUAL SE CONMEMORAN LOS DOSCIENTOS DIEZ AÑOS DE ANIVERSARIO DE VIDA INSTITUCIONAL DEL MUNICIPIO DE DONMATÍAS EN EL DEPARTAMENTO DE ANTIOQUIA Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2637 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-09-30",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-ffdfa6911c",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2636 de 2026. POR MEDIO DE LA CUAL SE RECONOCE A LA MAJESTUOSA BANDA DE BARANOA DEL DEPARTAMENTO DEL ATLÁNTICO COMO MANIFESTACIÓN DEL PATRIMONIO CULTURAL INMATERIAL DE LA NACIÓN Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2636 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-09-30",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-975df4c116",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2638 de 2026. POR MEDIO DE LA CUAL SE DECLARA LA GRAN PARADA REGIONAL DE PALMAR DE VARELA COMO PATRIMONIO CULTURAL INMATERIAL DE LA NACiÓN Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2638 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-10-01",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-14c9ac688f",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2639 de 2026. POR MEDIO DE LA CUAL SE CREA EL PROGRAMA \"\"MI CASA EN COLOMBIA\"\" DIRIGIDO A COLOMBIANOS RESIDENTES EN EL EXTERIOR Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2639 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-10-20",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-7bf4bf536f",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2640 de 2026. POR MEDIO DE LA CUAL SE MODIFICA, ADICIONA Y PRORROGA LA LEY 418 DE 1997, SUS PRÓRROGAS Y SE ESTABLECE LA POLÍTICA ESTATAL PARA GARANTIZAR EL ORDEN PÚBLICO, LOGRAR UNA TRANSFORMACIÓN TERRITORIAL INTEGRAL Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Ley 2640 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-11-04",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-f49097c34d",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2641 de 2026. POR MEDIO DE LA CUAL SE DECLARA PATRIMONIO CULTURAL DE LA NACIÓN EL FESTIVAL DEL ARROZ DE LA CIUDAD DE AGUAZUL Y SE AUTORIZAN APROPIACIONES PRESUPUESTALES",
+   "numero": "Ley 2641 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-11-25",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-8f49aa203e",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 2642 de 2026. POR LA CUAL SE EFECTÚAN UNAS MODIFICACIONES AL PRESUPUESTO GENERAL DE LA NACIÓN DE LA VIGENCIA FISCAL DE 2026",
+   "numero": "Ley 2642 de 2026",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-12-01",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://leyes.senado.gov.co/",
+   "fuentes": [
+    "co_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
    "id": "pa-38f20cad41",
    "cc": "pa",
    "estado": "nuevo",
