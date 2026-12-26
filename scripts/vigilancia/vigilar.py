@@ -35,7 +35,7 @@ MAX_VENTANA = 60  # si estuvo detenida más que esto, el resto se revisa a mano
 MAX_DETALLES = 18
 
 # Países sin lectura automática: la fuente bloquea robots, no responde o no
-# publica en línea. La rutina de Claude los revisa por búsqueda una vez al mes.
+# publica en línea. La rutina semanal los revisa por búsqueda una vez al mes.
 ASISTIDOS = {
     "cr": "La Gaceta sale en PDF muy pesados y sus Alcances no tienen listado legible",
     "cu": "la Gaceta Oficial rechaza lectores automáticos",
