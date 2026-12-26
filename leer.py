@@ -45,7 +45,7 @@ def sitio(h, filas):
         if g is None: r["error"] = "robots.txt ilegible: " + txt
         elif not permitido(g, u): r["error"] = "robots.txt no lo permite"
         else:
-            time.sleep(3)
+            time.sleep(10)
             try:
                 s, hd, b, final = pedir(u)
                 r |= {"status": s, "tipo": hd.get("Content-Type"), "bytes": len(b), "final": final}
