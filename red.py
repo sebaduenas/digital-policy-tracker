@@ -88,7 +88,7 @@ class Red:
         with urllib.request.urlopen(req, timeout=25) as res:
             # Plazo total además del plazo por lectura: hay sitios que envían
             # un goteo de bytes y dejarían la corrida colgada.
-            while bloque := res.read(65536):
+            while bloque := res.read1(65536):
                 partes.append(bloque)
                 total += len(bloque)
                 if total > MAX_BYTES:
