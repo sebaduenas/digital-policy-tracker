@@ -162,9 +162,10 @@ def br_movimientos(red: Red, desde: date, hasta: date):
         q = urllib.parse.urlencode({"dataInicio": desde, "dataFim": hasta, "itens": 200, "pagina": pagina, "ordem": "DESC", "ordenarPor": "dataHoraRegistro"})
         datos = json.loads(red.texto(f"{base}/votacoes?{q}"))["dados"]
         for v in datos:
-            obj = re.match(r"(PLP?|PEC|MPV) (\d+)/(\d{4})", v.get("proposicaoObjeto") or v.get("descricao") or "")
-            if obj and v.get("aprovacao") == 1 and not re.search(r"(?i)requerimento|urg[eê]ncia rejeitad", v.get("descricao") or ""):
-                aprobados.setdefault(obj[0], v)
+            # El id de la votación empieza con el id del proyecto votado.
+            if v.get("aprovacao") == 1 and re.search(
+                    r"(?i)aprovad[oa]s?,? .{0,40}(?:parecer|substitutivo|projeto|proposta|reda[cç][aã]o final|subemenda|medida provis)", v.get("descricao") or ""):
+                aprobados.setdefault(v["id"].split("-")[0], v)
         if len(datos) < 200:
             break
     if not aprobados:
@@ -175,9 +176,8 @@ def br_movimientos(red: Red, desde: date, hasta: date):
             ("keywords", tema), ("dataInicio", desde), ("dataFim", hasta), ("itens", 100), ("ordem", "DESC"), ("ordenarPor", "id")])
         for p in json.loads(red.texto(f"{base}/proposicoes?{q}"))["dados"]:
             n = f"{p['siglaTipo']} {p['numero']}/{p['ano']}"
-            if n in aprobados and n not in vistos:
+            if (v := aprobados.get(str(p["id"]))) and n not in vistos:
                 vistos.add(n)
-                v = aprobados[n]
                 yield {"titulo": f"{n}. {limpio(p.get('ementa'))}", "numero": n, "tipo": "proyecto", "organismo": "Câmara dos Deputados",
                        "fecha": (v.get("data") or str(hasta))[:10], "movimiento": limpio(v.get("descricao"))[:200],
                        "url": f"https://www.camara.leg.br/propostas-legislativas/{p['id']}"}

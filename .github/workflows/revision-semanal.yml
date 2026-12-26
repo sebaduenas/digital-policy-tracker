@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Traer la rama de datos
         run: |
           git config --global user.name "github-actions[bot]"
@@ -42,7 +42,7 @@ jobs:
         id: leer
         env:
           DESDE: ${{ inputs.desde }}
-          FUENTES: ${{ inputs.fuentes || 'pa_gaceta,br_movimientos' }}
+          FUENTES: ${{ inputs.fuentes || 'br_movimientos' }}
         run: |
           args=(--datos ../datos)
           [ -n "$DESDE" ] && args+=(--desde "$DESDE")
