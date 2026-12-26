@@ -1,6 +1,6 @@
 # Datos del calendario de vigencias y del seguimiento de proyectos
 
-Las páginas `/calendario` y `/proyectos` leen primero las fichas de `content/regulations`. Una ficha nueva aparece sola:
+Las páginas `/calendario` y `/proyectos` leen primero las fichas de `content/regulations`. Una ficha nueva o revisada desde el 26 de diciembre de 2026 aparece sola:
 
 - en el calendario, si tiene `effectiveDate` de los últimos 12 meses o futura;
 - en proyectos, si su `normType` empieza con `proyecto` o su `status` es de tramitación. Los tratados no entran.
@@ -29,7 +29,7 @@ Estos dos archivos agregan lo que no cabe en la ficha. Se enlazan por `slug` y u
 }
 ```
 
-- `general.fecha` debe calzar con `effectiveDate` de la ficha. Si no calza, manda la ficha y el artículo deja de mostrarse.
+- `general.fecha` debe calzar con `effectiveDate` de la ficha. Si no calza, manda la que se verificó después (`verificado` o `lastUpdated`); el mismo día, la ficha.
 - `tipo`: `etapa`, `plazo` o `condicionada`. Una condicionada nunca lleva fecha.
 - `precision`: `mes` o `anio` si la norma no fija el día. Sin el campo, la fecha es exacta.
 - `calculada`: la fecha es una suma nuestra sobre el plazo de la norma.

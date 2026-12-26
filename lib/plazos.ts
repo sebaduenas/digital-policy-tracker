@@ -235,6 +235,12 @@ export function hoyEnSantiago(): string {
   }).format(new Date());
 }
 
+/**
+ * Primera revisión de fichas contra su fuente. Las fechas de fichas anteriores
+ * no se contrastaron: no se muestran hasta que la ficha se revise.
+ */
+export const PRIMERA_REVISION = "2026-12-26";
+
 /** Criterio de la metodología: movimiento en los últimos veinticuatro meses. */
 export const MESES_SIN_MOVIMIENTO = 24;
 

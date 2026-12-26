@@ -5,6 +5,7 @@ import type { Area, CountryCode } from "@/lib/taxonomy";
 import {
   finDe,
   hoyEnSantiago,
+  PRIMERA_REVISION,
   sumaMeses,
   type Evento,
   type FuenteTipo,
@@ -70,12 +71,16 @@ function eventosDe(r: Regulation, desde: string): Evento[] {
     }),
   );
 
-  // La fecha de la ficha manda. El artículo solo se muestra si calza con ella.
+  // Manda lo último que se verificó. Si la ficha es más nueva y trae otra fecha,
+  // el artículo de aquí puede estar viejo y no se muestra.
+  const revisada = r.lastUpdated.slice(0, 10);
+  const deFicha = revisada >= PRIMERA_REVISION ? r.effectiveDate : undefined;
   const general =
-    e?.general && (!r.effectiveDate || e.general.fecha === r.effectiveDate)
+    e?.general &&
+    (!deFicha || e.general.fecha === deFicha || e.general.verificado > revisada)
       ? e.general
       : undefined;
-  const fecha = r.effectiveDate ?? general?.fecha;
+  const fecha = general?.fecha ?? deFicha;
   const eventos: Evento[] = [];
 
   if (fecha) {
@@ -95,7 +100,7 @@ function eventosDe(r: Regulation, desde: string): Evento[] {
       calculada: general?.calculada,
       nota: general?.nota,
       sinConfirmar: general ? e?.noConfirmado : undefined,
-      verificado: general?.verificado ?? r.lastUpdated.slice(0, 10),
+      verificado: general?.verificado ?? revisada,
     });
   }
 

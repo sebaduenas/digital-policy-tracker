@@ -2,7 +2,13 @@ import tramitacionJson from "@/content/tramitacion.json";
 import { loadRegulations } from "@/lib/content";
 import type { Regulation } from "@/lib/schemas/regulation";
 import type { Area, CountryCode, NormType } from "@/lib/taxonomy";
-import type { Etapa, Hecho, Precision, Proyecto } from "@/lib/plazos";
+import {
+  PRIMERA_REVISION,
+  type Etapa,
+  type Hecho,
+  type Precision,
+  type Proyecto,
+} from "@/lib/plazos";
 
 /** Ver content/README-vigencias-tramitacion.md. */
 interface EntradaTramitacion {
@@ -79,5 +85,11 @@ function proyectoDe(r: Regulation): Proyecto {
 
 export async function getProyectos(): Promise<Proyecto[]> {
   const all = await loadRegulations();
-  return all.filter(esProyecto).map(proyectoDe);
+  return all
+    .filter(
+      (r) =>
+        esProyecto(r) &&
+        (entradas.has(r.slug) || r.lastUpdated.slice(0, 10) >= PRIMERA_REVISION),
+    )
+    .map(proyectoDe);
 }
