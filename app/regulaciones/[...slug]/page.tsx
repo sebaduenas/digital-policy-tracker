@@ -20,6 +20,17 @@ import {
   type Status,
 } from "@/lib/taxonomy";
 
+// Valores de schema.org/LegalForceStatus.
+const LEGAL_FORCE: Record<Status, string> = {
+  vigente: "https://schema.org/InForce",
+  "reglamento-pendiente": "https://schema.org/PartiallyInForce",
+  "vigencia-diferida": "https://schema.org/NotInForce",
+  "aprobado-pendiente-promulgacion": "https://schema.org/NotInForce",
+  "veto-pendiente": "https://schema.org/NotInForce",
+  "proyecto-en-discusion": "https://schema.org/NotInForce",
+  derogado: "https://schema.org/NotInForce",
+};
+
 interface PageProps {
   params: Promise<{ slug: string[] }>;
 }
@@ -62,14 +73,6 @@ export default async function RegulationDetail({ params }: PageProps) {
   const country = COUNTRIES[reg.country as CountryCode];
 
   const index = await getIndex();
-  const allItems = index
-    .filter((r) => r.id !== reg.id)
-    .map((r) => ({
-      id: r.id,
-      shortTitle: r.shortTitle,
-      country: r.country,
-      countryName: r.countryName,
-    }));
   const sameArea = index
     .filter(
       (r) =>
@@ -91,11 +94,10 @@ export default async function RegulationDetail({ params }: PageProps) {
     alternateName: reg.shortTitle,
     legislationJurisdiction: country?.name,
     datePublished: reg.publicationDate,
-    legislationLegalForce:
-      reg.status === "vigente" ? "InForce" : "PartiallyInForce",
+    legislationLegalForce: LEGAL_FORCE[reg.status as Status],
     url: reg.officialUrl,
     citation: reg.citation,
-    inLanguage: "es",
+    inLanguage: reg.country === "BR" ? "pt" : reg.country === "HT" ? "fr" : "es",
     description: reg.summary,
   };
 
@@ -145,7 +147,6 @@ export default async function RegulationDetail({ params }: PageProps) {
                 countryName: country?.name ?? "",
               }}
               sameArea={sameArea}
-              allItems={allItems}
             />
           </div>
         </header>

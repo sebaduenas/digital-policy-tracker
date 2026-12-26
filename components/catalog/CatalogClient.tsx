@@ -17,11 +17,13 @@ import {
   EMPTY_FILTERS,
   activeFilterCount,
   applyFilters,
+  compareByDate,
   serializeFilters,
   type FilterState,
 } from "@/lib/filters";
 import type { IndexedRegulation } from "@/lib/index-types";
 import { FilterPopover } from "@/components/filters/FilterPopover";
+import { YearFilter } from "@/components/filters/YearFilter";
 import { Flag } from "@/components/ui/Flag";
 import { Input } from "@/components/ui/Input";
 import { Button } from "@/components/ui/Button";
@@ -41,7 +43,10 @@ import { cn } from "@/lib/utils";
 import { toCSV } from "@/lib/csv";
 
 type View = "list" | "grid";
-type Sort = "year-desc" | "year-asc" | "title-asc";
+type Sort = "relevance" | "date-desc" | "date-asc" | "title-asc";
+
+/** Fichas visibles por tanda: con todo el catálogo la página pesa demasiado. */
+const PAGE_SIZE = 60;
 
 export function CatalogClient({
   data,
@@ -53,7 +58,24 @@ export function CatalogClient({
   const router = useRouter();
   const [filters, setFilters] = React.useState<FilterState>(initialFilters);
   const [view, setView] = React.useState<View>("list");
-  const [sort, setSort] = React.useState<Sort>("year-desc");
+  // null = automático: relevancia al buscar, fecha más reciente si no.
+  const [sortChoice, setSort] = React.useState<Sort | null>(null);
+  const [limit, setLimit] = React.useState(PAGE_SIZE);
+  const searching = filters.q.trim().length > 0;
+  const sort: Sort =
+    sortChoice === null || (sortChoice === "relevance" && !searching)
+      ? searching
+        ? "relevance"
+        : "date-desc"
+      : sortChoice;
+
+  const years = React.useMemo(
+    () =>
+      Array.from(
+        new Set(data.map((d) => d.year).filter((y): y is number => !!y)),
+      ).sort((a, b) => b - a),
+    [data],
+  );
 
   const fuse = React.useMemo(
     () =>
@@ -92,15 +114,18 @@ export function CatalogClient({
       result = fuse.search(filters.q).map((r) => r.item);
     }
     result = applyFilters(result, filters);
-    result = [...result].sort((a, b) => {
-      if (sort === "year-desc") return (b.year ?? 0) - (a.year ?? 0);
-      if (sort === "year-asc") return (a.year ?? 0) - (b.year ?? 0);
-      return a.shortTitle.localeCompare(b.shortTitle);
+    if (sort === "relevance") return result;
+    return [...result].sort((a, b) => {
+      if (sort === "date-desc") return compareByDate(a, b, "desc");
+      if (sort === "date-asc") return compareByDate(a, b, "asc");
+      return a.shortTitle.localeCompare(b.shortTitle, "es");
     });
-    return result;
   }, [data, filters, fuse, sort]);
 
+  const visible = filtered.slice(0, limit);
   const count = activeFilterCount(filters);
+
+  React.useEffect(() => setLimit(PAGE_SIZE), [filters, sort]);
 
   const update = <K extends keyof FilterState>(key: K, value: FilterState[K]) => {
     setFilters((prev) => ({ ...prev, [key]: value }));
@@ -191,6 +216,14 @@ export function CatalogClient({
               selected={filters.types}
               onChange={(v) => update("types", v as NormType[])}
             />
+            <YearFilter
+              years={years}
+              from={filters.yearFrom}
+              to={filters.yearTo}
+              onChange={(yearFrom, yearTo) =>
+                setFilters((prev) => ({ ...prev, yearFrom, yearTo }))
+              }
+            />
 
             <button
               type="button"
@@ -215,7 +248,11 @@ export function CatalogClient({
             )}
 
             <div className="ml-auto flex items-center gap-2">
-              <SortMenu sort={sort} setSort={setSort} />
+              <SortMenu
+                sort={sort}
+                setSort={setSort}
+                canSortByRelevance={searching}
+              />
               <div className="flex rounded-md border border-border overflow-hidden">
                 <button
                   type="button"
@@ -276,15 +313,29 @@ export function CatalogClient({
         <EmptyState onReset={reset} />
       ) : view === "list" ? (
         <div className="border-t border-border">
-          {filtered.map((r) => (
+          {visible.map((r) => (
             <RegulationRow key={r.id} r={r} />
           ))}
         </div>
       ) : (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((r) => (
+          {visible.map((r) => (
             <RegulationCard key={r.id} r={r} />
           ))}
+        </div>
+      )}
+
+      {filtered.length > visible.length && (
+        <div className="flex flex-col items-center gap-2 pt-2">
+          <Button
+            variant="outline"
+            onClick={() => setLimit((n) => n + PAGE_SIZE)}
+          >
+            Mostrar más
+          </Button>
+          <p className="text-xs text-fg-muted">
+            {visible.length} de {filtered.length} a la vista
+          </p>
         </div>
       )}
     </div>
@@ -308,9 +359,11 @@ function EmptyState({ onReset }: { onReset: () => void }) {
 function SortMenu({
   sort,
   setSort,
+  canSortByRelevance,
 }: {
   sort: Sort;
   setSort: (s: Sort) => void;
+  canSortByRelevance: boolean;
 }) {
   return (
     <select
@@ -319,8 +372,9 @@ function SortMenu({
       className="h-9 rounded-md border border-border bg-bg-elevated px-2 text-sm text-fg-muted hover:text-fg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
       aria-label="Ordenar"
     >
-      <option value="year-desc">Año (recientes)</option>
-      <option value="year-asc">Año (antiguas)</option>
+      {canSortByRelevance && <option value="relevance">Relevancia</option>}
+      <option value="date-desc">Fecha (recientes)</option>
+      <option value="date-asc">Fecha (antiguas)</option>
       <option value="title-asc">Título A→Z</option>
     </select>
   );

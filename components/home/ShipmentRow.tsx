@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Package, ChevronRight } from "lucide-react";
 import type { IndexedRegulation } from "@/lib/index-types";
 import { NORM_TYPES } from "@/lib/taxonomy";
+import { formatShortDate } from "@/lib/utils";
 import { Flag } from "@/components/ui/Flag";
 
 export function ShipmentRow({ reg }: { reg: IndexedRegulation }) {
@@ -19,7 +20,7 @@ export function ShipmentRow({ reg }: { reg: IndexedRegulation }) {
         </p>
         <p className="text-[0.7rem] text-fg-muted truncate">
           <Flag code={reg.country} size={14} /> {reg.countryName} ·{" "}
-          {NORM_TYPES[reg.normType]} · {reg.year}
+          {NORM_TYPES[reg.normType]} · {formatShortDate(reg.sortDate)}
         </p>
       </div>
       <ChevronRight className="h-4 w-4 text-fg-muted/50 group-hover:text-accent transition-colors shrink-0" />

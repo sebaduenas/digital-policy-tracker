@@ -132,7 +132,8 @@ export default function MetodologiaPage() {
           tablas y errores menores de OCR. Para cualquier uso jurídico debe
           remitirse a la versión publicada en la fuente oficial. Algunos textos
           no pudieron extraerse por bloqueos de servidor, formato no
-          procesable o ausencia de versión digital estable.
+          procesable o ausencia de versión digital estable. En esos casos la
+          ficha muestra solo el enlace a la fuente oficial.
         </p>
 
         <h2>9. Licencias</h2>

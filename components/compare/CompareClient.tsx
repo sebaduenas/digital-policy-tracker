@@ -4,8 +4,8 @@ import * as React from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { Plus, X, Search, ExternalLink, ChevronRight } from "lucide-react";
-import type { IndexedRegulation } from "@/lib/index-types";
-import type { Regulation } from "@/lib/schemas/regulation";
+import type { ComparableRegulation } from "@/lib/index-types";
+import { useStaticJson } from "@/lib/use-static-json";
 import { AREAS, COUNTRIES, NORM_TYPES, STATUSES, type CountryCode, type Area } from "@/lib/taxonomy";
 import { Button } from "@/components/ui/Button";
 import { Input } from "@/components/ui/Input";
@@ -14,14 +14,16 @@ import { Flag } from "@/components/ui/Flag";
 import { cn } from "@/lib/utils";
 import { formatDate } from "@/lib/utils";
 
-interface Props {
-  index: IndexedRegulation[];
-  regulations: Regulation[];
-}
+const NO_ENTRIES: ComparableRegulation[] = [];
 
 const MAX = 4;
 
-export function CompareClient({ index, regulations }: Props) {
+export function CompareClient() {
+  const { data, error } = useStaticJson<ComparableRegulation[]>(
+    "/api/comparador",
+    true,
+  );
+  const regulations = data ?? NO_ENTRIES;
   const router = useRouter();
   const params = useSearchParams();
   const ids = (params.get("ids") || "").split(",").filter(Boolean);
@@ -30,7 +32,7 @@ export function CompareClient({ index, regulations }: Props) {
 
   const selected = ids
     .map((id) => regulations.find((r) => r.id === id))
-    .filter(Boolean) as Regulation[];
+    .filter(Boolean) as ComparableRegulation[];
 
   const update = (next: string[]) => {
     const q = next.length ? `?ids=${next.join(",")}` : "";
@@ -46,7 +48,7 @@ export function CompareClient({ index, regulations }: Props) {
   };
   const remove = (id: string) => update(ids.filter((x) => x !== id));
 
-  const available = index
+  const available = regulations
     .filter((i) => !ids.includes(i.id))
     .filter(
       (i) =>
@@ -55,6 +57,16 @@ export function CompareClient({ index, regulations }: Props) {
         i.officialTitle.toLowerCase().includes(query.toLowerCase()),
     )
     .slice(0, 20);
+
+  if (!data) {
+    return (
+      <p className="text-sm text-fg-muted" role="status">
+        {error
+          ? "No se pudieron cargar las fichas. Recarga la página."
+          : "Cargando fichas…"}
+      </p>
+    );
+  }
 
   if (selected.length === 0) {
     return (
@@ -242,8 +254,8 @@ function Row({
   fullText,
 }: {
   label: string;
-  rows: Regulation[];
-  render: (r: Regulation) => React.ReactNode;
+  rows: ComparableRegulation[];
+  render: (r: ComparableRegulation) => React.ReactNode;
   fullText?: boolean;
 }) {
   return (
@@ -285,7 +297,7 @@ function PickerPanel({
   onClose,
   alwaysOpen,
 }: {
-  available: IndexedRegulation[];
+  available: ComparableRegulation[];
   query: string;
   setQuery: (s: string) => void;
   add: (id: string) => void;

@@ -16,7 +16,6 @@ soberanía digital, identidad digital y protección de menores en línea.
 - **Fuse.js** para búsqueda fuzzy en cliente
 - **Recharts** para visualizaciones
 - **cmdk** para command palette (Cmd/Ctrl + K)
-- **next-themes** para tema claro/oscuro
 
 ## Estructura
 
@@ -79,7 +78,7 @@ Crea `content/regulations/{cc}/{slug}.mdx` con frontmatter que valide contra
 
 ## Cita
 
-> Policy Tracker LATAM (2024). _Mapa regulatorio de la tecnología en Latinoamérica_. https://policytracker.lat
+> Policy Tracker LATAM (2026). _Mapa regulatorio de la tecnología en Latinoamérica_. https://policytracker.lat
 
 ## Licencias
 

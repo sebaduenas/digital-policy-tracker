@@ -12,9 +12,10 @@ interface Props {
 }
 
 export function HeroStrides({ totalRegs, topRegulations }: Props) {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
+  const countries = new Set(topRegulations.map((r) => r.country)).size;
   return (
-    <section className="border-b border-border">
+    <section lang={locale} className="border-b border-border">
       <div className="container-app py-16 sm:py-20 lg:py-24">
         <div className="grid lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-16 items-center">
           <div>
@@ -27,6 +28,15 @@ export function HeroStrides({ totalRegs, topRegulations }: Props) {
             </h1>
             <p className="mt-6 text-lg text-fg-muted leading-relaxed max-w-xl">
               {t("hero.subtitle")}
+            </p>
+            <p className="mt-4 text-sm text-fg-muted">
+              <strong className="text-fg tabular-nums">{totalRegs}</strong>{" "}
+              {t("hero.total.unique")}
+              <span className="mx-2 text-fg-muted/40" aria-hidden>
+                ·
+              </span>
+              <strong className="text-fg tabular-nums">{countries}</strong>{" "}
+              {t("hero.total.countries")}
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/regulaciones" className="btn-pill btn-primary">

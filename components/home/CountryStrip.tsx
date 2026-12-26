@@ -7,7 +7,7 @@ import { useLocale } from "@/lib/i18n";
 import { Flag } from "@/components/ui/Flag";
 
 export function CountryStrip({ data }: { data: IndexedRegulation[] }) {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const top = (Object.keys(COUNTRIES) as CountryCode[])
     .map((c) => ({
       code: c,
@@ -21,7 +21,7 @@ export function CountryStrip({ data }: { data: IndexedRegulation[] }) {
     <div className="border-b border-border" style={{ background: "rgb(var(--bg-mint))" }}>
       <div className="container-app py-12 sm:py-16">
         <div className="grid lg:grid-cols-[1fr_1.5fr] gap-10 items-center">
-          <div>
+          <div lang={locale}>
             <h2 className="display-tight text-[2rem] sm:text-[2.5rem] leading-[1.1]">
               {t("country.title.before")}{" "}
               <span style={{ color: "rgb(var(--accent))" }}>
