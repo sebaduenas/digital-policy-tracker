@@ -134,12 +134,6 @@ export default function MetodologiaPage() {
           <Link href="/novedades">Novedades</Link>.
         </p>
         <p>
-          <strong>Cómo se redactan.</strong> Las fichas se preparan con
-          asistencia de inteligencia artificial, que busca, resume y contrasta
-          con la publicación enlazada. Puede haber errores: por eso cada ficha
-          muestra su fuente.
-        </p>
-        <p>
           <strong>Cómo se versionan.</strong> Los cambios de una ficha suben su
           número de versión y su fecha de actualización. Las fichas
           corregidas desde diciembre de 2026 muestran qué decían antes. Si encuentras un error,{" "}
@@ -178,7 +172,8 @@ export default function MetodologiaPage() {
         <h2 id="limitaciones">9. Limitaciones</h2>
         <p>
           Este tracker no constituye asesoría legal. La información publicada
-          puede no estar actualizada respecto a modificaciones recientes. Los
+          puede contener errores o no estar actualizada respecto a
+          modificaciones recientes. Los
           usuarios deben verificar siempre la versión vigente en la fuente
           oficial correspondiente.
         </p>
