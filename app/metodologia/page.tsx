@@ -7,7 +7,7 @@ import { CONFIDENCE } from "@/lib/confianza";
 export const metadata: Metadata = {
   title: "Metodología",
   description:
-    "Criterios de inclusión, taxonomía, fuentes oficiales y política editorial del Digital Policy Tracker LATAM.",
+    "Criterios de inclusión, taxonomía, fuentes oficiales y forma de revisión del Digital Policy Tracker LATAM.",
 };
 
 export default function MetodologiaPage() {
@@ -22,8 +22,8 @@ export default function MetodologiaPage() {
         </h1>
         <p className="mt-3 text-fg-muted leading-relaxed">
           Este documento explica cómo construimos y mantenemos el catálogo:
-          criterios de inclusión, taxonomía, fuentes oficiales, política
-          editorial, niveles de confianza y manejo de errores.
+          criterios de inclusión, taxonomía, fuentes oficiales, búsqueda y
+          revisión, y niveles de confianza.
         </p>
       </header>
 
@@ -80,12 +80,12 @@ export default function MetodologiaPage() {
 
         <h2>5. Fuentes oficiales</h2>
         <p>
-          Cada ficha enlaza la publicación oficial de la norma: diario oficial,
-          base legislativa del Estado, congreso o regulador. Cuando el sitio
-          oficial no se puede leer, usamos otra publicación oficial de la misma
-          norma, por ejemplo WIPO Lex u OEA. Las fuentes secundarias (doctrina,
-          prensa especializada) solo apoyan y quedan indicadas como tales en la
-          lista de fuentes de la ficha.
+          Las fichas enlazan la publicación oficial de la norma: diario oficial,
+          base legislativa del Estado, congreso o regulador. Cuando ese sitio no
+          se puede leer, usamos otra publicación oficial de la misma norma, por
+          ejemplo WIPO Lex u OEA. Si tampoco existe, la ficha se apoya en fuentes
+          secundarias (prensa especializada, estudios), quedan indicadas como
+          tales y su nivel de confianza baja.
         </p>
         <details>
           <summary>Publicaciones oficiales por país</summary>
