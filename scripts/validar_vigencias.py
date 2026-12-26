@@ -14,7 +14,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 FICHAS = RAIZ / "content" / "regulations"
 TIPOS = {"etapa", "plazo", "condicionada"}
 PRECISION = {"dia", "mes", "anio"}
-FUENTES = {"oficial", "secundaria"}
+FUENTES = {"oficial", "secundaria", "ficha"}
 ETAPAS = {
     "sin-ingreso", "ingreso", "comision", "informe",
     "primera-aprobacion", "aprobado", "ley", "archivado",

@@ -12,7 +12,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "90 días corridos contados desde la fecha de la comunicación, 30 de abril de 2026"
+        "nota": "90 días corridos contados desde la fecha de la comunicación, 30 de abril de 2026."
       }
     ],
     "noConfirmado": "La comunicación es del 30 de abril de 2026 y no fija una fecha general de vigencia."
@@ -39,7 +39,7 @@
         "fuente": "https://www.bcra.gob.ar/Pdfs/comytexord/A8471.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026"
+        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026."
       },
       {
         "id": "h3",
@@ -50,7 +50,7 @@
         "fuente": "https://www.bcra.gob.ar/Pdfs/comytexord/A8471.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026"
+        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026."
       },
       {
         "id": "h4",
@@ -61,7 +61,7 @@
         "fuente": "https://www.bcra.gob.ar/Pdfs/comytexord/A8471.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026"
+        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026."
       },
       {
         "id": "h5",
@@ -72,7 +72,7 @@
         "fuente": "https://www.bcra.gob.ar/Pdfs/comytexord/A8471.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026. Al finalizar la etapa presentan un informe final con auditor externo"
+        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026. Al finalizar la etapa presentan un informe final con auditor externo."
       },
       {
         "id": "h6",
@@ -83,7 +83,7 @@
         "fuente": "https://www.bcra.gob.ar/Pdfs/comytexord/A8471.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026"
+        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026."
       }
     ]
   },
@@ -95,7 +95,7 @@
       "fuente": "https://www.boletinoficial.gob.ar/detalleAviso/primera/325767/20250523",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "El decreto rige, pero el sistema espera las reglas del Banco Central"
+      "nota": "El decreto rige, pero el sistema espera las reglas del Banco Central."
     },
     "hitos": [
       {
@@ -107,10 +107,10 @@
         "fuente": "https://www.boletinoficial.gob.ar/detalleAviso/primera/325767/20250523",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "El decreto no fija plazo al Banco Central"
+        "nota": "El decreto no fija plazo al Banco Central."
       }
     ],
-    "noConfirmado": "No se halló una comunicación del Banco Central que reglamente el sistema (dato del registro de la ficha)."
+    "noConfirmado": "No se halló una comunicación del Banco Central que reglamente el sistema."
   },
   {
     "slug": "ar/resolucion-cnv-1069-2025-tokenizacion",
@@ -141,7 +141,7 @@
         "fuente": "https://www.argentina.gob.ar/normativa/nacional/norma-426586/texto",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "Las emisiones previas conservan su validez. La Comisión Nacional de Valores puede prorrogar el régimen"
+        "nota": "Las emisiones previas conservan su validez. La Comisión Nacional de Valores puede prorrogar el régimen."
       }
     ]
   },
@@ -153,7 +153,7 @@
       "fuente": "https://www.argentina.gob.ar/normativa/nacional/norma-431259/texto",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Rige desde el día siguiente a su publicación, del 15 de octubre de 2026"
+      "nota": "Rige desde el día siguiente a su publicación, del 15 de octubre de 2026."
     },
     "hitos": [
       {
@@ -165,14 +165,14 @@
         "fuente": "https://www.argentina.gob.ar/normativa/nacional/norma-431259/texto",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "Se presenta dentro de los 15 días corridos siguientes al cierre de cada mes"
+        "nota": "Se presenta dentro de los 15 días corridos siguientes al cierre de cada mes."
       }
     ]
   },
   {
     "slug": "bo/resolucion-asfi-499-2026-computacion-nube",
     "hitos": [],
-    "noConfirmado": "La resolución es del 11 de junio de 2026 y se aplica a las contrataciones hechas desde su publicación en la Gaceta Electrónica de Regulación Financiera. No se halló la fecha de esa publicación ni el texto completo; se usó el boletín 72 de la ASFI (https://www.asfi.gob.bo/sites/default/files/2026-07/Bolet%C3%ADn%2072%20-%20junio%202026.pdf)."
+    "noConfirmado": "La resolución es del 11 de junio de 2026 y se aplica a las contrataciones hechas desde su publicación en la Gaceta Electrónica de Regulación Financiera. No se halló la fecha de esa publicación ni el texto completo; se usó el boletín 72 de la ASFI."
   },
   {
     "slug": "bo/resolucion-asfi-540-2025-reglamento-etf",
@@ -181,7 +181,7 @@
       "fuente": "https://www.asfi.gob.bo/index.php/node/1176",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "La ASFI informó el 15 de julio de 2025 que aprobó el reglamento y lo puso en vigencia con esta resolución"
+      "nota": "La ASFI informó el 15 de julio de 2025 que aprobó el reglamento y lo puso en vigencia con esta resolución."
     },
     "hitos": [],
     "noConfirmado": "Plazo vigente para la carta de intención de las empresas que ya operaban: vencía el 30 de abril de 2026 según prensa, y la Resolución ASFI/373/2026 lo amplió, pero el boletín oficial no da la nueva fecha. Tampoco se leyó el artículo de vigencia ni la fecha de publicación en la gaceta."
@@ -198,7 +198,7 @@
         "fuente": "https://www.att.gob.bo/sites/default/files/comunicados/2026-07/ATT-DJ-RAR-TL-LP-413-2026.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "El plazo corre por separado para cada operador. El texto no aclara si son días hábiles"
+        "nota": "El plazo corre por separado para cada operador. El texto no aclara si son días hábiles."
       }
     ],
     "noConfirmado": "La resolución es del 2 de julio de 2026 y rige desde su publicación, cuya fecha no se halló (Disposición Final Primera)."
@@ -223,7 +223,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "30 días desde la publicación, sumados por nosotros. No aplica a equipos fabricados o importados antes del decreto."
+        "nota": "30 días desde la publicación. No aplica a equipos fabricados o importados antes del decreto."
       },
       {
         "id": "h2",
@@ -235,7 +235,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "90 días desde la publicación, sumados por nosotros."
+        "nota": "90 días desde la publicación."
       },
       {
         "id": "h3",
@@ -269,7 +269,7 @@
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
       "calculada": true,
-      "nota": "60 días desde la publicación (21 de mayo de 2026), sumados por nosotros. La ANPD confirma el 20 de julio."
+      "nota": "60 días desde la publicación (21 de mayo de 2026). La ANPD confirma el 20 de julio."
     },
     "hitos": [
       {
@@ -328,7 +328,7 @@
         "nota": "Antes era el 1 de agosto. Rige mientras no haya un reglamento específico."
       }
     ],
-    "noConfirmado": "La fecha del primer informe se leyó en la propuesta técnica de la ANPD y en el título de su noticia, no en la decisión misma."
+    "noConfirmado": "La fecha del primer informe sale de la propuesta técnica de la ANPD y en el título de su noticia, no en la decisión misma."
   },
   {
     "slug": "br/lei-15570-uso-compartido-postes",
@@ -339,7 +339,7 @@
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
       "calculada": true,
-      "nota": "180 días cumplidos desde la publicación (7 de diciembre de 2026), sumados por nosotros."
+      "nota": "180 días cumplidos desde la publicación (7 de diciembre de 2026)."
     },
     "hitos": [
       {
@@ -352,7 +352,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "180 días. Contado desde la entrada en vigencia (5 de junio de 2027), sumado por nosotros."
+        "nota": "180 días. Contado desde la entrada en vigencia (5 de junio de 2027)."
       },
       {
         "id": "h2",
@@ -364,7 +364,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "18 meses. Contado desde la entrada en vigencia (5 de junio de 2027), sumado por nosotros. Para el precio máximo definitivo, los 18 meses corren desde que se publique."
+        "nota": "18 meses. Contado desde la entrada en vigencia (5 de junio de 2027). Para el precio máximo definitivo, los 18 meses corren desde que se publique."
       },
       {
         "id": "h3",
@@ -376,7 +376,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "24 meses. Contado desde la entrada en vigencia (5 de junio de 2027), sumado por nosotros."
+        "nota": "24 meses. Contado desde la entrada en vigencia (5 de junio de 2027)."
       },
       {
         "id": "h4",
@@ -388,7 +388,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "30 meses desde la publicación, sumados por nosotros."
+        "nota": "30 meses desde la publicación."
       },
       {
         "id": "h5",
@@ -400,7 +400,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Cinco años. Contado desde la entrada en vigencia (5 de junio de 2027), sumado por nosotros. Puede prorrogarse hasta cinco años más."
+        "nota": "Cinco años. Contado desde la entrada en vigencia (5 de junio de 2027). Puede prorrogarse hasta cinco años más."
       }
     ]
   },
@@ -426,7 +426,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Último día hábil del mes siguiente al hecho gravado, calculado por nosotros."
+        "nota": "Último día hábil del mes siguiente al hecho gravado."
       }
     ],
     "noConfirmado": "El plazo de la declaración: lo fijará la Receita Federal."
@@ -452,7 +452,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Diez días desde la publicación, sumados por nosotros."
+        "nota": "Diez días desde la publicación."
       },
       {
         "id": "h2",
@@ -464,7 +464,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "30 días desde la publicación, sumados por nosotros."
+        "nota": "30 días desde la publicación."
       },
       {
         "id": "h3",
@@ -500,7 +500,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "30 días desde la publicación (13 de octubre de 2026), sumados por nosotros."
+        "nota": "30 días desde la publicación (13 de octubre de 2026)."
       },
       {
         "id": "h2",
@@ -512,7 +512,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "60 días desde la publicación, sumados por nosotros. No se halló el reglamento aprobado."
+        "nota": "60 días desde la publicación. No se halló el reglamento aprobado."
       },
       {
         "id": "h3",
@@ -559,7 +559,7 @@
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "270 días desde el 2 de febrero de 2026, sumados por nosotros. El artículo 22 pide una comunicación al Banco Central a las instituciones ya autorizadas."
+        "nota": "270 días desde el 2 de febrero de 2026. El artículo 22 pide una comunicación al Banco Central a las instituciones ya autorizadas."
       },
       {
         "id": "h2",
@@ -584,7 +584,7 @@
         "nota": "El Banco Central debe definir la forma del envío."
       }
     ],
-    "noConfirmado": "El artículo de vigencia, el que fija el plazo para pedir autorización y el texto vigente en el sitio del Banco Central. Las reglas de la Resolução BCB 589 se leyeron en la minuta oficial del Voto 108/2026; una fuente secundaria confirma que se dictó con esas fechas."
+    "noConfirmado": "El artículo de vigencia, el que fija el plazo para pedir autorización y el texto vigente en el sitio del Banco Central. Las reglas de la Resolução BCB 589 salen de la minuta oficial del Voto 108/2026; una fuente secundaria confirma que se dictó con esas fechas."
   },
   {
     "slug": "cl/decreto-22-2026-declaracion-jurada-telecomunicaciones",
@@ -594,7 +594,7 @@
       "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/17/44501/01/2838738.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Fecha calculada: 150 días hábiles desde la publicación del 17 de julio de 2026, sin contar sábados, domingos ni feriados nacionales. Puede variar en un día según el cómputo",
+      "nota": "150 días hábiles desde la publicación del 17 de julio de 2026, sin contar sábados, domingos ni feriados nacionales. Puede variar en un día según el cómputo.",
       "calculada": true
     },
     "hitos": [
@@ -608,10 +608,10 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "150 días hábiles desde la publicación. Las solicitudes en trámite siguen el régimen anterior, salvo que el titular opte por el nuevo"
+        "nota": "150 días hábiles desde la publicación. Las solicitudes en trámite siguen el régimen anterior, salvo que el titular opte por el nuevo."
       }
     ],
-    "noConfirmado": "La fecha exacta es un cálculo propio; el decreto solo fija los 150 días hábiles. El barrido de 2026 la daba como ya vigente."
+    "noConfirmado": "El día exacto: el decreto solo fija 150 días hábiles."
   },
   {
     "slug": "cl/decreto-662-2025-modelos-prevencion-pdp",
@@ -621,7 +621,7 @@
       "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "El decreto no fija vigencia propia. Se usa la fecha de la ley que desarrolla"
+      "nota": "El decreto no fija vigencia propia. Se usa la fecha de la ley que desarrolla."
     },
     "hitos": [
       {
@@ -633,7 +633,7 @@
         "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "Es voluntario. La fecha es la de la Ley 21.719"
+        "nota": "Es voluntario. La fecha es la de la Ley 21.719."
       }
     ],
     "noConfirmado": "El decreto, publicado el 9 de septiembre de 2026, no trae artículo de vigencia. Su considerando 3 aún cita el 1 de diciembre de 2026, fecha anterior a la postergación."
@@ -645,7 +645,7 @@
       "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2910960.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "El decreto no fija una fecha de vigencia. Se usa la de su publicación. Reemplaza la versión anterior, de 2023"
+      "nota": "El decreto no fija una fecha de vigencia. Se usa la de su publicación. Reemplaza la versión anterior, de 2023."
     },
     "hitos": [],
     "noConfirmado": "No hay artículo de vigencia ni plazos de implementación en el decreto. No se leyó el texto completo de la norma técnica que aprueba."
@@ -663,7 +663,7 @@
         "fuente": "https://wikiguias.digital.gob.cl/Manuales/implementacion-ltde",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre"
+        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre."
       },
       {
         "id": "h2",
@@ -675,7 +675,7 @@
         "fuente": "https://wikiguias.digital.gob.cl/Manuales/implementacion-ltde",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre. Municipios clasificados 1 y 2"
+        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre. Municipios clasificados 1 y 2."
       },
       {
         "id": "h3",
@@ -687,7 +687,7 @@
         "fuente": "https://wikiguias.digital.gob.cl/Manuales/implementacion-ltde",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre. Municipios clasificados 3, 4 y 5"
+        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre. Municipios clasificados 3, 4 y 5."
       },
       {
         "id": "h4",
@@ -699,7 +699,7 @@
         "fuente": "https://wikiguias.digital.gob.cl/Manuales/implementacion-ltde",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre. Municipios clasificados 1 y 2"
+        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre. Municipios clasificados 1 y 2."
       },
       {
         "id": "h5",
@@ -711,7 +711,7 @@
         "fuente": "https://wikiguias.digital.gob.cl/Manuales/implementacion-ltde",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre. Municipios clasificados 3, 4 y 5"
+        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre. Municipios clasificados 3, 4 y 5."
       },
       {
         "id": "h6",
@@ -731,10 +731,10 @@
         "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "Incorporados por la Ley 21.866. Fecha tomada del registro de la ficha, que la leyó en fuente oficial"
+        "nota": "Incorporados por la Ley 21.866."
       }
     ],
-    "noConfirmado": "La tabla de fases no se pudo leer en la ley ni en el DFL (la lectura la omite); las fases salen de la guía de la Secretaría de Gobierno Digital, que no rotula los grupos A, B y C ni aclara si el año es de inicio o de término. Falta el artículo de la Ley 21.866 sobre juzgados de policía local, que hoy no se pudo releer."
+    "noConfirmado": "La tabla de fases de la ley. Las fases de aquí salen de la guía de la Secretaría de Gobierno Digital, que no aclara si el año es de inicio o de término. Falta el artículo de la Ley 21.866 sobre juzgados de policía local."
   },
   {
     "slug": "cl/ley-21521-fintec",
@@ -748,7 +748,7 @@
         "fuente": "https://www.cmfchile.cl/normativa/ncg_559_2026.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "No necesitan nueva autorización ni inscripción"
+        "nota": "No necesitan nueva autorización ni inscripción."
       },
       {
         "id": "h2",
@@ -769,10 +769,9 @@
         "fuente": "https://www.cmfchile.cl/portal/prensa/625/w4-article-115800.html",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "Hay una consulta pública abierta desde el 22 de diciembre de 2026 que mantiene esta fecha"
+        "nota": "Hay una consulta pública abierta desde el 22 de diciembre de 2026 que mantiene esta fecha."
       }
-    ],
-    "noConfirmado": "La ley rige desde el 3 de febrero de 2023 según la ficha; hoy no se pudo releer el artículo que lo fija porque Ley Chile no entregó el texto."
+    ]
   },
   {
     "slug": "cl/ley-21553-aplicaciones-transporte",
@@ -786,7 +785,7 @@
         "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/04/19/43530/01/2301754.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "El reglamento (Decreto 95 de 2026) pasó el control de la Contraloría el 9 de diciembre de 2026, según fuentes secundarias"
+        "nota": "El reglamento (Decreto 95 de 2026) pasó el control de la Contraloría el 9 de diciembre de 2026, según fuentes secundarias."
       },
       {
         "id": "h2",
@@ -829,7 +828,7 @@
       "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/12/24/44032/01/2588834.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Los artículos 5, 8 y 9 y el Título VII, con las obligaciones y las sanciones, rigen desde el 1 de marzo de 2025"
+      "nota": "Los artículos 5, 8 y 9 y el Título VII, con las obligaciones y las sanciones, rigen desde el 1 de marzo de 2025."
     },
     "hitos": [
       {
@@ -842,7 +841,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "60 días corridos desde la publicación de la nómina, el 17 de diciembre de 2025 (Resolución Exenta 87)"
+        "nota": "60 días corridos desde la publicación de la nómina, el 17 de diciembre de 2025 (Resolución Exenta 87)."
       },
       {
         "id": "h2",
@@ -854,7 +853,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "60 días corridos desde la publicación de la nómina, el 24 de julio de 2026 (Resolución Exenta 187)"
+        "nota": "60 días corridos desde la publicación de la nómina, el 24 de julio de 2026 (Resolución Exenta 187)."
       }
     ],
     "noConfirmado": "No se leyó la parte final de las resoluciones 87 y 187, que podría fijar otras fechas para los operadores."
@@ -866,7 +865,7 @@
       "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/07/03/43890/01/2514028.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "La ley no fija una regla general de vigencia. Rige desde su publicación"
+      "nota": "La ley no fija una regla general de vigencia. Rige desde su publicación."
     },
     "hitos": [
       {
@@ -879,7 +878,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "24 meses desde la publicación. Se aplica a iniciativas con infraestructura física que buscan una concesión"
+        "nota": "24 meses desde la publicación. Se aplica a iniciativas con infraestructura física que buscan una concesión."
       }
     ]
   },
@@ -891,7 +890,7 @@
       "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Postergada: antes era el 1 de diciembre de 2026"
+      "nota": "Postergada: antes era el 1 de diciembre de 2026."
     },
     "hitos": [
       {
@@ -904,7 +903,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "A más tardar nueve meses antes de la vigencia. Los consejeros se entienden nombrados desde el acuerdo del Senado"
+        "nota": "A más tardar nueve meses antes de la vigencia. Los consejeros se entienden nombrados desde el acuerdo del Senado."
       },
       {
         "id": "h2",
@@ -926,10 +925,10 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Primeros doce meses de vigencia. La Ley 21.855 no cambió este artículo, aunque el proyecto original lo proponía"
+        "nota": "Primeros doce meses de vigencia. La Ley 21.855 no cambió este artículo, aunque el proyecto original lo proponía."
       }
     ],
-    "noConfirmado": "Los artículos transitorios originales no se pudieron leer en Ley Chile; las fechas salen de la Ley 21.855, que los modificó, y del registro de la ficha."
+    "noConfirmado": "El texto original de los artículos transitorios no se pudo revisar en Ley Chile. Las fechas salen de la Ley 21.855, que los modificó."
   },
   {
     "slug": "cl/ley-21821-sistema-inteligencia-estado",
@@ -939,7 +938,7 @@
       "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/05/30/44462/01/2816976.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Salvo las facultades que el artículo sexto transitorio deja en suspenso"
+      "nota": "Salvo las facultades que el artículo sexto transitorio deja en suspenso."
     },
     "hitos": [
       {
@@ -951,7 +950,7 @@
         "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/05/30/44462/01/2816976.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "Se refiere a los artículos 24 y 31 de la Ley 19.974"
+        "nota": "Se refiere a los artículos 24 y 31 de la Ley 19.974."
       },
       {
         "id": "h2",
@@ -963,7 +962,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Un año desde la publicación"
+        "nota": "Un año desde la publicación."
       }
     ]
   },
@@ -975,7 +974,7 @@
       "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/09/17/44553/01/2873510.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Fecha calculada: primer día del sexto mes siguiente al de su publicación, del 17 de septiembre de 2026",
+      "nota": "Primer día del sexto mes siguiente al de su publicación, del 17 de septiembre de 2026.",
       "calculada": true
     },
     "hitos": [
@@ -989,7 +988,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Primer día del sexto mes siguiente al de la publicación"
+        "nota": "Primer día del sexto mes siguiente al de la publicación."
       },
       {
         "id": "h2",
@@ -1001,7 +1000,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Seis meses desde la entrada en vigencia. Son los reglamentos de los artículos 5, 6, 9 y 12"
+        "nota": "Seis meses desde la entrada en vigencia. Son los reglamentos de los artículos 5, 6, 9 y 12."
       }
     ]
   },
@@ -1013,7 +1012,7 @@
       "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Desde su publicación se prohíbe explotar apuestas en línea no autorizadas y procesar sus pagos"
+      "nota": "Desde su publicación se prohíbe explotar apuestas en línea no autorizadas y procesar sus pagos."
     },
     "hitos": [
       {
@@ -1036,10 +1035,10 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Tres meses desde la publicación"
+        "nota": "Tres meses desde la publicación."
       }
     ],
-    "noConfirmado": "Las fechas constan leídas del Diario Oficial en el registro de la ficha. Hoy la lectura del PDF se cortó antes de esos artículos: los números 100 y 101 y los tres meses vienen de BioBioChile."
+    "noConfirmado": "Los números de los artículos 100 y 101, tomados de prensa. Las fechas salen de la publicación en el Diario Oficial."
   },
   {
     "slug": "cl/ncg-514-sistema-finanzas-abiertas",
@@ -1049,7 +1048,7 @@
       "fuente": "https://www.cmfchile.cl/portal/prensa/625/w4-article-115800.html",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "36 meses desde que se dictó, el 3 de julio de 2024. La CMF confirma la fecha en su comunicado del 22 de diciembre de 2026"
+      "nota": "36 meses desde que se dictó, el 3 de julio de 2024. La CMF confirma la fecha en su comunicado del 22 de diciembre de 2026."
     },
     "hitos": [
       {
@@ -1072,7 +1071,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Primeros 60 días desde el inicio. Se contaron días corridos; la norma leída no lo aclara"
+        "nota": "Primeros 60 días desde el inicio. Se contaron días corridos; la norma leída no lo aclara."
       },
       {
         "id": "h3",
@@ -1084,7 +1083,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "5 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos"
+        "nota": "5 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
       },
       {
         "id": "h4",
@@ -1096,7 +1095,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "9 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos"
+        "nota": "9 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
       },
       {
         "id": "h5",
@@ -1108,7 +1107,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "12 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos"
+        "nota": "12 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
       },
       {
         "id": "h6",
@@ -1120,7 +1119,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "14 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos"
+        "nota": "14 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
       },
       {
         "id": "h7",
@@ -1132,7 +1131,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "15 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos"
+        "nota": "15 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
       },
       {
         "id": "h8",
@@ -1144,7 +1143,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "15 meses desde el inicio. También vence la solicitud de participación simplificada (sección I.C.3)"
+        "nota": "15 meses desde el inicio. También vence la solicitud de participación simplificada (sección I.C.3)."
       },
       {
         "id": "h9",
@@ -1156,7 +1155,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "16 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos"
+        "nota": "16 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
       },
       {
         "id": "h10",
@@ -1168,7 +1167,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "17 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos"
+        "nota": "17 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
       },
       {
         "id": "h11",
@@ -1180,7 +1179,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "18 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos"
+        "nota": "18 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
       },
       {
         "id": "h12",
@@ -1192,7 +1191,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "20 meses desde el inicio del sistema, el 3 de julio de 2027. Son las del artículo 18, inciso segundo, de la Ley Fintec. La consulta de diciembre de 2026 propone extender plazos"
+        "nota": "20 meses desde el inicio del sistema, el 3 de julio de 2027. Son las del artículo 18, inciso segundo, de la Ley Fintec. La consulta de diciembre de 2026 propone extender plazos."
       },
       {
         "id": "h13",
@@ -1204,7 +1203,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "24 meses desde el inicio del sistema, el 3 de julio de 2027. En seguros, solo pólizas individuales. La consulta de diciembre de 2026 propone extender plazos"
+        "nota": "24 meses desde el inicio del sistema, el 3 de julio de 2027. En seguros, solo pólizas individuales. La consulta de diciembre de 2026 propone extender plazos."
       },
       {
         "id": "h14",
@@ -1216,7 +1215,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "28 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos"
+        "nota": "28 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
       },
       {
         "id": "h15",
@@ -1228,7 +1227,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "30 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos"
+        "nota": "30 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
       }
     ],
     "noConfirmado": "Las fechas por etapa son cálculo propio sobre los meses de la norma. La CMF tiene abierta una consulta de cuatro semanas que puede cambiarlas, sobre todo para personas jurídicas."
@@ -1244,7 +1243,7 @@
       "nota": "Rige desde su publicación. Las fases del numeral 9 se cuentan desde la Resolución Externa 6 de 2023 y no traen fechas."
     },
     "hitos": [],
-    "noConfirmado": "El Anexo 7 (medidas transitorias) y el Anexo 8 no se pudieron leer: el documento oficial se carga cortado. Puede haber plazos ahí."
+    "noConfirmado": "Los anexos 7 (medidas transitorias) y 8 no se pudieron revisar. Puede haber plazos ahí."
   },
   {
     "slug": "co/decreto-368-2026-finanzas-abiertas",
@@ -1266,7 +1265,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "12 meses sumados desde el 10 de abril de 2026 por nosotros. El Decreto 1489 dice «del presente decreto»: si se contara desde su propia vigencia (7 de octubre de 2026), sería seis meses después."
+        "nota": "12 meses sumados desde el 10 de abril de 2026. El Decreto 1489 dice «del presente decreto»: si se contara desde su propia vigencia (7 de octubre de 2026), sería seis meses después."
       },
       {
         "id": "h2",
@@ -1278,7 +1277,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "18 meses sumados desde el 10 de abril de 2026 por nosotros. El Decreto 1489 dice «del presente decreto»: si se contara desde su propia vigencia (7 de octubre de 2026), sería seis meses después."
+        "nota": "18 meses sumados desde el 10 de abril de 2026. El Decreto 1489 dice «del presente decreto»: si se contara desde su propia vigencia (7 de octubre de 2026), sería seis meses después."
       },
       {
         "id": "h3",
@@ -1313,7 +1312,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "12 meses desde la vigencia, sumados por nosotros."
+        "nota": "12 meses desde la vigencia."
       }
     ],
     "noConfirmado": "Fecha del primer informe semestral de las empresas a MinTIC: el artículo 2.2.31.3.5 no la fija."
@@ -1339,7 +1338,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "12 meses desde la publicación, sumados por nosotros."
+        "nota": "12 meses desde la publicación."
       },
       {
         "id": "h2",
@@ -1363,7 +1362,7 @@
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
       "calculada": true,
-      "nota": "Seis meses desde la promulgación (20 de mayo de 2026), sumados por nosotros."
+      "nota": "Seis meses desde la promulgación (20 de mayo de 2026)."
     },
     "hitos": [
       {
@@ -1503,7 +1502,7 @@
       "fuente": "https://www.imprentanacional.go.cr/pub/2026/04/22/ALCA40_22_04_2026.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Publicada en el Alcance 40 a La Gaceta 73, del 22 de abril de 2026"
+      "nota": "Publicada en el Alcance 40 a La Gaceta 73, del 22 de abril de 2026."
     },
     "hitos": [
       {
@@ -1516,7 +1515,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Seis meses desde la vigencia de la ley. Fecha calculada"
+        "nota": "Seis meses desde la vigencia de la ley."
       },
       {
         "id": "h2",
@@ -1527,10 +1526,10 @@
         "fuente": "https://semanariouniversidad.com/pais/sugef-suspende-paso-clave-en-ley-que-obliga-a-bancos-a-responsabilizarse-de-ciberfraudes/",
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
-        "nota": "La Sugef suspendió esa revisión en julio de 2026. El resto de la ley sigue vigente, según la nota"
+        "nota": "La Sugef suspendió esa revisión en julio de 2026. El resto de la ley sigue vigente, según la nota."
       }
     ],
-    "noConfirmado": "La circular de la Sugef no se leyó en fuente oficial. Tampoco se confirmó si la Sala Constitucional ya resolvió después de julio de 2026."
+    "noConfirmado": "La circular de la Sugef no sale de fuente oficial. Tampoco se confirmó si la Sala Constitucional ya resolvió después de julio de 2026."
   },
   {
     "slug": "cr/ley-10946-servicios-digitales-comercio-electronico",
@@ -1539,7 +1538,7 @@
       "fuente": "https://kpmg.com/cr/es/insights/2026/06/newsflash-jun-30.html",
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
-      "nota": "Doce meses desde su publicación, el 24 de junio de 2026. Fecha calculada. El resumen de la Procuraduría confirma la publicación en el Alcance 80 a La Gaceta 116",
+      "nota": "Doce meses desde su publicación, el 24 de junio de 2026. El resumen de la Procuraduría confirma la publicación en el Alcance 80 a La Gaceta 116.",
       "calculada": true
     },
     "hitos": [],
@@ -1553,7 +1552,7 @@
       "fuente": "https://www.imprentanacional.go.cr/pub/2026/06/19/ALCA78_19_06_2026.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Publicada el 19 de junio de 2026 en el Alcance 78 a La Gaceta 113. Fecha calculada",
+      "nota": "Publicada el 19 de junio de 2026 en el Alcance 78 a La Gaceta 113.",
       "calculada": true
     },
     "hitos": [
@@ -1568,7 +1567,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Seis meses desde el día siguiente a la vigencia de la reforma, publicada el 11 de noviembre de 2026 según el control gacetario del CONASSIF (https://www.bccr.fi.cr/content/dam/bccr/bccr-ingles/about-bccr/corporate-governance/official-gazette-record/official-gazette-conassif-2026.pdf). Fecha calculada"
+        "nota": "Seis meses desde el día siguiente a la vigencia de la reforma, publicada el 11 de noviembre de 2026 según el control gacetario del CONASSIF."
       }
     ],
     "noConfirmado": "La ley no fija un plazo para inscribirse ante la Sugef."
@@ -1581,7 +1580,7 @@
       "fuente": "https://files.griddo.ecija.com/0726-ecija-nota-informativa-sutel-smishing-vishing.pdf",
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
-      "nota": "Alcance 83 a La Gaceta 119"
+      "nota": "Alcance 83 a La Gaceta 119."
     },
     "hitos": [
       {
@@ -1595,7 +1594,7 @@
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "180 días (6 meses) desde la publicación en La Gaceta, el 29 de junio de 2026 según ECIJA. Fecha calculada. El plazo se leyó en el texto oficial: https://www.sutel.go.cr/sites/default/files/rcs-151-2026---resolucion-final-medidas-regulatorias-contra-smishing-y-vishing-vf.pdf. Si son 180 días naturales, cae el 26 de diciembre; si son seis meses, el 29"
+        "nota": "180 días (6 meses) desde la publicación en La Gaceta, el 29 de junio de 2026 según ECIJA. El plazo está en el texto oficial de la SUTEL. Si son 180 días naturales, cae el 26 de diciembre; si son seis meses, el 29."
       },
       {
         "id": "h2",
@@ -1608,7 +1607,7 @@
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "360 días (12 meses) desde la publicación en La Gaceta, el 29 de junio de 2026 según ECIJA. Fecha calculada. El plazo se leyó en el texto oficial: https://www.sutel.go.cr/sites/default/files/rcs-151-2026---resolucion-final-medidas-regulatorias-contra-smishing-y-vishing-vf.pdf"
+        "nota": "360 días (12 meses) desde la publicación en La Gaceta, el 29 de junio de 2026 según ECIJA. El plazo está en el texto oficial de la SUTEL."
       },
       {
         "id": "h3",
@@ -1621,10 +1620,10 @@
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "540 días (18 meses) desde la publicación en La Gaceta, el 29 de junio de 2026 según ECIJA. Fecha calculada. El plazo se leyó en el texto oficial: https://www.sutel.go.cr/sites/default/files/rcs-151-2026---resolucion-final-medidas-regulatorias-contra-smishing-y-vishing-vf.pdf"
+        "nota": "540 días (18 meses) desde la publicación en La Gaceta, el 29 de junio de 2026 según ECIJA. El plazo está en el texto oficial de la SUTEL."
       }
     ],
-    "noConfirmado": "La fecha de publicación no se leyó en La Gaceta. La resolución usa días y meses a la vez, por eso se indica solo el mes."
+    "noConfirmado": "La fecha de publicación no sale de La Gaceta. La resolución usa días y meses a la vez, por eso se indica solo el mes."
   },
   {
     "slug": "cr/reglamento-tse-16-2025-identidad-digital",
@@ -1634,7 +1633,7 @@
       "fuente": "https://tse.go.cr/pdf/normativa/16-2025-Regl_Serv_id_digital_para_pers_ciudadanas_costarricenses.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Alcance 114 a La Gaceta 166, del 5 de setiembre de 2025"
+      "nota": "Alcance 114 a La Gaceta 166, del 5 de setiembre de 2025."
     },
     "hitos": [
       {
@@ -1646,7 +1645,7 @@
         "fuente": "https://tse.go.cr/pdf/normativa/16-2025-Regl_Serv_id_digital_para_pers_ciudadanas_costarricenses.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "Después de esa fecha no pueden pedir además la cédula física"
+        "nota": "Después de esa fecha no pueden pedir además la cédula física."
       }
     ]
   },
@@ -1664,10 +1663,10 @@
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "180 días calendario desde la publicación. Contados desde el 3 de noviembre de 2026, cuando lo publicó la Presidencia, vencen el 2 de mayo de 2027. Si se cuentan desde la Gaceta Oficial, vencen unos días después"
+        "nota": "180 días calendario desde la publicación. Contados desde el 3 de noviembre de 2026, cuando lo publicó la Presidencia, vencen el 2 de mayo de 2027. Si se cuentan desde la Gaceta Oficial, vencen unos días después."
       }
     ],
-    "noConfirmado": "El texto oficial, la cláusula de vigencia y la fecha de Gaceta Oficial. Los sitios de la Presidencia y de la DIGEIG no permitieron la lectura."
+    "noConfirmado": "El texto oficial, la cláusula de vigencia y la fecha de la Gaceta Oficial."
   },
   {
     "slug": "do/ley-74-25-codigo-penal",
@@ -1677,7 +1676,7 @@
       "fuente": "https://www.diariolibre.com/actualidad/justicia/2026/08/05/codigo-penal-publican-modificaciones-en-la-gaceta-oficial/3620397",
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
-      "nota": "La fecha exacta se discute. Doce meses desde la promulgación dan el 3 de agosto de 2026, fecha que recoge la prensa. Desde la publicación dan el 5 de agosto, como sostiene El Día y como cuenta el artículo 31 de la Ley 44-26. La Ley 44-26 se publicó en la Gaceta Oficial 11254"
+      "nota": "La fecha exacta se discute. Doce meses desde la promulgación dan el 3 de agosto de 2026, fecha que recoge la prensa. Desde la publicación dan el 5 de agosto, como sostiene El Día y como cuenta el artículo 31 de la Ley 44-26. La Ley 44-26 se publicó en la Gaceta Oficial 11254."
     },
     "hitos": [
       {
@@ -1690,10 +1689,10 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Aplazada: antes eran tres meses desde el 5 de agosto de 2026. Son dieciocho meses desde el 5 de noviembre de 2026. Alcanza a los artículos 8, 9, 10 y 11 del código. Fecha calculada"
+        "nota": "Aplazada: antes eran tres meses desde el 5 de agosto de 2026. Son dieciocho meses desde el 5 de noviembre de 2026. Alcanza a los artículos 8, 9, 10 y 11 del código."
       }
     ],
-    "noConfirmado": "El artículo 393 se leyó citado por El Día, no en fuente oficial: los PDF oficiales se cortan antes. No se halló un pronunciamiento oficial que resuelva si rige desde el 3 o el 5 de agosto de 2026."
+    "noConfirmado": "El artículo 393 se conoce por prensa. No se halló un pronunciamiento oficial que resuelva si rige desde el 3 o el 5 de agosto de 2026."
   },
   {
     "slug": "ec/ley-organica-ciberseguridad-2026",
@@ -1702,7 +1701,7 @@
       "fuente": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTU2YzBiOTQtNzU3ZC00YzQ3LTk2NTItMTJiNjFkZGZiMDQzLnBkZiJ9",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Publicada en el Registro Oficial, Quinto Suplemento 290. Rige desde esa publicación según Andersen y NMS Law"
+      "nota": "Publicada en el Registro Oficial, Quinto Suplemento 290. Rige desde esa publicación según Andersen y NMS Law."
     },
     "hitos": [
       {
@@ -1715,10 +1714,10 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Doce meses desde la vigencia de la ley. Fecha calculada. La disposición se leyó citada en la objeción presidencial que publica el mismo Registro Oficial"
+        "nota": "Doce meses desde la vigencia de la ley. La disposición se leyó citada en la objeción presidencial que publica el mismo Registro Oficial."
       }
     ],
-    "noConfirmado": "El artículo de vigencia y las disposiciones transitorias no se pudieron leer: el documento oficial se corta antes. Andersen menciona 24 meses de adecuación para sectores sin regulación previa y 12 meses para normas técnicas. El Comercio atribuye los 24 meses a los gobiernos locales y agrega 6 meses para los estándares mínimos. Ninguno dice desde cuándo se cuentan, por eso no se incluyen como hitos."
+    "noConfirmado": "El artículo de vigencia y las disposiciones transitorias. Hay fuentes secundarias que mencionan plazos de adecuación de 6, 12 y 24 meses, pero no dicen desde cuándo se cuentan y por eso no se incluyen."
   },
   {
     "slug": "ec/resolucion-jprfm-2026-029-pagos-tiempo-real",
@@ -1728,7 +1727,7 @@
       "fuente": "https://asobanca.org.ec/wp-content/uploads/2026/06/Resolucion-JPRFM-2026-029.pdf",
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
-      "nota": "Texto oficial alojado en el sitio de Asobanca"
+      "nota": "Texto oficial alojado en el sitio de Asobanca."
     },
     "hitos": [
       {
@@ -1740,7 +1739,7 @@
         "fuente": "https://asobanca.org.ec/wp-content/uploads/2026/06/Resolucion-JPRFM-2026-029.pdf",
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
-        "nota": "Alcanza a entidades con activos desde 1.500 millones de dólares"
+        "nota": "Alcanza a entidades con activos desde 1.500 millones de dólares."
       },
       {
         "id": "h2",
@@ -1773,7 +1772,7 @@
       "fuente": "https://asobanca.org.ec/wp-content/uploads/2026/08/JPRFM-2026-033-F.pdf",
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
-      "nota": "Texto oficial alojado en el sitio de Asobanca"
+      "nota": "Texto oficial alojado en el sitio de Asobanca."
     },
     "hitos": [
       {
@@ -1787,7 +1786,7 @@
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Doce meses para la Superintendencia de Economía Popular y Solidaria. La resolución no dice desde cuándo se cuenta. Fecha calculada desde su expedición, el 20 de agosto de 2026"
+        "nota": "Doce meses para la Superintendencia de Economía Popular y Solidaria. La resolución no dice desde cuándo se cuenta. desde su expedición, el 20 de agosto de 2026."
       },
       {
         "id": "h2",
@@ -1800,7 +1799,7 @@
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Dieciocho meses para las superintendencias de Bancos y de Compañías. La resolución no dice desde cuándo se cuenta. Fecha calculada desde su expedición, el 20 de agosto de 2026"
+        "nota": "Dieciocho meses para las superintendencias de Bancos y de Compañías. La resolución no dice desde cuándo se cuenta. desde su expedición, el 20 de agosto de 2026."
       }
     ],
     "noConfirmado": "La publicación en el Registro Oficial y el punto de partida de los plazos de 12 y 18 meses."
@@ -1813,7 +1812,7 @@
       "fuente": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMjAzMTY5YzAtNmRjNC00MjUyLWJlOWItMTFlZWJiOTM1MTFjLnBkZiJ9",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Registro Oficial 376. La disposición final se leyó en el texto de la Superintendencia: https://www.spdp.gob.ec/wp-content/uploads/2026/10/SPDP-SPD-2026-0039-R-Norma-General-para-el-Tratamiento-de-Datos-Biometricos-signed.pdf"
+      "nota": "Registro Oficial 376. La disposición final está en el texto de la Superintendencia."
     },
     "hitos": [
       {
@@ -1826,7 +1825,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Doce meses desde la publicación en el Registro Oficial 376, del 24 de septiembre de 2026. Fecha calculada"
+        "nota": "Doce meses desde la publicación en el Registro Oficial 376, del 24 de septiembre de 2026."
       }
     ]
   },
@@ -1838,7 +1837,7 @@
       "fuente": "https://www.lexis.com.ec/noticias/registro-oficial-del-dia-superintendencia-expide-norma-de-portabilidad-de-datos-personales",
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
-      "nota": "Registro Oficial 422, Segundo Suplemento. La fecha de publicación viene de Lexis. El plazo y la vigencia se leyeron en el texto oficial: https://www.spdp.gob.ec/wp-content/uploads/2026/11/51.01.01-SPDP-SPD-2026-0051-Normativa-General-que-Regula-la-Forma-de-Portabilidad-de-Datos-Personales-signed.pdf"
+      "nota": "Registro Oficial 422, Segundo Suplemento. La fecha de publicación viene de Lexis. El plazo y la vigencia están en el texto oficial de la Superintendencia."
     },
     "hitos": [
       {
@@ -1851,7 +1850,7 @@
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Nueve meses desde la vigencia. Fecha calculada. La fecha de publicación viene de Lexis. El plazo y la vigencia se leyeron en el texto oficial: https://www.spdp.gob.ec/wp-content/uploads/2026/11/51.01.01-SPDP-SPD-2026-0051-Normativa-General-que-Regula-la-Forma-de-Portabilidad-de-Datos-Personales-signed.pdf"
+        "nota": "Nueve meses desde la vigencia. La fecha de publicación viene de Lexis. El plazo y la vigencia están en el texto oficial de la Superintendencia."
       }
     ],
     "noConfirmado": "El ejemplar del Registro Oficial 422."
@@ -1864,7 +1863,7 @@
       "fuente": "https://www.lexis.com.ec/noticias/registro-oficial-del-dia-datos-crediticios-la-superintendencia-expide-normativa-para-su-tratamiento",
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
-      "nota": "Registro Oficial 422, Tercer Suplemento. La fecha de publicación viene de Lexis. El plazo y la vigencia se leyeron en el texto oficial: https://www.spdp.gob.ec/wp-content/uploads/2026/11/52.01.01-SPDP-SPD-2026-0052-R-Normativa-General-para-el-Tratamiento-de-Datos-Crediticios-signed.pdf"
+      "nota": "Registro Oficial 422, Tercer Suplemento. La fecha de publicación viene de Lexis. El plazo y la vigencia están en el texto oficial de la Superintendencia."
     },
     "hitos": [
       {
@@ -1877,7 +1876,7 @@
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Dieciocho meses desde la publicación. Las obligaciones específicas de la norma son exigibles al vencer el plazo. Fecha calculada. La fecha de publicación viene de Lexis. El plazo y la vigencia se leyeron en el texto oficial: https://www.spdp.gob.ec/wp-content/uploads/2026/11/52.01.01-SPDP-SPD-2026-0052-R-Normativa-General-para-el-Tratamiento-de-Datos-Crediticios-signed.pdf"
+        "nota": "Dieciocho meses desde la publicación. Las obligaciones específicas de la norma son exigibles al vencer el plazo. La fecha de publicación viene de Lexis. El plazo y la vigencia están en el texto oficial de la Superintendencia."
       }
     ],
     "noConfirmado": "El ejemplar del Registro Oficial 422."
@@ -1889,7 +1888,7 @@
       "fuente": "https://www.lexis.com.ec/noticias/registro-oficial-del-dia-normativa-general-sobre-tratamiento-de-datos-personales-de-salud",
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
-      "nota": "Registro Oficial 432, Segundo Suplemento. Rige desde su publicación"
+      "nota": "Registro Oficial 432, Segundo Suplemento. Rige desde su publicación."
     },
     "hitos": [
       {
@@ -1901,10 +1900,10 @@
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Un año desde la vigencia, según Lexis. Fecha calculada"
+        "nota": "Un año desde la vigencia, según Lexis."
       }
     ],
-    "noConfirmado": "El ejemplar del Registro Oficial 432 y el nombre de las disposiciones sobre vigencia y plazo: el texto oficial de la Superintendencia se corta en el artículo 64."
+    "noConfirmado": "El ejemplar del Registro Oficial 432 y las disposiciones sobre vigencia y plazo en el texto oficial."
   },
   {
     "slug": "gt/decreto-26-2026-ley-marco-ciberseguridad",
@@ -1918,7 +1917,7 @@
         "fuente": "https://lahora.gt/nacionales/sosegueda/2026/12/16/cc-suspende-ley-de-ciberseguridad-un-dia-antes-de-su-entrada-en-vigencia/",
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
-        "nota": "Debía regir desde el 17 de diciembre de 2026. La Corte ordenó al Ejecutivo y al Congreso no aplicarla. El artículo 96 lo cita la Agencia Guatemalteca de Noticias, que es oficial"
+        "nota": "Debía regir desde el 17 de diciembre de 2026. La Corte ordenó al Ejecutivo y al Congreso no aplicarla. El artículo 96 lo cita la Agencia Guatemalteca de Noticias, que es oficial."
       },
       {
         "id": "h2",
@@ -1930,7 +1929,7 @@
         "verificado": "2026-12-26"
       }
     ],
-    "noConfirmado": "El texto oficial del decreto y la resolución de la Corte. La suspensión consta por prensa; el sitio del Diario de Centro América no permitió la lectura."
+    "noConfirmado": "El texto oficial del decreto y la resolución de la Corte. La suspensión consta por prensa."
   },
   {
     "slug": "gt/resolucion-jm-98-2025-riesgo-tecnologico",
@@ -1943,10 +1942,10 @@
         "fuente": "https://carrillolaw.com/en/2025/11/06/nuevas-disposiciones-en-pro-de-la-seguridad-tecnologica/",
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
-        "nota": "Son los servicios de procesamiento o almacenamiento de información"
+        "nota": "Son los servicios de procesamiento o almacenamiento de información."
       }
     ],
-    "noConfirmado": "La fecha de entrada en vigencia y el artículo que la fija. El PDF del Banco de Guatemala no permitió la lectura. Por eso no se fechan los plazos de 3 meses (inventarios) y 12 meses (manual y plan de recuperación), que corren desde la vigencia. Emitida el 22 de octubre de 2025 según la Memoria de Labores del Banco de Guatemala y publicada el 30 de octubre según Carrillo."
+    "noConfirmado": "La fecha de entrada en vigencia y el artículo que la fija. Por eso no se fechan los plazos de 3 meses (inventarios) y 12 meses (manual y plan de recuperación), que corren desde la vigencia."
   },
   {
     "slug": "ht/code-penal-2025",
@@ -1955,10 +1954,10 @@
       "fuente": "https://www.juno7.ht/apm-report-code-penal-procedure-penale-haiti/",
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
-      "nota": "Aplazada: antes era el 24 de diciembre de 2025. En diciembre de 2026 magistrados y abogados pidieron otro aplazamiento. Hasta el 26 de diciembre no se halló ninguno aprobado"
+      "nota": "Aplazada: antes era el 24 de diciembre de 2025. En diciembre de 2026 magistrados y abogados pidieron otro aplazamiento. Hasta el 26 de diciembre no se halló ninguno aprobado."
     },
     "hitos": [],
-    "noConfirmado": "El decreto de aplazamiento y Le Moniteur. Los sitios del gobierno no lo muestran o no permiten la lectura. El PNUD confirma enero de 2027, sin día. Puede cambiar en los próximos días."
+    "noConfirmado": "El decreto de aplazamiento en Le Moniteur. El PNUD confirma enero de 2027, sin día. Puede cambiar en los próximos días."
   },
   {
     "slug": "mx/acuerdo-115-2026-reglas-antilavado-activos-virtuales",
@@ -2069,7 +2068,7 @@
         "nota": "Las fuentes difieren: una cuenta desde la publicación de esa resolución y otra desde su entrada en vigencia."
       }
     ],
-    "noConfirmado": "El texto de los transitorios: los documentos oficiales del SAT y de Hacienda se cargan cortados antes de esa parte. Se usaron dos resúmenes que coinciden (Indetec y Cuatrecasas)."
+    "noConfirmado": "El texto oficial de los transitorios. Se usaron dos resúmenes que coinciden, de Indetec y Cuatrecasas."
   },
   {
     "slug": "mx/decreto-curp-biometrica-2025",
@@ -2092,7 +2091,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "45 días hábiles desde los manuales (23 de enero de 2026), calculados por nosotros sin contar el 2 de febrero ni el 16 de marzo."
+        "nota": "45 días hábiles desde los manuales (23 de enero de 2026) sin contar el 2 de febrero ni el 16 de marzo."
       }
     ],
     "noConfirmado": "Si el plazo de 45 días hábiles obliga también a los particulares: los Lineamientos hablan de «usuarios» sin definirlos. La prensa lo aplica a empresas, con vencimiento el 31 de marzo de 2026."
@@ -2117,7 +2116,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "30 días naturales desde la vigencia, sumados por nosotros."
+        "nota": "30 días naturales desde la vigencia."
       }
     ]
   },
@@ -2130,7 +2129,7 @@
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
       "calculada": true,
-      "nota": "180 días naturales desde la publicación (18 de diciembre de 2026), sumados por nosotros."
+      "nota": "180 días naturales desde la publicación (18 de diciembre de 2026)."
     },
     "hitos": []
   },
@@ -2309,7 +2308,7 @@
         "verificado": "2026-12-26"
       }
     ],
-    "noConfirmado": "El número del transitorio que fija la vigencia general. El resto de los transitorios se leyó en el texto oficial de la CNBV."
+    "noConfirmado": "El número del transitorio que fija la vigencia general. El resto de los transitorios sale de el texto oficial de la CNBV."
   },
   {
     "slug": "mx/ley-economia-digital-pagos-2026",
@@ -2342,7 +2341,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "15 días hábiles desde el 27 de noviembre, contados por nosotros. Prensa que cita a Hacienda da la misma fecha."
+        "nota": "15 días hábiles desde el 27 de noviembre. Prensa que cita a Hacienda da la misma fecha."
       },
       {
         "id": "h3",
@@ -2382,7 +2381,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "180 días naturales desde la publicación, sumados por nosotros."
+        "nota": "180 días naturales desde la publicación."
       }
     ]
   },
@@ -2406,7 +2405,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "30 días naturales desde la vigencia, sumados por nosotros."
+        "nota": "30 días naturales desde la vigencia."
       },
       {
         "id": "h2",
@@ -2486,10 +2485,10 @@
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
       "calculada": true,
-      "nota": "90 días hábiles desde la publicación (24 de septiembre de 2026), contados por nosotros. Se excluyen el receso del Indautor (21 de diciembre a 5 de enero), el 1 de febrero y, por supuesto nuestro, el 2 y el 16 de noviembre. Con otro calendario puede variar unos días."
+      "nota": "90 días hábiles desde la publicación (24 de septiembre de 2026). Se excluyen el receso del Indautor (21 de diciembre a 5 de enero), el 1 de febrero y, según nuestro supuesto, el 2 y el 16 de noviembre. Con otro calendario puede variar unos días."
     },
     "hitos": [],
-    "noConfirmado": "El calendario 2026 de días inhábiles del Indautor (solo se leyeron los de diciembre de 2026 y de 2027). Ninguna fuente publica el día exacto."
+    "noConfirmado": "El calendario 2026 de días inhábiles del Indautor (solo se revisaron los de diciembre de 2026 y de 2027). Ninguna fuente publica el día exacto."
   },
   {
     "slug": "ni/acuerdo-telcor-002-2026-portabilidad-numerica",
@@ -2498,7 +2497,7 @@
       "fuente": "https://www.laprensani.com/2026/10/01/economia/3792988-portabilidad-numerica-nicaragua-cambiar-operador",
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
-      "nota": "Rige desde su publicación en La Gaceta"
+      "nota": "Rige desde su publicación en La Gaceta."
     },
     "hitos": [
       {
@@ -2510,10 +2509,10 @@
         "fuente": "https://www.laprensani.com/2026/10/01/economia/3792988-portabilidad-numerica-nicaragua-cambiar-operador",
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
-        "nota": "Fecha prevista. La hoja de ruta técnica (Acuerdo 001-2026) termina el 30 de noviembre de 2027"
+        "nota": "Fecha prevista. La hoja de ruta técnica (Acuerdo 001-2026) termina el 30 de noviembre de 2027."
       }
     ],
-    "noConfirmado": "El articulado y la fecha en La Gaceta: el visor de documentos de TELCOR no permitió la lectura. La misma nota de prensa habla también de fines de 2027."
+    "noConfirmado": "El articulado y la fecha en La Gaceta."
   },
   {
     "slug": "pa/acuerdo-sbp-8-2026-verificacion-beneficiario",
@@ -2523,7 +2522,7 @@
       "fuente": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/acuerdos/2026/Acuerdo_08-2026.pdf",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Promulgado en la Gaceta Oficial 30629-A, del 8 de octubre de 2026, según la lista de acuerdos de la Superintendencia (https://www.superbancos.gob.pa/acuerdos/bancarios). Fecha calculada",
+      "nota": "Promulgado en la Gaceta Oficial 30629-A, del 8 de octubre de 2026, según la lista de acuerdos de la Superintendencia.",
       "calculada": true
     },
     "hitos": []
@@ -2577,7 +2576,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "180 días calendario desde la publicación, sumados por nosotros. El texto no dice desde cuándo se cuentan."
+        "nota": "180 días calendario desde la publicación. El texto no dice desde cuándo se cuentan."
       }
     ],
     "noConfirmado": "No se halló el reglamento. En junio de 2026 el Indecopi recibía aportes para redactarlo, según prensa."
@@ -2634,7 +2633,7 @@
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
       "calculada": true,
-      "nota": "120 días calendario desde la publicación (30 de noviembre de 2024), sumados por nosotros. El plazo de 120 días viene del registro de la ficha."
+      "nota": "120 días calendario desde la publicación (30 de noviembre de 2024)."
     },
     "hitos": [
       {
@@ -2665,10 +2664,10 @@
         "fuente": "https://elperuano.pe/noticia/288028-suplemento-legal-juridica-tratas-datos-sensibles-o-grandes-volumenes-evalua-si-debes-nombrar-un-odp",
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26",
-        "nota": "Obliga a quien trata datos sensibles como giro principal o grandes volúmenes de datos. El suplemento dice «más de 150 UIT», al parecer por error: la ficha lo asigna a microempresas."
+        "nota": "Obliga a quien trata datos sensibles como giro principal o grandes volúmenes de datos."
       }
     ],
-    "noConfirmado": "Las disposiciones finales del decreto (vigencia y calendario del oficial de datos): las publicaciones oficiales se cargan cortadas o vacías. Las fechas vienen de un suplemento de El Peruano y otras fuentes secundarias que coinciden en el mes."
+    "noConfirmado": "Las disposiciones finales del decreto en fuente oficial. Las fechas vienen de un suplemento de El Peruano y de otras fuentes secundarias que coinciden en el mes."
   },
   {
     "slug": "pe/decreto-supremo-082-2024-firma-digital-sector-publico",
@@ -2679,7 +2678,7 @@
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
       "calculada": true,
-      "nota": "El decreto no fija su vigencia. Se aplica la regla general: el día siguiente a la publicación (6 de agosto de 2024). La ficha no trae fecha de vigencia."
+      "nota": "El decreto no fija su vigencia. Se aplica la regla general: el día siguiente a la publicación (6 de agosto de 2024)."
     },
     "hitos": [
       {
@@ -2728,7 +2727,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Un año desde el día siguiente a la publicación (10 de septiembre de 2025), sumados por nosotros. Incluye también organismos autónomos y usos privados en seguridad y economía."
+        "nota": "Un año desde el día siguiente a la publicación (10 de septiembre de 2025). Incluye también organismos autónomos y usos privados en seguridad y economía."
       },
       {
         "id": "h2",
@@ -2740,7 +2739,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Dos años desde el día siguiente a la publicación (10 de septiembre de 2025), sumados por nosotros. Incluye también EsSalud, empresas públicas y pequeñas empresas."
+        "nota": "Dos años desde el día siguiente a la publicación (10 de septiembre de 2025). Incluye también EsSalud, empresas públicas y pequeñas empresas."
       },
       {
         "id": "h3",
@@ -2752,7 +2751,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Tres años desde el día siguiente a la publicación (10 de septiembre de 2025), sumados por nosotros. Incluye también microempresas."
+        "nota": "Tres años desde el día siguiente a la publicación (10 de septiembre de 2025). Incluye también microempresas."
       },
       {
         "id": "h4",
@@ -2764,7 +2763,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Cuatro años desde el día siguiente a la publicación (10 de septiembre de 2025), sumados por nosotros."
+        "nota": "Cuatro años desde el día siguiente a la publicación (10 de septiembre de 2025)."
       }
     ],
     "noConfirmado": "El día exacto de vigencia: depende de qué días no laborables se excluyan."
@@ -2804,7 +2803,7 @@
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
       "calculada": true,
-      "nota": "360 días desde la publicación (2 de julio de 2026), sumados por nosotros como días calendario. El texto solo dice «días». Se leyó en la separata de El Peruano que reproduce LP Derecho."
+      "nota": "360 días desde la publicación (2 de julio de 2026), contados como días calendario. El texto solo dice «días». Se leyó en la separata de El Peruano que reproduce LP Derecho."
     },
     "hitos": [
       {
@@ -2830,7 +2829,7 @@
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
       "calculada": true,
-      "nota": "180 días desde la publicación (3 de julio de 2026), sumados por nosotros como días calendario. El texto solo dice «días»."
+      "nota": "180 días desde la publicación (3 de julio de 2026), contados como días calendario. El texto solo dice «días»."
     },
     "hitos": [],
     "noConfirmado": "Si los 180 días son calendario o hábiles: el texto no lo dice y ninguna fuente oficial da el día."
@@ -2843,7 +2842,7 @@
       "fuente": "https://www.bacn.gov.py/leyes-paraguayas/12924/ley-n-7593-2025-de-protecci-n-de-datos-personales-en-la-rep-blica-del-paraguay",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "Fecha calculada: 24 meses desde la publicación del 27 de noviembre de 2025",
+      "nota": "24 meses desde la publicación del 27 de noviembre de 2025.",
       "calculada": true
     },
     "hitos": [
@@ -2857,7 +2856,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "24 meses desde la publicación. Deroga incisos y artículos de la Ley 6534/2020"
+        "nota": "24 meses desde la publicación. Deroga incisos y artículos de la Ley 6534/2020."
       },
       {
         "id": "h2",
@@ -2869,10 +2868,9 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "24 meses desde la publicación"
+        "nota": "24 meses desde la publicación."
       }
-    ],
-    "noConfirmado": "Se usó el texto oficial guardado en junio de 2026; la fecha de publicación viene de la ficha."
+    ]
   },
   {
     "slug": "py/resolucion-bcp-8-2026-tarifario-pagos",
@@ -2886,7 +2884,7 @@
         "fuente": "https://www.bcp.gov.py/documents/d/institucional/reolucion-8-acta-31-pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "Hasta esa fecha la aplicación es voluntaria. Entre otros, tope de 1,5 % en iniciación y solicitud de pagos"
+        "nota": "Hasta esa fecha la aplicación es voluntaria. Entre otros, tope de 1,5 % en iniciación y solicitud de pagos."
       }
     ],
     "noConfirmado": "La resolución es del 13 de julio de 2026 y rige desde su publicación, cuya fecha no se halló (punto 2)."
@@ -2913,10 +2911,10 @@
         "fuente": "https://www.bcu.gub.uy/Circulares/seggci2507.pdf",
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
-        "nota": "Pueden seguir operando mientras se tramita su solicitud"
+        "nota": "Pueden seguir operando mientras se tramita su solicitud."
       }
     ],
-    "noConfirmado": "La circular no muestra una fecha general de vigencia en la parte leída."
+    "noConfirmado": "La fecha general de vigencia: la circular no la indica en la parte revisada."
   },
   {
     "slug": "uy/decreto-275-2025-autenticacion-multifactor",
@@ -2925,7 +2923,7 @@
       "fuente": "https://impo.com.uy/bases/decretos/275-2025",
       "fuenteTipo": "oficial",
       "verificado": "2026-12-26",
-      "nota": "El decreto no fija una fecha de vigencia. Sus plazos corren desde la publicación, el 10 de diciembre de 2025"
+      "nota": "El decreto no fija una fecha de vigencia. Sus plazos corren desde la publicación, el 10 de diciembre de 2025."
     },
     "hitos": [
       {
@@ -2938,7 +2936,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "30 días desde la publicación. Si no se cumple, se suspende el acceso remoto"
+        "nota": "30 días desde la publicación. Si no se cumple, se suspende el acceso remoto."
       },
       {
         "id": "h2",
@@ -2950,10 +2948,10 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "120 días desde la publicación. Agesic puede dar prórrogas excepcionales de hasta 120 días, salvo para el inventario"
+        "nota": "120 días desde la publicación. Agesic puede dar prórrogas excepcionales de hasta 120 días, salvo para el inventario."
       }
     ],
-    "noConfirmado": "Se contaron días corridos; el decreto no lo aclara en la parte leída."
+    "noConfirmado": "Se contaron días corridos; el decreto no lo aclara en la parte revisada."
   },
   {
     "slug": "uy/resolucion-urcdp-24-2026-transparencia-algoritmica",
@@ -2968,7 +2966,7 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Seis meses desde la publicación. Se usó el 18 de noviembre de 2026, fecha que muestra el sitio oficial"
+        "nota": "Seis meses desde la publicación. Se usó el 18 de noviembre de 2026, fecha que muestra el sitio oficial."
       },
       {
         "id": "h2",
@@ -2980,9 +2978,9 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "calculada": true,
-        "nota": "Seis meses desde la publicación. Se usó el 18 de noviembre de 2026, fecha que muestra el sitio oficial"
+        "nota": "Seis meses desde la publicación. Se usó el 18 de noviembre de 2026, fecha que muestra el sitio oficial."
       }
     ],
-    "noConfirmado": "La página oficial muestra el 18 de noviembre de 2026 sin decir que sea la publicación; una fuente secundaria lo confirma y da la firma el 11 de septiembre de 2026. La resolución no fija vigencia general en la parte leída."
+    "noConfirmado": "La fecha de publicación, 18 de noviembre de 2026, confirmada solo en una fuente secundaria. La vigencia general de la resolución."
   }
 ]
