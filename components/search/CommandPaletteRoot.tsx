@@ -25,6 +25,10 @@ interface Props {
 
 const NO_ENTRIES: IndexedRegulation[] = [];
 
+// Solo el encabezado del grupo va en mayúsculas pequeñas, no los resultados.
+const GROUP =
+  "px-2 py-1.5 [&_[cmdk-group-heading]]:pb-1 [&_[cmdk-group-heading]]:text-[0.65rem] [&_[cmdk-group-heading]]:uppercase [&_[cmdk-group-heading]]:tracking-wider [&_[cmdk-group-heading]]:text-fg-muted";
+
 export function CommandPaletteRoot({ open, setOpen }: Props) {
   const { data, error } = useStaticJson<IndexedRegulation[]>(
     "/api/indice",
@@ -110,7 +114,7 @@ export function CommandPaletteRoot({ open, setOpen }: Props) {
             {regulations.length > 0 && (
               <Command.Group
                 heading="Regulaciones"
-                className="text-[0.65rem] uppercase tracking-wider text-fg-muted px-2 py-1.5"
+                className={GROUP}
               >
                 {regulations.map((r) => (
                   <Command.Item
@@ -142,10 +146,10 @@ export function CommandPaletteRoot({ open, setOpen }: Props) {
               <>
                 <Command.Group
                   heading="Saltar a país"
-                  className="text-[0.65rem] uppercase tracking-wider text-fg-muted px-2 py-1.5 mt-1"
+                  className={cn(GROUP, "mt-1")}
                 >
                   {Object.entries(COUNTRIES)
-                    .slice(0, 8)
+                    .sort(([, a], [, b]) => a.name.localeCompare(b.name, "es"))
                     .map(([code, c]) => (
                       <Command.Item
                         key={code}
@@ -161,7 +165,7 @@ export function CommandPaletteRoot({ open, setOpen }: Props) {
                 </Command.Group>
                 <Command.Group
                   heading="Materias"
-                  className="text-[0.65rem] uppercase tracking-wider text-fg-muted px-2 py-1.5 mt-1"
+                  className={cn(GROUP, "mt-1")}
                 >
                   {Object.entries(AREAS).map(([slug, a]) => (
                     <Command.Item

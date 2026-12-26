@@ -31,10 +31,21 @@ export function MiniTimeline({
                 "group absolute top-1/2 -translate-y-1/2 -translate-x-1/2",
               )}
               style={{ left: `${pos}%` }}
-              title={`${i.year} · ${i.shortTitle}`}
+              aria-label={`${i.year} · ${i.shortTitle}`}
             >
               <span className="block h-3 w-3 rounded-full bg-accent ring-2 ring-bg" />
-              <span className="absolute left-1/2 -translate-x-1/2 -top-6 whitespace-nowrap rounded bg-bg-elevated border border-border px-1.5 py-0.5 text-[0.65rem] text-fg-muted opacity-0 group-hover:opacity-100 transition-opacity">
+              <span
+                // Oculta con display: si solo fuera transparente, el título
+                // ensancharía la página cerca de los bordes.
+                className={cn(
+                  "absolute -top-6 hidden max-w-[45vw] truncate whitespace-nowrap rounded bg-bg-elevated border border-border px-1.5 py-0.5 text-[0.65rem] text-fg-muted group-hover:block group-focus-visible:block",
+                  pos < 34
+                    ? "left-0"
+                    : pos > 66
+                      ? "right-0"
+                      : "left-1/2 -translate-x-1/2",
+                )}
+              >
                 {i.year} · {i.shortTitle}
               </span>
             </Link>

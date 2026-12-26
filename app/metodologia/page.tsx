@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
-import { AREAS, COUNTRIES } from "@/lib/taxonomy";
+import Link from "next/link";
+import { AREAS, COUNTRIES, type CountryCode } from "@/lib/taxonomy";
+import { FUENTES_OFICIALES } from "@/lib/fuentes";
+import { CONFIDENCE } from "@/lib/confianza";
+import { hayRevisiones } from "@/lib/novedades";
 
 export const metadata: Metadata = {
   title: "Metodología",
   description:
-    "Criterios de inclusión, taxonomía, fuentes oficiales y política editorial del Digital Policy Tracker LATAM.",
+    "Criterios de inclusión, taxonomía, fuentes oficiales y forma de revisión del Digital Policy Tracker LATAM.",
 };
 
 export default function MetodologiaPage() {
@@ -19,8 +23,8 @@ export default function MetodologiaPage() {
         </h1>
         <p className="mt-3 text-fg-muted leading-relaxed">
           Este documento explica cómo construimos y mantenemos el catálogo:
-          criterios de inclusión, taxonomía, fuentes oficiales, política
-          editorial, niveles de confianza y manejo de errores.
+          criterios de inclusión, taxonomía, fuentes oficiales, búsqueda y
+          revisión, y niveles de confianza.
         </p>
       </header>
 
@@ -71,49 +75,90 @@ export default function MetodologiaPage() {
           Cubrimos {Object.keys(COUNTRIES).length} jurisdicciones LATAM. La
           profundidad de cobertura varía según la madurez del ecosistema
           regulatorio nacional y la disponibilidad de fuentes oficiales
-          digitalizadas. Priorizamos en MVP: Chile, Brasil, Argentina, México,
-          Colombia y Perú.
+          digitalizadas. Los países con más fichas no son necesariamente los que
+          más regulan.
         </p>
 
         <h2>5. Fuentes oficiales</h2>
         <p>
-          Cada ficha cita su fuente oficial primaria (texto consolidado o
-          versión publicada en el órgano oficial del Estado correspondiente).
-          Las fuentes secundarias (doctrina, prensa especializada, jurisprudencia)
-          se referencian de forma adicional cuando aportan contexto sustantivo.
+          Las fichas enlazan la publicación oficial de la norma: diario oficial,
+          base legislativa del Estado, congreso o regulador. Cuando ese sitio no
+          se puede leer, usamos otra publicación oficial de la misma norma, por
+          ejemplo WIPO Lex u OEA. Si tampoco existe, la ficha se apoya en fuentes
+          secundarias (prensa especializada, estudios), quedan indicadas como
+          tales y su nivel de confianza baja.
         </p>
+        <details>
+          <summary>Publicaciones oficiales por país</summary>
+          <ul>
+            {(Object.keys(COUNTRIES) as CountryCode[]).map((code) => (
+              <li key={code}>
+                <strong>{COUNTRIES[code].name}</strong>:{" "}
+                {FUENTES_OFICIALES[code].map((f, i) => (
+                  <span key={f.name}>
+                    {i > 0 && ", "}
+                    {f.url ? (
+                      <a href={f.url} target="_blank" rel="noopener noreferrer">
+                        {f.name}
+                      </a>
+                    ) : (
+                      f.name
+                    )}
+                    {f.nota && ` (${f.nota})`}
+                  </span>
+                ))}
+              </li>
+            ))}
+          </ul>
+        </details>
 
-        <h2>6. Política editorial</h2>
-        <ul>
-          <li>Cada ficha tiene un curador identificable.</li>
-          <li>Conflictos de interés se declaran en la sección de cada ficha.</li>
-          <li>
-            Los cambios sustantivos se versionan según semver de la ficha.
-          </li>
-          <li>
-            Los errores reportados se atienden en plazos de 7 días hábiles para
-            confirmación y 30 días para corrección.
-          </li>
-        </ul>
-
-        <h2>7. Niveles de confianza</h2>
+        <h2 id="revision">6. Búsqueda y revisión</h2>
         <p>
-          Cada ficha declara explícitamente su nivel de confianza:
+          <strong>Cómo encontramos normas.</strong> Buscamos por país y por
+          materia en las publicaciones oficiales de la sección anterior y en
+          prensa especializada, que sirve de pista y no de fuente. Cada norma
+          candidata se incluye solo si cumple los criterios de la sección 1 y se
+          confirma en una publicación oficial. Si el sitio oficial no se puede
+          leer, exigimos dos fuentes independientes y la ficha queda con un
+          nivel de confianza menor.
+        </p>
+        <p>
+          <strong>Con qué frecuencia.</strong> No hay una frecuencia fija. El
+          catálogo se cargó entre el 22 de mayo y el 3 de junio de 2026.{" "}
+          {hayRevisiones() && (
+            <>
+              El 26 de diciembre de 2026 se contrastaron las fichas existentes y
+              se agregaron normas que faltaban; la fecha de la última revisión
+              de cada país aparece en <Link href="/paises">Países</Link>.{" "}
+            </>
+          )}
+          Los cambios publicados están en{" "}
+          <Link href="/novedades">Novedades</Link>.
+        </p>
+        <p>
+          <strong>Cómo se redactan.</strong> Las fichas se preparan con
+          asistencia de inteligencia artificial, que busca, resume y contrasta
+          con la publicación enlazada. Puede haber errores: por eso cada ficha
+          muestra su fuente.
+        </p>
+        <p>
+          <strong>Cómo se versionan.</strong> Los cambios de una ficha suben su
+          número de versión y su fecha de actualización. Las fichas
+          corregidas desde diciembre de 2026 muestran qué decían antes. Si encuentras un error,{" "}
+          <a href="mailto:sebastian.duenas@uc.cl">escríbenos</a>.
+        </p>
+
+        <h2 id="confianza">7. Niveles de confianza</h2>
+        <p>
+          Las fichas revisadas desde el 26 de diciembre de 2026 muestran su nivel
+          en el recuadro «Ficha». Las anteriores aún no lo tienen.
         </p>
         <ul>
-          <li>
-            <strong>Alto</strong>: revisión por el editor principal, validación
-            cruzada con doctrina o jurisprudencia y verificación reciente de la
-            URL oficial.
-          </li>
-          <li>
-            <strong>Medio</strong>: revisión por el editor principal y
-            validación con al menos una fuente secundaria.
-          </li>
-          <li>
-            <strong>Bajo</strong>: ficha preliminar pendiente de revisión más
-            exhaustiva.
-          </li>
+          {Object.values(CONFIDENCE).map((c) => (
+            <li key={c.label}>
+              <strong>{c.label}</strong>: {c.description}
+            </li>
+          ))}
         </ul>
 
         <h2>8. Texto oficial integrado</h2>
@@ -145,7 +190,7 @@ export default function MetodologiaPage() {
           origen.
         </p>
 
-        <h2>10. Limitaciones</h2>
+        <h2 id="limitaciones">10. Limitaciones</h2>
         <p>
           Este tracker no constituye asesoría legal. La información publicada
           puede no estar actualizada respecto a modificaciones recientes. Los

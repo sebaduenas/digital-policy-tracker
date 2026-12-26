@@ -13,38 +13,13 @@ import {
 import { RegulationRow } from "@/components/cards/RegulationCard";
 import { MiniTimeline } from "@/components/MiniTimeline";
 import { Flag } from "@/components/ui/Flag";
+import { FUENTES_OFICIALES } from "@/lib/fuentes";
+import { getRevision, type Revision } from "@/lib/novedades";
+import { formatDate } from "@/lib/utils";
 
 interface PageProps {
   params: Promise<{ code: string }>;
 }
-
-const OFFICIAL_SOURCES: Partial<Record<CountryCode, { name: string; url: string }[]>> = {
-  CL: [
-    { name: "BCN — LeyChile", url: "https://www.bcn.cl/leychile" },
-    { name: "Diario Oficial", url: "https://www.diariooficial.interior.gob.cl" },
-  ],
-  BR: [
-    { name: "Planalto", url: "https://www.planalto.gov.br" },
-    { name: "Senado Federal", url: "https://www25.senado.leg.br" },
-  ],
-  AR: [
-    { name: "InfoLEG", url: "https://servicios.infoleg.gob.ar" },
-    { name: "Boletín Oficial", url: "https://www.boletinoficial.gob.ar" },
-  ],
-  CO: [
-    { name: "SUIN Juriscol", url: "https://www.suin-juriscol.gov.co" },
-    { name: "Función Pública", url: "https://www.funcionpublica.gov.co" },
-  ],
-  MX: [
-    { name: "DOF", url: "https://www.dof.gob.mx" },
-    { name: "Cámara de Diputados", url: "https://www.diputados.gob.mx" },
-  ],
-  PE: [
-    { name: "SPIJ", url: "https://spijlibre.minjus.gob.pe" },
-    { name: "Congreso", url: "https://www.congreso.gob.pe" },
-  ],
-  UY: [{ name: "IMPO", url: "https://www.impo.com.uy" }],
-};
 
 export async function generateStaticParams() {
   return Object.keys(COUNTRIES).map((code) => ({ code: code.toLowerCase() }));
@@ -79,7 +54,8 @@ export default async function CountryPage({ params }: PageProps) {
     .filter((x) => x.count > 0)
     .sort((a, b) => b.count - a.count);
 
-  const sources = OFFICIAL_SOURCES[upper];
+  const revision = getRevision(upper);
+  const sources = FUENTES_OFICIALES[upper];
 
   const byStatus = items.reduce<Record<string, number>>((acc, r) => {
     acc[r.status] = (acc[r.status] || 0) + 1;
@@ -102,8 +78,15 @@ export default async function CountryPage({ params }: PageProps) {
         </div>
         <div className="ml-auto text-sm text-fg-muted">
           <strong className="text-fg">{items.length}</strong> ficha
-          {items.length === 1 ? "" : "s"} curada
           {items.length === 1 ? "" : "s"}
+          {revision && (
+            <>
+              {" · "}Última revisión:{" "}
+              <time dateTime={revision.fecha}>
+                {formatDate(revision.fecha)}
+              </time>
+            </>
+          )}
         </div>
       </header>
 
@@ -138,21 +121,32 @@ export default async function CountryPage({ params }: PageProps) {
           <Stat label="Fuentes oficiales">
             <ul className="space-y-1 text-sm">
               {sources.map((s) => (
-                <li key={s.url}>
-                  <a
-                    href={s.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-accent hover:underline"
-                  >
-                    {s.name} <ExternalLink className="h-3 w-3" />
-                  </a>
+                <li key={s.name}>
+                  {s.url ? (
+                    <a
+                      href={s.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-accent hover:underline"
+                    >
+                      {s.name} <ExternalLink className="h-3 w-3" />
+                    </a>
+                  ) : (
+                    <span>{s.name}</span>
+                  )}
+                  {s.nota && (
+                    <span className="block text-xs text-fg-muted">
+                      {s.nota}
+                    </span>
+                  )}
                 </li>
               ))}
             </ul>
           </Stat>
         )}
       </div>
+
+      {revision && <DetalleRevision revision={revision} />}
 
       {items.length > 0 && (
         <section className="mb-10">
@@ -179,6 +173,29 @@ export default async function CountryPage({ params }: PageProps) {
         )}
       </section>
     </div>
+  );
+}
+
+function DetalleRevision({ revision }: { revision: Revision }) {
+  const partes = [
+    [revision.oficial, "contrastadas con una publicación oficial"],
+    [revision.secundaria, "revisadas solo con fuentes secundarias"],
+    [revision.noConfirmadas, "que no se pudieron confirmar"],
+    [revision.sinRevisar, "pendientes de revisión"],
+  ].filter(([n]) => n) as [number, string][];
+  return (
+    <p className="mb-10 text-sm text-fg-muted">
+      En la revisión del {formatDate(revision.fecha)}, de {revision.fichas}{" "}
+      fichas: {partes.map(([n, texto]) => `${n} ${texto}`).join(", ")}.
+      {revision.conDatosPendientes > 0 &&
+        ` En ${revision.conDatosPendientes} queda algún dato por confirmar.`}{" "}
+      <Link
+        href="/metodologia#revision"
+        className="text-accent hover:underline"
+      >
+        Cómo revisamos
+      </Link>
+    </p>
   );
 }
 

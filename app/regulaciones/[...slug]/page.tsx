@@ -7,6 +7,7 @@ import { getIndex } from "@/lib/index";
 import { renderMarkdown } from "@/lib/markdown";
 import { CountryFlag } from "@/components/ui/CountryFlag";
 import { RegulationDetailSidebar } from "@/components/cards/RegulationDetailSidebar";
+import { ChangeLog } from "@/components/cards/ChangeLog";
 import { CitationButtons } from "@/components/cards/CitationButtons";
 import { RelatedRegulations } from "@/components/cards/RelatedRegulations";
 import { OfficialTextSection } from "@/components/cards/OfficialTextSection";
@@ -212,6 +213,8 @@ export default async function RegulationDetail({ params }: PageProps) {
             )}
 
             <RelatedRegulations current={reg} all={all} />
+
+            <ChangeLog slug={reg.slug} />
 
             <div className="mt-8">
               <CitationButtons reg={reg} />

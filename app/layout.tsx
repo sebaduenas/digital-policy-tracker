@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { AppShell } from "@/components/AppShell";
+import { Analytics } from "@/components/Analytics";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -47,6 +48,13 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
   },
+  alternates: {
+    types: {
+      "application/rss+xml": [
+        { url: "/novedades/rss.xml", title: "Policy Tracker LATAM · Novedades" },
+      ],
+    },
+  },
   robots: { index: true, follow: true },
 };
 
@@ -63,6 +71,7 @@ export default function RootLayout({
     <html lang="es" className={`${inter.variable} ${mono.variable}`}>
       <body>
         <AppShell>{children}</AppShell>
+        <Analytics />
       </body>
     </html>
   );
