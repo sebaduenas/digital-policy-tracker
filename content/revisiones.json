@@ -1,1 +1,11 @@
-{}
+{
+ "CL": {
+  "conDatosPendientes": 21,
+  "fecha": "2026-12-26",
+  "fichas": 59,
+  "noConfirmadas": 0,
+  "oficial": 59,
+  "secundaria": 0,
+  "sinRevisar": 0
+ }
+}
