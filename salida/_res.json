@@ -1,0 +1,117 @@
+{
+ "res": [
+  {
+   "n": "ar/comunicacion-bcra-a-7783-ciberresiliencia~r2",
+   "url": "https://www.bcra.gob.ar/Pdfs/comytexord/A7783.pdf",
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 491027,
+   "final": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A7783.pdf"
+  },
+  {
+   "n": "br/anpd-resolucao-4-2023-sancoes~r2",
+   "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-regulamento-de-dosimetria/Resolucaon4CDANPD24.02.2023.pdf/@@display-file/file",
+   "status": 200,
+   "tipo": null,
+   "bytes": 2275781,
+   "final": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-regulamento-de-dosimetria/Resolucaon4CDANPD24.02.2023.pdf/@@display-file/file"
+  },
+  {
+   "n": "cr/estrategia-nacional-ia-2024-2027~r2",
+   "url": "https://www.micitt.go.cr/sites/default/files/2024-10/Estrategia%20Nacional%20de%20Inteligencia%20Artificial%20de%20Costa%20Rica%20ESP.pdf",
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 30000000,
+   "final": "https://www.micitt.go.cr/sites/default/files/2024-10/Estrategia%20Nacional%20de%20Inteligencia%20Artificial%20de%20Costa%20Rica%20ESP.pdf"
+  },
+  {
+   "n": "ec/ley-comercio-electronico-firmas-mensajes-datos~r2",
+   "url": "https://www.gob.ec/sites/default/files/regulations/2018-10/LEY%20DE%20COMERCIO%20ELECTRONICO%2C%20FIRMAS%20Y%20MENSAJES%20DE%20DATOS.pdf",
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 50958,
+   "final": "https://www.gob.ec/sites/default/files/regulations/2018-10/LEY%20DE%20COMERCIO%20ELECTRONICO%2C%20FIRMAS%20Y%20MENSAJES%20DE%20DATOS.pdf"
+  },
+  {
+   "n": "ec/ley-organica-proteccion-datos-personales~r2",
+   "url": "https://www.gob.ec/sites/default/files/regulations/2022-08/Ley-Org%C3%A1nica-Protecci%C3%B3n-Datos-Personales.pdf",
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 256859,
+   "final": "https://www.gob.ec/sites/default/files/regulations/2022-08/Ley-Org%C3%A1nica-Protecci%C3%B3n-Datos-Personales.pdf"
+  },
+  {
+   "n": "ec/proyecto-ley-organica-ia~r2",
+   "url": "https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-19130/2192.%20Proyecto%20de%20Ley%20Org%C3%A1nica%20de%20Regulaci%C3%B3n%20y%20Promoci%C3%B3n%20de%20la%20Inteligencia%20Artificial%20en%20Ecuador%20-pnu%C3%B1ez/pp%20-%20proyecto%20de%20ley%20450889-nu%C3%B1ez.pdf",
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 29004526,
+   "final": "https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-19130/2192.%20Proyecto%20de%20Ley%20Org%C3%A1nica%20de%20Regulaci%C3%B3n%20y%20Promoci%C3%B3n%20de%20la%20Inteligencia%20Artificial%20en%20Ecuador%20-pnu%C3%B1ez/pp%20-%20proyecto%20de%20ley%20450889-nu%C3%B1ez.pdf"
+  },
+  {
+   "n": "pe/decreto-supremo-052-2008-reglamento-firma-digital~r2",
+   "url": "https://cdn.www.gob.pe/uploads/document/file/357172/DS_052-2008-PCM.pdf?v=1567454895",
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 215338,
+   "final": "https://cdn.www.gob.pe/uploads/document/file/357172/DS_052-2008-PCM.pdf?v=1567454895"
+  },
+  {
+   "n": "pe/decreto-supremo-098-2025-modifica-reglamento-gobierno-digital~r2",
+   "url": "https://cdn.www.gob.pe/uploads/document/file/8509285/6999926-1-ds-n-098-2025-pcm.pdf?v=1755566964",
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 4379758,
+   "final": "https://cdn.www.gob.pe/uploads/document/file/8509285/6999926-1-ds-n-098-2025-pcm.pdf?v=1755566964"
+  },
+  {
+   "n": "pe/ley-29733-proteccion-datos-personales~r2",
+   "url": "https://cdn.www.gob.pe/uploads/document/file/272360/Ley%20N%C2%BA%2029733.pdf.pdf?v=1618338779",
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 1792661,
+   "final": "https://cdn.www.gob.pe/uploads/document/file/272360/Ley%20N%C2%BA%2029733.pdf.pdf?v=1618338779"
+  },
+  {
+   "n": "pe/ley-30999-ciberdefensa~r2",
+   "url": "https://cdn.www.gob.pe/uploads/document/file/5858841/5192995-ley-n-30999.pdf?v=1707919507",
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 224303,
+   "final": "https://cdn.www.gob.pe/uploads/document/file/5858841/5192995-ley-n-30999.pdf?v=1707919507"
+  },
+  {
+   "n": "pe/decreto-supremo-016-2024-reglamento-pdp~r2",
+   "url": "https://busquedas.elperuano.pe/api/archivo/file/67-RZusSqtdBYg5FrDDvoc/*/2349653-1.pdf",
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 5446488,
+   "final": "https://busquedas.elperuano.pe/api/archivo/file/67-RZusSqtdBYg5FrDDvoc/*/2349653-1.pdf"
+  },
+  {
+   "n": "pe/decreto-urgencia-007-2020-marco-confianza-digital~r2",
+   "url": "https://busquedas.elperuano.pe/api/archivo/file/0j6EVa_1KEM88FyWzMr-3v/*/1844001-2.pdf",
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 261091,
+   "final": "https://busquedas.elperuano.pe/api/archivo/file/0j6EVa_1KEM88FyWzMr-3v/*/1844001-2.pdf"
+  },
+  {
+   "n": "pe/decreto-legislativo-1182-geolocalizacion~r2",
+   "url": "https://busquedas.elperuano.pe/api/archivo/file/ELbU51XwKZ0BUE-ySjkLCg/*/1268121-3.pdf",
+   "status": 200,
+   "tipo": "application/pdf",
+   "bytes": 785493,
+   "final": "https://busquedas.elperuano.pe/api/archivo/file/ELbU51XwKZ0BUE-ySjkLCg/*/1268121-3.pdf"
+  }
+ ],
+ "robots": {
+  "https://www.bcra.gob.ar": "# BCRA — robots.txt\n# Última revisión: 2026-07-14\n\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /wp-login.php\nDisallow: /xmlrpc.php\nDisallow: /*?q=\n\n# Crawlers de entrenamiento de modelos de IA: permitidos.\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: CCBot\nUser-agent: Meta-ExternalAgent\nUser-agent: Amazonbot\nDisallow:\n\nUser-agent: Bytespider\nDisallow: /\n\nSitemap: https://www.bcra.gob.ar/sitemap_index.xml\n",
+  "https://www.gov.br": "Sitemap: https://www.gov.br/sitemap.xml.gz\n\n# Define access-restrictions for robots/spiders\n# http://www.robotstxt.org/wc/norobots.html\n\n# By default we allow robots to access all areas of our site \n# already accessible to anonymous users\n\nUser-agent: Yandex\nDisallow: /ebserh\nDisallow: /mre\n\n# Add Googlebot-specific syntax extension to exclude forms \n# that are repeated for each piece of content in the site \n# the wildcard is only supported by Googlebot\n# http://www.google.com/support/webmasters/bin/answer.py?answer=40367&ctx=sibling\n\n# User-Agent: Googlebot\n\nUser-Agent: *\nDisallow: /economia/pt-br/internet/*\nDisallow: /*sendto_form$\nDisallow: /*folder_factories$\nDisallow: /ebserh/*?\nDisallow: /ebserh/*atct_album_view$\nDisallow: /ebserh/*folder_summary_view$\nDisallow: /ebserh/*login_form$\nDisallow: /ebserh/*mail_password_form$\nDisallow: /ebserh/@@search\nDisallow: /ebserh/*search_rss$\nDisallow: /ebserh/*summary_view$\nDisallow: /ebserh/*thumbnail_view$\nDisallow: /ebserh/*view$\nDisallow: /ebserh/*@@download/file$\nDisallow: /ebserh/*portal_javascripts*\nDisallow: /ebserh/*portal_css*\nDisallow: /ebserh/*++theme++*\nDisallow: /ebserh/*++resource++*\nDisallow: /ebserh/*@@configuracoes_view*\n",
+  "https://www.micitt.go.cr": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.avif\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /core/*.webp\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.avif\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\nAllow: /profiles/*.webp\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/REA",
+  "https://www.gob.ec": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/README.md\nDisallow: /composer/Plugin/Scaffold/README.md\nDisallow: /composer/Plugin/VendorHa",
+  "https://www.asambleanacional.gob.ec": "# robots.txt - Portal institucional Drupal\n# Optimizado para SEO y rastreo de buscadores\n\nUser-agent: *\n\n# Reducir carga del servidor\nCrawl-delay: 1\n\n# ----------------------------\n# Directorios internos Drupal\n# ----------------------------\n\nDisallow: /includes/\nDisallow: /misc/\nDisallow: /modules/\nDisallow: /profiles/\nDisallow: /scripts/\nDisallow: /themes/\n\n# ----------------------------\n# Archivos sensibles\n# ----------------------------\n\nDisallow: /CHANGELOG.txt\nDisallow: /cron.php\nDisallow: /install.php\nDisallow: /update.php\nDisallow: /xmlrpc.php\n\n# ----------------------------\n# Rutas administrativas\n# ----------------------------\n\nDisallow: /admin/\nDisallow: /user/login/\nDisallow: /user/register/\nDisallow: /user/password/\nDisallow: /search/\nDisallow: /comment/reply/\n\n# ----------------------------\n# Evitar duplicación de contenido\n# ----------------------------\n\nDisallow: /node/\nDisallow: /?q=\n\n# ----------------------------\n# Directorios restringidos\n# ----------------------------\n\nDisallow: /documents/\n\n# ----------------------------\n# Recursos permitidos\n# ----------------------------\n\nAllow: /favicon.ico\nAllow: /sites/default/files/*.png$\nAllow: /sites/default/files/*.jp",
+  "https://cdn.www.gob.pe": "# See http://www.robotstxt.org/robotstxt.html for documentation on how to use the robots.txt file\n#\n# To ban all spiders from the entire site uncomment the next two lines:\nUser-agent: *\nDisallow: /admin/\n\nUser-agent: AhrefsBot\nDisallow: /\n\nSitemap: https://www.gob.pe/sitemaps/sitemap.xml.gz",
+  "https://busquedas.elperuano.pe": "User-agent: *\nAllow: /\n\nSitemap: https://busquedas.elperuano.pe/sitemap.xml\n"
+ }
+}
