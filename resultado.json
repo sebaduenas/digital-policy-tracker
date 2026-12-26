@@ -5,7 +5,7 @@
   "https://policytracker.lat/no-existe-xyz": {
    "st": 404,
    "kb": 0,
-   "s": 0.28,
+   "s": 0.13,
    "desde": []
   }
  },
@@ -17,36 +17,36 @@
  },
  "lentas": [
   [
-   1.91,
-   "https://policytracker.lat/regulaciones?country=CL&area=ciberseguridad"
+   1.85,
+   "https://policytracker.lat/regulaciones?country=BR&area=ciberseguridad"
   ],
   [
-   1.88,
-   "https://policytracker.lat/regulaciones?country=EC&area=soberania"
+   1.79,
+   "https://policytracker.lat/regulaciones?country=CO&area=soberania"
   ],
   [
-   1.86,
-   "https://policytracker.lat/regulaciones?country=CO&area=pdp"
-  ],
-  [
-   1.86,
-   "https://policytracker.lat/regulaciones?country=BR&area=identidad-digital"
+   1.78,
+   "https://policytracker.lat/regulaciones?country=PE&area=propiedad-intelectual"
   ],
   [
    1.77,
-   "https://policytracker.lat/regulaciones?country=CO&area=fintech"
+   "https://policytracker.lat/regulaciones?country=AR&area=plataformas"
   ],
   [
-   1.65,
-   "https://policytracker.lat/regulaciones?country=UY&area=fintech"
+   1.72,
+   "https://policytracker.lat/regulaciones?country=CR&area=fintech"
   ],
   [
-   1.56,
-   "https://policytracker.lat/regulaciones?country=SV&area=soberania"
+   1.72,
+   "https://policytracker.lat/regulaciones?country=AR&area=fintech"
   ],
   [
-   1.4,
-   "https://policytracker.lat/regulaciones?country=PE&area=telecom"
+   1.62,
+   "https://policytracker.lat/regulaciones?country=PA&area=ia"
+  ],
+  [
+   1.59,
+   "https://policytracker.lat/regulaciones?country=GT&area=pdp"
   ]
  ],
  "pesadas": [
@@ -59,18 +59,6 @@
    "https://policytracker.lat/regulaciones"
   ],
   [
-   997,
-   "https://policytracker.lat/"
-  ],
-  [
-   997,
-   "https://policytracker.lat"
-  ],
-  [
-   968,
-   "https://policytracker.lat/dashboard"
-  ],
-  [
    941,
    "https://policytracker.lat/texts/ec/coip-ciberdelitos-2014.txt"
   ],
@@ -79,8 +67,20 @@
    "https://policytracker.lat/regulaciones?country=AR&area=pdp"
   ],
   [
+   917,
+   "https://policytracker.lat/regulaciones?country=CL&area=ciberseguridad"
+  ],
+  [
    916,
    "https://policytracker.lat/regulaciones?country=EC&area=pdp"
+  ],
+  [
+   916,
+   "https://policytracker.lat/regulaciones?country=AR&area=ciberseguridad"
+  ],
+  [
+   914,
+   "https://policytracker.lat/regulaciones?country=PE&area=ciberseguridad"
   ]
  ],
  "fuera_sitemap": [
