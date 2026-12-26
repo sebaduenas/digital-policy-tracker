@@ -16,11 +16,14 @@ export function Topbar({ onOpenSearch }: Props) {
   const [open, setOpen] = useState(false);
   const { t, locale, setLocale } = useLocale();
 
-  const NAV = [
+  const NAV: { href: string; label: string; className?: string }[] = [
     { href: "/regulaciones", label: t("nav.catalog") },
     { href: "/paises", label: t("nav.countries") },
     { href: "/areas", label: t("nav.areas") },
     { href: "/comparar", label: t("nav.compare") },
+    // Con menos ancho no caben: quedan en el pie de página.
+    { href: "/calendario", label: t("nav.calendar"), className: "hidden lg:block" },
+    { href: "/proyectos", label: t("nav.bills"), className: "hidden lg:block" },
     { href: "/dashboard", label: t("nav.dashboard") },
   ];
 
@@ -38,7 +41,7 @@ export function Topbar({ onOpenSearch }: Props) {
       className="sticky top-0 z-40 bg-bg border-b border-border"
     >
       <div className="container-app">
-        <div className="h-[72px] flex items-center gap-3 md:gap-8">
+        <div className="h-[72px] flex items-center gap-3 md:gap-5">
           <Link
             href="/"
             className="shrink-0 hover:opacity-90 transition-opacity"
@@ -60,6 +63,7 @@ export function Topbar({ onOpenSearch }: Props) {
                     active
                       ? "text-fg font-semibold"
                       : "text-fg-muted hover:text-fg",
+                    item.className,
                   )}
                 >
                   {item.label}
@@ -90,7 +94,7 @@ export function Topbar({ onOpenSearch }: Props) {
             </button>
             <Link
               href="/regulaciones"
-              className="hidden sm:inline-flex btn-pill btn-primary ml-1"
+              className="hidden sm:inline-flex lg:hidden xl:inline-flex btn-pill btn-primary ml-1 whitespace-nowrap"
             >
               {t("nav.openCatalog")}
             </Link>

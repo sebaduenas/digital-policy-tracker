@@ -45,6 +45,11 @@ export const CAMBIOS_SITIO: { fecha: string; texto: string }[] = [
   {
     fecha: "2026-12-26",
     texto:
+      "Calendario de vigencias con descarga y suscripción, y seguimiento de proyectos de ley con su etapa y último movimiento.",
+  },
+  {
+    fecha: "2026-12-26",
+    texto:
       "Catálogo con filtro por rango de años y orden por fecha completa de publicación.",
   },
   {

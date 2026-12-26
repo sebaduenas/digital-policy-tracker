@@ -1,0 +1,2986 @@
+[
+  {
+    "slug": "ar/comunicacion-bcra-a-8432-proveedores-servicios-pago",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-07-29",
+        "que": "Los proveedores de pago ya inscriptos terminan de adecuarse a los nuevos requisitos",
+        "base": "Punto 15",
+        "fuente": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A8432.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "90 días corridos contados desde la fecha de la comunicación, 30 de abril de 2026."
+      }
+    ],
+    "noConfirmado": "La comunicación es del 30 de abril de 2026 y no fija una fecha general de vigencia."
+  },
+  {
+    "slug": "ar/comunicacion-bcra-a-8471-riesgo-fraude",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-12-01",
+        "que": "Rigen las reglas generales de gestión del riesgo de fraude, con reporte trimestral al directorio",
+        "base": "Punto 7, sobre los puntos 1 a 4",
+        "fuente": "https://www.bcra.gob.ar/Pdfs/comytexord/A8471.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2026-12-31",
+        "que": "Los proveedores con cuentas de pago deben tener su marco de gestión de riesgos",
+        "base": "Punto 5, etapa a",
+        "fuente": "https://www.bcra.gob.ar/Pdfs/comytexord/A8471.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026."
+      },
+      {
+        "id": "h3",
+        "tipo": "etapa",
+        "fecha": "2027-01-01",
+        "que": "Los demás proveedores de pago deben asignar un responsable, autoevaluarse y mitigar el fraude",
+        "base": "Punto 6",
+        "fuente": "https://www.bcra.gob.ar/Pdfs/comytexord/A8471.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026."
+      },
+      {
+        "id": "h4",
+        "tipo": "plazo",
+        "fecha": "2027-05-31",
+        "que": "Los proveedores con cuentas de pago deben tener documentados sus procesos y controles",
+        "base": "Punto 5, etapa b",
+        "fuente": "https://www.bcra.gob.ar/Pdfs/comytexord/A8471.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026."
+      },
+      {
+        "id": "h5",
+        "tipo": "plazo",
+        "fecha": "2027-08-31",
+        "que": "Los proveedores con cuentas de pago terminan su autoevaluación integral",
+        "base": "Punto 5, etapa c",
+        "fuente": "https://www.bcra.gob.ar/Pdfs/comytexord/A8471.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026. Al finalizar la etapa presentan un informe final con auditor externo."
+      },
+      {
+        "id": "h6",
+        "tipo": "etapa",
+        "fecha": "2027-09-01",
+        "que": "Las reglas de gestión de riesgos rigen por completo para los proveedores con cuentas de pago",
+        "base": "Punto 5, etapa d",
+        "fuente": "https://www.bcra.gob.ar/Pdfs/comytexord/A8471.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "El calendario de los proveedores de pago se repite en la Comunicación A 8518, del 4 de diciembre de 2026."
+      }
+    ]
+  },
+  {
+    "slug": "ar/decreto-353-2025-finanzas-abiertas",
+    "general": {
+      "fecha": "2025-05-23",
+      "base": "Artículo 10",
+      "fuente": "https://www.boletinoficial.gob.ar/detalleAviso/primera/325767/20250523",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "El decreto rige, pero el sistema espera las reglas del Banco Central."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "condicionada",
+        "condicion": "Cuando el Banco Central dicte los parámetros, estándares y requisitos",
+        "que": "El Sistema de Finanzas Abiertas cuenta con reglas para operar",
+        "base": "Artículos 5 y 6",
+        "fuente": "https://www.boletinoficial.gob.ar/detalleAviso/primera/325767/20250523",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "El decreto no fija plazo al Banco Central."
+      }
+    ],
+    "noConfirmado": "No se halló una comunicación del Banco Central que reglamente el sistema."
+  },
+  {
+    "slug": "ar/resolucion-cnv-1069-2025-tokenizacion",
+    "general": {
+      "fecha": "2025-06-14",
+      "base": "Artículo 2 de la Resolución General 1069/2025",
+      "fuente": "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-1069-2025-414017/texto",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-06-12",
+        "que": "El régimen de tokenización se amplía a valores con autorización automática de oferta pública",
+        "base": "Artículo 10 de la Resolución General 1150/2026",
+        "fuente": "https://www.argentina.gob.ar/normativa/nacional/norma-426586/texto",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2027-12-31",
+        "que": "Termina el periodo de prueba y ya no se podrán emitir nuevos valores tokenizados",
+        "base": "Artículo 38 del régimen, sustituido por el artículo 9 de la Resolución General 1150/2026",
+        "fuente": "https://www.argentina.gob.ar/normativa/nacional/norma-426586/texto",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Las emisiones previas conservan su validez. La Comisión Nacional de Valores puede prorrogar el régimen."
+      }
+    ]
+  },
+  {
+    "slug": "ar/resolucion-cnv-1172-2026-psav",
+    "general": {
+      "fecha": "2026-10-16",
+      "base": "Artículo 5",
+      "fuente": "https://www.argentina.gob.ar/normativa/nacional/norma-431259/texto",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Rige desde el día siguiente a su publicación, del 15 de octubre de 2026."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-11-01",
+        "que": "Los proveedores de activos virtuales deben presentar un informe mensual de clientes y saldos",
+        "base": "Artículo 4, que agrega una disposición transitoria a las Normas CNV",
+        "fuente": "https://www.argentina.gob.ar/normativa/nacional/norma-431259/texto",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Se presenta dentro de los 15 días corridos siguientes al cierre de cada mes."
+      }
+    ]
+  },
+  {
+    "slug": "bo/resolucion-asfi-499-2026-computacion-nube",
+    "hitos": [],
+    "noConfirmado": "La resolución es del 11 de junio de 2026 y se aplica a las contrataciones hechas desde su publicación en la Gaceta Electrónica de Regulación Financiera. No se halló la fecha de esa publicación ni el texto completo; se usó el boletín 72 de la ASFI."
+  },
+  {
+    "slug": "bo/resolucion-asfi-540-2025-reglamento-etf",
+    "general": {
+      "fecha": "2025-07-03",
+      "fuente": "https://www.asfi.gob.bo/index.php/node/1176",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "La ASFI informó el 15 de julio de 2025 que aprobó el reglamento y lo puso en vigencia con esta resolución."
+    },
+    "hitos": [],
+    "noConfirmado": "Plazo vigente para la carta de intención de las empresas que ya operaban: vencía el 30 de abril de 2026 según prensa, y la Resolución ASFI/373/2026 lo amplió, pero el boletín oficial no da la nueva fecha. Tampoco se leyó el artículo de vigencia ni la fecha de publicación en la gaceta."
+  },
+  {
+    "slug": "bo/resolucion-att-413-2026-licencia-unica",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "condicionada",
+        "condicion": "90 días después de que la autoridad notifique el instructivo a cada operador",
+        "que": "El operador que aún no pidió migrar a la licencia única debe hacerlo o arriesga perder su licencia",
+        "base": "Disposición Final Tercera del instructivo",
+        "fuente": "https://www.att.gob.bo/sites/default/files/comunicados/2026-07/ATT-DJ-RAR-TL-LP-413-2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "El plazo corre por separado para cada operador. El texto no aclara si son días hábiles."
+      }
+    ],
+    "noConfirmado": "La resolución es del 2 de julio de 2026 y rige desde su publicación, cuya fecha no se halló (Disposición Final Primera)."
+  },
+  {
+    "slug": "br/decreto-12880-reglamento-eca-digital",
+    "general": {
+      "fecha": "2026-03-18",
+      "base": "Artículo 54 del Decreto 12.880/2026",
+      "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12880.htm",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-04-17",
+        "que": "Los equipos con internet para niños deben llevar en el envase el aviso de protección",
+        "base": "Artículo 50",
+        "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12880.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "30 días desde la publicación. No aplica a equipos fabricados o importados antes del decreto."
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2026-06-16",
+        "que": "Se exige autorización judicial para monetizar o impulsar contenido con menores",
+        "base": "Artículo 34, párrafo 2",
+        "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12880.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "90 días desde la publicación."
+      },
+      {
+        "id": "h3",
+        "tipo": "plazo",
+        "fecha": "2027-03-17",
+        "que": "Vence el plazo para adaptar la verificación de edad a la guía de la ANPD",
+        "base": "Artículo 49; decisión del Consejo Director de la ANPD de diciembre de 2026",
+        "fuente": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h4",
+        "tipo": "etapa",
+        "fecha": "2027-03-18",
+        "que": "La ANPD empieza a fiscalizar los sistemas de verificación de edad",
+        "base": "Artículo 49; decisión del Consejo Director de la ANPD de diciembre de 2026",
+        "fuente": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      }
+    ],
+    "noConfirmado": "El texto de la decisión de la ANPD que cambió el calendario de verificación de edad; la fecha viene de su noticia oficial."
+  },
+  {
+    "slug": "br/decreto-12975-deveres-provedores-marco-civil",
+    "general": {
+      "fecha": "2026-07-20",
+      "base": "Artículo 2 del Decreto 12.975/2026",
+      "fuente": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "60 días desde la publicación (21 de mayo de 2026). La ANPD confirma el 20 de julio."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-03-01",
+        "que": "Las plataformas con más de 5 millones de usuarios publican su primer informe anual",
+        "base": "Despacho Decisório CD/ANPD 226/2026",
+        "fuente": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Cubre del 20 de julio al 31 de diciembre de 2026."
+      }
+    ]
+  },
+  {
+    "slug": "br/lei-15211-eca-digital",
+    "general": {
+      "fecha": "2026-03-17",
+      "base": "Artículo 41-A, incorporado por la Lei 15.352/2026",
+      "fuente": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/Lei/L15211.htm",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-09-17",
+        "que": "Los servicios con más de un millón de menores publican su primer informe semestral",
+        "base": "Artículo 31; Despacho Decisório CD/ANPD 122/2026",
+        "fuente": "https://www.gov.br/anpd/pt-br/assuntos/noticias/plataformas-digitais-acessadas-por-criancas-e-adolescentes-precisam-publicar-relatorio-de-transparencia-ate-17-de-setembro/sei_0319781_documento.pdf/@@display-file/file",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2027-03-01",
+        "que": "Vence el informe semestral sobre menores del segundo semestre de 2026",
+        "base": "Artículo 31; Despacho Decisório CD/ANPD 226/2026",
+        "fuente": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Antes era el 1 de febrero."
+      },
+      {
+        "id": "h3",
+        "tipo": "plazo",
+        "fecha": "2027-09-01",
+        "que": "Vence el informe semestral sobre menores del primer semestre de 2027",
+        "base": "Artículo 31; Despacho Decisório CD/ANPD 226/2026",
+        "fuente": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Antes era el 1 de agosto. Rige mientras no haya un reglamento específico."
+      }
+    ],
+    "noConfirmado": "La fecha del primer informe sale de la propuesta técnica de la ANPD y en el título de su noticia, no en la decisión misma."
+  },
+  {
+    "slug": "br/lei-15570-uso-compartido-postes",
+    "general": {
+      "fecha": "2027-06-05",
+      "base": "Artículo 17 de la Lei 15.570/2026",
+      "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15570.htm",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "180 días cumplidos desde la publicación (7 de diciembre de 2026)."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-12-02",
+        "que": "Vence el plazo para pedir la regularización de la ocupación de postes",
+        "base": "Artículo 13",
+        "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15570.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "180 días. Contado desde la entrada en vigencia (5 de junio de 2027)."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2028-12-05",
+        "que": "Los contratos deben ajustarse al precio máximo provisional por uso de postes",
+        "base": "Artículo 10, párrafo 7",
+        "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15570.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "18 meses. Contado desde la entrada en vigencia (5 de junio de 2027). Para el precio máximo definitivo, los 18 meses corren desde que se publique."
+      },
+      {
+        "id": "h3",
+        "tipo": "plazo",
+        "fecha": "2029-06-05",
+        "que": "Terminan los contratos y cesiones de espacio en postes contrarios a la ley",
+        "base": "Artículos 7, párrafo 3, y 8, párrafo 4",
+        "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15570.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "24 meses. Contado desde la entrada en vigencia (5 de junio de 2027)."
+      },
+      {
+        "id": "h4",
+        "tipo": "plazo",
+        "fecha": "2029-06-07",
+        "que": "Vence el plazo de Aneel y Anatel para fijar la metodología de precios",
+        "base": "Artículo 10",
+        "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15570.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "30 meses desde la publicación."
+      },
+      {
+        "id": "h5",
+        "tipo": "plazo",
+        "fecha": "2032-06-05",
+        "que": "Vence el plazo para regularizar las ocupaciones irregulares de postes",
+        "base": "Artículo 11, párrafo 2",
+        "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15570.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Cinco años. Contado desde la entrada en vigencia (5 de junio de 2027). Puede prorrogarse hasta cinco años más."
+      }
+    ]
+  },
+  {
+    "slug": "br/lei-15588-cide-digital",
+    "general": {
+      "fecha": "2027-04-01",
+      "base": "Artículo 40, inciso I, de la Lei 15.588/2026",
+      "fuente": "https://legis.senado.leg.br/norma/44661902/publicacao/44668630",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "La ley rige desde su publicación (16 de diciembre de 2026). La contribución digital produce efectos desde el primer día del cuarto mes siguiente."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-05-31",
+        "que": "Vence el primer pago de la contribución, por los ingresos de abril de 2027",
+        "base": "Artículo 10",
+        "fuente": "https://legis.senado.leg.br/norma/44661902/publicacao/44668630",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Último día hábil del mes siguiente al hecho gravado."
+      }
+    ],
+    "noConfirmado": "El plazo de la declaración: lo fijará la Receita Federal."
+  },
+  {
+    "slug": "br/mp-1394-2026-prohibicion-apuestas",
+    "general": {
+      "fecha": "2026-09-25",
+      "base": "Artículo 30 de la Medida Provisória 1.394/2026",
+      "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Es temporal: vence el 4 de marzo de 2027 si el Congreso no la convierte en ley."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-10-05",
+        "que": "Los sitios de apuestas deben salir de línea y se retira su publicidad",
+        "base": "Artículos 7 y 16, párrafo 2",
+        "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Diez días desde la publicación."
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2026-10-25",
+        "que": "Se extinguen las autorizaciones para explotar apuestas de cuota fija",
+        "base": "Artículo 4",
+        "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "30 días desde la publicación."
+      },
+      {
+        "id": "h3",
+        "tipo": "plazo",
+        "fecha": "2027-03-04",
+        "que": "La medida pierde vigencia si el Congreso no la convierte en ley",
+        "base": "Acto 118/2026 del Presidente del Congreso",
+        "fuente": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Fecha que publica el Congreso, con la prórroga de 60 días y el receso ya contados."
+      }
+    ]
+  },
+  {
+    "slug": "br/mp-1396-2026-autenticacion-llamadas",
+    "general": {
+      "fecha": "2026-10-13",
+      "base": "Artículo 10 de la Medida Provisória 1.396/2026",
+      "fuente": "https://legis.senado.leg.br/norma/44154527/publicacao/44155198",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Rige desde su publicación; la fecha del Diario Oficial consta en la página del Congreso. Es temporal: vence el 22 de marzo de 2027 si el Congreso no la convierte en ley."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-11-12",
+        "que": "Se aplica el límite de llamadas por línea y el bloqueo por uso abusivo",
+        "base": "Artículo 8, párrafo 1",
+        "fuente": "https://legis.senado.leg.br/norma/44154527/publicacao/44155198",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "30 días desde la publicación (13 de octubre de 2026)."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2026-12-12",
+        "que": "Vence el plazo de la Anatel para dictar el reglamento",
+        "base": "Artículo 8",
+        "fuente": "https://legis.senado.leg.br/norma/44154527/publicacao/44155198",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "60 días desde la publicación. No se halló el reglamento aprobado."
+      },
+      {
+        "id": "h3",
+        "tipo": "plazo",
+        "fecha": "2027-03-22",
+        "que": "La medida pierde vigencia si el Congreso no la convierte en ley",
+        "base": "Acto 123/2026 del Presidente del Congreso",
+        "fuente": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175932",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Fecha que publica el Congreso, con la prórroga de 60 días y el receso ya contados."
+      },
+      {
+        "id": "h4",
+        "tipo": "condicionada",
+        "condicion": "Cuando entre en vigencia el reglamento de la Anatel, con los plazos que este fije",
+        "que": "Autenticar llamadas, bloquear las no autenticadas e identificar a las empresas",
+        "base": "Artículo 8, párrafo 2",
+        "fuente": "https://legis.senado.leg.br/norma/44154527/publicacao/44155198",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "La propuesta en consulta, según prensa, fija la autenticación para el 31 de octubre de 2027. No es definitiva."
+      }
+    ],
+    "noConfirmado": "Si la Anatel ya dictó el reglamento: al 26 de diciembre de 2026 solo se halló la consulta pública, en prensa."
+  },
+  {
+    "slug": "br/resolucao-bcb-520-2025-ativos-virtuais",
+    "general": {
+      "fecha": "2026-02-02",
+      "fuente": "https://www.machadomeyer.com.br/inteligencia-juridica/bancario-seguros-e-financeiro/bcb-regulamenta-o-mercado-de-ativos-virtuais-no-brasil",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "nota": "Coincide con el Voto 108/2026 del Banco Central: 270 días desde esa fecha llevan al 30 de octubre de 2026."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-10-30",
+        "que": "Las prestadoras que ya operaban debían pedir autorización o traspasar sus clientes",
+        "base": "Artículos 22 y 23",
+        "fuente": "https://www.migalhas.com.br/arquivos/2025/11/23462FAD2E8205_Resolucao520.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "270 días desde el 2 de febrero de 2026. El artículo 22 pide una comunicación al Banco Central a las instituciones ya autorizadas."
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2026-11-06",
+        "que": "Los bancos no pueden operar activos virtuales con prestadoras sin autorización",
+        "base": "Artículo 91, modificado por la Resolução BCB 589/2026",
+        "fuente": "https://normativos.bcb.gov.br/Votos/BCB/2026108/Voto_do_BC_108_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Antes era el 30 de octubre de 2026."
+      },
+      {
+        "id": "h3",
+        "tipo": "etapa",
+        "fecha": "2027-01-01",
+        "que": "Se informan al Banco Central saldos, custodia, pruebas de reservas y staking",
+        "base": "Artículos 88, inciso III, 90-A y 90-B, según la Resolução BCB 589/2026",
+        "fuente": "https://normativos.bcb.gov.br/Votos/BCB/2026108/Voto_do_BC_108_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "El Banco Central debe definir la forma del envío."
+      }
+    ],
+    "noConfirmado": "El artículo de vigencia, el que fija el plazo para pedir autorización y el texto vigente en el sitio del Banco Central. Las reglas de la Resolução BCB 589 salen de la minuta oficial del Voto 108/2026; una fuente secundaria confirma que se dictó con esas fechas."
+  },
+  {
+    "slug": "cl/decreto-22-2026-declaracion-jurada-telecomunicaciones",
+    "general": {
+      "fecha": "2027-02-19",
+      "base": "Artículo primero transitorio",
+      "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/17/44501/01/2838738.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "150 días hábiles desde la publicación del 17 de julio de 2026, sin contar sábados, domingos ni feriados nacionales. Puede variar en un día según el cómputo.",
+      "calculada": true
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2027-02-19",
+        "que": "Las obras de telecomunicaciones de bajo riesgo pasan de autorización a declaración jurada",
+        "base": "Artículo primero transitorio",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/17/44501/01/2838738.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "150 días hábiles desde la publicación. Las solicitudes en trámite siguen el régimen anterior, salvo que el titular opte por el nuevo."
+      }
+    ],
+    "noConfirmado": "El día exacto: el decreto solo fija 150 días hábiles."
+  },
+  {
+    "slug": "cl/decreto-662-2025-modelos-prevencion-pdp",
+    "general": {
+      "fecha": "2027-10-15",
+      "base": "Artículo primero transitorio de la Ley 21.719, modificado por la Ley 21.855",
+      "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "El decreto no fija vigencia propia. Se usa la fecha de la ley que desarrolla."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2027-10-15",
+        "que": "Las organizaciones pueden usar el modelo de prevención de infracciones y pedir su certificación",
+        "base": "Artículo 49 de la Ley 19.628, incorporado por la Ley 21.719",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Es voluntario. La fecha es la de la Ley 21.719."
+      }
+    ],
+    "noConfirmado": "El decreto, publicado el 9 de septiembre de 2026, no trae artículo de vigencia. Su considerando 3 aún cita el 1 de diciembre de 2026, fecha anterior a la postergación."
+  },
+  {
+    "slug": "cl/decreto-exento-74-2026-estandares-informacion-salud",
+    "general": {
+      "fecha": "2026-12-09",
+      "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2910960.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "El decreto no fija una fecha de vigencia. Se usa la de su publicación. Reemplaza la versión anterior, de 2023."
+    },
+    "hitos": [],
+    "noConfirmado": "No hay artículo de vigencia ni plazos de implementación en el decreto. No se leyó el texto completo de la norma técnica que aprueba."
+  },
+  {
+    "slug": "cl/ley-21180-transformacion-digital-estado",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-01-01",
+        "precision": "anio",
+        "que": "Ministerios y servicios: notificaciones y expedientes electrónicos, y digitalización de papeles",
+        "base": "DFL 1 de 2020, artículo 7, con la tabla reemplazada por la Ley 21.464",
+        "fuente": "https://wikiguias.digital.gob.cl/Manuales/implementacion-ltde",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre."
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2026-01-01",
+        "precision": "anio",
+        "que": "Gobiernos regionales y municipios grandes: expedientes electrónicos y digitalización de papeles",
+        "base": "DFL 1 de 2020, artículo 7, con la tabla reemplazada por la Ley 21.464",
+        "fuente": "https://wikiguias.digital.gob.cl/Manuales/implementacion-ltde",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre. Municipios clasificados 1 y 2."
+      },
+      {
+        "id": "h3",
+        "tipo": "etapa",
+        "fecha": "2026-01-01",
+        "precision": "anio",
+        "que": "Demás municipios: expedientes electrónicos e interoperabilidad",
+        "base": "DFL 1 de 2020, artículo 7, con la tabla reemplazada por la Ley 21.464",
+        "fuente": "https://wikiguias.digital.gob.cl/Manuales/implementacion-ltde",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre. Municipios clasificados 3, 4 y 5."
+      },
+      {
+        "id": "h4",
+        "tipo": "etapa",
+        "fecha": "2027-01-01",
+        "precision": "anio",
+        "que": "Gobiernos regionales y municipios grandes: notificaciones electrónicas",
+        "base": "DFL 1 de 2020, artículo 7, con la tabla reemplazada por la Ley 21.464",
+        "fuente": "https://wikiguias.digital.gob.cl/Manuales/implementacion-ltde",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre. Municipios clasificados 1 y 2."
+      },
+      {
+        "id": "h5",
+        "tipo": "etapa",
+        "fecha": "2027-01-01",
+        "precision": "anio",
+        "que": "Demás municipios: notificaciones electrónicas y digitalización de papeles",
+        "base": "DFL 1 de 2020, artículo 7, con la tabla reemplazada por la Ley 21.464",
+        "fuente": "https://wikiguias.digital.gob.cl/Manuales/implementacion-ltde",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "La guía oficial fija la fase por año. Según el artículo 7 del DFL 1 de 2020, cada año va del 1 de enero al 31 de diciembre. Municipios clasificados 3, 4 y 5."
+      },
+      {
+        "id": "h6",
+        "tipo": "plazo",
+        "fecha": "2027-12-31",
+        "que": "Todos los órganos de la administración del Estado deben cumplir la ley por completo",
+        "base": "Ley 21.464, artículo 2",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2022/06/09/43274-B/01/2142431.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h7",
+        "tipo": "plazo",
+        "fecha": "2029-01-01",
+        "que": "Vence el plazo de los juzgados de policía local para incorporarse a la tramitación electrónica",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Incorporados por la Ley 21.866."
+      }
+    ],
+    "noConfirmado": "La tabla de fases de la ley. Las fases de aquí salen de la guía de la Secretaría de Gobierno Digital, que no aclara si el año es de inicio o de término. Falta el artículo de la Ley 21.866 sobre juzgados de policía local."
+  },
+  {
+    "slug": "cl/ley-21521-fintec",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-02-09",
+        "que": "Entidades ya fiscalizadas deben avisar a la CMF antes de prestar servicios fintec",
+        "base": "NCG 559, numerales 1 y 2",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_559_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "No necesitan nueva autorización ni inscripción."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2026-04-30",
+        "que": "Las entidades fiscalizadas que ya prestaban servicios fintec debían informarlo a la CMF",
+        "base": "NCG 559, numeral 2",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_559_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h3",
+        "tipo": "etapa",
+        "fecha": "2027-07-03",
+        "que": "Comienza el Sistema de Finanzas Abiertas, por etapas según la institución",
+        "base": "NCG 514, sección V.F, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/portal/prensa/625/w4-article-115800.html",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Hay una consulta pública abierta desde el 22 de diciembre de 2026 que mantiene esta fecha."
+      }
+    ]
+  },
+  {
+    "slug": "cl/ley-21553-aplicaciones-transporte",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "condicionada",
+        "condicion": "30 días después de que el reglamento termine su tramitación y se publique",
+        "que": "Entrada en vigencia de la norma",
+        "base": "Artículo primero transitorio",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/04/19/43530/01/2301754.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "El reglamento (Decreto 95 de 2026) pasó el control de la Contraloría el 9 de diciembre de 2026, según fuentes secundarias."
+      },
+      {
+        "id": "h2",
+        "tipo": "condicionada",
+        "condicion": "6 meses después de que la ley entre en vigencia",
+        "que": "Vence el plazo de las empresas para inscribir a sus conductores y vehículos",
+        "base": "Artículo segundo transitorio",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/04/19/43530/01/2301754.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h3",
+        "tipo": "condicionada",
+        "condicion": "Al terminar esos 6 meses y durante 18 meses",
+        "que": "Se suspende la inscripción de nuevos conductores, salvo reemplazos",
+        "base": "Artículo segundo transitorio",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/04/19/43530/01/2301754.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h4",
+        "tipo": "condicionada",
+        "condicion": "12 meses después de que la ley entre en vigencia",
+        "que": "Los conductores de aplicaciones deben tener licencia profesional",
+        "base": "Artículo tercero transitorio",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/04/19/43530/01/2301754.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      }
+    ],
+    "noConfirmado": "No se halló la publicación del Decreto 95 de 2026 en el Diario Oficial al 26 de diciembre de 2026. Si ya se publicó, hay que fijar las fechas."
+  },
+  {
+    "slug": "cl/ley-21663-marco-ciberseguridad",
+    "general": {
+      "fecha": "2025-01-01",
+      "base": "Artículo 2 del DFL 1-21.663 de 2024",
+      "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/12/24/44032/01/2588834.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Los artículos 5, 8 y 9 y el Título VII, con las obligaciones y las sanciones, rigen desde el 1 de marzo de 2025."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-02-15",
+        "que": "Operadores vitales de la primera nómina: designar delegado de ciberseguridad",
+        "base": "Instrucción General 3 de la ANCI, artículo noveno",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/26/44333-B/01/2747331.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "60 días corridos desde la publicación de la nómina, el 17 de diciembre de 2025 (Resolución Exenta 87)."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2026-09-22",
+        "que": "Operadores vitales de la segunda nómina: designar delegado de ciberseguridad",
+        "base": "Instrucción General 3 de la ANCI, artículo noveno",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/26/44333-B/01/2747331.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "60 días corridos desde la publicación de la nómina, el 24 de julio de 2026 (Resolución Exenta 187)."
+      }
+    ],
+    "noConfirmado": "No se leyó la parte final de las resoluciones 87 y 187, que podría fijar otras fechas para los operadores."
+  },
+  {
+    "slug": "cl/ley-21678-internet-servicio-publico",
+    "general": {
+      "fecha": "2024-07-03",
+      "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/07/03/43890/01/2514028.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "La ley no fija una regla general de vigencia. Rige desde su publicación."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-07-03",
+        "que": "Proyectos con subsidio de telecomunicaciones deben tener un informe social favorable",
+        "base": "Artículo cuarto transitorio, sobre el inciso final del artículo 28 C de la Ley 18.168",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/07/03/43890/01/2514028.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "24 meses desde la publicación. Se aplica a iniciativas con infraestructura física que buscan una concesión."
+      }
+    ]
+  },
+  {
+    "slug": "cl/ley-21719-proteccion-datos-personales",
+    "general": {
+      "fecha": "2027-10-15",
+      "base": "Artículo primero transitorio de la Ley 21.719, modificado por el artículo único, numeral 2, de la Ley 21.855",
+      "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Postergada: antes era el 1 de diciembre de 2026."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-01-15",
+        "que": "Debe estar hecha la primera designación del Consejo Directivo de la Agencia",
+        "base": "Artículo cuarto transitorio, modificado por el artículo único, numeral 3, de la Ley 21.855",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "A más tardar nueve meses antes de la vigencia. Los consejeros se entienden nombrados desde el acuerdo del Senado."
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2027-10-15",
+        "que": "Rigen los nuevos derechos, deberes y sanciones, y la Agencia comienza a fiscalizar",
+        "base": "Artículo primero transitorio",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h3",
+        "tipo": "plazo",
+        "fecha": "2028-10-15",
+        "que": "Termina el primer año en que las empresas de menor tamaño reciben amonestación escrita",
+        "base": "Artículo sexto transitorio",
+        "fuente": "https://www.camara.cl/verDoc.aspx?prmID=18854&prmTIPO=INICIATIVA",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Primeros doce meses de vigencia. La Ley 21.855 no cambió este artículo, aunque el proyecto original lo proponía."
+      }
+    ],
+    "noConfirmado": "El texto original de los artículos transitorios no se pudo revisar en Ley Chile. Las fechas salen de la Ley 21.855, que los modificó."
+  },
+  {
+    "slug": "cl/ley-21821-sistema-inteligencia-estado",
+    "general": {
+      "fecha": "2026-05-30",
+      "base": "Artículo segundo transitorio",
+      "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/05/30/44462/01/2816976.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Salvo las facultades que el artículo sexto transitorio deja en suspenso."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "condicionada",
+        "condicion": "Cuando la primera promoción de funcionarios de la Agencia Nacional de Inteligencia termine sus cursos",
+        "que": "Rigen los procedimientos especiales, como intervenir comunicaciones, y los agentes encubiertos",
+        "base": "Artículo sexto transitorio",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/05/30/44462/01/2816976.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Se refiere a los artículos 24 y 31 de la Ley 19.974."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2027-05-30",
+        "que": "Vence el plazo para dictar los reglamentos de la ley",
+        "base": "Artículo quinto transitorio",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/05/30/44462/01/2816976.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Un año desde la publicación."
+      }
+    ]
+  },
+  {
+    "slug": "cl/ley-21838-transferencia-tecnologica",
+    "general": {
+      "fecha": "2027-03-01",
+      "base": "Artículo primero transitorio",
+      "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/09/17/44553/01/2873510.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Primer día del sexto mes siguiente al de su publicación, del 17 de septiembre de 2026.",
+      "calculada": true
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2027-03-01",
+        "que": "Rigen las reglas sobre titularidad y transferencia de resultados con fondos públicos",
+        "base": "Artículo primero transitorio",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/09/17/44553/01/2873510.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Primer día del sexto mes siguiente al de la publicación."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2027-09-01",
+        "que": "Vence el plazo para dictar los reglamentos, incluido el del repositorio público",
+        "base": "Artículo segundo transitorio",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/09/17/44553/01/2873510.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Seis meses desde la entrada en vigencia. Son los reglamentos de los artículos 5, 6, 9 y 12."
+      }
+    ]
+  },
+  {
+    "slug": "cl/ley-21866-prohibicion-apuestas-en-linea",
+    "general": {
+      "fecha": "2026-12-24",
+      "base": "Artículo 101",
+      "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Desde su publicación se prohíbe explotar apuestas en línea no autorizadas y procesar sus pagos."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-12-24",
+        "que": "Se prohíben las apuestas en línea no autorizadas y que bancos y tarjetas procesen sus pagos",
+        "base": "Artículo 101",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2027-03-24",
+        "que": "Se prohíbe publicitar apuestas en línea en recintos deportivos y en la ropa de deportistas",
+        "base": "Artículo 100",
+        "fuente": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Tres meses desde la publicación."
+      }
+    ],
+    "noConfirmado": "Los números de los artículos 100 y 101, tomados de prensa. Las fechas salen de la publicación en el Diario Oficial."
+  },
+  {
+    "slug": "cl/ncg-514-sistema-finanzas-abiertas",
+    "general": {
+      "fecha": "2027-07-03",
+      "base": "NCG 514, sección V.F, modificada por la NCG 569",
+      "fuente": "https://www.cmfchile.cl/portal/prensa/625/w4-article-115800.html",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "36 meses desde que se dictó, el 3 de julio de 2024. La CMF confirma la fecha en su comunicado del 22 de diciembre de 2026."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2027-07-03",
+        "que": "Comienza el Sistema de Finanzas Abiertas y corren los plazos de cada institución",
+        "base": "NCG 514, sección V.F, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/portal/prensa/625/w4-article-115800.html",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2027-09-01",
+        "que": "Bancos y emisores de tarjetas deben pedir su incorporación a la nómina del sistema",
+        "base": "NCG 514, sección I.E.2, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Primeros 60 días desde el inicio. Se contaron días corridos; la norma leída no lo aclara."
+      },
+      {
+        "id": "h3",
+        "tipo": "etapa",
+        "fecha": "2027-12-03",
+        "que": "Bancos y emisores de tarjetas comparten condiciones generales y canales de atención",
+        "base": "NCG 514, sección V.D, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "5 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
+      },
+      {
+        "id": "h4",
+        "tipo": "etapa",
+        "fecha": "2028-04-03",
+        "que": "Bancos y emisores de tarjetas comparten datos de clientes personas naturales",
+        "base": "NCG 514, sección V.D, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "9 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
+      },
+      {
+        "id": "h5",
+        "tipo": "etapa",
+        "fecha": "2028-07-03",
+        "que": "Bancos y emisores de tarjetas: datos de empresas y pagos únicos de personas naturales",
+        "base": "NCG 514, sección V.D, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "12 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
+      },
+      {
+        "id": "h6",
+        "tipo": "etapa",
+        "fecha": "2028-09-03",
+        "que": "Bancos y emisores de tarjetas: pagos recurrentes de personas naturales",
+        "base": "NCG 514, sección V.D, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "14 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
+      },
+      {
+        "id": "h7",
+        "tipo": "etapa",
+        "fecha": "2028-10-03",
+        "que": "Bancos y emisores de tarjetas: pagos únicos de empresas con mandato simple",
+        "base": "NCG 514, sección V.D, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "15 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
+      },
+      {
+        "id": "h8",
+        "tipo": "plazo",
+        "fecha": "2028-10-03",
+        "que": "Las demás instituciones proveedoras deben pedir su incorporación a la nómina",
+        "base": "NCG 514, sección I.E.2, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "15 meses desde el inicio. También vence la solicitud de participación simplificada (sección I.C.3)."
+      },
+      {
+        "id": "h9",
+        "tipo": "etapa",
+        "fecha": "2028-11-03",
+        "que": "Bancos y emisores de tarjetas: pagos recurrentes de empresas con mandato simple",
+        "base": "NCG 514, sección V.D, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "16 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
+      },
+      {
+        "id": "h10",
+        "tipo": "etapa",
+        "fecha": "2028-12-03",
+        "que": "Bancos y emisores de tarjetas: pagos únicos de empresas con mandato múltiple",
+        "base": "NCG 514, sección V.D, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "17 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
+      },
+      {
+        "id": "h11",
+        "tipo": "etapa",
+        "fecha": "2029-01-03",
+        "que": "Bancos y emisores de tarjetas: pagos recurrentes de empresas con mandato múltiple",
+        "base": "NCG 514, sección V.D, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "18 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
+      },
+      {
+        "id": "h12",
+        "tipo": "etapa",
+        "fecha": "2029-03-03",
+        "que": "Las demás instituciones comparten condiciones generales y canales de atención",
+        "base": "NCG 514, sección V.D, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "20 meses desde el inicio del sistema, el 3 de julio de 2027. Son las del artículo 18, inciso segundo, de la Ley Fintec. La consulta de diciembre de 2026 propone extender plazos."
+      },
+      {
+        "id": "h13",
+        "tipo": "etapa",
+        "fecha": "2029-07-03",
+        "que": "Las demás instituciones comparten datos de clientes personas naturales",
+        "base": "NCG 514, sección V.D, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "24 meses desde el inicio del sistema, el 3 de julio de 2027. En seguros, solo pólizas individuales. La consulta de diciembre de 2026 propone extender plazos."
+      },
+      {
+        "id": "h14",
+        "tipo": "etapa",
+        "fecha": "2029-11-03",
+        "que": "Las compañías de seguros comparten datos de personas naturales con pólizas masivas",
+        "base": "NCG 514, sección V.D, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "28 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
+      },
+      {
+        "id": "h15",
+        "tipo": "etapa",
+        "fecha": "2030-01-03",
+        "que": "Las demás instituciones comparten datos de clientes empresas",
+        "base": "NCG 514, sección V.D, modificada por la NCG 569",
+        "fuente": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "30 meses desde el inicio del sistema, el 3 de julio de 2027. La consulta de diciembre de 2026 propone extender plazos."
+      }
+    ],
+    "noConfirmado": "Las fechas por etapa son cálculo propio sobre los meses de la norma. La CMF tiene abierta una consulta de cuatro semanas que puede cambiarlas, sobre todo para personas jurídicas."
+  },
+  {
+    "slug": "co/circular-dsp-465-2026-pagos-inmediatos-bre-b",
+    "general": {
+      "fecha": "2026-11-20",
+      "base": "Encabezado de la Circular DSP-465, tras los destinatarios",
+      "fuente": "https://www.banrep.gov.co/sites/default/files/reglamentacion/archivos/junta-directiva-boletin-29-2026.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Rige desde su publicación. Las fases del numeral 9 se cuentan desde la Resolución Externa 6 de 2023 y no traen fechas."
+    },
+    "hitos": [],
+    "noConfirmado": "Los anexos 7 (medidas transitorias) y 8 no se pudieron revisar. Puede haber plazos ahí."
+  },
+  {
+    "slug": "co/decreto-368-2026-finanzas-abiertas",
+    "general": {
+      "fecha": "2026-04-10",
+      "base": "Artículo 5 del Decreto 368 de 2026",
+      "fuente": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_0368_2026.htm",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-04-10",
+        "que": "La Superintendencia Financiera debe publicar el cronograma de los estándares",
+        "base": "Artículo 4, numeral 1, modificado por el Decreto 1489 de 2026",
+        "fuente": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_1489_2026.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "12 meses sumados desde el 10 de abril de 2026. El Decreto 1489 dice «del presente decreto»: si se contara desde su propia vigencia (7 de octubre de 2026), sería seis meses después."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2027-10-10",
+        "que": "Debe funcionar el directorio de participantes de finanzas abiertas",
+        "base": "Artículo 4, numeral 2, modificado por el Decreto 1489 de 2026",
+        "fuente": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_1489_2026.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "18 meses sumados desde el 10 de abril de 2026. El Decreto 1489 dice «del presente decreto»: si se contara desde su propia vigencia (7 de octubre de 2026), sería seis meses después."
+      },
+      {
+        "id": "h3",
+        "tipo": "condicionada",
+        "condicion": "12 meses después de que se expida cada estándar, prorrogables una vez hasta por seis",
+        "que": "Las entidades financieras deben dar acceso a los datos de sus clientes",
+        "base": "Artículo 2.35.8.3.7 del Decreto 2555 de 2010, incorporado por el artículo 1",
+        "fuente": "https://normativa.colpensiones.gov.co/compilacion/docs/decreto_0368_2026.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      }
+    ],
+    "noConfirmado": "Desde qué decreto se cuentan los plazos del artículo 4. No se halló ningún estándar ya expedido."
+  },
+  {
+    "slug": "co/decreto-769-2026-entornos-digitales-menores",
+    "general": {
+      "fecha": "2026-07-18",
+      "base": "Artículo 2 del Decreto 769 de 2026",
+      "fuente": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_0769_2026.htm",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-07-18",
+        "que": "MinTIC debe fijar las definiciones técnicas y la política sobre menores en línea",
+        "base": "Artículos 2.2.31.1.3 y 2.2.31.2.1 del Decreto 1078 de 2015",
+        "fuente": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_0769_2026.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "12 meses desde la vigencia."
+      }
+    ],
+    "noConfirmado": "Fecha del primer informe semestral de las empresas a MinTIC: el artículo 2.2.31.3.5 no la fija."
+  },
+  {
+    "slug": "co/decreto-991-2026-repartidores-plataformas",
+    "general": {
+      "fecha": "2026-08-05",
+      "base": "Artículo 2 del Decreto 991 de 2026",
+      "fuente": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_0991_2026.htm",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Rige desde su publicación para la preparación. Las cotizaciones se exigen después."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-08-05",
+        "que": "Vence el plazo del Ministerio de Salud para ajustar la afiliación y la planilla PILA",
+        "base": "Artículo 2.2.1.6.9.14, numeral 1",
+        "fuente": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_0991_2026.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "12 meses desde la publicación."
+      },
+      {
+        "id": "h2",
+        "tipo": "condicionada",
+        "condicion": "12 meses después de que el Ministerio de Salud certifique que la planilla PILA está operativa",
+        "que": "Plataformas y repartidores deben cotizar, retener y reportar a la seguridad social",
+        "base": "Artículo 2 y artículo 2.2.1.6.9.20, incorporado por el decreto",
+        "fuente": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_0991_2026.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      }
+    ],
+    "noConfirmado": "No se halló la certificación del Ministerio de Salud. Circula un proyecto de decreto que ajusta este plazo; no consta que se haya dictado."
+  },
+  {
+    "slug": "co/ley-2573-2026-suplantacion-identidad",
+    "general": {
+      "fecha": "2026-11-20",
+      "base": "Artículo 13 de la Ley 2573 de 2026",
+      "fuente": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_2573_2026.htm",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "Seis meses desde la promulgación (20 de mayo de 2026)."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-05-20",
+        "que": "Rige el mandato de dictar protocolos para atender casos de suplantación",
+        "base": "Artículos 5, parágrafos 1 y 2, y 13",
+        "fuente": "https://cancilleria.gov.co/normograma/compilacion/docs/ley_2573_2026.htm",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      }
+    ],
+    "noConfirmado": "Si ya se dictaron los protocolos de las superintendencias, que debían salir en seis meses."
+  },
+  {
+    "slug": "co/resolucion-crc-8171-2026-usuarios-comunicaciones",
+    "general": {
+      "fecha": "2026-03-17",
+      "base": "Artículo 15 de la Resolución CRC 8171 de 2026",
+      "fuente": "https://normograma.crcom.gov.co/crc/compilacion/docs/pdf/R_CRC_8171_2026.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Rige desde su publicación, salvo las reglas con fecha propia."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-05-01",
+        "que": "Rigen las nuevas reglas sobre promociones y ofertas a usuarios",
+        "base": "Artículos 2 y 15",
+        "fuente": "https://normograma.crcom.gov.co/crc/compilacion/docs/pdf/R_CRC_8171_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2026-07-01",
+        "que": "La factura de paquetes debe separar el valor de cada servicio",
+        "base": "Artículos 4, 8 y 15",
+        "fuente": "https://normograma.crcom.gov.co/crc/compilacion/docs/pdf/R_CRC_8171_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h3",
+        "tipo": "etapa",
+        "fecha": "2026-09-01",
+        "que": "El operador verifica los 30 días antes de generar el código para portar el número",
+        "base": "Artículos 11 y 15",
+        "fuente": "https://normograma.crcom.gov.co/crc/compilacion/docs/pdf/R_CRC_8171_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h4",
+        "tipo": "etapa",
+        "fecha": "2026-10-01",
+        "que": "Rigen las reglas de terminación y cambio de plan para operadores móviles",
+        "base": "Artículos 5, 6, 7 y 15",
+        "fuente": "https://normograma.crcom.gov.co/crc/compilacion/docs/pdf/R_CRC_8171_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h5",
+        "tipo": "etapa",
+        "fecha": "2026-12-01",
+        "que": "Rigen las reglas de terminación de contratos para operadores solo fijos",
+        "base": "Artículos 5, 6 y 15",
+        "fuente": "https://normograma.crcom.gov.co/crc/compilacion/docs/pdf/R_CRC_8171_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h6",
+        "tipo": "plazo",
+        "fecha": "2027-02-15",
+        "que": "Vence el primer reporte de ofertas conjuntas de servicios fijos y móviles",
+        "base": "Artículo 13 y sección 5 de los considerandos",
+        "fuente": "https://normograma.crcom.gov.co/crc/compilacion/docs/pdf/R_CRC_8171_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "slug": "co/resolucion-crc-8307-2026-banda-ancha",
+    "general": {
+      "fecha": "2026-07-30",
+      "base": "Artículo 2 de la Resolución CRC 8307 de 2026",
+      "fuente": "https://normograma.com/crc/compilacion/docs/resolucion_crc_8307_2026.htm",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-10-01",
+        "que": "Banda ancha: 300 Mbps en municipios de desempeño alto y moderado, 100 en el resto",
+        "base": "Artículo 1, que modifica el artículo 5.1.5.1 de la Resolución CRC 5050 de 2016",
+        "fuente": "https://www.crcom.gov.co/es/noticias/comunicado-prensa/25-mbps-dejaran-ser-banda-ancha-crc-fija-nuevo-estandar-llegara-300-mbps",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2027-10-01",
+        "que": "Banda ancha: el mínimo sube a 200 Mbps en municipios de menor desempeño",
+        "base": "Artículo 1, que modifica el artículo 5.1.5.1 de la Resolución CRC 5050 de 2016",
+        "fuente": "https://www.crcom.gov.co/es/noticias/comunicado-prensa/25-mbps-dejaran-ser-banda-ancha-crc-fija-nuevo-estandar-llegara-300-mbps",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h3",
+        "tipo": "etapa",
+        "fecha": "2028-10-01",
+        "que": "Banda ancha: el mínimo llega a 300 Mbps en todos los municipios",
+        "base": "Artículo 1, que modifica el artículo 5.1.5.1 de la Resolución CRC 5050 de 2016",
+        "fuente": "https://www.crcom.gov.co/es/noticias/comunicado-prensa/25-mbps-dejaran-ser-banda-ancha-crc-fija-nuevo-estandar-llegara-300-mbps",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      }
+    ],
+    "noConfirmado": "El PDF oficial de la resolución. Las etapas constan en el comunicado oficial de la CRC; los artículos y la vigencia, en la compilación Normograma."
+  },
+  {
+    "slug": "cr/ley-10889-fraude-electronico-bancario",
+    "general": {
+      "fecha": "2026-04-22",
+      "base": "Cláusula final de la Ley 10889: rige a partir de su publicación",
+      "fuente": "https://www.imprentanacional.go.cr/pub/2026/04/22/ALCA40_22_04_2026.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Publicada en el Alcance 40 a La Gaceta 73, del 22 de abril de 2026."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-10-22",
+        "que": "Vence el plazo de los bancos para tener un protocolo de atención inmediata a víctimas de estafas",
+        "base": "Transitorio II de la Ley 10889",
+        "fuente": "https://www.imprentanacional.go.cr/pub/2026/04/22/ALCA40_22_04_2026.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Seis meses desde la vigencia de la ley."
+      },
+      {
+        "id": "h2",
+        "tipo": "condicionada",
+        "condicion": "Cuando la Sala Constitucional resuelva la acción de inconstitucionalidad o precise sus efectos",
+        "que": "La Sugef retoma la revisión de los reclamos por fraude que rechazan los bancos",
+        "base": "Artículo 3 de la Ley 10889; circular SGF-OFC-0831-2026 de la Sugef",
+        "fuente": "https://semanariouniversidad.com/pais/sugef-suspende-paso-clave-en-ley-que-obliga-a-bancos-a-responsabilizarse-de-ciberfraudes/",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "La Sugef suspendió esa revisión en julio de 2026. El resto de la ley sigue vigente, según la nota."
+      }
+    ],
+    "noConfirmado": "La circular de la Sugef no sale de fuente oficial. Tampoco se confirmó si la Sala Constitucional ya resolvió después de julio de 2026."
+  },
+  {
+    "slug": "cr/ley-10946-servicios-digitales-comercio-electronico",
+    "general": {
+      "fecha": "2027-06-24",
+      "fuente": "https://kpmg.com/cr/es/insights/2026/06/newsflash-jun-30.html",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "nota": "Doce meses desde su publicación, el 24 de junio de 2026. El resumen de la Procuraduría confirma la publicación en el Alcance 80 a La Gaceta 116.",
+      "calculada": true
+    },
+    "hitos": [],
+    "noConfirmado": "El artículo que fija la vigencia y el transitorio único no se pudieron leer en fuente oficial. Los doce meses vienen de KPMG y de un bufete."
+  },
+  {
+    "slug": "cr/ley-10961-proveedores-activos-virtuales",
+    "general": {
+      "fecha": "2026-09-19",
+      "base": "Artículo 4 y cláusula final de la Ley 10961: rige tres meses a partir de su publicación",
+      "fuente": "https://www.imprentanacional.go.cr/pub/2026/06/19/ALCA78_19_06_2026.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Publicada el 19 de junio de 2026 en el Alcance 78 a La Gaceta 113.",
+      "calculada": true
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-05-01",
+        "precision": "mes",
+        "que": "Vence el plazo de los proveedores de activos virtuales para adecuar sus políticas y controles",
+        "base": "Disposición transitoria única de la reforma de 2026 al Acuerdo SUGEF 13-19",
+        "fuente": "https://www.sugef.fi.cr/normativa/normativa_vigente/SUGEF%2013-19%20(v7%2011%20de%20noviembre%20de%202026).pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Seis meses desde el día siguiente a la vigencia de la reforma, publicada el 11 de noviembre de 2026 según el control gacetario del CONASSIF."
+      }
+    ],
+    "noConfirmado": "La ley no fija un plazo para inscribirse ante la Sugef."
+  },
+  {
+    "slug": "cr/rcs-151-2026-smishing-vishing",
+    "general": {
+      "fecha": "2026-06-29",
+      "base": "RCS-151-2026, sección X, numeral 6: los plazos corren desde la publicación en La Gaceta",
+      "fuente": "https://files.griddo.ecija.com/0726-ecija-nota-informativa-sutel-smishing-vishing.pdf",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "nota": "Alcance 83 a La Gaceta 119."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-12-01",
+        "precision": "mes",
+        "que": "Los operadores deben aplicar las medidas básicas contra SMS fraudulentos",
+        "base": "RCS-151-2026, sección X, numeral 6, fase 1",
+        "fuente": "https://files.griddo.ecija.com/0726-ecija-nota-informativa-sutel-smishing-vishing.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "180 días (6 meses) desde la publicación en La Gaceta, el 29 de junio de 2026 según ECIJA. El plazo está en el texto oficial de la SUTEL. Si son 180 días naturales, cae el 26 de diciembre; si son seis meses, el 29."
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2027-06-01",
+        "precision": "mes",
+        "que": "Los operadores deben aplicar las medidas avanzadas de análisis y bloqueo de SMS",
+        "base": "RCS-151-2026, sección X, numeral 6, fase 2",
+        "fuente": "https://files.griddo.ecija.com/0726-ecija-nota-informativa-sutel-smishing-vishing.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "360 días (12 meses) desde la publicación en La Gaceta, el 29 de junio de 2026 según ECIJA. El plazo está en el texto oficial de la SUTEL."
+      },
+      {
+        "id": "h3",
+        "tipo": "etapa",
+        "fecha": "2027-12-01",
+        "precision": "mes",
+        "que": "Los operadores deben aplicar las medidas contra llamadas fraudulentas",
+        "base": "RCS-151-2026, sección X, numeral 6, fase 3",
+        "fuente": "https://files.griddo.ecija.com/0726-ecija-nota-informativa-sutel-smishing-vishing.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "540 días (18 meses) desde la publicación en La Gaceta, el 29 de junio de 2026 según ECIJA. El plazo está en el texto oficial de la SUTEL."
+      }
+    ],
+    "noConfirmado": "La fecha de publicación no sale de La Gaceta. La resolución usa días y meses a la vez, por eso se indica solo el mes."
+  },
+  {
+    "slug": "cr/reglamento-tse-16-2025-identidad-digital",
+    "general": {
+      "fecha": "2025-09-05",
+      "base": "Cláusula final del Reglamento 16-2025: rige a partir de su publicación",
+      "fuente": "https://tse.go.cr/pdf/normativa/16-2025-Regl_Serv_id_digital_para_pers_ciudadanas_costarricenses.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Alcance 114 a La Gaceta 166, del 5 de setiembre de 2025."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-01-01",
+        "que": "Vence el plazo de entidades públicas y privadas para aceptar la cédula digital en sus trámites",
+        "base": "Transitorio único, reformado por el Decreto TSE 1-2026",
+        "fuente": "https://tse.go.cr/pdf/normativa/16-2025-Regl_Serv_id_digital_para_pers_ciudadanas_costarricenses.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Después de esa fecha no pueden pedir además la cédula física."
+      }
+    ]
+  },
+  {
+    "slug": "do/decreto-787-26-codigo-etica-ia",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-05-01",
+        "precision": "mes",
+        "que": "Vence el plazo de las instituciones públicas para adecuar sus sistemas de IA al Código de Ética",
+        "base": "Artículo 14 del Decreto 787-26",
+        "fuente": "https://revistamercado.do/money-invest/codigo-etica-inteligencia-artificial-decreto-787-26/",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "180 días calendario desde la publicación. Contados desde el 3 de noviembre de 2026, cuando lo publicó la Presidencia, vencen el 2 de mayo de 2027. Si se cuentan desde la Gaceta Oficial, vencen unos días después."
+      }
+    ],
+    "noConfirmado": "El texto oficial, la cláusula de vigencia y la fecha de la Gaceta Oficial."
+  },
+  {
+    "slug": "do/ley-74-25-codigo-penal",
+    "general": {
+      "fecha": "2026-08-03",
+      "base": "Artículo 393 de la Ley 74-25: doce meses desde su promulgación y publicación",
+      "fuente": "https://www.diariolibre.com/actualidad/justicia/2026/08/05/codigo-penal-publican-modificaciones-en-la-gaceta-oficial/3620397",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "nota": "La fecha exacta se discute. Doce meses desde la promulgación dan el 3 de agosto de 2026, fecha que recoge la prensa. Desde la publicación dan el 5 de agosto, como sostiene El Día y como cuenta el artículo 31 de la Ley 44-26. La Ley 44-26 se publicó en la Gaceta Oficial 11254."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2028-05-05",
+        "que": "Empieza a regir la responsabilidad penal de las personas jurídicas",
+        "base": "Artículo 31 de la Ley 44-26, modificado por el artículo 3 de la Ley 88-26",
+        "fuente": "https://consultoria.gov.do/api/document/3406575",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Aplazada: antes eran tres meses desde el 5 de agosto de 2026. Son dieciocho meses desde el 5 de noviembre de 2026. Alcanza a los artículos 8, 9, 10 y 11 del código."
+      }
+    ],
+    "noConfirmado": "El artículo 393 se conoce por prensa. No se halló un pronunciamiento oficial que resuelva si rige desde el 3 o el 5 de agosto de 2026."
+  },
+  {
+    "slug": "ec/ley-organica-ciberseguridad-2026",
+    "general": {
+      "fecha": "2026-05-22",
+      "fuente": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTU2YzBiOTQtNzU3ZC00YzQ3LTk2NTItMTJiNjFkZGZiMDQzLnBkZiJ9",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Publicada en el Registro Oficial, Quinto Suplemento 290. Rige desde esa publicación según Andersen y NMS Law."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-05-22",
+        "que": "Vence el plazo para que funcione el CSIRT Nacional; mientras tanto actúa EcuCERT",
+        "base": "Disposición General Sexta",
+        "fuente": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTU2YzBiOTQtNzU3ZC00YzQ3LTk2NTItMTJiNjFkZGZiMDQzLnBkZiJ9",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Doce meses desde la vigencia de la ley. La disposición se leyó citada en la objeción presidencial que publica el mismo Registro Oficial."
+      }
+    ],
+    "noConfirmado": "El artículo de vigencia y las disposiciones transitorias. Hay fuentes secundarias que mencionan plazos de adecuación de 6, 12 y 24 meses, pero no dicen desde cuándo se cuentan y por eso no se incluyen."
+  },
+  {
+    "slug": "ec/resolucion-jprfm-2026-029-pagos-tiempo-real",
+    "general": {
+      "fecha": "2026-06-18",
+      "base": "Disposición final: rige desde su expedición",
+      "fuente": "https://asobanca.org.ec/wp-content/uploads/2026/06/Resolucion-JPRFM-2026-029.pdf",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "nota": "Texto oficial alojado en el sitio de Asobanca."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "condicionada",
+        "condicion": "Cuando el Banco Central defina el primer cronograma",
+        "que": "Bancos grandes, sistemas auxiliares y SEDPE deben conectarse a una red de pagos con llaves",
+        "base": "Artículo 7 (Disposición General Vigésimo Segunda)",
+        "fuente": "https://asobanca.org.ec/wp-content/uploads/2026/06/Resolucion-JPRFM-2026-029.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "Alcanza a entidades con activos desde 1.500 millones de dólares."
+      },
+      {
+        "id": "h2",
+        "tipo": "condicionada",
+        "condicion": "Cuando el Banco Central defina el segundo cronograma",
+        "que": "Los demás integrantes del sistema deben conectarse a una red de pagos con llaves",
+        "base": "Artículo 7 (Disposición General Vigésimo Segunda)",
+        "fuente": "https://asobanca.org.ec/wp-content/uploads/2026/06/Resolucion-JPRFM-2026-029.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h3",
+        "tipo": "condicionada",
+        "condicion": "Cuando el Banco Central habilite el Sistema Integrador de Pagos",
+        "que": "El Banco Central pasa a ser el único compensador de pagos entre redes",
+        "base": "Artículo 9 (Disposición Transitoria Segunda)",
+        "fuente": "https://asobanca.org.ec/wp-content/uploads/2026/06/Resolucion-JPRFM-2026-029.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26"
+      }
+    ],
+    "noConfirmado": "La publicación en el Registro Oficial. No se encontró si el Banco Central ya fijó los cronogramas."
+  },
+  {
+    "slug": "ec/resolucion-jprfm-2026-033-buros-credito",
+    "general": {
+      "fecha": "2026-08-20",
+      "base": "Disposición final: rige desde su expedición",
+      "fuente": "https://asobanca.org.ec/wp-content/uploads/2026/08/JPRFM-2026-033-F.pdf",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "nota": "Texto oficial alojado en el sitio de Asobanca."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-08-01",
+        "precision": "mes",
+        "que": "Vence el plazo para aplicar las nuevas reglas de burós de crédito en las cooperativas",
+        "base": "Artículo 7 (Disposición Transitoria Segunda)",
+        "fuente": "https://asobanca.org.ec/wp-content/uploads/2026/08/JPRFM-2026-033-F.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Doce meses para la Superintendencia de Economía Popular y Solidaria. La resolución no dice desde cuándo se cuenta. desde su expedición, el 20 de agosto de 2026."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2028-02-01",
+        "precision": "mes",
+        "que": "Vence el plazo para aplicar las nuevas reglas de burós de crédito en bancos y compañías",
+        "base": "Artículo 7 (Disposiciones Transitorias Primera y Tercera)",
+        "fuente": "https://asobanca.org.ec/wp-content/uploads/2026/08/JPRFM-2026-033-F.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Dieciocho meses para las superintendencias de Bancos y de Compañías. La resolución no dice desde cuándo se cuenta. desde su expedición, el 20 de agosto de 2026."
+      }
+    ],
+    "noConfirmado": "La publicación en el Registro Oficial y el punto de partida de los plazos de 12 y 18 meses."
+  },
+  {
+    "slug": "ec/resolucion-spdp-2026-0039-datos-biometricos",
+    "general": {
+      "fecha": "2026-09-24",
+      "base": "Disposición final: rige desde su publicación en el Registro Oficial",
+      "fuente": "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMjAzMTY5YzAtNmRjNC00MjUyLWJlOWItMTFlZWJiOTM1MTFjLnBkZiJ9",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Registro Oficial 376. La disposición final está en el texto de la Superintendencia."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-09-24",
+        "que": "Vence el plazo para adecuar los sistemas biométricos que ya estaban en uso",
+        "base": "Disposición transitoria",
+        "fuente": "https://www.spdp.gob.ec/wp-content/uploads/2026/10/SPDP-SPD-2026-0039-R-Norma-General-para-el-Tratamiento-de-Datos-Biometricos-signed.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Doce meses desde la publicación en el Registro Oficial 376, del 24 de septiembre de 2026."
+      }
+    ]
+  },
+  {
+    "slug": "ec/resolucion-spdp-2026-0051-portabilidad",
+    "general": {
+      "fecha": "2026-12-03",
+      "base": "Disposición final: rige desde su publicación en el Registro Oficial",
+      "fuente": "https://www.lexis.com.ec/noticias/registro-oficial-del-dia-superintendencia-expide-norma-de-portabilidad-de-datos-personales",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "nota": "Registro Oficial 422, Segundo Suplemento. La fecha de publicación viene de Lexis. El plazo y la vigencia están en el texto oficial de la Superintendencia."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-09-03",
+        "que": "Vence el plazo para adecuar sistemas y procedimientos a la portabilidad de datos",
+        "base": "Disposición transitoria",
+        "fuente": "https://www.lexis.com.ec/noticias/registro-oficial-del-dia-superintendencia-expide-norma-de-portabilidad-de-datos-personales",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Nueve meses desde la vigencia. La fecha de publicación viene de Lexis. El plazo y la vigencia están en el texto oficial de la Superintendencia."
+      }
+    ],
+    "noConfirmado": "El ejemplar del Registro Oficial 422."
+  },
+  {
+    "slug": "ec/resolucion-spdp-2026-0052-datos-crediticios",
+    "general": {
+      "fecha": "2026-12-03",
+      "base": "Disposición final: rige desde su publicación en el Registro Oficial",
+      "fuente": "https://www.lexis.com.ec/noticias/registro-oficial-del-dia-datos-crediticios-la-superintendencia-expide-normativa-para-su-tratamiento",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "nota": "Registro Oficial 422, Tercer Suplemento. La fecha de publicación viene de Lexis. El plazo y la vigencia están en el texto oficial de la Superintendencia."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2028-06-03",
+        "que": "Vence el plazo improrrogable para adecuar el tratamiento de datos crediticios",
+        "base": "Disposiciones transitorias primera y segunda",
+        "fuente": "https://www.lexis.com.ec/noticias/registro-oficial-del-dia-datos-crediticios-la-superintendencia-expide-normativa-para-su-tratamiento",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Dieciocho meses desde la publicación. Las obligaciones específicas de la norma son exigibles al vencer el plazo. La fecha de publicación viene de Lexis. El plazo y la vigencia están en el texto oficial de la Superintendencia."
+      }
+    ],
+    "noConfirmado": "El ejemplar del Registro Oficial 422."
+  },
+  {
+    "slug": "ec/resolucion-spdp-2026-0055-datos-salud",
+    "general": {
+      "fecha": "2026-12-18",
+      "fuente": "https://www.lexis.com.ec/noticias/registro-oficial-del-dia-normativa-general-sobre-tratamiento-de-datos-personales-de-salud",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "nota": "Registro Oficial 432, Segundo Suplemento. Rige desde su publicación."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-12-18",
+        "que": "Vence el plazo para adecuar procesos y sistemas que tratan datos de salud",
+        "fuente": "https://www.lexis.com.ec/noticias/registro-oficial-del-dia-normativa-general-sobre-tratamiento-de-datos-personales-de-salud",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Un año desde la vigencia, según Lexis."
+      }
+    ],
+    "noConfirmado": "El ejemplar del Registro Oficial 432 y las disposiciones sobre vigencia y plazo en el texto oficial."
+  },
+  {
+    "slug": "gt/decreto-26-2026-ley-marco-ciberseguridad",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "condicionada",
+        "condicion": "Cuando la Corte de Constitucionalidad resuelva los amparos en definitiva y levante la suspensión",
+        "que": "Entrada en vigencia de la norma",
+        "base": "Artículo 96 de la ley; amparo provisional del 16 de diciembre de 2026",
+        "fuente": "https://lahora.gt/nacionales/sosegueda/2026/12/16/cc-suspende-ley-de-ciberseguridad-un-dia-antes-de-su-entrada-en-vigencia/",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "Debía regir desde el 17 de diciembre de 2026. La Corte ordenó al Ejecutivo y al Congreso no aplicarla. El artículo 96 lo cita la Agencia Guatemalteca de Noticias, que es oficial."
+      },
+      {
+        "id": "h2",
+        "tipo": "condicionada",
+        "condicion": "Seis meses desde que la ley entre en vigencia",
+        "que": "Vence el plazo del Ministerio de Gobernación para dictar el reglamento de la ley",
+        "fuente": "https://consortiumlegal.com/2026/11/09/ley-marco-ciberseguridad-fintech-guatemala/",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26"
+      }
+    ],
+    "noConfirmado": "El texto oficial del decreto y la resolución de la Corte. La suspensión consta por prensa."
+  },
+  {
+    "slug": "gt/resolucion-jm-98-2025-riesgo-tecnologico",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-01-31",
+        "que": "Vence el plazo de las entidades financieras para clasificar sus servicios contratados como críticos o no",
+        "fuente": "https://carrillolaw.com/en/2025/11/06/nuevas-disposiciones-en-pro-de-la-seguridad-tecnologica/",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "Son los servicios de procesamiento o almacenamiento de información."
+      }
+    ],
+    "noConfirmado": "La fecha de entrada en vigencia y el artículo que la fija. Por eso no se fechan los plazos de 3 meses (inventarios) y 12 meses (manual y plan de recuperación), que corren desde la vigencia."
+  },
+  {
+    "slug": "ht/code-penal-2025",
+    "general": {
+      "fecha": "2027-01-01",
+      "fuente": "https://www.juno7.ht/apm-report-code-penal-procedure-penale-haiti/",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "nota": "Aplazada: antes era el 24 de diciembre de 2025. En diciembre de 2026 magistrados y abogados pidieron otro aplazamiento. Hasta el 26 de diciembre no se halló ninguno aprobado."
+    },
+    "hitos": [],
+    "noConfirmado": "El decreto de aplazamiento en Le Moniteur. El PNUD confirma enero de 2027, sin día. Puede cambiar en los próximos días."
+  },
+  {
+    "slug": "mx/acuerdo-115-2026-reglas-antilavado-activos-virtuales",
+    "general": {
+      "fecha": "2026-11-30",
+      "base": "Transitorio primero del Acuerdo 115/2026",
+      "fuente": "https://www.indetec.gob.mx/modulos/Reglas%20de%20caracter%20general%20de%20la%20LFPIORPI.pdf",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2027-03-01",
+        "que": "Se exigen evaluación de riesgo, manual interno y clasificación de clientes",
+        "base": "Transitorios segundo, tercero y cuarto",
+        "fuente": "https://www.indetec.gob.mx/modulos/Reglas%20de%20caracter%20general%20de%20la%20LFPIORPI.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2027-05-30",
+        "que": "Los proveedores de activos virtuales ya registrados deben actualizar su información",
+        "base": "Transitorio décimo segundo",
+        "fuente": "https://www.cuatrecasas.com/resources/actividades-vulnerables-text-6a7b0ea186983639164220.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "Seis meses desde la entrada en vigencia."
+      },
+      {
+        "id": "h3",
+        "tipo": "etapa",
+        "fecha": "2027-06-01",
+        "que": "Deben operar los mecanismos automatizados de monitoreo de operaciones",
+        "base": "Transitorio noveno",
+        "fuente": "https://www.indetec.gob.mx/modulos/Reglas%20de%20caracter%20general%20de%20la%20LFPIORPI.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h4",
+        "tipo": "etapa",
+        "fecha": "2027-07-30",
+        "que": "Debe operar el sistema de notificaciones electrónicas",
+        "base": "Transitorio décimo primero",
+        "fuente": "https://www.cuatrecasas.com/resources/actividades-vulnerables-text-6a7b0ea186983639164220.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Ocho meses desde la entrada en vigencia."
+      },
+      {
+        "id": "h5",
+        "tipo": "etapa",
+        "fecha": "2027-08-30",
+        "que": "Se debe consultar la lista de personas políticamente expuestas",
+        "base": "Transitorio décimo",
+        "fuente": "https://www.cuatrecasas.com/resources/actividades-vulnerables-text-6a7b0ea186983639164220.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Nueve meses desde la entrada en vigencia."
+      },
+      {
+        "id": "h6",
+        "tipo": "plazo",
+        "fecha": "2027-12-31",
+        "que": "Termina el primer periodo anual de capacitación obligatoria",
+        "base": "Transitorio séptimo",
+        "fuente": "https://www.indetec.gob.mx/modulos/Reglas%20de%20caracter%20general%20de%20la%20LFPIORPI.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h7",
+        "tipo": "etapa",
+        "fecha": "2028-01-01",
+        "que": "Empieza el primer periodo sujeto a auditoría anual",
+        "base": "Transitorio octavo",
+        "fuente": "https://www.indetec.gob.mx/modulos/Reglas%20de%20caracter%20general%20de%20la%20LFPIORPI.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h8",
+        "tipo": "plazo",
+        "fecha": "2029-03-01",
+        "precision": "mes",
+        "que": "Vence el primer dictamen de auditoría, sobre 2028",
+        "base": "Transitorio octavo; artículo 42",
+        "fuente": "https://www.cuatrecasas.com/resources/actividades-vulnerables-text-6a7b0ea186983639164220.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "A más tardar el último día hábil de marzo de 2029."
+      },
+      {
+        "id": "h9",
+        "tipo": "condicionada",
+        "condicion": "Seis meses después de la resolución que modifique los formatos oficiales",
+        "que": "Se deben enviar en 24 horas los avisos de operaciones sospechosas",
+        "base": "Transitorio quinto",
+        "fuente": "https://www.cuatrecasas.com/resources/actividades-vulnerables-text-6a7b0ea186983639164220.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "Las fuentes difieren: una cuenta desde la publicación de esa resolución y otra desde su entrada en vigencia."
+      }
+    ],
+    "noConfirmado": "El texto oficial de los transitorios. Se usaron dos resúmenes que coinciden, de Indetec y Cuatrecasas."
+  },
+  {
+    "slug": "mx/decreto-curp-biometrica-2025",
+    "general": {
+      "fecha": "2025-07-17",
+      "base": "Transitorios del Decreto (al día siguiente de su publicación)",
+      "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5763157",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "El decreto no fija un plazo para que las personas tramiten la CURP biométrica."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-03-31",
+        "que": "Vence el plazo para pedir conexión a la Plataforma Única de Identidad",
+        "base": "Transitorio tercero de los Lineamientos de la plataforma",
+        "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5774120",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "45 días hábiles desde los manuales (23 de enero de 2026) sin contar el 2 de febrero ni el 16 de marzo."
+      }
+    ],
+    "noConfirmado": "Si el plazo de 45 días hábiles obliga también a los particulares: los Lineamientos hablan de «usuarios» sin definirlos. La prensa lo aplica a empresas, con vencimiento el 31 de marzo de 2026."
+  },
+  {
+    "slug": "mx/decreto-entornos-digitales-seguros-menores-2026",
+    "general": {
+      "fecha": "2026-10-14",
+      "base": "Transitorio segundo del Decreto",
+      "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5801237",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-11-13",
+        "que": "Las plataformas debían informar las medidas que tomaron para proteger a menores",
+        "base": "Transitorio cuarto",
+        "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5801237",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "30 días naturales desde la vigencia."
+      }
+    ]
+  },
+  {
+    "slug": "mx/decreto-responsabilidad-proveedores-internet-2026",
+    "general": {
+      "fecha": "2027-06-16",
+      "base": "Transitorio primero del Decreto",
+      "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5808217",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "180 días naturales desde la publicación (18 de diciembre de 2026)."
+    },
+    "hitos": []
+  },
+  {
+    "slug": "mx/disposiciones-redes-medios-disposicion-2026",
+    "general": {
+      "fecha": "2026-12-03",
+      "fuente": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BD876E302-D420-D907-F89D-06272D555F7E%7D.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Al día siguiente de su publicación, según el comunicado de Banxico y la CNBV."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-03-30",
+        "que": "Los participantes sin clave de registro presentan sus documentos a la CNBV",
+        "base": "Transitorios tercero, fracción I, y octavo",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Adquirentes y agregadores entregan además su cronograma de actualización."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2027-05-03",
+        "que": "Los emisores piden el registro de sus cuotas de intercambio ante Banxico",
+        "base": "Transitorio cuarto",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h3",
+        "tipo": "plazo",
+        "fecha": "2027-06-01",
+        "que": "Las redes de tarjetas acuerdan y notifican sus nuevos términos y condiciones",
+        "base": "Transitorio tercero, fracción II",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h4",
+        "tipo": "plazo",
+        "fecha": "2027-06-30",
+        "que": "Las marcas de tarjetas deben tener los convenios que exige la norma",
+        "base": "Transitorio noveno; artículo 52",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h5",
+        "tipo": "etapa",
+        "fecha": "2027-07-01",
+        "que": "Primer tope a cuotas: 12,80 pesos por pago con débito y 1,65% con crédito",
+        "base": "Transitorio cuarto",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "El tope de 12,80 pesos aplica a todas las tarjetas que no son de crédito."
+      },
+      {
+        "id": "h6",
+        "tipo": "etapa",
+        "fecha": "2027-09-30",
+        "que": "Las redes de tarjetas operan con los nuevos términos y anexos",
+        "base": "Transitorios tercero, fracción III, octavo y décimo",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h7",
+        "tipo": "plazo",
+        "fecha": "2027-12-31",
+        "que": "Adquirentes y agregadores presentan el padrón de comercios",
+        "base": "Transitorio tercero, fracción IV",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h8",
+        "tipo": "etapa",
+        "fecha": "2028-01-03",
+        "que": "Empieza la obligación de enviar reportes periódicos",
+        "base": "Transitorio décimo primero; artículo 67",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h9",
+        "tipo": "plazo",
+        "fecha": "2028-03-31",
+        "que": "Las redes de tarjetas deben ser interoperables",
+        "base": "Transitorio tercero, fracción V; artículo 19",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h10",
+        "tipo": "etapa",
+        "fecha": "2028-06-30",
+        "que": "Primer límite promedio anual a cuotas: 0,40% en débito y 1,25% en crédito",
+        "base": "Transitorio séptimo, fracción I",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h11",
+        "tipo": "etapa",
+        "fecha": "2028-07-01",
+        "que": "Segundo tope a cuotas: 11,80 pesos por pago con débito y 1,40% con crédito",
+        "base": "Transitorio sexto, fracción I",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Los emisores piden el registro hasta el 31 de mayo de 2028."
+      },
+      {
+        "id": "h12",
+        "tipo": "etapa",
+        "fecha": "2028-07-03",
+        "que": "Rige el nuevo registro de comisiones ante Banxico",
+        "base": "Transitorio quinto; artículo 65",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h13",
+        "tipo": "plazo",
+        "fecha": "2029-01-31",
+        "que": "Vence el plazo para volver a registrar las comisiones ya inscritas",
+        "base": "Transitorio quinto",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h14",
+        "tipo": "etapa",
+        "fecha": "2029-06-29",
+        "que": "El límite promedio anual a cuotas baja a 0,35% en débito y 1,10% en crédito",
+        "base": "Transitorio séptimo, fracción II",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h15",
+        "tipo": "etapa",
+        "fecha": "2029-07-01",
+        "que": "Tope final a cuotas: 10,80 pesos por pago con débito y 1,30% con crédito",
+        "base": "Transitorio sexto, fracción II; artículo 56",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Los emisores piden el registro hasta el 31 de mayo de 2029."
+      },
+      {
+        "id": "h16",
+        "tipo": "etapa",
+        "fecha": "2030-06-28",
+        "que": "El límite promedio anual a cuotas baja a 0,30% en débito y 1,00% en crédito",
+        "base": "Transitorio séptimo, fracción III",
+        "fuente": "https://www.cnbv.gob.mx/Normatividad/Disposiciones%20de%20car%C3%A1cter%20general%20aplicables%20a%20las%20redes%20de%20medios%20de%20disposici%C3%B3n.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      }
+    ],
+    "noConfirmado": "El número del transitorio que fija la vigencia general. El resto de los transitorios sale de el texto oficial de la CNBV."
+  },
+  {
+    "slug": "mx/ley-economia-digital-pagos-2026",
+    "general": {
+      "fecha": "2026-11-05",
+      "base": "Transitorio primero de la Ley",
+      "fuente": "https://www.diputados.gob.mx/LeyesBiblio/ref/ledpde/LEDPDE_orig_04nov26.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-11-27",
+        "que": "Hacienda incluye gasolineras y casetas entre los sectores con pago solo digital",
+        "base": "Transitorio tercero; artículo 13",
+        "fuente": "https://idconline.mx/corporativo/2026/11/30/gasolineras-y-casetas-fin-al-pago-en-efectivo",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "El acuerdo no obliga aún a rechazar el efectivo."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2026-12-18",
+        "que": "Vence el plazo para dictar las reglas de transición en gasolineras y casetas",
+        "base": "Transitorio cuarto; artículo 14",
+        "fuente": "https://www.diputados.gob.mx/LeyesBiblio/ref/ledpde/LEDPDE_orig_04nov26.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "15 días hábiles desde el 27 de noviembre. Prensa que cita a Hacienda da la misma fecha."
+      },
+      {
+        "id": "h3",
+        "tipo": "condicionada",
+        "condicion": "Cuando las autoridades de cada sector publiquen las reglas y plazos de transición",
+        "que": "El pago digital podrá ser la única forma de pago en gasolineras y casetas",
+        "base": "Artículo 14 y transitorio cuarto",
+        "fuente": "https://www.diputados.gob.mx/LeyesBiblio/ref/ledpde/LEDPDE_orig_04nov26.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Hacienda informó que el cambio será gradual durante 2027, según prensa."
+      }
+    ],
+    "noConfirmado": "El acuerdo de Hacienda del 27 de noviembre de 2026 no se pudo leer en el Diario Oficial. No se hallaron las reglas de cada sector."
+  },
+  {
+    "slug": "mx/ley-federal-derecho-autor",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-05-15",
+        "que": "Rige la protección de la voz e imagen de artistas frente a la IA",
+        "base": "Transitorio primero del Decreto publicado el 14 de mayo de 2026",
+        "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5787418",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Al día siguiente de su publicación."
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2027-06-16",
+        "que": "Rige la responsabilidad de los proveedores de internet por infracciones de usuarios",
+        "base": "Transitorio primero del Decreto publicado el 18 de diciembre de 2026",
+        "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5808217",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "180 días naturales desde la publicación."
+      }
+    ]
+  },
+  {
+    "slug": "mx/lineamientos-identificacion-lineas-moviles-2025",
+    "general": {
+      "fecha": "2025-12-09",
+      "base": "Transitorio primero de los Lineamientos",
+      "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5775677",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-01-08",
+        "que": "Los operadores empiezan a vincular cada línea móvil con su titular",
+        "base": "Transitorios tercero y quinto",
+        "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5775677",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "30 días naturales desde la vigencia."
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2026-08-15",
+        "que": "Empieza el corte de líneas sin vincular, por último dígito del número",
+        "base": "Transitorio segundo del Acuerdo de modificación",
+        "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5792297",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Primer grupo: números terminados en 0. Sigue un grupo cada quincena."
+      },
+      {
+        "id": "h3",
+        "tipo": "plazo",
+        "fecha": "2026-12-31",
+        "que": "Último plazo para vincular líneas móviles: números terminados en 9",
+        "base": "Transitorio segundo del Acuerdo de modificación",
+        "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5792297",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "La línea se deshabilita dentro de las 72 horas siguientes. No se halló una prórroga."
+      }
+    ]
+  },
+  {
+    "slug": "mx/lineamientos-madurez-ciberseguridad-apf-2026",
+    "general": {
+      "fecha": "2026-12-17",
+      "base": "Transitorio primero de los Lineamientos",
+      "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5807914",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Al día siguiente de su publicación."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2027-01-01",
+        "precision": "anio",
+        "que": "Las dependencias pasan por la primera evaluación ordinaria de ciberseguridad",
+        "base": "Transitorio séptimo",
+        "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5807914",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "En el ejercicio fiscal siguiente a la vigencia. No se exige lo que dependa de actos previos de la Agencia hasta que estos ocurran."
+      },
+      {
+        "id": "h2",
+        "tipo": "condicionada",
+        "condicion": "30 días hábiles después de que se publique el cuestionario de autoevaluación",
+        "que": "Las dependencias completan su autoevaluación inicial y crean su bitácora",
+        "base": "Artículo 56, fracción II, y transitorio cuarto",
+        "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5807914",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h3",
+        "tipo": "condicionada",
+        "condicion": "Un año después de que se acredite el nivel 1 de madurez",
+        "que": "Las dependencias deben alcanzar el nivel 2 de ciberseguridad",
+        "base": "Artículo 40, fracción I",
+        "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5807914",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "slug": "mx/reglamento-lfda-aviso-contraaviso-2026",
+    "general": {
+      "fecha": "2027-02-18",
+      "base": "Transitorio primero del Decreto",
+      "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5799437",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "90 días hábiles desde la publicación (24 de septiembre de 2026). Se excluyen el receso del Indautor (21 de diciembre a 5 de enero), el 1 de febrero y, según nuestro supuesto, el 2 y el 16 de noviembre. Con otro calendario puede variar unos días."
+    },
+    "hitos": [],
+    "noConfirmado": "El calendario 2026 de días inhábiles del Indautor (solo se revisaron los de diciembre de 2026 y de 2027). Ninguna fuente publica el día exacto."
+  },
+  {
+    "slug": "ni/acuerdo-telcor-002-2026-portabilidad-numerica",
+    "general": {
+      "fecha": "2026-09-29",
+      "fuente": "https://www.laprensani.com/2026/10/01/economia/3792988-portabilidad-numerica-nicaragua-cambiar-operador",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "nota": "Rige desde su publicación en La Gaceta."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2027-12-01",
+        "precision": "mes",
+        "que": "Los usuarios móviles podrán cambiar de operador y conservar su número",
+        "fuente": "https://www.laprensani.com/2026/10/01/economia/3792988-portabilidad-numerica-nicaragua-cambiar-operador",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "Fecha prevista. La hoja de ruta técnica (Acuerdo 001-2026) termina el 30 de noviembre de 2027."
+      }
+    ],
+    "noConfirmado": "El articulado y la fecha en La Gaceta."
+  },
+  {
+    "slug": "pa/acuerdo-sbp-8-2026-verificacion-beneficiario",
+    "general": {
+      "fecha": "2027-07-08",
+      "base": "Artículo 7 del Acuerdo 8-2026: rige nueve meses después de su promulgación",
+      "fuente": "https://www.superbancos.gob.pa/documentos/leyes_y_regulaciones/acuerdos/2026/Acuerdo_08-2026.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "Promulgado en la Gaceta Oficial 30629-A, del 8 de octubre de 2026, según la lista de acuerdos de la Superintendencia.",
+      "calculada": true
+    },
+    "hitos": []
+  },
+  {
+    "slug": "pa/acuerdo-ssrp-05-2025-pdp-seguros",
+    "hitos": [],
+    "noConfirmado": "La fecha y el artículo de vigencia: el PDF de la Gaceta Oficial 30337, del 5 de agosto de 2025, solo dejó leer el índice. Morgan & Morgan indica 90 días calendario de adecuación desde la vigencia. Si rige desde su publicación, ese plazo venció en noviembre de 2025, antes del período que cubre esta lista."
+  },
+  {
+    "slug": "pe/circular-bcrp-0026-2026-aceptacion-pagos",
+    "general": {
+      "fecha": "2027-01-01",
+      "base": "Primera disposición final del Reglamento",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2561268-1",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "condicionada",
+        "condicion": "Si el Banco Central acepta la solicitud y el plan de trabajo de la empresa",
+        "que": "La empresa obtiene hasta 90 días calendario más para adecuarse",
+        "base": "Segunda disposición final",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2561268-1",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "slug": "pe/decreto-legislativo-1729-reclamos-comercio-electronico",
+    "general": {
+      "fecha": "2026-02-13",
+      "base": "Regla general: día siguiente a la publicación",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2486266-3",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "El decreto no fija su vigencia. Se aplica la regla general: el día siguiente a la publicación (12 de febrero de 2026)."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-08-11",
+        "que": "Venció el plazo para dictar el reglamento sobre reclamos y patrones oscuros",
+        "base": "Segunda disposición complementaria final",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2486266-3",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "180 días calendario desde la publicación. El texto no dice desde cuándo se cuentan."
+      }
+    ],
+    "noConfirmado": "No se halló el reglamento. En junio de 2026 el Indecopi recibía aportes para redactarlo, según prensa."
+  },
+  {
+    "slug": "pe/decreto-legislativo-1738-limite-lineas-moviles",
+    "general": {
+      "fecha": "2026-02-14",
+      "base": "Regla general: día siguiente a la publicación",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2534591-1",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "El decreto no fija su vigencia. La norma complementaria de Osiptel aplica el límite a los contratos desde el 14 de febrero de 2026."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-07-16",
+        "que": "Rige la norma de Osiptel que desarrolla el límite de siete líneas",
+        "base": "Primera disposición complementaria final de la Resolución 092-2026-CD/OSIPTEL",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2534591-1",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h2",
+        "tipo": "condicionada",
+        "condicion": "6 meses después de que Osiptel publique el manual técnico del sistema centralizado",
+        "que": "Las operadoras verifican el límite de siete líneas en un sistema común",
+        "base": "Artículos 4 y 5 y primera disposición complementaria final de la Resolución 092-2026-CD/OSIPTEL",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2534591-1",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h3",
+        "tipo": "condicionada",
+        "condicion": "12 meses después de que se publique el cambio al instructivo técnico del Renteseg",
+        "que": "Las operadoras dan de baja las líneas que exceden el límite de siete",
+        "base": "Artículos 6 y 7 y primera disposición complementaria final de la Resolución 092-2026-CD/OSIPTEL",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2534591-1",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      }
+    ],
+    "noConfirmado": "No se hallaron publicados el manual técnico ni el instructivo de los que dependen las etapas. La Resolución 149-2026-CD amplió a siete meses el plazo de Osiptel para aprobarlos."
+  },
+  {
+    "slug": "pe/decreto-supremo-016-2024-reglamento-pdp",
+    "general": {
+      "fecha": "2025-03-30",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/SE/2349653-1",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "120 días calendario desde la publicación (30 de noviembre de 2024)."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-11-30",
+        "que": "Empresas con ventas de 1.700 a 2.300 UIT designan oficial de datos personales",
+        "fuente": "https://elperuano.pe/noticia/288028-suplemento-legal-juridica-tratas-datos-sensibles-o-grandes-volumenes-evalua-si-debes-nombrar-un-odp",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "Obliga a quien trata datos sensibles como giro principal o grandes volúmenes de datos."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2027-11-30",
+        "que": "Pequeñas empresas (150 a 1.700 UIT) designan oficial de datos personales",
+        "fuente": "https://elperuano.pe/noticia/288028-suplemento-legal-juridica-tratas-datos-sensibles-o-grandes-volumenes-evalua-si-debes-nombrar-un-odp",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "Obliga a quien trata datos sensibles como giro principal o grandes volúmenes de datos."
+      },
+      {
+        "id": "h3",
+        "tipo": "plazo",
+        "fecha": "2028-11-30",
+        "que": "Microempresas designan oficial de datos personales",
+        "fuente": "https://elperuano.pe/noticia/288028-suplemento-legal-juridica-tratas-datos-sensibles-o-grandes-volumenes-evalua-si-debes-nombrar-un-odp",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "Obliga a quien trata datos sensibles como giro principal o grandes volúmenes de datos."
+      }
+    ],
+    "noConfirmado": "Las disposiciones finales del decreto en fuente oficial. Las fechas vienen de un suplemento de El Peruano y de otras fuentes secundarias que coinciden en el mes."
+  },
+  {
+    "slug": "pe/decreto-supremo-082-2024-firma-digital-sector-publico",
+    "general": {
+      "fecha": "2024-08-07",
+      "base": "Regla general: día siguiente a la publicación",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2312893-1",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "El decreto no fija su vigencia. Se aplica la regla general: el día siguiente a la publicación (6 de agosto de 2024)."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-12-31",
+        "que": "Migraciones y otras entidades públicas dejan de certificar firmas sin acreditación",
+        "base": "Artículos 2.1 y 4",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2312893-1",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Migraciones opera como entidad de certificación; las demás, como entidades de registro. La Sunat tiene plazo propio, hasta el 31 de diciembre de 2027 (Ley 32543)."
+      },
+      {
+        "id": "h2",
+        "tipo": "condicionada",
+        "condicion": "2 años después de que se apruebe la guía de acreditación de firma remota",
+        "que": "El Reniec debe acreditarse para seguir prestando el servicio de firma remota",
+        "base": "Artículo 3.2",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2312893-1",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      }
+    ],
+    "noConfirmado": "Si se publicará una prórroga: al 26 de diciembre de 2026 no se halló ninguna general."
+  },
+  {
+    "slug": "pe/decreto-supremo-115-2025-reglamento-ia",
+    "general": {
+      "fecha": "2026-01-22",
+      "base": "Disposición complementaria final única del Decreto Supremo 115-2025-PCM",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2436426-1",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "90 días hábiles desde la publicación (9 de septiembre de 2025). El decreto no da el día. Nuestro conteo da el 20 de enero con los feriados nacionales y el 22 si se excluyen dos días no laborables del sector público."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-09-10",
+        "que": "IA: se aplica a los poderes del Estado y a salud, educación, justicia y finanzas",
+        "base": "Primera disposición complementaria final",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2436426-1",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Un año desde el día siguiente a la publicación (10 de septiembre de 2025). Incluye también organismos autónomos y usos privados en seguridad y economía."
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2027-09-10",
+        "que": "IA: se aplica a regiones, universidades públicas, transporte, comercio y trabajo",
+        "base": "Primera disposición complementaria final",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2436426-1",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Dos años desde el día siguiente a la publicación (10 de septiembre de 2025). Incluye también EsSalud, empresas públicas y pequeñas empresas."
+      },
+      {
+        "id": "h3",
+        "tipo": "etapa",
+        "fecha": "2028-09-10",
+        "que": "IA: se aplica a municipios A, B y C, producción, agricultura, energía y minería",
+        "base": "Primera disposición complementaria final",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2436426-1",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Tres años desde el día siguiente a la publicación (10 de septiembre de 2025). Incluye también microempresas."
+      },
+      {
+        "id": "h4",
+        "tipo": "etapa",
+        "fecha": "2029-09-10",
+        "que": "IA: se aplica a todos los demás usos privados",
+        "base": "Primera disposición complementaria final",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2436426-1",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Cuatro años desde el día siguiente a la publicación (10 de septiembre de 2025)."
+      }
+    ],
+    "noConfirmado": "El día exacto de vigencia: depende de qué días no laborables se excluyan."
+  },
+  {
+    "slug": "pe/ley-32595-banco-perfiles-geneticos",
+    "general": {
+      "fecha": "2026-05-17",
+      "base": "Regla general: día siguiente a la publicación",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2516162-1",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "La ley no fija su vigencia. Se aplica la regla general: el día siguiente a la publicación (16 de mayo de 2026)."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "condicionada",
+        "condicion": "60 días calendario después de que el Ministerio del Interior reciba el proyecto de la comisión",
+        "que": "Se dicta el reglamento del banco de perfiles genéticos",
+        "base": "Primera disposición complementaria final",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2516162-1",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "La comisión tiene 120 días calendario para preparar el proyecto; la ley no dice desde cuándo."
+      }
+    ],
+    "noConfirmado": "No se halló el reglamento ni si la comisión ya entregó su proyecto."
+  },
+  {
+    "slug": "pe/resolucion-sbs-1741-2026-conducta-mercado",
+    "general": {
+      "fecha": "2027-06-27",
+      "base": "Artículo tercero de la Resolución SBS 01741-2026",
+      "fuente": "https://img.lpderecho.pe/wp-content/uploads/2026/07/Resolucion-SBS-01741-2026-LPDerecho.pdf",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "360 días desde la publicación (2 de julio de 2026), contados como días calendario. El texto solo dice «días». Se leyó en la separata de El Peruano que reproduce LP Derecho."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-07-03",
+        "que": "Los canales digitales deben ofrecer atención humana y constancia de deuda pagada",
+        "base": "Artículo tercero; artículos 3.2, numeral v, y 41-B",
+        "fuente": "https://img.lpderecho.pe/wp-content/uploads/2026/07/Resolucion-SBS-01741-2026-LPDerecho.pdf",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26",
+        "nota": "La atención humana se ofrece cuando corresponda según la Ley 31601."
+      }
+    ],
+    "noConfirmado": "Si los 360 días son calendario o hábiles: el texto no lo dice y ninguna fuente oficial da el día."
+  },
+  {
+    "slug": "pe/resolucion-sbs-1747-2026-banking-as-a-service",
+    "general": {
+      "fecha": "2026-12-30",
+      "base": "Artículo segundo de la Resolución SBS 01747-2026",
+      "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2531064-1",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "180 días desde la publicación (3 de julio de 2026), contados como días calendario. El texto solo dice «días»."
+    },
+    "hitos": [],
+    "noConfirmado": "Si los 180 días son calendario o hábiles: el texto no lo dice y ninguna fuente oficial da el día."
+  },
+  {
+    "slug": "py/ley-7593-proteccion-datos-personales",
+    "general": {
+      "fecha": "2027-11-27",
+      "base": "Artículo 57",
+      "fuente": "https://www.bacn.gov.py/leyes-paraguayas/12924/ley-n-7593-2025-de-protecci-n-de-datos-personales-en-la-rep-blica-del-paraguay",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "24 meses desde la publicación del 27 de noviembre de 2025.",
+      "calculada": true
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2027-11-27",
+        "que": "Rige la ley general de datos y se derogan partes de la ley de datos crediticios",
+        "base": "Artículos 57 y 59",
+        "fuente": "https://www.bacn.gov.py/leyes-paraguayas/12924/ley-n-7593-2025-de-protecci-n-de-datos-personales-en-la-rep-blica-del-paraguay",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "24 meses desde la publicación. Deroga incisos y artículos de la Ley 6534/2020."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2027-11-27",
+        "que": "Vence el plazo del Poder Ejecutivo para reglamentar la ley",
+        "base": "Artículo 60",
+        "fuente": "https://www.bacn.gov.py/leyes-paraguayas/12924/ley-n-7593-2025-de-protecci-n-de-datos-personales-en-la-rep-blica-del-paraguay",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "24 meses desde la publicación."
+      }
+    ]
+  },
+  {
+    "slug": "py/resolucion-bcp-8-2026-tarifario-pagos",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-01-01",
+        "que": "Las entidades deben aplicar los nuevos topes de comisiones de pagos",
+        "base": "Punto 3 de la resolución",
+        "fuente": "https://www.bcp.gov.py/documents/d/institucional/reolucion-8-acta-31-pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Hasta esa fecha la aplicación es voluntaria. Entre otros, tope de 1,5 % en iniciación y solicitud de pagos."
+      }
+    ],
+    "noConfirmado": "La resolución es del 13 de julio de 2026 y rige desde su publicación, cuya fecha no se halló (punto 2)."
+  },
+  {
+    "slug": "uy/bcu-2026-proveedores-activos-virtuales",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2026-09-01",
+        "que": "Se abren las solicitudes de autorización para proveedores de activos virtuales",
+        "base": "Disposición transitoria de la Resolución SSF 2026-444, Circular 2507",
+        "fuente": "https://www.bcu.gub.uy/Circulares/seggci2507.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26"
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2027-03-31",
+        "que": "Vence el plazo de los proveedores que ya operaban para pedir autorización",
+        "base": "Disposición transitoria de la Resolución SSF 2026-444, Circular 2507",
+        "fuente": "https://www.bcu.gub.uy/Circulares/seggci2507.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "nota": "Pueden seguir operando mientras se tramita su solicitud."
+      }
+    ],
+    "noConfirmado": "La fecha general de vigencia: la circular no la indica en la parte revisada."
+  },
+  {
+    "slug": "uy/decreto-275-2025-autenticacion-multifactor",
+    "general": {
+      "fecha": "2025-12-10",
+      "fuente": "https://impo.com.uy/bases/decretos/275-2025",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-26",
+      "nota": "El decreto no fija una fecha de vigencia. Sus plazos corren desde la publicación, el 10 de diciembre de 2025."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2026-01-09",
+        "que": "Entidades públicas: autenticación multifactor en sistemas expuestos en internet",
+        "base": "Artículo 2",
+        "fuente": "https://impo.com.uy/bases/decretos/275-2025",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "30 días desde la publicación. Si no se cumple, se suspende el acceso remoto."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2026-04-09",
+        "que": "Entidades públicas: autenticación multifactor en todos los sistemas, e inventario",
+        "base": "Artículos 1, 3 y 4",
+        "fuente": "https://impo.com.uy/bases/decretos/275-2025",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "120 días desde la publicación. Agesic puede dar prórrogas excepcionales de hasta 120 días, salvo para el inventario."
+      }
+    ],
+    "noConfirmado": "Se contaron días corridos; el decreto no lo aclara en la parte revisada."
+  },
+  {
+    "slug": "uy/resolucion-urcdp-24-2026-transparencia-algoritmica",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-05-18",
+        "que": "Las políticas de privacidad deben explicar los algoritmos que evalúan a personas",
+        "base": "Numeral 10",
+        "fuente": "https://www.gub.uy/unidad-reguladora-control-datos-personales/institucional/normativa/resolucion-n-24026-sobre-transparencia-responsabilidad-proactiva",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Seis meses desde la publicación. Se usó el 18 de noviembre de 2026, fecha que muestra el sitio oficial."
+      },
+      {
+        "id": "h2",
+        "tipo": "plazo",
+        "fecha": "2027-05-18",
+        "que": "Quienes usan inteligencia artificial con datos personales deben evaluar su impacto",
+        "base": "Numeral 11",
+        "fuente": "https://www.gub.uy/unidad-reguladora-control-datos-personales/institucional/normativa/resolucion-n-24026-sobre-transparencia-responsabilidad-proactiva",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-26",
+        "calculada": true,
+        "nota": "Seis meses desde la publicación. Se usó el 18 de noviembre de 2026, fecha que muestra el sitio oficial."
+      }
+    ],
+    "noConfirmado": "La fecha de publicación, 18 de noviembre de 2026, confirmada solo en una fuente secundaria. La vigencia general de la resolución."
+  }
+]
