@@ -10,7 +10,7 @@
   },
   "br_movimientos": {
    "leido_hasta": "2026-12-26",
-   "items": 1,
+   "items": 18,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-16",
@@ -57,6 +57,16 @@
    "nuevos": 0,
    "seguimiento": 0,
    "descartados": 1
+  },
+  {
+   "fecha": "2026-12-26",
+   "paginas": 27,
+   "fuentes_ok": 1,
+   "fuentes_mal": 0,
+   "leidos": 18,
+   "nuevos": 11,
+   "seguimiento": 0,
+   "descartados": 7
   }
  ],
  "primera_corrida": "2026-12-26"

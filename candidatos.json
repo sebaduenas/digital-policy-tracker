@@ -2,6 +2,269 @@
  "actualizado": "2026-12-26",
  "candidatos": [
   {
+   "id": "br-43ec5ea266",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 1461/2021. Altera a Lei nº 9.472, de 16 de julho de 1997, para dispor sobre o direito ao restabelecimento de serviço de telecomunicações suspenso.",
+   "numero": "PL 1461/2021",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-09",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [
+    "br-9472"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2278550",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer."
+  },
+  {
+   "id": "br-5fd5afc096",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 3003/2025. Dispõe sobre a vedação da substituição de docentes por sistemas de inteligência artificial na educação básica e no ensino superior.",
+   "numero": "PL 3003/2025",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-09",
+   "areas": [
+    "ia"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2527320",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer do Relator, Deputado Tarcísio Motta (PSOL-RJ)"
+  },
+  {
+   "id": "br-6c6cd0ec50",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 323/2026. Cria o Fundo Nacional de Inovação, Desenvolvimento, Massificação e Universalização em Educação Digital e Inteligência Artificial (FinEducaDigital).",
+   "numero": "PL 323/2026",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-09",
+   "areas": [
+    "ia"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2601059",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer."
+  },
+  {
+   "id": "br-7598205d48",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 5756/2026. Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do acesso à internet, com fins educacionais, aos estabelecimentos de ensino, aos alunos e aos professores da rede pública de ensino dos Estados, do Distrito Federal e dos Municípios, em virtude da calamidade pública decorrente da covid-19.",
+   "numero": "PL 5756/2026",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-09",
+   "areas": [
+    "plataformas"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2655695",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Projeto de Lei nº 5.756, de 2026."
+  },
+  {
+   "id": "br-7a17481039",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 15/2026. Institui, no âmbito do Sistema Único de Assistência Social (SUAS), o Prontuário Social Único (PSU) e a Portabilidade do Acompanhamento Socioassistencial; estabelece normas gerais de interoperabilidade, governança e proteção de dados; e dá outras providências.",
+   "numero": "PL 15/2026",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-09",
+   "areas": [
+    "pdp",
+    "identidad-digital"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2600002",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer."
+  },
+  {
+   "id": "br-c7e6539fe1",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 785/2025. Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para estabelecer a necessidade de autorização judicial para a atuação de crianças e adolescentes como influenciadores digitais mirins, bem como para dispor sobre a proteção de crianças e adolescentes na produção e divulgação de conteúdo em aplicações de internet.",
+   "numero": "PL 785/2025",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-09",
+   "areas": [
+    "plataformas",
+    "menores-online"
+   ],
+   "afecta": [
+    "br-12965",
+    "br-8069"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2486034",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer."
+  },
+  {
+   "id": "br-084d868572",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 6049/2025. Dispõe sobre a concessão de porte de arma de fogo, aos profissionais da área de segurança digital e segurança da informação, e dá outras providências.",
+   "numero": "PL 6049/2025",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-15",
+   "areas": [
+    "ciberseguridad"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2589639",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer."
+  },
+  {
+   "id": "br-b3f31df029",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 1614/2025. Altera a Lei nº 14.533, de 11 de janeiro de 2023, para dispor sobre a inclusão de aspectos relacionados à inteligência artificial, à segurança na rede e à proteção de dados pessoais na formação continuada dos profissionais da educação.",
+   "numero": "PL 1614/2025",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-15",
+   "areas": [
+    "ia",
+    "pdp"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2496418",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer."
+  },
+  {
+   "id": "br-bca629e567",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 1003/2025. Altera a Lei no 9.472, de 16 de julho de 1997 (Lei Geral de Telecomunicações), para considerar como uso indevido de serviço de telecomunicações o disparo massivo de chamadas, nos termos em que especifica",
+   "numero": "PL 1003/2025",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-15",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [
+    "br-9472"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2487145",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer."
+  },
+  {
+   "id": "br-db23ae275f",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 5342/2023. Tipifica o crime de Porno Fake e acrescenta o artigo 218-D ao Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de criação, divulgação e comercialização de imagem de nudez ou de cunho sexual não autorizada, gerada por softwares e inteligência artificial (AI); altera para pública incondicionada a natureza da ação penal dos crimes contra a dignidade sexual; estabelece causas de aumento de pena para esses crimes.",
+   "numero": "PL 5342/2023",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-15",
+   "areas": [
+    "ia"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2401172",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer."
+  },
+  {
+   "id": "br-b9f4f8ba58",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 5960/2025. Institui o Marco de Fomento à Economia Digital no Brasil.",
+   "numero": "PL 5960/2025",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-16",
+   "areas": [
+    "plataformas"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2587636",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer."
+  },
+  {
    "id": "pa-38f20cad41",
    "cc": "pa",
    "estado": "nuevo",
