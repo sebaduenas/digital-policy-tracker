@@ -89,14 +89,15 @@ class Red:
         self.paginas = 0
         self._robots: dict[str, tuple[list | None, float]] = {}
         self._ultima: dict[str, float] = {}
+        self._fallas: dict[str, int] = {}
         self._candado = threading.Lock()
 
-    def _bajar(self, url: str, datos: bytes | None = None) -> bytes:
-        req = urllib.request.Request(
-            url, data=datos, headers={"User-Agent": UA, "Accept": "*/*"})
+    def _bajar(self, url: str, datos: bytes | None = None, tipo: str | None = None) -> bytes:
+        cabeceras = {"User-Agent": UA, "Accept": "*/*"} | ({"Content-Type": tipo} if tipo else {})
+        req = urllib.request.Request(url, data=datos, headers=cabeceras)
         fin = time.monotonic() + self.plazo
         partes, total = [], 0
-        with urllib.request.urlopen(req, timeout=25) as res:
+        with urllib.request.urlopen(req, timeout=15) as res:
             # Plazo total además del plazo por lectura: hay sitios que envían
             # un goteo de bytes y dejarían la corrida colgada.
             while bloque := res.read1(65536):
@@ -118,13 +119,16 @@ class Red:
                 self._robots[sitio] = ([], 0.0) if err.code in (404, 410) else (None, 0.0)
         return self._robots[sitio]
 
-    def pedir(self, url: str, datos: bytes | None = None, intentos: int = 2) -> bytes:
+    def pedir(self, url: str, datos: bytes | None = None, intentos: int = 2,
+              tipo: str | None = None) -> bytes:
         p = urllib.parse.urlsplit(url)
         sitio = f"{p.scheme}://{p.netloc}"
         reglas, demora = self._reglas(sitio)
         if reglas is None or not permitido(reglas, p.path + (f"?{p.query}" if p.query else "")):
             raise NoPermitido(url)
         for intento in range(intentos):
+            if self._fallas.get(sitio, 0) >= 4:
+                raise OSError(f"{sitio} no responde: cuatro fallas de conexión seguidas")
             with self._candado:
                 if self.paginas >= self.tope:
                     raise TopeAlcanzado(f"tope de {self.tope} páginas")
@@ -133,11 +137,14 @@ class Red:
             if falta > 0:
                 time.sleep(falta)
             try:
-                return self._bajar(url, datos)
+                cuerpo = self._bajar(url, datos, tipo)
+                self._fallas[sitio] = 0
+                return cuerpo
             except urllib.error.HTTPError as err:
                 if err.code < 500 or intento + 1 == intentos:
                     raise
             except (OSError, http.client.HTTPException):
+                self._fallas[sitio] = self._fallas.get(sitio, 0) + 1
                 if intento + 1 == intentos:
                     raise
             finally:
