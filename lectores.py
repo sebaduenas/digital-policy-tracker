@@ -301,24 +301,6 @@ def co_proyectos(red: Red, desde: date, hasta: date):
                "url": "https://leyes.senado.gov.co/"}
 
 
-# --------------------------------------------------------------- Costa Rica
-def cr_gaceta(red: Red, desde: date, hasta: date):
-    base = "https://www.imprentanacional.go.cr/pub"
-
-    def leer(d: date):
-        url = f"{base}/{d:%Y/%m/%d}/COMP_{d:%d_%m_%Y}.pdf"
-        t = pdf_a_texto(red.pedir(url))
-        for m in re.finditer(
-                r"(?m)^\s*(LEY N\.?\s*[°º]?\s*[\d.]+|LEYES?\s*\n+\s*N[°º.]*\s*[\d.]+|(?:DECRETOS?\s*(?:EJECUTIVOS?)?\s*\n+\s*)?N[°º.]*\s*\d{4,5}-[A-Z-]+|PROYECTOS? DE LEY\s*\n+.{0,300}?Expediente N[.°º]*\s*[\d.]+"
-                r"|(?:RCS|RES)-\d+-\d{4})", t):
-            cabeza = " ".join(m[1].split())
-            sigue = " ".join(t[m.end():m.end() + 600].split())
-            organismo = "Superintendencia de Telecomunicaciones" if cabeza.startswith("RCS") else ""
-            yield {"titulo": f"{cabeza}. {sigue[:320]}", "numero": cabeza[:60], "organismo": organismo, "fecha": str(d), "url": url,
-                   "tipo": "proyecto" if cabeza.startswith("PROY") else "ley" if cabeza.startswith("LEY") else "resolucion" if cabeza[0] == "R" else "decreto"}
-    yield from intentar_dias(desde, hasta, leer)
-
-
 # ------------------------------------------------------------------ Ecuador
 def ec_registro(red: Red, desde: date, hasta: date):
     for pagina in range(1, 260):
@@ -531,7 +513,6 @@ FUENTES: dict[str, tuple] = {f.__name__: (f, nombre, dias_vacia) for f, nombre, 
     (co_crc, "CRC de Colombia, normatividad", 45),
     (co_mintic, "Normograma de MinTIC de Colombia", 60),
     (co_proyectos, "Senado de Colombia, proyectos de ley", 60),
-    (cr_gaceta, "La Gaceta de Costa Rica", 21),
     (do_decretos, "Presidencia de República Dominicana, decretos", 30),
     (ec_registro, "Registro Oficial de Ecuador", 10),
     (ec_asamblea, "Asamblea Nacional de Ecuador, leyes aprobadas", 90),
