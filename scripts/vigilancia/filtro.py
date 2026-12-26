@@ -151,7 +151,7 @@ PARTICULAR = _exp(
     r"recursos? de (?:reposicion|apelacion|reconsideracion|revision|queja|revocatoria)", r"recupera\w* .{0,30}codigo", r"(?:asigna|niega la asignacion|devolucion)\w* .{0,60}(?:codigos?|numeros?|numeracion|canal(?:es)?|identidad|frecuencias?|indicativo)\b",
     r"archiva una actuacion", r"desistimiento", r"solucion de controversias", r"oferta basica de interconexion", r"mandato de (?:comparticion|interconexion|acceso)", r"barreras? burocraticas?", r"comite de seguridad de la informacion", r"politica de seguridad de la informacion", r"otorgan? a la empresa", r"terminacion de una relacion de acceso", r"investigacion administrativa",
     r"convenio de coordinacion", r"certifica extincion", r"feria\b", r"corrige un error formal", r"clasificador de cargos", r"clasifica la mercancia", r"antidumping|dumping", r"transferencia de concesion",
-    r"indicacion geografica|denominacion de origen", r"jubilacion", r"mision (?:oficial|en el exterior)", r"permisos? anual(?:es)?", r"bloqueo electronico temporal", r"g\.i\.t\.", r"ref:\d+", r"suspend\w+ (?:las labores|los plazos)", r"dias inhabiles", r"transferencia financiera",
+    r"indicacion geografica|denominacion de origen", r"jubilacion", r"mision (?:oficial|en el exterior)", r"permisos? anual(?:es)?", r"bloqueo electronico temporal", r"g\.i\.t\.", r"ref:\d+", r"suspend\w+ (?:las labores|los plazos)", r"dias .{0,40}inhabiles", r"rechazase", r"calendario del? presupuesto", r"codigo de (?:conducta|etica)", r"transferencia financiera",
     r"procedimiento (?:sancionador|ordinario)", r"proyecto emblematico", r"notificase", r"comite de gestion de calidad", r"autoriza(?:n|se)? (?:viaje|a [a-z ]{0,40}s\.?a\b|mision|transferencia)", r"delega(?:n|se)?\b .{0,60}(?:facultad|atribucion|funcion|representante|viceministr)", r"destaque|destacar a",
     r"condiciones de referencia presentadas", r"consejos? de salarios?", r"prorrogase el plazo", r"deniegase", r"ampliacion de oficio de plazos", r"manual de organizacion", r"avoca conocimiento", r"derecho de peticion",
     r"(?:conforma|crea|integra)\w* (?:el|la|un|una) (?:comite|comision|grupo de trabajo) (?:de|para) .{0,40}(?:institucional|proteccion de datos|tecnologias|seguridad)", r"prohibe transitoriamente la comercializacion", r"retirar del comercio",
@@ -232,7 +232,7 @@ def tipo_de(titulo: str, numero: str = "") -> str:
         ("dnu", r"\bdecreto de necesidad y urgencia\b|\bdnu\b"),
         ("resolucion", r"\bresoluci?on\b|\bresolucao\b|\bportaria\b|\bdisposici?on\b|\binstrucao normativa\b|\bprovidencia\b"),
         ("circular", r"\bcircular\b|\bcarta circular\b|\bcomunicacion [a-c]\b|\bnorma de caracter general\b"),
-        ("ley", r"\bley(?:es)?\b(?! organica municipal)|\blei\b|\bloi\b|\bcodigo\b"),
+        ("ley", r"\bley(?:es)?\b(?! organica municipal)|\blei\b|\bloi\b|\bcodigo\b(?! de (?:conducta|etica))"),
         ("decreto", r"\bdecreto\b|\bdecret\b|\bdecreta\b"),
         ("politica", r"\b(?:politica|estrategia|plan|programa) (?:nacional|publica|sectorial|estrateg\w+)\b"),
         ("reglamento", r"\breglamento\b|\bregulamento\b|\breglement\b"),
@@ -302,6 +302,12 @@ def clasificar(item: dict, catalogo: dict[str, list[tuple[str, str, str, str]]])
     es_ley = tipo in LEYES
     if not es_ley and PARTICULAR.search(n):
         return {**r, "decision": "descartado", "motivo": "acto particular o de gestión interna"}
+    suya = buscar_en_catalogo(numeros_citados(item.get("numero", "")), catalogo.get(item["cc"], []))
+    if suya and tipo != "proyecto":
+        # Los decretos y resoluciones repiten número entre organismos: esos se
+        # dejan en prioridad baja para comprobar que sea la misma norma.
+        unica = es_ley and any(c[0] == "ley" for c in numeros_citados(item.get("numero", "")))
+        return {**r, "afecta": suya, "decision": "descartado" if unica else "revisar", "motivo": "ya tiene ficha" if unica else "mismo número que una ficha: comprobar si es la misma"}
     if CASUISTICOS.search(normalizar(organismo)) and not GENERAL.search(n):
         return {**r, "decision": "descartado", "motivo": "acto particular o de gestión interna"}
     if afectadas:

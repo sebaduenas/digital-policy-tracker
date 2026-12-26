@@ -89,7 +89,7 @@ def ar_boletin(red: Red, desde: date, hasta: date):
             partes = [p for p in partes if p]
             if not partes:
                 continue
-            numero = next((p for p in partes[1:] if re.search(r"\d+/\d{4}", p)), "")
+            numero = next((p for p in partes[1:] if re.search(r"\d+/\d{4}|^Ley N?[°º ]*\d{5}", p)), "")
             detalle = " ".join(p for p in partes[1:] if p != numero)
             yield {"titulo": f"{numero}. {partes[0]}. {re.sub(r'^[A-Z]+-[0-9A-Z#-]+ ?-? ?', '', detalle)}".strip(". "),
                    "numero": numero, "organismo": partes[0], "fecha": str(d), "url": base + ruta}
@@ -555,7 +555,10 @@ def uy_impo(red: Red, desde: date, hasta: date):
 
     def leer(d: date):
         url = f"{base}/{d:%Y/%m/%d}/indice.pdf"
-        t = pdf_a_texto(red.pedir(url))
+        pdf = red.pedir(url)
+        if not pdf.startswith(b"%PDF"):
+            return  # los feriados responde una página de aviso en vez del índice
+        t = pdf_a_texto(pdf)
         organismo = ""
         t = re.sub(r"-\n(?=[a-záéíóúñ])", "", t)
         for bloque in re.split(r"\n(?=\d{1,3} - )", t[max(0, t.find("DOCUMENTOS")):]):
