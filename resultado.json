@@ -1,32 +1,11 @@
 {
- "sitemap": 864,
+ "sitemap": 865,
  "vistas": 1267,
  "malos": {
-  "https://policytracker.lat/novedades/rss.xml": {
-   "st": 404,
-   "kb": 0,
-   "s": 0.04,
-   "desde": []
-  },
-  "https://policytracker.lat/tags/miner%C3%ADa-datos": {
-   "st": 404,
-   "kb": 0,
-   "s": 0.08,
-   "desde": [
-    "https://policytracker.lat/regulaciones/cl/ley-17336-propiedad-intelectual",
-    "https://policytracker.lat/tags"
-   ]
-  },
-  "https://policytracker.lat/novedades": {
-   "st": 404,
-   "kb": 0,
-   "s": 0.03,
-   "desde": []
-  },
   "https://policytracker.lat/no-existe-xyz": {
    "st": 404,
    "kb": 0,
-   "s": 0.03,
+   "s": 0.22,
    "desde": []
   }
  },
@@ -38,36 +17,36 @@
  },
  "lentas": [
   [
-   1.75,
-   "https://policytracker.lat/regulaciones?country=BO&area=propiedad-intelectual"
+   2.57,
+   "https://policytracker.lat/tags/crc"
   ],
   [
-   1.41,
-   "https://policytracker.lat/regulaciones?country=CL&area=menores-online"
+   2.49,
+   "https://policytracker.lat/tags/expediente-electronico"
   ],
   [
-   1.25,
-   "https://policytracker.lat/regulaciones?country=EC&area=plataformas"
+   2.47,
+   "https://policytracker.lat/regulaciones/pa/ley-64-derecho-autor-2012"
   ],
   [
-   1.25,
-   "https://policytracker.lat/regulaciones?country=BO&area=pdp"
+   2.46,
+   "https://policytracker.lat/tags/agadu"
   ],
   [
-   1.22,
-   "https://policytracker.lat/regulaciones?country=CL&area=plataformas"
+   2.46,
+   "https://policytracker.lat/regulaciones/cr/ley-9048-delitos-informaticos"
   ],
   [
-   1.21,
-   "https://policytracker.lat/regulaciones?country=NI&area=pdp"
+   2.45,
+   "https://policytracker.lat/tags/mineria-datos"
   ],
   [
-   1.21,
-   "https://policytracker.lat/regulaciones?country=EC&area=telecom"
+   2.44,
+   "https://policytracker.lat/tags/aaip"
   ],
   [
-   1.2,
-   "https://policytracker.lat/regulaciones?country=MX&area=ia"
+   2.44,
+   "https://policytracker.lat/regulaciones/cl/ley-19974-inteligencia-estado"
   ]
  ],
  "pesadas": [
@@ -80,7 +59,7 @@
    "https://policytracker.lat/texts/hn/codigo-penal-decreto-130-2017-delitos-informaticos.txt"
   ],
   [
-   594,
+   595,
    "https://policytracker.lat/regulaciones?analysis=1"
   ],
   [
@@ -92,11 +71,11 @@
    "https://policytracker.lat/areas/ciberseguridad"
   ],
   [
-   551,
+   552,
    "https://policytracker.lat/"
   ],
   [
-   551,
+   552,
    "https://policytracker.lat"
   ],
   [
@@ -130,6 +109,7 @@
   "https://policytracker.lat/flags/uy.svg",
   "https://policytracker.lat/flags/ve.svg",
   "https://policytracker.lat/icon.png",
+  "https://policytracker.lat/novedades/rss.xml",
   "https://policytracker.lat/opengraph-image",
   "https://policytracker.lat/robots.txt",
   "https://policytracker.lat/sitemap.xml",
@@ -163,7 +143,6 @@
   "https://policytracker.lat/texts/ar/resolucion-829-2019-estrategia-ciberseguridad.txt",
   "https://policytracker.lat/texts/ar/resolucion-cnv-717-2017-crowdfunding.txt",
   "https://policytracker.lat/texts/bo/anteproyecto-ley-proteccion-datos-personales.txt",
-  "https://policytracker.lat/texts/bo/decreto-supremo-1391-reglamento-ley-164.txt",
-  "https://policytracker.lat/texts/bo/decreto-supremo-1793-firma-digital.txt"
+  "https://policytracker.lat/texts/bo/decreto-supremo-1391-reglamento-ley-164.txt"
  ]
 }
