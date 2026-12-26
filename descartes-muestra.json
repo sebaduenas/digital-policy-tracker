@@ -1,5 +1,14 @@
 {
  "fecha": "2026-12-26",
  "nota": "Muestra al azar de lo descartado, para medir cuánto se escapa",
- "items": []
+ "items": [
+  {
+   "cc": "br",
+   "titulo": "PL 2366/2026. Esta Lei dispõe sobre procedimentos de investigação digital e interação entre órgãos públicos e empresas privadas na repressão a crimes",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-16",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2624348",
+   "motivo": "sin materia del sitio"
+  }
+ ]
 }
