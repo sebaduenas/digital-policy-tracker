@@ -1650,6 +1650,19 @@
     ]
   },
   {
+    "slug": "cu/ley-182-2025-ciencia-tecnologia-innovacion",
+    "general": {
+      "fecha": "2027-01-08",
+      "fuente": "https://www.periodicocubano.com/cuba-publica-su-nueva-ley-de-ciencia-que-cambia-y-cuando-entra-en-vigor/?amp=1",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "Sesenta días después de su publicación, el 9 de noviembre de 2026."
+    },
+    "hitos": [],
+    "noConfirmado": "La Gaceta Oficial no se pudo leer; la fecha viene de la prensa."
+  },
+  {
     "slug": "do/decreto-787-26-codigo-etica-ia",
     "hitos": [
       {
@@ -1948,13 +1961,38 @@
     "noConfirmado": "La fecha de entrada en vigencia y el artículo que la fija. Por eso no se fechan los plazos de 3 meses (inventarios) y 12 meses (manual y plan de recuperación), que corren desde la vigencia."
   },
   {
+    "slug": "hn/acuerdo-739-2026-facturacion-electronica",
+    "general": {
+      "fecha": "2027-01-06",
+      "fuente": "https://lexincorp.com/facturacion-electronica-en-honduras/",
+      "fuenteTipo": "secundaria",
+      "verificado": "2026-12-26",
+      "calculada": true,
+      "nota": "La norma dice «dentro de los treinta días calendario siguientes» a su publicación, el 7 de diciembre de 2026.",
+      "base": "Artículo 4"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "condicionada",
+        "condicion": "Cuando la administración tributaria (SAR) incorpore a cada grupo de contribuyentes",
+        "que": "El contribuyente debe emitir sus documentos fiscales en forma electrónica",
+        "base": "Artículo 57",
+        "fuente": "https://lexincorp.com/facturacion-electronica-en-honduras/",
+        "fuenteTipo": "secundaria",
+        "verificado": "2026-12-26"
+      }
+    ],
+    "noConfirmado": "La Gaceta no se pudo leer; los datos vienen de un estudio jurídico y de la prensa."
+  },
+  {
     "slug": "ht/code-penal-2025",
     "general": {
       "fecha": "2027-01-01",
       "fuente": "https://www.juno7.ht/apm-report-code-penal-procedure-penale-haiti/",
       "fuenteTipo": "secundaria",
       "verificado": "2026-12-26",
-      "nota": "Aplazada: antes era el 24 de diciembre de 2025. En diciembre de 2026 magistrados y abogados pidieron otro aplazamiento. Hasta el 26 de diciembre no se halló ninguno aprobado."
+      "nota": "Aplazada: antes era el 24 de diciembre de 2025. En diciembre de 2026 el consejo de la magistratura y una red de jueces pidieron otro aplazamiento, esta última hasta octubre de 2027. Hasta el 26 de diciembre no se halló ninguno aprobado."
     },
     "hitos": [],
     "noConfirmado": "El decreto de aplazamiento en Le Moniteur. El PNUD confirma enero de 2027, sin día. Puede cambiar en los próximos días."
