@@ -1,1 +1,742 @@
-{}
+{
+ "cl/decreto-100-norma-tecnica-sitios-web": [
+  {
+   "cambios": [
+    {
+     "ahora": "Derogado desde el 27-feb-2014 por el Decreto 14",
+     "antes": "Vigente",
+     "campo": "Estado"
+    },
+    {
+     "ahora": "12-ago-2006",
+     "antes": "22-jun-2006 (es la promulgación)",
+     "campo": "Publicación"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/decreto-142-interceptacion-telecomunicaciones": [
+  {
+   "cambios": [
+    {
+     "ahora": "22-sep-2005",
+     "antes": "30-dic-2005",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Decreto 198, del 31-ene-2025, que lo reescribió casi completo",
+     "antes": "No informaba ninguna",
+     "campo": "Modificaciones"
+    },
+    {
+     "ahora": "Un año, con destrucción segura posterior",
+     "antes": "Sin plazo",
+     "campo": "Retención de datos"
+    },
+    {
+     "ahora": "Transportes y Telecomunicaciones",
+     "antes": "\"MINTRA\"",
+     "campo": "Ministerio en la cita"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/decreto-368-neutralidad-red": [
+  {
+   "cambios": [
+    {
+     "ahora": "Transportes y Telecomunicaciones",
+     "antes": "\"MINTRA\"",
+     "campo": "Ministerio en la cita"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/decreto-662-2025-modelos-prevencion-pdp": [
+  {
+   "cambios": [
+    {
+     "ahora": "9-sep-2026 (promulgado el 13-jun-2025)",
+     "antes": "15-jun-2025",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Enlace correcto en Ley Chile",
+     "antes": "Llevaba a otro Decreto 662, de economía circular",
+     "campo": "Enlace oficial"
+    },
+    {
+     "ahora": "Por la Agencia, con vigencia de 3 años",
+     "antes": "Por terceros",
+     "campo": "Certificación"
+    },
+    {
+     "ahora": "Vigencia diferida al 15-oct-2027",
+     "antes": "Vigente",
+     "campo": "Estado"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/decreto-779-registro-bancos-datos-publicos": [
+  {
+   "cambios": [
+    {
+     "ahora": "La Ley 21.719 ordena eliminarlo en los 60 días previos al 15-oct-2027",
+     "antes": "\"Probablemente será reformulado\" e incluiría al sector privado",
+     "campo": "Futuro del registro"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/decreto-83-seguridad-documentos-electronicos": [
+  {
+   "cambios": [
+    {
+     "ahora": "Sigue vigente y convive con el Decreto 7 de 2023, que no lo deroga",
+     "antes": "No mencionaba la norma técnica de 2023",
+     "campo": "Estado actual"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/decreto-93-spam-administrativo": [
+  {
+   "cambios": [
+    {
+     "ahora": "28-jul-2006",
+     "antes": "27-jun-2006",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Solo mensajes no solicitados recibidos en casillas del Estado y sus funcionarios",
+     "antes": "Envío y recepción de correos masivos",
+     "campo": "Alcance"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/decreto-clave-unica": [
+  {
+   "cambios": [
+    {
+     "ahora": "2002",
+     "antes": "1999",
+     "campo": "Fecha de la Ley 19.799 citada en el texto"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-17336-propiedad-intelectual": [
+  {
+   "cambios": [
+    {
+     "ahora": "Boletín 14.767-03 (medidas tecnológicas de protección), en el Senado",
+     "antes": "No la mencionaba",
+     "campo": "Reforma en trámite"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-18168-general-telecomunicaciones": [
+  {
+   "cambios": [
+    {
+     "ahora": "Leyes 21.678, 21.720, 21.729 y 21.770",
+     "antes": "No informaba ninguna",
+     "campo": "Modificaciones 2024-2025"
+    },
+    {
+     "ahora": "Servicio público de telecomunicaciones desde 2024",
+     "antes": "No lo decía",
+     "campo": "Acceso a Internet"
+    },
+    {
+     "ahora": "Decreto 22 de 2026, publicado el 17-jul-2026",
+     "antes": "Sin reglamento",
+     "campo": "Declaración jurada"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-19496-proteccion-consumidores": [
+  {
+   "cambios": [
+    {
+     "ahora": "No lo exige: se puede enviar hasta que el destinatario pida suspender",
+     "antes": "Exige consentimiento previo",
+     "campo": "Correo comercial (art. 28 B)"
+    },
+    {
+     "ahora": "Texto refundido, DFL 3 de 2019",
+     "antes": "Enlace al texto de 1997",
+     "campo": "Texto vigente"
+    },
+    {
+     "ahora": "Leyes 21.695, 21.708, 21.718, 21.719 y 21.755",
+     "antes": "No informaba ninguna",
+     "campo": "Modificaciones 2024-2025"
+    },
+    {
+     "ahora": "El art. 15 bis se suprime el 15-oct-2027",
+     "antes": "No lo decía",
+     "campo": "SERNAC y datos personales"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-19628-proteccion-datos": [
+  {
+   "cambios": [
+    {
+     "ahora": "14-oct-2027",
+     "antes": "Diciembre de 2026",
+     "campo": "Fin del texto actual"
+    },
+    {
+     "ahora": "Modificada: sigue siendo la ley de datos, con texto y nombre nuevos",
+     "antes": "Sustituida por ella",
+     "campo": "Relación con la Ley 21.719"
+    },
+    {
+     "ahora": "27-oct-1999 (60 días desde su publicación)",
+     "antes": "30-oct-1999",
+     "campo": "Entrada en vigencia"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-19733-libertades-opinion-informacion": [
+  {
+   "cambios": [
+    {
+     "ahora": "Prueba de la verdad en la injuria y hechos de interés público",
+     "antes": "Responsabilidad de medios",
+     "campo": "Contenido del artículo 30"
+    },
+    {
+     "ahora": "Ley 21.523, del 31-dic-2022",
+     "antes": "No la informaba",
+     "campo": "Última modificación"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-19799-firma-electronica": [
+  {
+   "cambios": [
+    {
+     "ahora": "Toda firma electrónica (art. 3); la avanzada suma plena prueba (art. 5)",
+     "antes": "Solo la firma avanzada",
+     "campo": "Equivalencia con la firma manuscrita"
+    },
+    {
+     "ahora": "Ley 21.658, del 9-feb-2024",
+     "antes": "No la informaba",
+     "campo": "Última modificación"
+    },
+    {
+     "ahora": "Boletín 18.286-03, en el Senado desde el 24-nov-2026",
+     "antes": "No la mencionaba",
+     "campo": "Reforma en trámite"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-19913-uaf": [
+  {
+   "cambios": [
+    {
+     "ahora": "Prestadores fintech inscritos ante la CMF (Ley 21.521); la ley no usa la categoría VASP",
+     "antes": "Proveedores de activos virtuales (VASPs)",
+     "campo": "Sujetos obligados"
+    },
+    {
+     "ahora": "Leyes 21.521, 21.575 y 21.821",
+     "antes": "No informaba ninguna",
+     "campo": "Modificaciones 2023-2026"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-19970-registro-adn": [
+  {
+   "cambios": [
+    {
+     "ahora": "25-nov-2008, al publicarse su reglamento (art. 24)",
+     "antes": "6-oct-2004",
+     "campo": "Entrada en vigencia"
+    },
+    {
+     "ahora": "Posterior: se apoya en ella y la aplica de forma supletoria",
+     "antes": "\"Anterior\" a ella",
+     "campo": "Relación con la Ley 19.628"
+    },
+    {
+     "ahora": "Leyes 21.675 y 21.694",
+     "antes": "No informaba ninguna",
+     "campo": "Modificaciones 2024"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-19974-inteligencia-estado": [
+  {
+   "cambios": [
+    {
+     "ahora": "Ley 21.821, publicada el 30-may-2026",
+     "antes": "Ley 21.640 de 2024, que no reformó esta ley",
+     "campo": "Reforma citada"
+    },
+    {
+     "ahora": "Los órganos del Estado deben entregarlos a los organismos de inteligencia (art. 5 bis)",
+     "antes": "No lo decía",
+     "campo": "Datos personales"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-20285-transparencia": [
+  {
+   "cambios": [
+    {
+     "ahora": "15-oct-2027",
+     "antes": "Diciembre de 2026",
+     "campo": "Vigencia de la Ley 21.719"
+    },
+    {
+     "ahora": "Se suprime el 15-oct-2027 (art. 33 letra m)",
+     "antes": "No lo decía",
+     "campo": "Función del CPLT en datos personales"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-20471-portabilidad-numerica": [
+  {
+   "cambios": [
+    {
+     "ahora": "10-dic-2010",
+     "antes": "3-dic-2010",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "La ley no los fija: regula el organismo administrador y su financiamiento",
+     "antes": "Figuraban como contenido de la ley",
+     "campo": "Portabilidad gratuita y plazos máximos"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-20526-acoso-menores-pornografia-infantil": [
+  {
+   "cambios": [
+    {
+     "ahora": "Ley 21.522, del 30-dic-2022, sobre explotación sexual comercial de menores",
+     "antes": "No mencionaba la reforma penal de 2022",
+     "campo": "Normas relacionadas"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-21180-transformacion-digital-estado": [
+  {
+   "cambios": [
+    {
+     "ahora": "31-dic-2027 (Ley 21.464)",
+     "antes": "Diciembre de 2024, dada por terminada",
+     "campo": "Fin de la implementación"
+    },
+    {
+     "ahora": "9-jun-2022",
+     "antes": "31-dic-2024",
+     "campo": "Entrada en vigencia"
+    },
+    {
+     "ahora": "Secretaría de Gobierno Digital en Hacienda (Ley 21.658)",
+     "antes": "Secretaría de Gobierno Digital en SEGPRES",
+     "campo": "Autoridad"
+    },
+    {
+     "ahora": "La Ley 21.866 (24-dic-2026) suma a los juzgados de policía local, con plazo hasta el 1-ene-2029",
+     "antes": "No las informaba",
+     "campo": "Modificaciones de 2026"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-21394-justicia-digital": [
+  {
+   "cambios": [
+    {
+     "ahora": "Título publicado en el Diario Oficial",
+     "antes": "Versión libre",
+     "campo": "Título oficial"
+    },
+    {
+     "ahora": "La ley no trata esas materias: regula audiencias remotas, firma de comparecientes y notificación electrónica a abogados",
+     "antes": "Firma avanzada de jueces y expediente electrónico unificado",
+     "campo": "Contenido"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-21430-garantias-ninez": [
+  {
+   "cambios": [
+    {
+     "ahora": "La ley no las regula: contempla datos personales (art. 33), imagen (art. 34) e información en soportes digitales (art. 29)",
+     "antes": "Identidad digital y violencia digital",
+     "campo": "Contenido digital"
+    },
+    {
+     "ahora": "15-mar-2022",
+     "antes": "(vacío)",
+     "campo": "Entrada en vigencia"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-21431-plataformas-digitales-trabajo": [
+  {
+   "cambios": [
+    {
+     "ahora": "Dependientes e independientes, por hora efectiva",
+     "antes": "Solo independientes",
+     "campo": "Piso de pago (120% del mínimo)"
+    },
+    {
+     "ahora": "La ley no las menciona: fija 12 horas de desconexión y prohíbe sancionar rechazos",
+     "antes": "Decía que la ley las excluye",
+     "campo": "Cláusulas de exclusividad"
+    },
+    {
+     "ahora": "No discriminación algorítmica y acceso de la autoridad al algoritmo",
+     "antes": "Transparencia hacia el trabajador",
+     "campo": "Algoritmos"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-21459-delitos-informaticos": [
+  {
+   "cambios": [
+    {
+     "ahora": "20-jun-2022; solo los arts. 18, 19 y 21 se difirieron",
+     "antes": "20-dic-2022",
+     "campo": "Entrada en vigencia"
+    },
+    {
+     "ahora": "Leyes 21.663 (investigación de vulnerabilidades) y 21.730",
+     "antes": "No informaba ninguna",
+     "campo": "Modificaciones 2024-2025"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-21521-fintec": [
+  {
+   "cambios": [
+    {
+     "ahora": "Comienza el 3-jul-2027; la CMF tiene una consulta abierta desde el 22-dic-2026",
+     "antes": "En marcha desde 2024, con etapas hasta 2026",
+     "campo": "Finanzas abiertas"
+    },
+    {
+     "ahora": "Siete servicios",
+     "antes": "Cinco licencias",
+     "campo": "Servicios regulados"
+    },
+    {
+     "ahora": "La ley no lo crea; aplica exigencias proporcionales",
+     "antes": "Decía que la ley lo crea",
+     "campo": "Sandbox regulatorio"
+    },
+    {
+     "ahora": "NCG 502 de 2024 y su cambio de 2026 (NCG 559)",
+     "antes": "No nombraba la norma de los prestadores",
+     "campo": "Normas de la CMF"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-21663-marco-ciberseguridad": [
+  {
+   "cambios": [
+    {
+     "ahora": "Por resolución de la ANCI",
+     "antes": "Por decreto supremo",
+     "campo": "Cómo se designan los operadores de importancia vital"
+    },
+    {
+     "ahora": "Dentro de la ANCI",
+     "antes": "En la Subsecretaría del Interior",
+     "campo": "CSIRT Nacional"
+    },
+    {
+     "ahora": "Tope de 20.000 UTM (40.000 para OIV), sin inhabilitación",
+     "antes": "5.000 a 40.000 UTM para gravísimas, con inhabilitación",
+     "campo": "Multas"
+    },
+    {
+     "ahora": "Fijados por la ley: 3 h, 72 h (24 h) y 15 días",
+     "antes": "Fijados por reglamento",
+     "campo": "Plazos de reporte"
+    },
+    {
+     "ahora": "Siete decretos y 1.154 operadores calificados a julio de 2026",
+     "antes": "No los mencionaba",
+     "campo": "Reglamentos y nómina"
+    },
+    {
+     "ahora": "Instrucciones Generales 3 y 4, del 26-dic-2025",
+     "antes": "No las mencionaba",
+     "campo": "Instrucciones de la ANCI"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/ley-21719-proteccion-datos-personales": [
+  {
+   "cambios": [
+    {
+     "ahora": "15-oct-2027 (Ley 21.855, del 23-nov-2026)",
+     "antes": "1-dic-2026",
+     "campo": "Entrada en vigencia"
+    },
+    {
+     "ahora": "5 miembros, seis años, dos tercios del Senado",
+     "antes": "3 miembros",
+     "campo": "Consejo Directivo"
+    },
+    {
+     "ahora": "Ley modificatoria: reescribe la 19.628, que sigue vigente con otro nombre",
+     "antes": "Ley propia de ocho títulos que sustituye a la 19.628",
+     "campo": "Estructura"
+    },
+    {
+     "ahora": "Voluntario (art. 50)",
+     "antes": "Obligatorio en ciertos casos",
+     "campo": "Delegado de protección de datos"
+    },
+    {
+     "ahora": "Hasta el triple, o 2% y 4% de los ingresos anuales",
+     "antes": "Duplica el máximo",
+     "campo": "Reincidencia"
+    },
+    {
+     "ahora": "Las del art. 13; supresión y bloqueo en vez de cancelación",
+     "antes": "Incluía interés vital, interés público y cancelación",
+     "campo": "Fuentes de licitud y derechos"
+    },
+    {
+     "ahora": "No funciona aún: cinco nombres esperan la votación de la Sala del Senado",
+     "antes": "Ya dictaba instrucciones",
+     "campo": "Estado de la Agencia"
+    },
+    {
+     "ahora": "Sin decisión de adecuación ni procedimiento conocido",
+     "antes": "Adecuación en evaluación",
+     "campo": "Unión Europea"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/politica-nacional-ciberseguridad-2023-2028": [
+  {
+   "cambios": [
+    {
+     "ahora": "4-dic-2023 (Decreto 164, de 16-jun-2023)",
+     "antes": "15-dic-2023",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "Cinco objetivos y cuatro dimensiones transversales",
+     "antes": "\"Cinco ejes estratégicos\"",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "ANCI, ya creada",
+     "antes": "ANCI \"en formación\"",
+     "campo": "Autoridad"
+    },
+    {
+     "ahora": "Ley Chile y PDF del Diario Oficial",
+     "antes": "Página de la ANCI",
+     "campo": "Enlace oficial"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/politica-nacional-ia-2024-2030": [
+  {
+   "cambios": [
+    {
+     "ahora": "Actualización 2024 (horizonte hasta 2031)",
+     "antes": "Política 2024-2030 y Plan de Acción",
+     "campo": "Nombre"
+    },
+    {
+     "ahora": "28-ene-2025 (Decreto 12, de 11-abr-2024)",
+     "antes": "15-may-2024",
+     "campo": "Publicación"
+    },
+    {
+     "ahora": "El decreto no contiene plan de acción ni esas cifras ni ese comité; deroga el Decreto 20 de 2021",
+     "antes": "100+ acciones, 30+ indicadores y Comité Interministerial de IA",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "Ley Chile y PDF del Diario Oficial",
+     "antes": "Página del ministerio, que describe la política de 2021",
+     "campo": "Enlace oficial"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/proyecto-imitaciones-digitales-ia-boletin-17795-19": [
+  {
+   "cambios": [
+    {
+     "ahora": "Aprobado en general por la Sala el 22-jul-2026 (128-2-5); despachado en particular por la comisión el 21-dic-2026; falta la Sala",
+     "antes": "Aprobado en general en comisión (dic-2025)",
+     "campo": "Estado de tramitación"
+    },
+    {
+     "ahora": "Derecho a la integridad digital, etiquetado, canales de denuncia y representante legal; el artículo de prohibición fue rechazado en comisión",
+     "antes": "Derecho exclusivo de autorización, prohibición general y retiro en 72 horas",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "5.000 a 10.000 UTM (texto aprobado en general); las anteriores eran de la moción",
+     "antes": "100 a 1.000 UTM",
+     "campo": "Multas"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/proyecto-ley-ia-boletin-16821-19": [
+  {
+   "cambios": [
+    {
+     "ahora": "Segundo trámite (Senado): aprobado en general el 22-dic-2026 por 34 votos y 4 abstenciones; indicaciones hasta el 8-ene-2027; discusión inmediata",
+     "antes": "Primer trámite, Comisión de Futuro de la Cámara",
+     "campo": "Estado de tramitación"
+    },
+    {
+     "ahora": "Distingue mensaje de 2024, texto de la Cámara (rechazó fiscalización por la Agencia, sandbox, consejo asesor y procedimiento sancionatorio) e indicación sustitutiva del Ejecutivo de 4-dic-2026 (sin niveles de riesgo, sin prohibiciones, sin sanciones generales)",
+     "antes": "Enfoque de riesgo europeo, multas de 20.000 UTM y sandbox como texto vigente del proyecto",
+     "campo": "Contenido"
+    },
+    {
+     "ahora": "Autoridades sectoriales según la indicación; la Agencia solo en el mensaje original",
+     "antes": "Agencia de Protección de Datos y Ministerio de Ciencia",
+     "campo": "Autoridad"
+    },
+    {
+     "ahora": "Refundido con el Boletín 15.869-19",
+     "antes": "No se mencionaban",
+     "campo": "Refundidos"
+    },
+    {
+     "ahora": "La Agencia no funciona aún (vigencia al 15-oct-2027); el artículo de sandbox no se aprobó en la Cámara",
+     "antes": "La Agencia \"recién parte\"; sandbox incluido",
+     "campo": "Comentario editorial (solo hechos)"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/proyecto-redes-sociales-menores-boletin-18277-04": [
+  {
+   "cambios": [
+    {
+     "ahora": "Senado (moción de Macaya, Moreira, Sanhueza, Van Rysselberghe y Vial)",
+     "antes": "Cámara de Diputados",
+     "campo": "Cámara de origen"
+    },
+    {
+     "ahora": "Sin movimiento registrado desde su ingreso el 20-may-2026",
+     "antes": "En estudio en comisión",
+     "campo": "Estado de tramitación"
+    },
+    {
+     "ahora": "Prohibición bajo 14 años, verificación obligatoria y multas de hasta 2.000 UTM",
+     "antes": "Descripción genérica (umbrales de edad, diseños adictivos)",
+     "campo": "Contenido"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/proyecto-sello-distintivo-ia-boletin-17810-19": [
+  {
+   "cambios": [
+    {
+     "ahora": "Igual, sin movimiento desde su ingreso el 2-sep-2025; se agrega sección de estado",
+     "antes": "Primer trámite en el Senado",
+     "campo": "Estado de tramitación"
+    },
+    {
+     "ahora": "Dos proyectos con menos de tres meses de diferencia",
+     "antes": "Dos proyectos \"en pocas semanas\"",
+     "campo": "Comentario editorial (solo hechos)"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ],
+ "cl/proyecto-sello-rastreable-ia-boletin-17618-19": [
+  {
+   "cambios": [
+    {
+     "ahora": "Alejandro Kusanovic y Juan Luis Castro González",
+     "antes": "\"Gastón von Mühlenbrock Kusanovic\" y \"Juan Castro González\"",
+     "campo": "Autores"
+    },
+    {
+     "ahora": "Igual, sin movimiento desde su ingreso el 17-jun-2025",
+     "antes": "Primer trámite en el Senado",
+     "campo": "Estado de tramitación"
+    },
+    {
+     "ahora": "Se indica que fue revocada en enero de 2025",
+     "antes": "Orden ejecutiva 14110 de EE.UU. citada como vigente",
+     "campo": "Referencia comparada"
+    }
+   ],
+   "fecha": "2026-12-26"
+  }
+ ]
+}
