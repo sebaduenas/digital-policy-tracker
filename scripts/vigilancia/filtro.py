@@ -150,7 +150,15 @@ PARTICULAR = _exp(
     r"aviso (?:de inicio|por el que se da a conocer el (?:extracto|domicilio))", r"extracto (?:de la solicitud|del titulo|de concesion)", r"emplazamiento", r"fe de erratas", r"delegacion de firma",
     r"calificacion .{0,30}(?:fabricante|proveedor)", r"dia (?:nacional|internacional|de la|del)\b", r"semana nacional", r"declara (?:de interes (?:nacional|cultural|turistico)|monumento|huesped)", r"denomina\w*|nomina .{0,20}(?:puente|calle|rodovia|trecho)")
 
-PROYECTO = _exp(r"proyectos? de (?:ley|decreto|resolucion)", r"projeto de lei", r"iniciativa (?:con proyecto|de ley)", r"mocion", r"mensaje n", r"projet de loi", r"proposicion", r"consulta publica", r"propone")
+# Leyes sin contenido regulatorio: homenajes, patrimonio, nombres, festividades,
+# préstamos, presupuesto y convenios de rutina.
+PROTOCOLAR = _exp(
+    r"patrimonio (?:nacional|cultural|inmaterial|historico)", r"(?:rinde|rinden|se rinde) (?:homenaje|honores|tributo)", r"exalta\w*", r"conmemora\w*", r"monumento", r"hijo ilustre",
+    r"capital nacional d", r"feriado|asueto", r"denominac\w+", r"institui o dia", r"dia nacional", r"livro dos herois", r"rota turistica", r"confere .{0,30}titulo",
+    r"contrato de (?:prestamo|produccion|exploracion|asociacion)", r"convenio de (?:prestamo|financiacion|financiamiento)", r"aprueba .{0,20}(?:emprestito|contrato de)", r"transferencia,? a titulo (?:gratuito|oneroso)",
+    r"presupuesto (?:general|de la nacion|del estado|de rentas)", r"creditos? (?:extraordinario|suplementar|especial)", r"abre (?:ao|credito)", r"servicios aereos", r"nacionalidad por gracia", r"doble (?:tributacion|imposicion)",
+    r"declara .{0,60}(?:festival|feria|carnaval|fiesta|semana santa)", r"carrera (?:administrativa|publica) ", r"area verde|predio|terreno|inmueble")
+
 
 LEYES = {"ley", "decreto-legislativo", "medida-provisoria", "dfl", "ley-complementaria", "decreto-ley", "dnu"}
 CENTRALES = LEYES | {"decreto", "politica", "reglamento", "acuerdo"}
@@ -271,6 +279,8 @@ def clasificar(item: dict, catalogo: dict[str, list[tuple[str, str, str, str]]])
         return {**r, "decision": "candidato", "motivo": "materia en el título"}
     if reg:
         return {**r, "decision": "candidato", "motivo": "norma de un regulador de la materia"}
+    if es_ley and PROTOCOLAR.search(n):
+        return {**r, "decision": "descartado", "motivo": "ley protocolar, presupuestaria o de alcance particular"}
     if es_ley and not PARTICULAR.search(n) or (tipo in CENTRALES and TITULO_MUDO.search(n)):
         return {**r, "decision": "revisar", "motivo": "ley o decreto cuyo título no revela la materia"}
     return {**r, "decision": "descartado", "motivo": "sin materia del sitio"}

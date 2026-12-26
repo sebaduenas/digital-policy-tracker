@@ -32,7 +32,8 @@ assert decide("cl", "Ley número 21.900.- Modifica la ley N° 19.628, sobre prot
 assert decide("mx", "Decreto por el que se reforma la Ley Federal del Derecho de Autor")["afecta"] == ["mx-lfda"]
 assert decide("br", "Decreto nº 9.637, de 2025")["decision"] != "cambio", "un decreto de otro año no es el mismo"
 assert decide("cl", "Resolución exenta número 5.- Adjudica licitación pública de equipos informáticos")["decision"] == "descartado"
-assert decide("cl", "Ley número 21.852.- Autoriza erigir un monumento en Lota")["decision"] == "revisar"
+assert decide("cl", "Ley número 21.852.- Autoriza erigir un monumento en Lota")["decision"] == "descartado"
+assert decide("cl", "Ley número 21.853.- Moderniza el régimen económico")["decision"] == "revisar"
 assert decide("br", "Resolução CD/ANPD nº 37. Aprova a Agenda", "ANPD")["areas"] == ["pdp"]
 assert decide("cl", "Decreto número 7.- Aprueba reglamento de caza")["decision"] == "descartado"
 
