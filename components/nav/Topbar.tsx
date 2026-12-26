@@ -41,7 +41,7 @@ export function Topbar({ onOpenSearch }: Props) {
       className="sticky top-0 z-40 bg-bg border-b border-border"
     >
       <div className="container-app">
-        <div className="h-[72px] flex items-center gap-3 md:gap-8">
+        <div className="h-[72px] flex items-center gap-3 md:gap-5">
           <Link
             href="/"
             className="shrink-0 hover:opacity-90 transition-opacity"
@@ -94,7 +94,7 @@ export function Topbar({ onOpenSearch }: Props) {
             </button>
             <Link
               href="/regulaciones"
-              className="hidden sm:inline-flex btn-pill btn-primary ml-1"
+              className="hidden sm:inline-flex lg:hidden xl:inline-flex btn-pill btn-primary ml-1 whitespace-nowrap"
             >
               {t("nav.openCatalog")}
             </Link>

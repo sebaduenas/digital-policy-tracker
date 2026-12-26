@@ -281,8 +281,8 @@ function Fila({ e, hoy }: { e: Evento; hoy: string }) {
         )}
         <p className="mt-1.5 text-xs text-fg-muted">
           {e.base ? `${e.base}. ` : ""}
+          {e.calculada ? "Fecha calculada. " : ""}
           <FuenteLink url={e.fuente} tipo={e.fuenteTipo} />
-          {e.calculada && <span>. Fecha calculada</span>}
         </p>
         {(e.nota || e.sinConfirmar) && (
           <details className="mt-1.5 text-xs text-fg-muted">

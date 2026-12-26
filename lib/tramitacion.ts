@@ -66,7 +66,7 @@ function proyectoDe(r: Regulation): Proyecto {
   const url = r.legislativeFile?.url ?? r.officialUrl;
   return {
     ...comun,
-    etapaLocal: r.legislativeFile?.currentStage ?? "Etapa por clasificar",
+    etapaLocal: r.legislativeFile?.currentStage ?? "",
     ingreso: r.introductionDate
       ? { fecha: r.introductionDate, precision: "dia", fuente: url, fuenteTipo: "ficha" }
       : hecho(e?.ingreso),

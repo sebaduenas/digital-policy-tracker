@@ -104,6 +104,8 @@ function eventosDe(r: Regulation, desde: string): Evento[] {
   );
 }
 
+const hasta = (e: Evento) => (e.fecha ? finDe(e.fecha, e.precision) : "9999");
+
 let cache: Promise<Evento[]> | null = null;
 
 /** Eventos de los últimos doce meses, los futuros y los que no tienen fecha. */
@@ -116,7 +118,8 @@ export function getEventos(): Promise<Evento[]> {
       .flatMap((r) => eventosDe(r, desde))
       .sort(
         (a, b) =>
-          (a.fecha ?? "9999").localeCompare(b.fecha ?? "9999") ||
+          // Un mes o un año sin día van al final del período que cubren.
+          hasta(a).localeCompare(hasta(b)) ||
           a.titulo.localeCompare(b.titulo, "es"),
       );
   })();

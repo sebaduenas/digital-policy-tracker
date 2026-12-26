@@ -299,8 +299,9 @@ function Fila({ p, hoy }: { p: Proyecto; hoy: string }) {
         {p.etapa && meta && !cerrado && <Avance etapa={p.etapa} />}
         <span className="font-medium">{meta?.label ?? "Etapa por clasificar"}</span>
         <span className="text-fg-muted">
-          {p.etapaLocal}
-          {p.camara && !p.etapaLocal.includes(p.camara) ? `. ${p.camara}` : ""}
+          {[p.etapaLocal, p.camara && !p.etapaLocal.includes(p.camara) && p.camara]
+            .filter(Boolean)
+            .join(". ")}
         </span>
       </div>
 
