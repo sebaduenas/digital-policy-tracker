@@ -1,94 +1,86 @@
 {
- "sitemap": 947,
- "vistas": 1369,
+ "sitemap": 1533,
+ "vistas": 2001,
  "malos": {
   "https://policytracker.lat/no-existe-xyz": {
    "st": 404,
    "kb": 0,
-   "s": 0.05,
+   "s": 0.28,
    "desde": []
-  },
-  "https://policytracker.lat/calendario/norma/gt-resolucion-jm-98-2025-riesgo-tecnologico.ics": {
-   "st": 404,
-   "kb": 0,
-   "s": 0.02,
-   "desde": [
-    "https://policytracker.lat/calendario"
-   ]
   }
  },
  "raros": {},
  "h1": {},
  "titulos_repetidos": {
   "Digital Policy Tracker LATAM": 2,
-  "Regulaciones · Digital Policy Tracker LATAM": 158
+  "Regulaciones · Digital Policy Tracker LATAM": 184
  },
  "lentas": [
   [
-   1.51,
-   "https://policytracker.lat/regulaciones?country=MX&area=telecom"
+   1.91,
+   "https://policytracker.lat/regulaciones?country=CL&area=ciberseguridad"
   ],
   [
-   1.45,
-   "https://policytracker.lat/regulaciones?country=BR&area=telecom"
+   1.88,
+   "https://policytracker.lat/regulaciones?country=EC&area=soberania"
   ],
   [
-   1.37,
-   "https://policytracker.lat/regulaciones?country=VE&area=telecom"
+   1.86,
+   "https://policytracker.lat/regulaciones?country=CO&area=pdp"
   ],
   [
-   1.34,
-   "https://policytracker.lat/regulaciones?country=MX&area=soberania"
+   1.86,
+   "https://policytracker.lat/regulaciones?country=BR&area=identidad-digital"
   ],
   [
-   1.34,
-   "https://policytracker.lat/regulaciones?country=CU&area=plataformas"
+   1.77,
+   "https://policytracker.lat/regulaciones?country=CO&area=fintech"
   ],
   [
-   1.33,
-   "https://policytracker.lat/regulaciones?country=UY&area=ciberseguridad"
+   1.65,
+   "https://policytracker.lat/regulaciones?country=UY&area=fintech"
   ],
   [
-   1.33,
-   "https://policytracker.lat/regulaciones?country=BR&area=menores-online"
+   1.56,
+   "https://policytracker.lat/regulaciones?country=SV&area=soberania"
   ],
   [
-   1.32,
-   "https://policytracker.lat/regulaciones?country=CR&area=soberania"
+   1.4,
+   "https://policytracker.lat/regulaciones?country=PE&area=telecom"
   ]
  ],
  "pesadas": [
+  [
+   1040,
+   "https://policytracker.lat/regulaciones?analysis=1"
+  ],
+  [
+   1001,
+   "https://policytracker.lat/regulaciones"
+  ],
+  [
+   997,
+   "https://policytracker.lat/"
+  ],
+  [
+   997,
+   "https://policytracker.lat"
+  ],
+  [
+   968,
+   "https://policytracker.lat/dashboard"
+  ],
   [
    941,
    "https://policytracker.lat/texts/ec/coip-ciberdelitos-2014.txt"
   ],
   [
-   724,
-   "https://policytracker.lat/texts/hn/codigo-penal-decreto-130-2017-delitos-informaticos.txt"
+   918,
+   "https://policytracker.lat/regulaciones?country=AR&area=pdp"
   ],
   [
-   633,
-   "https://policytracker.lat/regulaciones?analysis=1"
-  ],
-  [
-   599,
-   "https://policytracker.lat/regulaciones"
-  ],
-  [
-   591,
-   "https://policytracker.lat/areas/ciberseguridad"
-  ],
-  [
-   590,
-   "https://policytracker.lat/"
-  ],
-  [
-   590,
-   "https://policytracker.lat"
-  ],
-  [
-   555,
-   "https://policytracker.lat/dashboard"
+   916,
+   "https://policytracker.lat/regulaciones?country=EC&area=pdp"
   ]
  ],
  "fuera_sitemap": [
@@ -96,22 +88,44 @@
   "https://policytracker.lat/api/comparador",
   "https://policytracker.lat/api/indice",
   "https://policytracker.lat/apple-icon.png",
-  "https://policytracker.lat/calendario",
+  "https://policytracker.lat/calendario/norma/ar-comunicacion-bcra-a-8471-riesgo-fraude.ics",
+  "https://policytracker.lat/calendario/norma/br-decreto-12880-reglamento-eca-digital.ics",
+  "https://policytracker.lat/calendario/norma/br-decreto-12975-deveres-provedores-marco-civil.ics",
+  "https://policytracker.lat/calendario/norma/br-lei-15211-eca-digital.ics",
+  "https://policytracker.lat/calendario/norma/br-lei-15570-uso-compartido-postes.ics",
+  "https://policytracker.lat/calendario/norma/br-lei-15588-cide-digital.ics",
+  "https://policytracker.lat/calendario/norma/br-mp-1394-2026-prohibicion-apuestas.ics",
+  "https://policytracker.lat/calendario/norma/br-mp-1396-2026-autenticacion-llamadas.ics",
+  "https://policytracker.lat/calendario/norma/br-resolucao-bcb-520-2025-ativos-virtuais.ics",
   "https://policytracker.lat/calendario/norma/cl-decreto-22-2026-declaracion-jurada-telecomunicaciones.ics",
-  "https://policytracker.lat/calendario/norma/cl-decreto-662-2025-modelos-prevencion-pdp.ics",
-  "https://policytracker.lat/calendario/norma/cl-ley-21180-transformacion-digital-estado.ics",
-  "https://policytracker.lat/calendario/norma/cl-ley-21521-fintec.ics",
   "https://policytracker.lat/calendario/norma/cl-ley-21719-proteccion-datos-personales.ics",
   "https://policytracker.lat/calendario/norma/cl-ley-21821-sistema-inteligencia-estado.ics",
   "https://policytracker.lat/calendario/norma/cl-ley-21838-transferencia-tecnologica.ics",
   "https://policytracker.lat/calendario/norma/cl-ley-21866-prohibicion-apuestas-en-linea.ics",
-  "https://policytracker.lat/calendario/norma/cl-ncg-514-sistema-finanzas-abiertas.ics",
+  "https://policytracker.lat/calendario/norma/co-decreto-368-2026-finanzas-abiertas.ics",
+  "https://policytracker.lat/calendario/norma/co-resolucion-crc-8171-2026-usuarios-comunicaciones.ics",
+  "https://policytracker.lat/calendario/norma/cr-ley-10946-servicios-digitales-comercio-electronico.ics",
+  "https://policytracker.lat/calendario/norma/cr-ley-10961-proveedores-activos-virtuales.ics",
+  "https://policytracker.lat/calendario/norma/cr-rcs-151-2026-smishing-vishing.ics",
+  "https://policytracker.lat/calendario/norma/cr-reglamento-tse-16-2025-identidad-digital.ics",
+  "https://policytracker.lat/calendario/norma/cu-ley-182-2025-ciencia-tecnologia-innovacion.ics",
+  "https://policytracker.lat/calendario/norma/do-decreto-787-26-codigo-etica-ia.ics",
+  "https://policytracker.lat/calendario/norma/ec-ley-organica-ciberseguridad-2026.ics",
+  "https://policytracker.lat/calendario/norma/gt-resolucion-jm-98-2025-riesgo-tecnologico.ics",
+  "https://policytracker.lat/calendario/norma/hn-acuerdo-739-2026-facturacion-electronica.ics",
   "https://policytracker.lat/calendario/norma/ht-code-penal-2025.ics",
+  "https://policytracker.lat/calendario/norma/mx-acuerdo-115-2026-reglas-antilavado-activos-virtuales.ics",
+  "https://policytracker.lat/calendario/norma/mx-decreto-responsabilidad-proveedores-internet-2026.ics",
+  "https://policytracker.lat/calendario/norma/mx-disposiciones-redes-medios-disposicion-2026.ics",
   "https://policytracker.lat/calendario/norma/mx-ley-federal-derecho-autor.ics",
-  "https://policytracker.lat/calendario/norma/pe-decreto-supremo-016-2024-reglamento-pdp.ics",
+  "https://policytracker.lat/calendario/norma/mx-lineamientos-identificacion-lineas-moviles-2025.ics",
+  "https://policytracker.lat/calendario/norma/mx-reglamento-lfda-aviso-contraaviso-2026.ics",
+  "https://policytracker.lat/calendario/norma/pe-circular-bcrp-0026-2026-aceptacion-pagos.ics",
   "https://policytracker.lat/calendario/norma/pe-decreto-supremo-082-2024-firma-digital-sector-publico.ics",
-  "https://policytracker.lat/calendario/norma/pe-decreto-supremo-115-2025-reglamento-ia.ics",
-  "https://policytracker.lat/calendario/norma/py-ley-7593-proteccion-datos-personales.ics",
+  "https://policytracker.lat/calendario/norma/pe-resolucion-sbs-1747-2026-banking-as-a-service.ics",
+  "https://policytracker.lat/calendario/norma/py-resolucion-bcp-8-2026-tarifario-pagos.ics",
+  "https://policytracker.lat/calendario/norma/uy-bcu-2026-proveedores-activos-virtuales.ics",
+  "https://policytracker.lat/calendario/norma/uy-resolucion-urcdp-24-2026-transparencia-algoritmica.ics",
   "https://policytracker.lat/calendario/vigencias.ics",
   "https://policytracker.lat/flags/ar.svg",
   "https://policytracker.lat/flags/bo.svg",
@@ -129,28 +143,6 @@
   "https://policytracker.lat/flags/ni.svg",
   "https://policytracker.lat/flags/pa.svg",
   "https://policytracker.lat/flags/pe.svg",
-  "https://policytracker.lat/flags/py.svg",
-  "https://policytracker.lat/flags/sv.svg",
-  "https://policytracker.lat/flags/uy.svg",
-  "https://policytracker.lat/flags/ve.svg",
-  "https://policytracker.lat/icon.png",
-  "https://policytracker.lat/novedades/rss.xml",
-  "https://policytracker.lat/opengraph-image",
-  "https://policytracker.lat/privacidad",
-  "https://policytracker.lat/proyectos",
-  "https://policytracker.lat/robots.txt",
-  "https://policytracker.lat/sitemap.xml",
-  "https://policytracker.lat/texts/_manifest.json",
-  "https://policytracker.lat/texts/ar/aaip-161-2023-programa-ia-pdp.txt",
-  "https://policytracker.lat/texts/ar/aaip-47-2018-medidas-seguridad-pdp.txt",
-  "https://policytracker.lat/texts/ar/agencia-federal-ciberseguridad-2024.txt",
-  "https://policytracker.lat/texts/ar/comunicacion-bcra-a-7783-ciberresiliencia.txt",
-  "https://policytracker.lat/texts/ar/decreto-165-1994-software-bases-datos.txt",
-  "https://policytracker.lat/texts/ar/decreto-182-2019-reglamento-firma-digital.txt",
-  "https://policytracker.lat/texts/ar/decreto-577-2017-comite-ciberseguridad.txt",
-  "https://policytracker.lat/texts/ar/decreto-743-2024-firma-digital-biometrica.txt",
-  "https://policytracker.lat/texts/ar/disposicion-11-aaip-medidas-seguridad.txt",
-  "https://policytracker.lat/texts/ar/disposicion-ssti-2-2023-ia-fiable.txt",
-  "https://policytracker.lat/texts/ar/ley-11723-derecho-autor.txt"
+  "https://policytracker.lat/flags/py.svg"
  ]
 }
