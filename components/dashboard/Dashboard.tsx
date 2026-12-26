@@ -186,7 +186,7 @@ export function Dashboard({ data }: { data: DashboardRegulation[] }) {
           title="Estado por país"
           subtitle="Distribución de regulaciones según vigencia y trámite"
         >
-          <div className="flex-1 min-h-[18rem]">
+          <div className="flex-1 min-h-[24rem]">
             <ChartReveal fallback={<CountryTotalsTable data={byCountryByStatus} />}>
             <ResponsiveContainer>
               <BarChart
@@ -201,7 +201,7 @@ export function Dashboard({ data }: { data: DashboardRegulation[] }) {
                   tickLine={false}
                   interval={0}
                   angle={-90}
-                  height={110}
+                  height={125}
                   textAnchor="end"
                 />
                 <YAxis
@@ -211,7 +211,13 @@ export function Dashboard({ data }: { data: DashboardRegulation[] }) {
                   allowDecimals={false}
                 />
                 <Tooltip content={<ChartTooltip />} />
-                <Legend wrapperStyle={{ fontSize: 11 }} iconSize={10} />
+                <Legend
+                  wrapperStyle={{ fontSize: 11, paddingTop: 12 }}
+                  iconSize={10}
+                  formatter={(label) => (
+                    <span style={{ color: "rgb(var(--fg-muted))" }}>{label}</span>
+                  )}
+                />
                 {(Object.keys(STATUSES) as Status[]).map((s) => (
                   <Bar
                     key={s}
