@@ -65,8 +65,8 @@ export function RegulationCard({ r }: { r: IndexedRegulation }) {
           target="_blank"
           rel="noopener noreferrer"
           className="absolute top-3 right-3 z-10 inline-flex items-center gap-1 rounded-md px-1.5 py-1 text-[0.65rem] text-fg-muted hover:text-accent hover:bg-bg transition-colors"
-          aria-label="Abrir fuente oficial en nueva pestaña"
-          title="Fuente oficial"
+          aria-label={`Abrir fuente de ${r.shortTitle} en nueva pestaña`}
+          title="Abrir fuente"
         >
           <ExternalLink className="h-3 w-3" />
         </a>
@@ -118,8 +118,8 @@ export function RegulationRow({ r }: { r: IndexedRegulation }) {
           target="_blank"
           rel="noopener noreferrer"
           className="relative z-10 inline-flex items-center gap-1 text-xs text-fg-muted hover:text-accent rounded p-1.5 hover:bg-bg-elevated transition-colors shrink-0"
-          aria-label={`Abrir texto oficial de ${r.shortTitle} en nueva pestaña`}
-          title="Fuente oficial"
+          aria-label={`Abrir fuente de ${r.shortTitle} en nueva pestaña`}
+          title="Abrir fuente"
         >
           <ExternalLink className="h-3.5 w-3.5" />
         </a>

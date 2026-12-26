@@ -215,7 +215,7 @@ export function CompareClient() {
               fullText
             />
             <Row
-              label="Texto oficial"
+              label="Texto o fuente"
               rows={selected}
               render={(r) => (
                 <a
