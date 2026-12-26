@@ -73,6 +73,10 @@ assert caso("SPDP-SPD-2026-0037-R Se reforma la Resolución No. SPDP-SPD-2026-00
 assert caso("Resolución exenta número 26, de 2026.- Prohíbe circulación de vehículos motorizados", "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES", "cl") == "descartado"
 assert caso("Resolución CRC 8251 de 2026. Por la cual se recupera el código corto 893261", "CRC, Comisión de Regulación de Comunicaciones", "co") == "descartado"
 
+assert filtro.clasificar({"cc": "ar", "titulo": "Ley 27834. REGULACIÓN DE APUESTAS EN LÍNEA", "organismo": "", "numero": "Ley 27834"}, {"ar": [("ley", "27834", "2026", "ar-ley-27834")]})["motivo"] == "ya tiene ficha"
+assert caso("Decreto 787-26. El Gobierno aprueba el Código de Ética de la Inteligencia Artificial", cc="do") == "candidato"
+assert caso("Código de Conducta de Financiera para el Bienestar.", cc="mx") == "descartado"
+
 # El índice ecuatoriano corta los actos en varios renglones
 assert lectores.unir_renglones([("P", "426 Se fusiona el Ministerio de"), ("P", "Telecomunicaciones 427 Se fusiona el Ministerio"), ("P", "de Desarrollo")]) == [
     ["P", "426 Se fusiona el Ministerio de Telecomunicaciones"], ["P", "427 Se fusiona el Ministerio de Desarrollo"]]
