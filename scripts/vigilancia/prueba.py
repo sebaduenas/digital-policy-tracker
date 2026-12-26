@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""Comprobaciones sin red: python3 scripts/vigilancia/prueba.py"""
+import json
+import subprocess
+import sys
+import tempfile
+from datetime import date
+from pathlib import Path
+
+import catalogo
+import filtro
+import lectores
+import vigilar
+from red import coincide, leer_reglas, permitido
+
+# robots.txt: gana la regla más larga y los comodines no se cuelgan
+reglas, demora = leer_reglas("User-agent: *\nDisallow: /edicionelectronica/\nAllow: /edicionelectronica/index.php\nCrawl-delay: 10\n\nUser-agent: otro\nDisallow: /")
+assert demora == 10 and permitido(reglas, "/edicionelectronica/index.php?date=1") and not permitido(reglas, "/edicionelectronica/x")
+assert not permitido([(False, "/")], "/algo") and permitido([], "/algo")
+assert coincide("/a/*/b$", "/a/x/b") and not coincide("/a/*/b$", "/a/x/bc") and not coincide("/" + "*a" * 40 + "$", "/" + "a" * 39 + "b")
+
+# rango
+for titulo, tipo in [("Decreto que modifica la Ley 1234", "decreto"), ("Ley número 21.852.- Autoriza", "ley"), ("Resolução BCB N° 640. Altera", "resolucion"),
+                     ("DECRETO LEGISLATIVO N° 1700. Decreto Legislativo que", "decreto-legislativo"), ("PL 12/2026. Dispõe", "proyecto")]:
+    assert filtro.tipo_de(titulo) == tipo, (titulo, filtro.tipo_de(titulo))
+
+# materia, ruido y alertas de cambio
+cat = {"cl": [("ley", "19628", "1999", "cl-19628")], "mx": [("nombre", "ley federal del derecho de autor", "", "mx-lfda")], "br": [("decreto", "9637", "2018", "br-9637")]}
+def decide(cc, titulo, organismo=""):
+    return filtro.clasificar({"cc": cc, "titulo": titulo, "organismo": organismo, "numero": ""}, cat)
+assert decide("cl", "Ley número 21.900.- Modifica la ley N° 19.628, sobre protección de la vida privada")["decision"] == "cambio"
+assert decide("mx", "Decreto por el que se reforma la Ley Federal del Derecho de Autor")["afecta"] == ["mx-lfda"]
+assert decide("br", "Decreto nº 9.637, de 2025")["decision"] != "cambio", "un decreto de otro año no es el mismo"
+assert decide("cl", "Resolución exenta número 5.- Adjudica licitación pública de equipos informáticos")["decision"] == "descartado"
+assert decide("cl", "Ley número 21.852.- Autoriza erigir un monumento en Lota")["decision"] == "revisar"
+assert decide("br", "Resolução CD/ANPD nº 37. Aprova a Agenda", "ANPD")["areas"] == ["pdp"]
+assert decide("cl", "Decreto número 7.- Aprueba reglamento de caza")["decision"] == "descartado"
+
+# una norma en dos fuentes es un solo candidato; un proyecto entra solo si avanza
+base = {"cc": "co", "fecha": "2026-05-01", "url": "https://x", "organismo": "Congreso"}
+pl = {**base, "titulo": "Proyecto de ley 1/26. Regula la inteligencia artificial", "numero": "PL 1/26", "tipo": "proyecto", "estado_tramite": "PENDIENTE"}
+ley = {**base, "titulo": "Ley 2600 de 2026. Protección de datos personales", "numero": "Ley 2600 de 2026"}
+cola, seg = {}, {}
+vigilar.procesar({"co_proyectos": [pl], "co_mintic": [ley], "co_crc": [ley]}, cola, seg, {}, "2026-05-02")
+assert len(cola) == 1 and len(seg) == 1 and next(iter(cola.values()))["fuentes"] == ["co_mintic", "co_crc"]
+vigilar.procesar({"co_proyectos": [{**pl, "estado_tramite": "APROBADO EN PRIMER DEBATE"}]}, cola, seg, {}, "2026-05-09")
+assert len(cola) == 2, "el proyecto que avanza entra a la cola"
+
+# alertas
+fichas = [{"id": "cl-1", "cc": "cl", "titulo": "Ley 1", "estado": "vigencia-diferida", "vigencia": "2026-01-01", "cambio": ""}]
+estado = {"fuentes": {"mx_dof": {"error": "caída", "error_desde": "2026-05-01"}}, "corridas": [], "primera_corrida": "2026-01-01"}
+tipos = {a["tipo"] for a in vigilar.calcular_alertas(estado, {}, fichas, date(2026, 6, 1))}
+assert tipos >= {"vigencia-cumplida", "fuente-caida", "pais-sin-novedades"}, tipos
+
+# publicar exige borrador válido y aprobación
+with tempfile.TemporaryDirectory() as tmp:
+    datos = Path(tmp)
+    cid = next(iter(cola))
+    vigilar.guardar_json(datos / "candidatos.json", {"candidatos": list(cola.values())})
+    r = subprocess.run([sys.executable, str(Path(__file__).with_name("cola.py")), "--datos", tmp, "publicar", cid, "--aprobacion", "sí, publícala (prueba)"], capture_output=True, text=True)
+    assert r.returncode == 1 and "no tiene borrador" in r.stderr, r
+    (datos / "malo.mdx").write_text("---\nid: x\n---\nhola")
+    r = subprocess.run([sys.executable, str(Path(__file__).with_name("cola.py")), "--datos", tmp, "borrador", cid, str(datos / "malo.mdx")], capture_output=True, text=True)
+    assert r.returncode == 1 and "falta" in r.stderr, r
+
+assert len(catalogo.leer_fichas()) >= 300 and len({n[:2] for n in lectores.FUENTES} | set(vigilar.ASISTIDOS)) == 20
+print("vigilancia: todo en orden")

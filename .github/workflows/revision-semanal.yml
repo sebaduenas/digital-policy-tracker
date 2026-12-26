@@ -1,0 +1,58 @@
+# Lee las fuentes oficiales una vez por semana y actualiza la cola de normas
+# por revisar en la rama `vigilancia-datos`. No toca las fichas ni el sitio.
+name: Revisión semanal de normas
+
+on:
+  schedule:
+    - cron: "17 9 * * 1" # lunes, 06:17 en Chile (05:17 en invierno)
+  push: # TEMPORAL: prueba en la rama
+    branches: [vigilancia-semanal]
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: "Releer desde esta fecha (AAAA-MM-DD). Vacío: desde la última lectura"
+        required: false
+      fuentes:
+        description: "Solo estas fuentes, separadas por coma. Vacío: todas"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: revision-semanal
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traer la rama de datos
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth 1 origin vigilancia-datos
+          git worktree add ../datos -B vigilancia-datos origin/vigilancia-datos
+      - name: Preparar el lector de PDF
+        run: sudo apt-get install -y -qq poppler-utils > /dev/null
+      - name: Comprobaciones sin red
+        run: python3 scripts/vigilancia/prueba.py
+      - name: Leer las fuentes
+        id: leer
+        env:
+          DESDE: ${{ inputs.desde }}
+          FUENTES: ${{ inputs.fuentes || 'pa_gaceta,br_movimientos' }}
+        run: |
+          args=(--datos ../datos)
+          [ -n "$DESDE" ] && args+=(--desde "$DESDE")
+          [ -n "$FUENTES" ] && args+=(--fuentes "$FUENTES")
+          python3 scripts/vigilancia/vigilar.py "${args[@]}"
+      - name: Guardar la cola
+        if: always() && steps.leer.outcome != 'skipped'
+        run: |
+          cd ../datos
+          cat RESUMEN.md >> "$GITHUB_STEP_SUMMARY" || true
+          git add -A
+          git commit -m "Revisión del $(date -u +%F) [skip ci]" || exit 0
+          git push origin vigilancia-datos
