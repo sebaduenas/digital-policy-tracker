@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { getIndex } from "@/lib/index";
 import { loadRegulations } from "@/lib/content";
 import { compareByDate } from "@/lib/filters";
-import { AREAS, type Area } from "@/lib/taxonomy";
+import { AREAS, type Area, type CountryCode } from "@/lib/taxonomy";
 import { HeroStrides } from "@/components/home/HeroStrides";
 import { CountryStrip } from "@/components/home/CountryStrip";
 import { HelpSection } from "@/components/home/HelpSection";
@@ -22,11 +22,15 @@ export default async function HomePage() {
     .sort((a, b) => compareByDate(a, b, "desc"))
     .slice(0, 6);
 
+  // A los componentes del navegador van solo los conteos, no el catálogo entero.
+  const porPais: Partial<Record<CountryCode, number>> = {};
+  for (const d of data) porPais[d.country] = (porPais[d.country] ?? 0) + 1;
+
   return (
     <div>
-      <HeroStrides totalRegs={data.length} topRegulations={data} />
+      <HeroStrides totalRegs={data.length} porPais={porPais} />
 
-      <CountryStrip data={data} />
+      <CountryStrip porPais={porPais} />
 
       <HelpSection />
 

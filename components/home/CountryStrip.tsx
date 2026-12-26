@@ -2,17 +2,20 @@
 
 import Link from "next/link";
 import { COUNTRIES, type CountryCode } from "@/lib/taxonomy";
-import type { IndexedRegulation } from "@/lib/index-types";
 import { useLocale } from "@/lib/i18n";
 import { Flag } from "@/components/ui/Flag";
 
-export function CountryStrip({ data }: { data: IndexedRegulation[] }) {
+export function CountryStrip({
+  porPais,
+}: {
+  porPais: Partial<Record<CountryCode, number>>;
+}) {
   const { t, locale } = useLocale();
   const top = (Object.keys(COUNTRIES) as CountryCode[])
     .map((c) => ({
       code: c,
       ...COUNTRIES[c],
-      count: data.filter((d) => d.country === c).length,
+      count: porPais[c] ?? 0,
     }))
     .filter((c) => c.count > 0)
     .sort((a, b) => b.count - a.count);
@@ -33,7 +36,7 @@ export function CountryStrip({ data }: { data: IndexedRegulation[] }) {
               {t("country.subtitle")}
             </p>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
             {top.map((c) => (
               <Link
                 key={c.code}
@@ -43,7 +46,7 @@ export function CountryStrip({ data }: { data: IndexedRegulation[] }) {
                 title={`${c.name} · ${c.count} normas`}
               >
                 <Flag code={c.code} size={18} />
-                <span className="text-sm font-medium truncate flex-1 text-fg">
+                <span className="text-sm font-medium leading-tight min-w-0 flex-1 text-fg">
                   {c.name}
                 </span>
                 <span

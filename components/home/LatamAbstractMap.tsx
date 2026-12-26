@@ -1,18 +1,16 @@
 import Link from "next/link";
 import { COUNTRIES, type CountryCode } from "@/lib/taxonomy";
-import type { IndexedRegulation } from "@/lib/index-types";
 import {
   LATAM_VIEWBOX,
   LATAM_COUNTRY_PATHS,
   LATAM_DOTS,
 } from "@/components/home/latam-geo";
 
-export function LatamAbstractMap({ data }: { data: IndexedRegulation[] }) {
-  const counts: Partial<Record<CountryCode, number>> = {};
-  data.forEach((d) => {
-    counts[d.country] = (counts[d.country] || 0) + 1;
-  });
-
+export function LatamAbstractMap({
+  counts,
+}: {
+  counts: Partial<Record<CountryCode, number>>;
+}) {
   const { w, h } = LATAM_VIEWBOX;
   const codes = (Object.keys(LATAM_COUNTRY_PATHS) as CountryCode[]).filter(
     (c) => LATAM_COUNTRY_PATHS[c],
