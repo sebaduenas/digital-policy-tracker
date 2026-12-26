@@ -1,4 +1,205 @@
 {
- "fuentes": {},
- "corridas": []
+ "fuentes": {
+  "ar_boletin": {
+   "leido_hasta": "2026-12-26",
+   "items": 499,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-24",
+   "con_items": "2026-12-26"
+  },
+  "bo_leyes": {
+   "leido_hasta": "2026-12-26",
+   "items": 14,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-23",
+   "con_items": "2026-12-26"
+  },
+  "br_bcb": {
+   "leido_hasta": "2026-12-26",
+   "items": 23,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-23",
+   "con_items": "2026-12-26"
+  },
+  "br_anpd": {
+   "leido_hasta": "2026-12-26",
+   "items": 2,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-21",
+   "con_items": "2026-12-26"
+  },
+  "br_camara": {
+   "leido_hasta": "2026-12-26",
+   "items": 604,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-22",
+   "con_items": "2026-12-26"
+  },
+  "cl_diario": {
+   "leido_hasta": "2026-12-26",
+   "items": 73,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-23",
+   "con_items": "2026-12-26"
+  },
+  "cl_mensajes": {
+   "leido_hasta": "2026-12-26",
+   "items": 1,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-21",
+   "con_items": "2026-12-26"
+  },
+  "co_crc": {
+   "leido_hasta": "2026-12-26",
+   "items": 3,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-24",
+   "con_items": "2026-12-26"
+  },
+  "co_mintic": {
+   "leido_hasta": "2026-12-26",
+   "items": 3,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-26",
+   "con_items": "2026-12-26"
+  },
+  "co_leyes": {
+   "leido_hasta": "2026-12-26",
+   "items": 0,
+   "error": "",
+   "error_desde": ""
+  },
+  "do_decretos": {
+   "leido_hasta": "2026-12-26",
+   "items": 0,
+   "error": "",
+   "error_desde": ""
+  },
+  "ec_registro": {
+   "leido_hasta": "2026-12-26",
+   "items": 182,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-24",
+   "con_items": "2026-12-26"
+  },
+  "ec_asamblea": {
+   "leido_hasta": "2026-12-26",
+   "items": 0,
+   "error": "",
+   "error_desde": ""
+  },
+  "mx_dof": {
+   "leido_hasta": "2026-12-26",
+   "items": 695,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-24",
+   "con_items": "2026-12-26"
+  },
+  "pa_gaceta": {
+   "leido_hasta": "2026-12-26",
+   "items": 133,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-24",
+   "con_items": "2026-12-26"
+  },
+  "pe_peruano": {
+   "leido_hasta": "2026-12-26",
+   "items": 749,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-26",
+   "con_items": "2026-12-26"
+  },
+  "sv_boletin": {
+   "leido_hasta": "2026-12-26",
+   "items": 52,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-11-13",
+   "con_items": "2026-12-26"
+  },
+  "uy_impo": {
+   "leido_hasta": "2026-12-24",
+   "items": 118,
+   "error": "faltaron 1 días desde el 2026-12-25 (OSError('pdftotext no pudo leer el archivo'))",
+   "error_desde": "2026-12-26"
+  },
+  "uy_urcdp": {
+   "leido_hasta": "2026-12-26",
+   "items": 0,
+   "error": "",
+   "error_desde": ""
+  },
+  "cl_mociones": {
+   "leido_hasta": "2026-12-26",
+   "items": 26,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-22",
+   "con_items": "2026-12-26"
+  },
+  "co_proyectos": {
+   "leido_hasta": "2026-12-26",
+   "items": 364,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-26",
+   "con_items": "2026-12-26"
+  },
+  "uy_ursec": {
+   "leido_hasta": "2026-12-26",
+   "items": 2,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-22",
+   "con_items": "2026-12-26"
+  },
+  "bo_decretos": {
+   "leido_hasta": "2026-12-26",
+   "items": 10,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-21",
+   "con_items": "2026-12-26"
+  },
+  "uy_agesic": {
+   "leido_hasta": "2026-12-26",
+   "items": 0,
+   "error": "",
+   "error_desde": ""
+  },
+  "br_movimientos": {
+   "leido_hasta": "2026-12-26",
+   "items": 4,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-16",
+   "con_items": "2026-12-26"
+  }
+ },
+ "corridas": [
+  {
+   "fecha": "2026-12-26",
+   "paginas": 153,
+   "fuentes_ok": 25,
+   "fuentes_mal": 0,
+   "leidos": 3557,
+   "nuevos": 124,
+   "seguimiento": 102,
+   "descartados": 3328
+  }
+ ],
+ "primera_corrida": "2026-12-26"
 }

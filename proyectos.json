@@ -1,1 +1,948 @@
-{}
+{
+ "co-b9817fff8a": {
+  "titulo": "Proyecto de ley 355/26. POR MEDIO DE LA CUAL SE CREA LA CREDENCIAL ÚNICA INTEROPERABLE DE AUTONOMÍA E INCLUSIÓN, LA PLATAFORMA ÚNICA DE INTEROPERABILIDAD PARA LA INCLUSIÓN, Y SE DICTAN OTRAS DISPOSICIONES ORIENTADAS A GARANTIZAR LA LIBERTAD, LA IGUALDAD, LA AUTONOMÍA Y LA INCLUSIÓN DE PERSONAS CON DISCAPACIDAD Y PERSONAS CUIDADORAS – LEY PASAPORTE DE INCLUSIÓN",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "identidad-digital"
+  ],
+  "estado_tramite": "PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-7fe26657b8": {
+  "titulo": "Proyecto de ley 347/26. POR MEDIO DE LA CUAL SE ADOPTAN MEDIDAS DE SENSIBILIZACIÓN, PREVENCIÓN, PROTECCIÓN, ATENCIÓN, REPARACIÓN Y SANCIÓN DE LAS VIOLENCIAS CONTRA LAS MUJERES EN ENTORNOS DIGITALES, SE MODIFICAN LAS LEYES 294 DE 1996, 599 DE 2000, 906 DE 2004 y 1257 de 2008 Y SE DICTAN OTRAS DISPOSICIONES – LEY DE PROTECCIÓN INTEGRAL DE LAS MUJERES FRENTE A LAS VIOLENCIAS DIGITALES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-28badfe30a": {
+  "titulo": "Proyecto de ley 262/26. POR MEDIO DE JA CUAL SE REGULA EL CONSENTIMIENTO PARA LA DIFUSIÓN DE LA IMAGEN Y LA INFORMACIÓN ÍNTIMA EN CONTENIDOS DIGITALES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-4708fa8c13": {
+  "titulo": "Proyecto de ley 231/26. POR MEDIO DE LA CUAL SE REGULA Y PROMUEVE LA ACTIVIDAD DE CREACIÓN DE CONTENIDO DIGITAL RESPONSABLE EN COLOMBIA Y SE DICTAN OTRAS DISPOSICIONES.",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-eb2dcc677d": {
+  "titulo": "Proyecto de ley 221/26. MEDIO DE LA CUAL SE RECONOCE LA RADIODIFUSIÓN SONORA COLOMBIANA Y SUS PRÁCTICAS CULTURALES ASOCIADAS COMO PATRIMONIO CULTURAL INMATERIAL DE LA NACIÓN, SE PROMUEVE SU SALVAGUARDIA Y SE DICTAN OTRAS DISPOSICIONES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-0326117bde": {
+  "titulo": "Proyecto de ley 220/26. POR MEDIO DE LA CUAL SE ADOPTAN MEDIDAS DE SIMPLIFICACIÓN DE TRÁMITES PARA LAS EMPRESAS, PROPICIAR EL ACCESO AL CRÉDITO Y SE DICTAN OTRAS DISPOSICIONES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "identidad-digital"
+  ],
+  "estado_tramite": "PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-ba8477ddfe": {
+  "titulo": "Proyecto de ley 219/26. POR MEDIO DE LA CUAL SE MODIFICA Y ADICIONA LA LEY 1341 DE 2009 PARA FORTALECER LA FOCALIZACIÓN, EFICIENCIA Y SOSTENIBILIDAD FINANCIERA DEL FONDO ÚNICO DE TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES, PROMOVER LA INVERSIÓN EN CENTROS POBLADOS Y RURAL DISPERSO, ARTICULAR LOS SUBSIDIOS A LA DEMANDA DEL SERVICIO DE ACCESO A INTERNET CON LA POLÍTICA SOCIAL DEL ESTADO, Y SE DICTAN OTRAS DISPOSICIONES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "plataformas",
+   "telecom"
+  ],
+  "estado_tramite": "PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-2468f3df6e": {
+  "titulo": "Proyecto de ley 216/26. POR MEDIO DEL CUAL SE ESTABLECEN LOS LINEAMIENTOS NORMATIVOS ÉTICOS Y DE INTEGRIDAD CIENTÍFICA PARA LA GOBERNANZA DE SISTEMAS DE INTELIGENCIA ARTIFICIAL EN EL SECTOR SALUD, SE GARANTIZA LA SEGURIDAD DEL PACIENTE, LA PROTECCIÓN DE LOS DATOS DE SALUD, LA AUTONOMÍA PROFESIONAL Y SE DICTAN OTRAS DISPOSICIONES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "ia",
+   "pdp"
+  ],
+  "estado_tramite": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-ecbe8eb4b0": {
+  "titulo": "Proyecto de ley 202/26. POR MEDIO DEL CUAL SE MODIFICA LA LEY 2170 DE 2021, CON EL FIN DE ESTABLECER LINEAMIENTOS PARA LA REGULACIÓN GRADUAL DEL USO DE TELÉFONOS CELULARES, DISPOSITIVOS MÓVILES PERSONALES Y REDES SOCIALES EN LAS INSTITUCIONES EDUCATIVAS DE PREESCOLAR, BÁSICA Y MEDIA, Y SE DICTAN OTRAS DISPOSICIONES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "plataformas",
+   "telecom",
+   "menores-online"
+  ],
+  "estado_tramite": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-c0b8e6d1f6": {
+  "titulo": "Proyecto de ley 184/26. POR MEDIO DE LA CUAL SE RESTRINGE EL ACCESO; REGISTRO Y USO DE REDES SOCIALES EN MENORES DE QUINCE (15) AÑOS Y SE ESTABLECEN OTRAS DISPOSICIONES - LEY INFANCIA LIBRE DE ALGORITMOS",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "ia",
+   "plataformas",
+   "menores-online"
+  ],
+  "estado_tramite": "ARCHIVADO POR RETIRO DEL AUTOR",
+  "desde": "2026-12-26"
+ },
+ "co-4a9de3ec1a": {
+  "titulo": "Proyecto de ley 180/26. POR MEDIO DE LA CUAL SE ESTABLECEN GARANTÍAS REFORZADAS PARA LA PROTECCIÓN DE NIÑOS, NIÑAS Y ADOLESCENTES EN REDES SOCIALES Y SERVICIOS DIGITALES Y SE DICTAN OTRAS DISPOSICIONES.",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "plataformas",
+   "menores-online"
+  ],
+  "estado_tramite": "PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-205d7230c1": {
+  "titulo": "Proyecto de ley 177/26. POR MEDIO DE LA CUAL SE ESTABLECEN MEDIDAS DE SIMPLIFICACIÓN ADMINISTRATIVA, RACIONALIZACIÓN, DIGITALIZACIÓN E INTEROPERABILIDAD DE TRÁMITES, SE MODIFICAN Y DEROGAN ALGUNAS DISPOSICIONES Y SE DICTAN OTRAS DISPOSICIONES – LEY DE COMPETITIVIDAD",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "identidad-digital"
+  ],
+  "estado_tramite": "PENDIENTE DISCUTIR PONENCIA PARA SEGUNDO DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-bade7f31e3": {
+  "titulo": "Proyecto de ley 171/26. POR MEDIO DE LA CUAL SE ESTABLECE EL DEBER DE VERIFICACIÓN PREVIA DEL DESTINATARIO EN LAS TRANSFERENCIAS ELECTRÓNICAS DE FONDOS, SE MODIFICA LA LEY 1328 DE 2009 Y SE DICTAN OTRAS DISPOSICIONES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "fintech"
+  ],
+  "estado_tramite": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-fb0a09ec99": {
+  "titulo": "Proyecto de ley 167/26. POR MEDIO DE LA CUAL SE GARANTIZA UNA VIDA LIBRE DE VIOLENCIA DIGITAL SEXUAL, SE MODIFICA LA LEY 1257 DE 2008, LA LEY 294 DE 1996, EL CÓDIGO PENAL COLOMBIANO (LEY 599 DEL 2000), LA LEY 906 DE 2004, Y SE DICTAN OTRAS DISPOSICIONES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-e1861dbe40": {
+  "titulo": "Proyecto de ley 138/26. POR MEDIO DE LA CUAL SE ESTABLECE EL MARCO LEGAL PARA LA PROMOCIÓN, DESARROLLO Y USO RESPONSABLE DE LA INTELIGENCIA ARTIFICIAL EN COLOMBIA.",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "PENDIENTE DESIGNAR PONENTES EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-f548717966": {
+  "titulo": "Proyecto de ley 125/26. POR MEDIO DE LA CUAL SE CREA LA ARMONIZACIÓN DE LA INTELIGENCIA ARTIFICIAL CON EL DERECHO AL TRABAJO DE LAS PERSONAS",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "PENDIENTE DESIGNAR PONENTES EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-687cb0d2b0": {
+  "titulo": "Proyecto de ley 103/26. POR MEDIO DE LA CUAL SE RECONOCEN COMO SUJETOS DE ESPECIAL PROTECCIÓN CONSTITUCIONAL Y SE ESTABLECEN DISPOSICIONES PARA GARANTIZAR LA PRESTACIÓN DE SERVICIOS DE SALUD EN BENEFICIO DE LOS PACIENTES CON TRASTORNO DEL ESPECTRO AUTISTA - TEA Y SE DICTAN OTRAS DISPOSICIONES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-c9bfab3245": {
+  "titulo": "Proyecto de ley 065/26. POR MEDIO DE LA CUAL SE REGULA INTEGRALMENTE LA INTELIGENCIA ARTIFICIAL Y SE DICTAN OTRAS DISPOSICIONES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "PENDIENTE DESIGNAR PONENTES EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-410a8d8c60": {
+  "titulo": "Proyecto de ley 054/26. POR MEDIO DE LA CUAL SE ESTABLECEN MEDIDAS DE PROTECCIÓN DIGITAL REFORZADA PARA LOS NIÑOS, NIÑAS Y ADOLESCENTES, SE PROHÍBE EL ACCESO A REDES SOCIALES DIGITALES Y SE DICTAN OTRAS DISPOSICIONES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "plataformas",
+   "menores-online"
+  ],
+  "estado_tramite": "PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-387e32f983": {
+  "titulo": "Proyecto de ley 049/26. POR MEDIO DE LA CUAL SE FORTALECEN LOS MECANISMOS TECNOLÓGICOS PARA EL EJERCICIO DEL DERECHO DE RETRACTO EN EL COMERCIO ELECTRÓNICO Y SE DICTAN OTRAS DISPOSICIONES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "PENDIENTE RENDIR PONENCIA PARA SEGUNDO DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "co-bada53cf2e": {
+  "titulo": "Proyecto de ley 047/26. MEDIANTE EL CUAL SE FORTALECE LA PROTECCIÓN DE LA AUTONOMÍA Y LA LIBERTAD SEXUAL FRENTE A LA DIFUSIÓN NO CONSENTIDA DE CONTENIDO ÍNTIMO, SE MODIFICA LA LEY 599 DE 2000 Y SE DICTAN OTRAS DISPOSICIONES",
+  "url": "https://leyes.senado.gov.co/",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
+  "desde": "2026-12-26"
+ },
+ "cl-80c81342f1": {
+  "titulo": "Boletín 18985-13. Proyecto de ley que modifica el Código del Trabajo en materia de transparencia de los precios, comisiones y pagos de los servicios prestados mediante plataformas digitales",
+  "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18985-13",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "cl-dd5ca35f20": {
+  "titulo": "Boletín 18999-07. Modifica la ley N° 20.393 para incorporar determinados delitos de connotación sexual contra menores de edad al catálogo de delitos por los cuales pueden responder penalmente las empresas proveedoras de servicios tecnológicos y de telecomunicaciones",
+  "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18999-07",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-a18acbb54a": {
+  "titulo": "PL 6360/2026. Altera o Decreto-Lei nº 37, de 18 de novembro de 1966, e o Decreto-Lei nº 1.455, de 7 de abril de 1976, para fortalecer o combate à pirataria no comércio eletrônico e para dispor sobre a aplicação da pena de perdimento de mercadorias em violação de direitos de propriedade intelectual.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2666895",
+  "areas": [
+   "propiedad-intelectual",
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-6c28847971": {
+  "titulo": "PL 6379/2026. Altera a Lei nº 14.129, de 29 de março de 2021, para estabelecer obrigações de aviso prévio, atendimento presencial assistido e via alternativa para menores de dezoito anos quando serviços públicos federais passarem a exigir conta digital individual como condição de acesso.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667104",
+  "areas": [
+   "menores-online"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-53ad159ab8": {
+  "titulo": "PL 6381/2026. Altera a Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança e do Adolescente), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para instituir deveres de prevenção ao uso de ferramentas de geração ou manipulação digital de imagens, vídeos e áudios na produção de material de violência sexual contra criança ou adolescente e aperfeiçoar a resposta das instituições de ensino a essas ocorrências.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667132",
+  "areas": [
+   "menores-online"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-26a6936eb8": {
+  "titulo": "PL 6434/2026. Altera a Lei nº 12.965, de 23 de abril de 2014, para estabelecer garantias de proteção de dados, informações territoriais e conhecimentos dos povos indígenas e das comunidades tradicionais da Amazônia Legal no uso da internet.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667319",
+  "areas": [
+   "pdp",
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-2b17e7097b": {
+  "titulo": "PL 6435/2026. Altera a Lei nº 13.123, de 20 de maio de 2015, para disciplinar o acesso a informações digitais sobre patrimônio genético e conhecimento tradicional associado em atividades de pesquisa e desenvolvimento de inteligência artificial.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667320",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-3e947f8d7e": {
+  "titulo": "PL 6443/2026. Dispõe sobre os padrões de qualidade dos Serviços de Atendimento ao Consumidor de instituições financeiras e instituições de pagamento e sobre a reparação de danos decorrentes de falhas no atendimento.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667328",
+  "areas": [
+   "fintech"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-8e427bce9c": {
+  "titulo": "PL 6450/2026. Altera a Lei nº 10.973, de 2 de dezembro de 2004, para estimular o desenvolvimento e a aplicação de inteligência artificial voltados à conservação e ao desenvolvimento sustentável da Amazônia Legal.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667338",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-d05c5e9280": {
+  "titulo": "PL 6451/2026. Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para estabelecer requisitos para o uso de inteligência artificial na fiscalização e na apuração de infrações administrativas ambientais.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667339",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-1b0e1a9741": {
+  "titulo": "PL 6452/2026. Altera a Lei nº 14.129, de 29 de março de 2021, para estabelecer requisitos de autonomia tecnológica na utilização de sistemas de inteligência artificial pela administração pública federal.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667340",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-e3e773f5e9": {
+  "titulo": "PL 3040/2025. Institui incentivo fiscal para empresas que promovam a capacitação de jovens em Tecnologia da Informação e Comunicação (TIC), estabelece parcerias com instituições de ensino e altera a Lei nº 10.973, de 2 de dezembro de 2004.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667569",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-03da5b99d1": {
+  "titulo": "PL 2413/2026. Altera a Lei nº 12.764, de 27 de dezembro de 2012, que institui a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista, para fortalecer as ações de vigilância do desenvolvimento infantil e de identificação precoce de sinais de risco para transtornos do neurodesenvolvimento e dispor sobre o apoio às famílias e aos cuidadores.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667609",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-ddd606e65c": {
+  "titulo": "PL 6474/2026. Altera a Lei nº 14.790, de 29 de dezembro de 2023, para estabelecer critérios objetivos de transparência na informação sobre a probabilidade implícita de perda nas apostas de quota fixa.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667616",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-a2d46bde6b": {
+  "titulo": "MPV 1408/2026. Institui regime jurídico transitório destinado à preservação da integridade e da disponibilidade dos depósitos judiciais, dos depósitos administrativos e dos valores destinados ao pagamento de precatórios e requisições de pequeno valor mantidos no Banco de Brasília S.A., para fins da execução dos termos do acordo homologado pelo Supremo Tribunal Federal nos autos da Ação Cível Originária nº 3.755, e estabelece medidas patrimoniais, financeiras e fiscais necessárias à sua implementação.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667676",
+  "areas": [],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-ea7276ba90": {
+  "titulo": "PL 6485/2026. Estabelece diretrizes para a atenção integral, regionalizada e continuada às pessoas com transtorno do espectro autista (TEA) e outros transtornos do neurodesenvolvimento, desde os primeiros sinais e ao longo de todas as fases da vida, e para o acolhimento, a proteção e o apoio a suas famílias e cuidadores, no âmbito da estratégia Conexão TEA+ Brasil.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667721",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-1a63f4a7b3": {
+  "titulo": "PL 6496/2026. Dispõe sobre a locação por temporada de imóveis residenciais intermediada por plataformas digitais e sobre medidas de proteção do mercado de locação residencial de longa duração; e altera a Lei nº 8.245, de 18 de outubro de 1991, para dispor sobre a sublocação por temporada intermediada por plataforma digital, e a Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), para instituir a Zona de Proteção Residencial Prioritária.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667774",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-09d769a310": {
+  "titulo": "PL 6504/2026. Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para dispor sobre a prevenção de riscos psicossociais, combate ao assédio e protocolos de proteção contra a violência digital no exercício da profissão de jornalista.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667796",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-5090d744f3": {
+  "titulo": "PL 6507/2026. Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), e a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para reforçar a proteção da imagem e da intimidade de pessoas em situação concreta de vulnerabilidade contra a captação e a divulgação não consentidas de imagens em ambientes privados ou de cuidado.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667799",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-cf669cd6ac": {
+  "titulo": "PL 6508/2026. Institui o Sistema Nacional de Identificação da Pessoa com Deficiência, estabelece mecanismos de identificação única, integração e interoperabilidade federativa e altera a Lei nº 13.146, de 6 de julho de 2015.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667800",
+  "areas": [
+   "identidad-digital"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-040a3e039d": {
+  "titulo": "PL 6511/2026. Altera a Lei nº 12.865, de 9 de outubro de 2013, para estabelecer alerta prévio e confirmação expressa em transações realizadas por meio do Pix destinadas a recebedores que apresentem elementos objetivos de risco de fraude.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667804",
+  "areas": [
+   "fintech"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-78e45aee96": {
+  "titulo": "PL 6520/2026. Altera a Lei nº 14.790, de 29 de dezembro de 2023, para intensificar exigências de verificação de idade.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667813",
+  "areas": [
+   "menores-online"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-5c91cb2a9a": {
+  "titulo": "PL 6521/2026. Altera a Lei nº 14.790, de 29 de dezembro de 2023, para estabelecer mecanismos de impedimento de operações de pagamento destinadas a agentes operadores de apostas de quota fixa quando identificada a utilização de recursos provenientes de determinados benefícios sociais, e dá outras providências.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667814",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-d228229205": {
+  "titulo": "PL 6527/2026. Altera a Lei nº 8.212, de 24 de julho de 1991, a Lei nº 4.595, de 31 de dezembro de 1964, a Lei nº 12.865, de 9 de outubro de 2013, e a Lei nº 9.472, de 16 de julho de 1997, para estabelecer a comunicação eletrônica de informações de óbito e procedimentos simplificados de proteção de relações financeiras e de telecomunicações vinculadas à pessoa falecida.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667821",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-e6a7721d38": {
+  "titulo": "PL 6536/2026. Institui o Programa Nascimento Digital, dispõe sobre a integração de procedimentos para a lavratura do registro civil de nascimento, a emissão de documentos de identificação e a vinculação simplificada a serviços públicos essenciais de saúde, assistência social e educação, e dá outras providências.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667833",
+  "areas": [
+   "identidad-digital"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-34c78057d5": {
+  "titulo": "PL 6537/2026. Altera a Lei nº 12.865, de 9 de outubro de 2013, para estabelecer procedimento destinado à restituição de valores transferidos por erro mediante o arranjo de pagamentos Pix e dispõe sobre a responsabilidade do recebedor que, de má-fé, retiver valores recebidos indevidamente.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667834",
+  "areas": [
+   "fintech"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-d267cb6c8a": {
+  "titulo": "PL 6546/2026. Institui o Programa Nacional de Incentivo ao Desenvolvimento de Inteligência Artificial por empresas brasileiras, com o objetivo de fomentar a inovação tecnológica, a pesquisa e o desenvolvimento de soluções nacionais de inteligência artificial, e dá outras providências.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667843",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-8bed4c9c1d": {
+  "titulo": "PL 6549/2026. Altera a Lei nº 14.790, de 29 de dezembro de 2023, para estabelecer mecanismos específicos de proteção e conscientização dos apostadores, em especial das mulheres e das famílias, contra o endividamento e a cooptação em plataformas de apostas de quota fixa.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667846",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-51007aaa16": {
+  "titulo": "PL 6563/2026. Altera a Lei nº 14.790, de 29 de dezembro de 2023, para proibir o envio de ofertas de incentivo, concessão de limites de crédito e outros mecanismos por agentes operadores de apostas de quota fixa a apostadores com perfil de risco para transtorno do jogo compulsivo.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667860",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-eb7de13594": {
+  "titulo": "PL 6570/2026. Altera a Lei nº 12.764, de 27 de dezembro de 2012, que institui a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista, e a Lei nº 9.394, de 20 de dezembro de 1996, para incentivar o desenvolvimento de habilidades artísticas, culturais e extracurriculares de estudantes com Transtorno do Espectro Autista (TEA) na educação básica.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667866",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-f59cc0bd0a": {
+  "titulo": "PL 6572/2026. Institui a Política Nacional de Restrição à Publicidade e Propaganda de Apostas de Quota Fixa em Espaços e Serviços Públicos, e dá outras providências.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667869",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-095b5ea15a": {
+  "titulo": "PL 6574/2026. Altera a Lei nº 9.394, de 20 de dezembro de 1996, que estabelece as diretrizes e bases da educação nacional, para dispor sobre a promoção do bem-estar digital, o uso consciente de tecnologias e a orientação sobre inteligência artificial no ambiente escolar, e dá outras providências.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667872",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-625db3adf3": {
+  "titulo": "PL 6575/2026. Altera a Lei nº 9.394, de 20 de dezembro de 1996, para dispor sobre a formação continuada dos profissionais do magistério para o uso responsável de tecnologias digitais e inteligência artificial no ambiente escolar.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667873",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-3d990970c5": {
+  "titulo": "PL 6586/2026. Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, a Lei nº 8.069, de 13 de julho de 1990 — Estatuto da Criança e do Adolescente, e a Lei nº 15.211, de 17 de setembro de 2025 — Estatuto Digital da Criança e do Adolescente, para fortalecer a prevenção, a investigação, a proteção e a repressão da violência sexual praticada contra crianças e adolescentes mediante atuação organizada, utilização de ambientes digitais, divulgação de conteúdo ilícito ou intimidação de vítimas.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667885",
+  "areas": [
+   "plataformas",
+   "menores-online"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-72c79dddce": {
+  "titulo": "PL 6592/2026. Altera a Lei nº 12.608, de 10 de abril de 2012, para integrar a avaliação dos riscos climáticos aos instrumentos de proteção e defesa civil e aperfeiçoar mecanismos de prevenção, alerta, evacuação, abrigamento, interoperabilidade de informações e proteção de populações vulneráveis.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667891",
+  "areas": [
+   "identidad-digital"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-0f9b5ecd61": {
+  "titulo": "PL 6600/2026. Dispõe sobre o sigilo, o acesso e o uso de registros de buscas e históricos de navegação de usuários em provedores de busca na internet.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667899",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-2cfae170e4": {
+  "titulo": "PL 6609/2026. Altera a Lei nº 8.080, de 19 de setembro de 1990, e a Lei nº 13.787, de 27 de dezembro de 2018, para assegurar direitos do usuário do Sistema Único de Saúde no ambiente digital, especialmente quanto ao acesso a informações de saúde, ao acompanhamento da regulação assistencial, à interoperabilidade, à rastreabilidade e à acessibilidade.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667910",
+  "areas": [
+   "identidad-digital"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-aacff6912d": {
+  "titulo": "PL 6623/2026. Altera a Lei nº 9.394, de 20 de dezembro de 1996, para instituir diretrizes nacionais para a facilitação da matrícula digital e do envio e recebimento de documentos acadêmicos em meio digital no ensino superior, com observância à autonomia universitária, à segurança da informação e à proteção de dados pessoais.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667924",
+  "areas": [
+   "pdp",
+   "ciberseguridad"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-e464033f09": {
+  "titulo": "PL 6626/2026. Altera a Lei nº 9.610, de 19 de fevereiro de 1998 (Lei de Direitos Autorais), para instituir obrigação de transparência de dados na gestão coletiva de direitos autorais.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667927",
+  "areas": [
+   "propiedad-intelectual"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-f20c35afde": {
+  "titulo": "PL 6627/2026. Altera a Lei nº 7.716, de 5 de janeiro de 1989 (Lei de Racismo), para tipificar o crime de incitação pública à misoginia, instituir qualificadora para condutas praticadas no ambiente digital e regular medidas cautelares de suspensão de monetização em plataformas da internet.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667928",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-cbb3f6d9c8": {
+  "titulo": "PL 6652/2026. Altera a Lei nº 12.608, de 10 de abril de 2012 (Política Nacional de Proteção e Defesa Civil), para incorporar o uso de inteligência artificial, sistemas resilientes de monitoramento e interoperabilidade de dados nas ações de prevenção, alerta precoce e resposta a desastres.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667954",
+  "areas": [
+   "ia",
+   "identidad-digital"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-292459b482": {
+  "titulo": "PL 6662/2026. Altera a Lei nº 14.533, de 11 de janeiro de 2023, para incentivar a formação de jovens em tecnologias imersivas e sua participação em projetos colaborativos de desenvolvimento de software livre e de código aberto.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2667966",
+  "areas": [
+   "propiedad-intelectual"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-bdeb6da9a3": {
+  "titulo": "PL 6693/2026. Altera a Lei nº 14.533, de 11 de janeiro de 2023, para incentivar a formação de jovens em segurança cibernética e proteção da informação.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668006",
+  "areas": [
+   "ciberseguridad"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-0354adc86d": {
+  "titulo": "PL 6694/2026. Altera a Lei nº 9.656, de 3 de junho de 1998, para assegurar à pessoa com transtorno do espectro autista o acesso ao tratamento multidisciplinar e estabelecer garantias de atendimento e reembolso integral na hipótese de insuficiência ou indisponibilidade da rede assistencial no município de sua residência.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668007",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-cc01e509a7": {
+  "titulo": "PL 6715/2026. Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para instituir diretrizes de conscientização sobre o uso saudável de tecnologias digitais e de promoção do letramento crítico em inteligência artificial no ambiente escolar.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668031",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-937c75251b": {
+  "titulo": "PL 6716/2026. Altera a Lei nº 10.753, de 30 de outubro de 2003, que institui a Política Nacional do Livro, para promover a digitalização de acervos literários, o incentivo a aplicativos de leitura interativa e a criação de mecanismos atrativos de leitura no ambiente digital para crianças e adolescentes.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668032",
+  "areas": [
+   "menores-online"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-c14475a3ae": {
+  "titulo": "PL 6734/2026. Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a emissão de documentos para comprovação do transtorno do espectro autista.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668051",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-af5613c128": {
+  "titulo": "PL 6737/2026. Institui o Programa Nacional de Apoio à Inteligência Artificial na Amazônia Legal (Programa \"IA Amazônia\"), destinado a incentivar a pesquisa, o desenvolvimento e a aplicação de soluções de inteligência artificial por empresas e instituições sediadas na região.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668054",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-468511663b": {
+  "titulo": "PL 6757/2026. Altera a Lei nº 14.129, de 29 de março de 2021 (Lei do Governo Digital), para determinar a integração dos repositórios de documentos fiscais eletrônicos ao Sistema Estatístico Nacional para fins de apuração dos índices oficiais de inflação e de preços ao consumidor.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668074",
+  "areas": [
+   "identidad-digital"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-1db056fe0f": {
+  "titulo": "PL 6760/2026. Altera a Lei nº 14.790, de 29 de dezembro de 2023, para proibir a veiculação de publicidade e propaganda de apostas de quota fixa em bens públicos, em serviços públicos concedidos e no entorno de estabelecimentos destinados ao público infantil e juvenil.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668077",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-dc46300585": {
+  "titulo": "PL 6762/2026. Altera a Lei nº 10.753, de 31 de outubro de 2003, que \"Institui a Política Nacional do Livro\", para prever o apoio a clubes de leitura e a projetos de difusão literária em ambientes digitais e redes sociais.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668079",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-b58ef9c1d7": {
+  "titulo": "PL 6776/2026. Altera a Lei nº 14.063, de 23 de setembro de 2020, para ampliar a adoção de software livre e de código aberto nos sistemas de informação e comunicação utilizados pelo poder público, estabelecer diretrizes para sua contratação e aquisição e assegurar transparência, interoperabilidade, segurança da informação e auditabilidade.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668093",
+  "areas": [
+   "ciberseguridad",
+   "identidad-digital"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-0309b24a1f": {
+  "titulo": "PL 6787/2026. Altera a Lei nº 14.129, de 29 de março de 2021, que dispõe sobre princípios, regras e instrumentos para o Governo Digital, para assegurar a adoção de procedimentos preferencialmente digitais de matrícula e gestão acadêmica em instituições públicas federais de ensino superior.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668105",
+  "areas": [
+   "identidad-digital"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-e3c3871e5a": {
+  "titulo": "PL 6797/2026. Institui a Política Nacional de Proteção dos Direitos da Pessoa Trabalhadora com Transtorno do Espectro Autista (Lei Larissa Argenta); altera a Lei nº 12.764, de 27 de dezembro de 2012, e a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943; e dá outras providências.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668116",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-c92f8e5add": {
+  "titulo": "PL 6809/2026. Institui a Lei IA Sustentável, estabelece normas gerais de responsabilidade socioambiental, eficiência computacional e transparência ambiental aplicáveis ao desenvolvimento e à operação de sistemas de inteligência artificial e de suas infraestruturas tecnológicas, dispõe sobre a utilização responsável dos recursos naturais, a proteção das comunidades e a promoção da inovação tecnológica sustentável.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668156",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-a25507cd2b": {
+  "titulo": "PL 6813/2026. Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para majorar as penas da invasão de dispositivo informático, da fraude eletrônica e da cessão de conta laranja, e estabelecer causa de aumento de pena pelo emprego fraudulento de conteúdo sintético.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668182",
+  "areas": [
+   "ciberseguridad"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-63fd6e258f": {
+  "titulo": "PL 6822/2026. Altera a Lei nº 4.737, de 15 de julho de 1965 – Código Eleitoral, e a Lei nº 9.504, de 30 de setembro de 1997 – “Lei das Eleições”, para prevenir e reprimir a manipulação artificial da distribuição de conteúdo político-eleitoral em aplicações de internet, estabelecer deveres de transparência e de preservação de registros aos provedores de aplicação e tipificar o crime de manipulação artificial da distribuição de conteúdo eleitoral.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668209",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-540b4ce584": {
+  "titulo": "PL 6827/2026. Institui a Lei da Cidadania Digital, que dispõe sobre o acesso, sem consumo de franquia de dados, a aplicações de serviços públicos digitais e a funcionalidades financeiras essenciais e sobre a transparência das ofertas comerciais de acesso sem consumo de franquia, e altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet).",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668220",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-83a3c9e4e7": {
+  "titulo": "PL 6831/2026. Institui medidas de apoio socioassistencial, material, psicológico e de continuidade do cuidado às famílias em processo de adoção ou que tenham adotado crianças e adolescentes com deficiência, transtorno do espectro autista, HIV, aids ou outras condições de saúde que demandem cuidados continuados, promover a convivência familiar e prevenir a ruptura dos vínculos adotivos, acrescenta dispositivos à Lei nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668232",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-b82bd70c4b": {
+  "titulo": "PL 6847/2026. Altera a Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança e do Adolescente), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para coibir o direcionamento de crianças e adolescentes a conteúdo pornográfico em espaços sem verificação etária confiável, vedar a monetização e a amplificação algorítmica de contas que operem tais mecanismos, instituir deveres proporcionais de prevenção e dar outras providências",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668416",
+  "areas": [
+   "ia",
+   "menores-online"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-7b37f08d2e": {
+  "titulo": "PL 6855/2026. Altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para reforçar a garantia do princípio da neutralidade da rede e vedar acordos comerciais de discriminação tarifária que limitem o acesso a ecossistemas fechados de aplicações.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668460",
+  "areas": [
+   "plataformas",
+   "telecom"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-28b07fb7d6": {
+  "titulo": "PL 6861/2026. Altera a Lei nº 11.196, de 21 de novembro de 2005, para instituir incentivos à pesquisa, desenvolvimento e manutenção de soluções operacionais próprias de Inteligência Artificial por empresas brasileiras, e estabelece diretrizes para concessão de apoio creditício.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668466",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-0298a6dc50": {
+  "titulo": "PL 6874/2026. Altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para estabelecer obrigações de transparência ambiental e divulgação de custo climático para provedores de aplicações de internet que utilizem sistemas de inteligência artificial de grande porte.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668480",
+  "areas": [
+   "ia",
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-cf998acd66": {
+  "titulo": "PL 6875/2026. Altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), a Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), e a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para assegurar a acessibilidade, a igualdade de Tarifas e a emissão simplificada de bilhetes para pessoas com deficiência e seus acompanhantes nos serviços de transporte aéreo.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668481",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-8428c46f26": {
+  "titulo": "PL 6879/2026. Altera a Lei nº 9.279, de 14 de maio de 1996, que regula direitos e obrigações relativos à propriedade industrial, para dispor sobre a transição do regime de exclusividade para o de licença compulsória onerosa em patentes do setor farmacêutico, excluídas as patentes dos setores do Polo Industrial de Manaus (PIM).",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668487",
+  "areas": [
+   "propiedad-intelectual"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-1716827d10": {
+  "titulo": "PL 6884/2026. Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para dispor sobre as obrigações de indisponibilização de conteúdo por provedores de aplicações de internet e estabelecer salvaguardas contra a violência baseada em tecnologias de informação e inteligência artificial.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668492",
+  "areas": [
+   "ia",
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-238b2f021c": {
+  "titulo": "PL 6888/2026. Dispõe sobre a utilização facultativa da autenticação por biometria facial, aplicativo autenticador ou identidade digital Gov.br para acesso aos sistemas eletrônicos dos tribunais pelos advogados.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668496",
+  "areas": [
+   "pdp",
+   "identidad-digital"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-b50342eb2f": {
+  "titulo": "PL 6891/2026. Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para instituir deveres de cooperação de provedores de aplicações de internet com as autoridades públicas no combate a crimes cibernéticos contra crianças e adolescentes.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668499",
+  "areas": [
+   "ciberseguridad",
+   "plataformas",
+   "menores-online"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-4ba73d1d53": {
+  "titulo": "PL 6894/2026. Altera a Lei nº 9.472, de 16 de julho de 1997 – Lei Geral de Telecomunicações, e a Lei nº 8.078, de 11 de setembro de 1990 – Código de Defesa do Consumidor, para estabelecer mecanismo de bloqueio automático de chamadas de telemarketing ativo destinadas a linhas telefônicas de titularidade de pessoas com idade igual ou superior a sessenta anos e disciplinar a oferta telefônica de crédito consignado a esses consumidores.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668503",
+  "areas": [
+   "telecom"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-4a4ba42cd2": {
+  "titulo": "PL 6895/2026. Altera o Decreto-Lei nº 288, de 28 de fevereiro de 1967, para instituir o Portal de Transparência Ativa e Dados Abertos do Modelo Zona Franca de Manaus (ZFM), dispondo sobre a obrigatoriedade de consolidação e divulgação de indicadores econômicos, sociais e ambientais.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668504",
+  "areas": [
+   "identidad-digital"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-2daf1cdb8e": {
+  "titulo": "PL 6896/2026. Dispõe sobre a proibição da criação, organização, gestão e divulgação de captação de recursos financeiros sob a modalidade de \"caixinhas de apostas\" ou investimentos coletivos informais voltados a jogos de azar e apostas de quota fixa no ambiente digital, estabelecendo sanções administrativas e penais.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668505",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-e50e0f3718": {
+  "titulo": "PL 6903/2026. Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para dispor sobre o dever de transparência ativa dos provedores de aplicações de internet de grande porte a respeito das salvaguardas voltadas à proteção de crianças e adolescentes.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668512",
+  "areas": [
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-7f1d8a4572": {
+  "titulo": "PL 6905/2026. Altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para instituir o dever de segurança por padrão (safety by design) em aplicações de internet acessíveis por crianças e adolescentes, estabelecendo salvaguardas técnicas de privacidade e proteção à integridade de menores de 18 anos.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668514",
+  "areas": [
+   "pdp",
+   "plataformas",
+   "menores-online"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-a60d39bc0a": {
+  "titulo": "PL 6906/2026. Altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para condicionar o registro e a manutenção de contas em redes sociais e serviços de mensageria instantânea por menores de 16 anos ao consentimento dos pais ou responsáveis legais, e instituir regime de transição para contas preexistentes.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668515",
+  "areas": [
+   "plataformas",
+   "menores-online"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-c49aa215ee": {
+  "titulo": "PL 6907/2026. Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para instituir deveres de proteção e segurança digital aplicáveis a provedores de redes sociais, visando resguardar crianças e adolescentes contra o assédio sistemático e a exploração comercial em ambientes virtuais.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668516",
+  "areas": [
+   "ciberseguridad",
+   "plataformas",
+   "menores-online"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-78b58a53e4": {
+  "titulo": "PL 6915/2026. Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para determinar a obrigatoriedade de exibição de avisos de advertência sobre riscos à saúde mental em plataformas de redes sociais que utilizem recursos de engajamento viciante voltados a crianças e adolescentes.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668524",
+  "areas": [
+   "plataformas",
+   "menores-online"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-505ebbe796": {
+  "titulo": "PL 6917/2026. Altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para estabelecer o dever de advertência sobre riscos à saúde mental decorrentes do uso prolongado de interfaces de alta retenção de usuários e mecanismos de engajamento algorítmico.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668526",
+  "areas": [
+   "ia",
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-6d86cbb5bb": {
+  "titulo": "PL 6918/2026. Altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para dispor sobre salvaguardas de proteção à saúde mental infantojuvenil em redes sociais, mediante a oferta de ferramentas de controle parental e o dever de transparência algorítmica.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668527",
+  "areas": [
+   "ia",
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-ac0cbb6690": {
+  "titulo": "PL 6920/2026. Institui a Política Nacional de Soberania e Desenvolvimento Tecnológico em Inteligência Artificial – PNSDTIA e estabelece princípios, objetivos, diretrizes e instrumentos destinados ao fortalecimento da capacidade nacional de desenvolvimento, produção, implementação e utilização de tecnologias de inteligência artificial.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668529",
+  "areas": [
+   "ia"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-f11d702547": {
+  "titulo": "PL 6921/2026. Institui o Sistema Nacional de Identificação da Pessoa com Deficiência, estabelece mecanismos de identificação única, integração e interoperabilidade federativa e altera a Lei nº 13.146, de 6 de julho de 2015.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668530",
+  "areas": [
+   "identidad-digital"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ },
+ "br-d83b7a9062": {
+  "titulo": "PL 6928/2026. Altera a Lei nº 8.078, de 11 de setembro de 1990 — Código de Defesa do Consumidor, e a Lei nº 13.709, de 14 de agosto de 2018 — Lei Geral de Proteção de Dados Pessoais, para estabelecer deveres proporcionais de diligência, transparência, rastreabilidade e cooperação aplicáveis a plataformas digitais e marketplaces, disciplinar hipóteses de responsabilidade por produtos e serviços ofertados por terceiros em seus ambientes virtuais e dispor sobre operações de consumo transfronteiriças.",
+  "url": "https://www.camara.leg.br/propostas-legislativas/2668540",
+  "areas": [
+   "pdp",
+   "plataformas"
+  ],
+  "estado_tramite": "",
+  "desde": "2026-12-26"
+ }
+}

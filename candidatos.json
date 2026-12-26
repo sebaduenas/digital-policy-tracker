@@ -1,3 +1,2642 @@
 {
- "candidatos": []
+ "actualizado": "2026-12-26",
+ "candidatos": [
+  {
+   "id": "ar-8619470dca",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "OBLIGATORIEDAD DE MEDIDAS DE SEGURIDAD EN DEPORTE Y ACTIVIDADES RECREATIVAS “LEY JOAQUÍN”. Ley 27832 Disposiciones",
+   "numero": "",
+   "organismo": "OBLIGATORIEDAD DE MEDIDAS DE SEGURIDAD EN DEPORTE Y ACTIVIDADES RECREATIVAS “LEY JOAQUÍN”",
+   "fecha": "2026-12-16",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351884/20261216",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ar-dd83554f18",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "FORTALECIMIENTO, SOSTENIBILIDAD Y EFICIENCIA PERMANENTE DEL SISTEMA DE DISCAPACIDAD. Ley 27829 Disposiciones",
+   "numero": "",
+   "organismo": "FORTALECIMIENTO, SOSTENIBILIDAD Y EFICIENCIA PERMANENTE DEL SISTEMA DE DISCAPACIDAD",
+   "fecha": "2026-12-16",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351883/20261216",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ar-80d7e7c888",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 2,
+   "tipo": "otro",
+   "titulo": "MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR. Aviso Oficial",
+   "numero": "",
+   "organismo": "MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR",
+   "fecha": "2026-12-17",
+   "areas": [
+    "propiedad-intelectual"
+   ],
+   "afecta": [
+    "ar-11723",
+    "ar-ley-25036"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351984/20261217",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26",
+   "detalle": "<> MINISTERIO DE JUSTICIA - DIRECCIÓN NACIONAL DEL DERECHO DE AUTOR table tr td {border: 1px solid grey; border-spacing: 0px; border-collapse: collapse; padding: 5px; font-size: 12px; text-align: center;} De conformidad a lo previsto por el artículo 59 de la ley 11.723 y sus modificatorias, se procede a la publicación del listado de Obras Publicadas presentadas a inscripción los días 09/12/2026, 10/12/2026 y 11/12/2026 a las cuales se accederá consultando los Anexos GDE IF-2026-120496030-APN-DNDA#MJ, GDE IF-2026-120496690-APN-DNDA#MJ, GDE IF-2026-120497425-APN-DNDA#MJ del presente. Firmado: Dr. Lucas Rizzo Arrivillaga - Director Nacional - Direccion Nacional del Derecho de Autor- Ministerio "
+  },
+  {
+   "id": "ar-020448293b",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "LEY DE IMPUESTO AL VALOR AGREGADO. Ley 27835 Modificación",
+   "numero": "",
+   "organismo": "LEY DE IMPUESTO AL VALOR AGREGADO",
+   "fecha": "2026-12-21",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352070/20261221",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ar-10bee5dc78",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto 1510/2026. PROCEDIMIENTOS ADMINISTRATIVOS. Recházase recurso",
+   "numero": "Decreto 1510/2026",
+   "organismo": "PROCEDIMIENTOS ADMINISTRATIVOS",
+   "fecha": "2026-12-21",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352095/20261221",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26",
+   "detalle": "<> PROCEDIMIENTOS ADMINISTRATIVOS Decreto 1510/2026 DECTO-2026-1510-APN-PTE - Recházase recurso. table tr td {border: 1px solid grey; border-spacing: 0px; border-collapse: collapse; padding: 5px; font-size: 12px; text-align: center;} Ciudad de Buenos Aires, 18/12/2026 VISTO el Expediente N° EX-2025-32411584-APN-DANAYF#MCH, la Ley N° 25.164 y sus modificaciones, los Decretos Nros. 1421 del 8 de agosto de 2002 y sus modificatorios y 151 del 28 de febrero de 2025 y las Resoluciones del entonces MINISTERIO DE DESARROLLO SOCIAL N° 2392 del 1° de diciembre de 2023, de la SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA del MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO N° 1 del 8"
+  },
+  {
+   "id": "ar-302f811b64",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "CÓDIGO PENAL DE LA NACIÓN. Ley 27837 Modificación",
+   "numero": "",
+   "organismo": "CÓDIGO PENAL DE LA NACIÓN",
+   "fecha": "2026-12-21",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352072/20261221",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ar-3857b661fd",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "CONVENIO. Ley 27841 Aprobación",
+   "numero": "",
+   "organismo": "CONVENIO",
+   "fecha": "2026-12-21",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352076/20261221",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ar-54796fff93",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto 1509/2026. PROCEDIMIENTOS ADMINISTRATIVOS. Recházase recurso",
+   "numero": "Decreto 1509/2026",
+   "organismo": "PROCEDIMIENTOS ADMINISTRATIVOS",
+   "fecha": "2026-12-21",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352096/20261221",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26",
+   "detalle": "<> PROCEDIMIENTOS ADMINISTRATIVOS Decreto 1509/2026 DECTO-2026-1509-APN-PTE - Recházase recurso. table tr td {border: 1px solid grey; border-spacing: 0px; border-collapse: collapse; padding: 5px; font-size: 12px; text-align: center;} Ciudad de Buenos Aires, 18/12/2026 VISTO el Expediente Nº EX-2025-29147905-APN-DANAYF#MCH, la Ley N° 25.164 y sus modificaciones, el Decreto N° 1421 del 8 de agosto de 2002 y sus modificatorios y las Resoluciones del entonces MINISTERIO DE DESARROLLO SOCIAL N° 2423 del 4 de diciembre de 2023, de la SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA del MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO N° 1 del 8 de agosto de 2024, de la SECRETARÍA N"
+  },
+  {
+   "id": "ar-8748a5d668",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "ACUERDOS. Ley 27838 Aprobación",
+   "numero": "",
+   "organismo": "ACUERDOS",
+   "fecha": "2026-12-21",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352073/20261221",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ar-aef89f68e9",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "PROTOCOLOS. Ley 27839 Aprobación",
+   "numero": "",
+   "organismo": "PROTOCOLOS",
+   "fecha": "2026-12-21",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352074/20261221",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ar-b77056be7f",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "ACUERDOS. Ley 27840 Aprobación",
+   "numero": "",
+   "organismo": "ACUERDOS",
+   "fecha": "2026-12-21",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352075/20261221",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ar-fd681f8236",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 1,
+   "tipo": "ley",
+   "titulo": "PREVENCIÓN DE LUDOPATÍA Y REGULACIÓN DE JUEGOS DE AZAR Y APUESTAS EN LÍNEA. Ley 27834 Disposiciones",
+   "numero": "",
+   "organismo": "PREVENCIÓN DE LUDOPATÍA Y REGULACIÓN DE JUEGOS DE AZAR Y APUESTAS EN LÍNEA",
+   "fecha": "2026-12-21",
+   "areas": [
+    "plataformas"
+   ],
+   "afecta": [
+    "ar-ley-27834"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352069/20261221",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ar-27a6e461ff",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución 638/2026. INSTITUTO NACIONAL DE LA PROPIEDAD INDUSTRIAL",
+   "numero": "Resolución 638/2026",
+   "organismo": "INSTITUTO NACIONAL DE LA PROPIEDAD INDUSTRIAL",
+   "fecha": "2026-12-22",
+   "areas": [
+    "propiedad-intelectual"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352162/20261222",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ar-9c8ce30417",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto 1518/2026. PODER EJECUTIVO. Disposiciones",
+   "numero": "Decreto 1518/2026",
+   "organismo": "PODER EJECUTIVO",
+   "fecha": "2026-12-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352158/20261222",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26",
+   "detalle": "<> PODER EJECUTIVO Decreto 1518/2026 DECTO-2026-1518-APN-PTE - Disposiciones. table tr td {border: 1px solid grey; border-spacing: 0px; border-collapse: collapse; padding: 5px; font-size: 12px; text-align: center;} Ciudad de Buenos Aires, 21/12/2026 VISTO el Expediente N° EX-2026-73227299-APN-DGDA#MEC y la Ley N° 22.415 (Código Aduanero) y sus modificaciones, y CONSIDERANDO: Que el Presidente del CLUB ATLÉTICO RIVER PLATE ASOCIACIÓN CIVIL (CUIT N° 30-52674844-8) solicita la exención de los tributos que gravan la importación para consumo de determinadas mercaderías destinadas a la modernización y ampliación de su estadio de fútbol y, debido a ello, de su predio. Que, a tal fin, la mencionada "
+  },
+  {
+   "id": "ar-8c1ff393a9",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución General 5941/2026. AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO. Procedimiento. Ley N° 27.739. Registro Público de Beneficiarios Finales. Régimen de información. Organismos Públicos. Su",
+   "numero": "Resolución General 5941/2026",
+   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+   "fecha": "2026-12-24",
+   "areas": [],
+   "afecta": [
+    "ar-ley-27739"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352342/20261224",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "bo-5d3c4f3bf8",
+   "cc": "bo",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley N° 1806. LEY DE INVERSIONES",
+   "numero": "Ley N° 1806",
+   "organismo": "",
+   "fecha": "2026-12-18",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "http://www.gacetaoficialdebolivia.gob.bo/Norma/405074",
+   "fuentes": [
+    "bo_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "bo-a4a8a7fb7a",
+   "cc": "bo",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley N° 1805. LEY DE APOYO INTEGRAL AL SISTEMA PRODUCTIVO LÁCTEO BOLIVIANO “MI BOLIVIA LECHERA”",
+   "numero": "Ley N° 1805",
+   "organismo": "",
+   "fecha": "2026-12-18",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "http://www.gacetaoficialdebolivia.gob.bo/Norma/405073",
+   "fuentes": [
+    "bo_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "bo-88f5a35d03",
+   "cc": "bo",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley N° 1807. LEY DE TRANSFERENCIA EXCEPCIONAL DE RECURSOS A LOS GOBIERNOS AUTÓNOMOS DEPARTAMENTALES",
+   "numero": "Ley N° 1807",
+   "organismo": "",
+   "fecha": "2026-12-21",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "http://www.gacetaoficialdebolivia.gob.bo/Norma/405083",
+   "fuentes": [
+    "bo_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "bo-3d4ee46d59",
+   "cc": "bo",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley N° 1813. Amplia el plazo de regularización tributaria previsto en el Artículo 3 de la Ley N° 1733 de 27 de mayo de 2026.",
+   "numero": "Ley N° 1813",
+   "organismo": "",
+   "fecha": "2026-12-23",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "http://www.gacetaoficialdebolivia.gob.bo/Norma/405094",
+   "fuentes": [
+    "bo_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "bo-d81401eb61",
+   "cc": "bo",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley N° 1818. LEY MARCO DE REGULACIÓN Y ARTICULACIÓN DEL FINANCIAMIENTO CLIMÁTICO Y DE BIODIVERSIDAD EN BOLIVIA",
+   "numero": "Ley N° 1818",
+   "organismo": "",
+   "fecha": "2026-12-23",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "http://www.gacetaoficialdebolivia.gob.bo/Norma/405099",
+   "fuentes": [
+    "bo_leyes"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "br-123949f569",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 2858/2026. Altera o art. 92 da Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), para dispor sobre as informações do Cadastro Nacional de Inclusão da Pessoa com Deficiência (Cadastro-Inclusão).",
+   "numero": "PL 2858/2026",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-16",
+   "areas": [
+    "pdp"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2629982",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer."
+  },
+  {
+   "id": "br-7c4691b285",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 2366/2026. Esta Lei dispõe sobre procedimentos de investigação digital e interação entre órgãos públicos e empresas privadas na repressão a crimes",
+   "numero": "PL 2366/2026",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-16",
+   "areas": [
+    "ciberseguridad"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2624348",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovada a Redação Final assinada pela relatora, Dep. Renata Abreu (PODE/SP)."
+  },
+  {
+   "id": "br-b9f4f8ba58",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 5960/2025. Institui o Marco de Fomento à Economia Digital no Brasil.",
+   "numero": "PL 5960/2025",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-16",
+   "areas": [
+    "plataformas"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2587636",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer."
+  },
+  {
+   "id": "br-cddd21ff93",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 2,
+   "tipo": "proyecto",
+   "titulo": "PL 6560/2025. Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para autorizar a divulgação de imagem e dados de adolescentes envolvidos em atos infracionais violentos ou quando necessária para sua identificação e localização.",
+   "numero": "PL 6560/2025",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-16",
+   "areas": [
+    "pdp"
+   ],
+   "afecta": [
+    "br-8069"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2598563",
+   "fuentes": [
+    "br_movimientos"
+   ],
+   "detectado": "2026-12-26",
+   "movimiento": "Aprovado o Parecer."
+  },
+  {
+   "id": "br-4567a6995c",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolução BCB N° 634. Altera a Resolução BCB nº 81, de 25 de março de 2021, que disciplina os processos de autorização relacionados ao funcionamento das instituições de pagamento e à prestação de serviços de pagamento por parte de outras instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+   "numero": "Resolução BCB N° 634",
+   "organismo": "Banco Central do Brasil",
+   "fecha": "2026-12-17",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=634",
+   "fuentes": [
+    "br_bcb"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "br-ac5d4a88d7",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolução BCB N° 638. Altera a Resolução BCB nº 520, de 10 de novembro de 2025, que disciplina a constituição e o funcionamento das sociedades prestadoras de serviços de ativos virtuais e a prestação de serviços de ativos virtuais por outras instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+   "numero": "Resolução BCB N° 638",
+   "organismo": "Banco Central do Brasil",
+   "fecha": "2026-12-17",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [
+    "br-res-bcb-520"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=638",
+   "fuentes": [
+    "br_bcb"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "br-bda67c4abf",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolução BCB N° 637. Altera a Resolução BCB nº 519, de 10 de novembro de 2025, que disciplina os processos de autorização relacionados ao funcionamento das sociedades corretoras de câmbio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades prestadoras de serviços de ativos virtuais.",
+   "numero": "Resolução BCB N° 637",
+   "organismo": "Banco Central do Brasil",
+   "fecha": "2026-12-17",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=637",
+   "fuentes": [
+    "br_bcb"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "br-d7d37f5dfb",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolução BCB N° 633. Altera a Resolução BCB nº 80, de 25 de março de 2021, que disciplina a constituição e o funcionamento das instituições de pagamento, estabelece os parâmetros para ingressar com pedidos de autorização de funcionamento por parte dessas instituições e dispõe sobre a prestação de serviços de pagamento por outras instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+   "numero": "Resolução BCB N° 633",
+   "organismo": "Banco Central do Brasil",
+   "fecha": "2026-12-17",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=633",
+   "fuentes": [
+    "br_bcb"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "br-43a15a759f",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolução BCB N° 639. Altera a Resolução BCB nº 142, de 23 de setembro de 2021, que dispõe sobre procedimentos e controles para prevenção de fraudes na prestação de serviços de pagamento a serem adotados pelas instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e instituições de pagamento integrantes do Sistema de Pagamentos Brasileiro – SPB.",
+   "numero": "Resolução BCB N° 639",
+   "organismo": "Banco Central do Brasil",
+   "fecha": "2026-12-18",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=639",
+   "fuentes": [
+    "br_bcb"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "br-e7fd3268d8",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Instrução Normativa BCB N° 798. Divulga a versão 2.11.0 do Manual de Padrões para Iniciação do Pix, que compõe o Regulamento do Pix.",
+   "numero": "Instrução Normativa BCB N° 798",
+   "organismo": "Banco Central do Brasil",
+   "fecha": "2026-12-18",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=798",
+   "fuentes": [
+    "br_bcb"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "br-4f3d7d557e",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "Resolução CD/ANPD nº 38, de 21 de dezembro de 2026. Aprova a Agenda de Avaliação de Resultado Regulatório para o período 2027-2030.",
+   "numero": "Resolução CD/ANPD nº 38",
+   "organismo": "ANPD",
+   "fecha": "2026-12-21",
+   "areas": [
+    "pdp"
+   ],
+   "afecta": [],
+   "motivo": "norma de un regulador de la materia",
+   "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=199",
+   "fuentes": [
+    "br_anpd"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "br-6ad987a0a7",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolução CD/ANPD nº 37, de 21 de dezembro de 2026. Aprova a Agenda Regulatória da Agência Nacional de Proteção de Dados (ANPD) para o biênio 2027-2028.",
+   "numero": "Resolução CD/ANPD nº 37",
+   "organismo": "ANPD",
+   "fecha": "2026-12-21",
+   "areas": [
+    "pdp"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=196",
+   "fuentes": [
+    "br_anpd"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "cl-4c18ddd9c8",
+   "cc": "cl",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto exento número 317, de 2026.- Modifica decreto N° 240, de 2026, que crea la Comisión Asesora Ministerial para la Modernización del Empleo Público",
+   "numero": "Decreto exento número 317, de 2026",
+   "organismo": "MINISTERIO DE HACIENDA",
+   "fecha": "2026-12-16",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/16/44625/01/2914731.pdf",
+   "fuentes": [
+    "cl_diario"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-53a683f458",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 3,
+   "tipo": "circular",
+   "titulo": "Circular CRC 185 de 2027. Lineamientos para la inscripción, actualización y consulta en el Registro Nacional de Canales Universitarios. Artículo 10 de la Ley 2613 de 2026",
+   "numero": "Circular CRC 185 de 2027",
+   "organismo": "CRC, Comisión de Regulación de Comunicaciones",
+   "fecha": "2026-12-23",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "norma de un regulador de la materia",
+   "url": "https://www.crcom.gov.co/sites/default/files/normatividad/Circular-185.pdf",
+   "fuentes": [
+    "co_crc"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-aef6a32ef8",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "Resolución CRC 8463 de 2026. Por la cual se define un mercado relevante del sector postal, se determina su sujeción a regulación ex ante y se dictan otras disposiciones",
+   "numero": "Resolución CRC 8463 de 2026",
+   "organismo": "CRC, Comisión de Regulación de Comunicaciones",
+   "fecha": "2026-12-23",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "norma de un regulador de la materia",
+   "url": "https://www.crcom.gov.co/sites/default/files/normatividad/00008463.pdf",
+   "fuentes": [
+    "co_crc"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-0beb8a03eb",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución CRC 8465 de 2026. \"Por la cual se revisan y redefinen los mercados de internet fijo residencial y se dictan otras disposiciones\"",
+   "numero": "Resolución CRC 8465 de 2026",
+   "organismo": "CRC, Comisión de Regulación de Comunicaciones",
+   "fecha": "2026-12-24",
+   "areas": [
+    "plataformas"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.crcom.gov.co/sites/default/files/normatividad/00008465.pdf",
+   "fuentes": [
+    "co_crc"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "co-70f123c06b",
+   "cc": "co",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto 1808 de 2026. Por el cual se reglamenta el artículo 9º de la Ley 2450 de 2025, en lo relacionado con la organización y funcionamiento de la Comisión de Seguimiento e Implementación de la Política de Calidad Acústica, y se dictan otras disposiciones",
+   "numero": "Decreto 1808 de 2026",
+   "organismo": "Presidencia de la República",
+   "fecha": "2026-12-26",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://normograma.mintic.gov.co/mintic/compilacion/boletin_juridico_de_1_a_31_de_diciembre_de_2026_decretos_presidencia.html",
+   "fuentes": [
+    "co_mintic"
+   ],
+   "detectado": "2026-12-26",
+   "fecha_aproximada": true
+  },
+  {
+   "id": "ec-8db20d0ddf",
+   "cc": "ec",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "otro",
+   "titulo": "MPCEI-SC-2025-0287-R Se aprueba y se oficializa con el carácter de voluntario el Informe Técnico Ecuatoriano ITE INEN-ISO/IEC TR 23844, Tecnología de la información para el aprendizaje, la educación y la formación – Contenido y tecnología inmersivos (ISO/IEC TR 23844:2023, IDT)",
+   "numero": "MPCEI-SC-2025-0287-R",
+   "organismo": "MINISTERIO DE PRODUCCIÓN, COMERCIO EXTERIOR E INVERSIONES",
+   "fecha": "2026-12-16",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.registroficial.gob.ec/tercer-suplemento-no-430/",
+   "fuentes": [
+    "ec_registro"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ec-f6f60e5334",
+   "cc": "ec",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "otro",
+   "titulo": "COSEDE-DIR-2026-038 Se reforma la Codificación de Resoluciones del Directorio de la COSEDE",
+   "numero": "COSEDE-DIR-2026-038",
+   "organismo": "Y FONDO DE SEGUROS PRIVADOS",
+   "fecha": "2026-12-16",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [],
+   "motivo": "norma financiera o antilavado cuyo título no dice qué cambia",
+   "url": "https://www.registroficial.gob.ec/suplemento-no-430/",
+   "fuentes": [
+    "ec_registro"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ec-c125565052",
+   "cc": "ec",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "otro",
+   "titulo": "SPDP-SPD-2026-0055-R Se expide la Normativa general para el tratamiento de datos personales relativos a la salud y su ciclo de vida en los sectores público y privado",
+   "numero": "SPDP-SPD-2026-0055-R",
+   "organismo": "SUPERINTENDENCIA DE PROTECCIÓN DE DATOS PERSONALES",
+   "fecha": "2026-12-18",
+   "areas": [
+    "pdp"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.registroficial.gob.ec/segundo-suplemento-no-432/",
+   "fuentes": [
+    "ec_registro"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ec-19c0059af4",
+   "cc": "ec",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "LEY REFORMATORIA A LA LEY DE PREVENCIÓN, PROTECCIÓN LAS PERSONAS QUE PADECEN DIABETES",
+   "numero": "LEY",
+   "organismo": "",
+   "fecha": "2026-12-21",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.registroficial.gob.ec/sexto-suplemento-no-433/",
+   "fuentes": [
+    "ec_registro"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ec-36fa36635d",
+   "cc": "ec",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "otro",
+   "titulo": "570 Se ratifica íntegramente el Protocolo de Privilegios e Inmunidades de la Organización Internacional de Telecomunicaciones Móviles por Satélite",
+   "numero": "570",
+   "organismo": "PRESIDENCIA DE LA REPÚBLICA",
+   "fecha": "2026-12-22",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.registroficial.gob.ec/noveno-suplemento-no-434/",
+   "fuentes": [
+    "ec_registro"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ec-85c642f4ec",
+   "cc": "ec",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "SENAE-SENAE-2026-0094-RE Se expide el Código de Ética Institucional",
+   "numero": "SENAE-SENAE-2026-0094-RE",
+   "organismo": "SERVICIO NACIONAL DE ADUANA DEL ECUADOR",
+   "fecha": "2026-12-23",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.registroficial.gob.ec/cuarto-suplemento-no-435/",
+   "fuentes": [
+    "ec_registro"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "ec-25317ff6db",
+   "cc": "ec",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "otro",
+   "titulo": "SCE-DS-2026-71 Se expiden las directrices para el tratamiento de datos personales mediante herramientas y sistemas de inteligencia artificial",
+   "numero": "SCE-DS-2026-71",
+   "organismo": "DE COMPETENCIA ECONÓMICA",
+   "fecha": "2026-12-24",
+   "areas": [
+    "ia",
+    "pdp"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.registroficial.gob.ec/quinto-suplemento-no-436/",
+   "fuentes": [
+    "ec_registro"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-4217f991c4",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "lineamientos",
+   "titulo": "Lineamientos para la gestión de los niveles de madurez en ciberseguridad de la Administración Pública Federal.",
+   "numero": "",
+   "organismo": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
+   "fecha": "2026-12-16",
+   "areas": [
+    "ciberseguridad"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807914&fecha=16/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-823b4eab01",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo del Pleno del Órgano de Administración Judicial por el que se aprueba la Declaratoria Conjunta de Interconexión Tecnológica entre el Órgano de Administración Judicial del Poder Judicial de la Federación y el Poder Judicial del Estado de Yucatán.",
+   "numero": "",
+   "organismo": "ORGANO DE ADMINISTRACION JUDICIAL",
+   "fecha": "2026-12-16",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807835&fecha=16/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-a43843b5db",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo por el que se establecen acciones de simplificación y mejora administrativa a trámites que se realizan ante la Dirección de Protección contra la Violación del Derecho de Autor del Instituto Nacional del Derecho de Autor.",
+   "numero": "",
+   "organismo": "SECRETARIA DE CULTURA",
+   "fecha": "2026-12-16",
+   "areas": [
+    "propiedad-intelectual",
+    "identidad-digital"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807813&fecha=16/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-e3d1e9c399",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Aviso por el que se dan a conocer las páginas electrónicas en las que puede ser consultado el Código de Conducta del Fideicomiso para la Cineteca Nacional (FICINE).",
+   "numero": "",
+   "organismo": "SECRETARIA DE CULTURA",
+   "fecha": "2026-12-16",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807814&fecha=16/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-f3ac324df1",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo por el que se establecen acciones de simplificación y mejora administrativa al trámite que se realiza ante la Dirección de Arbitraje del Instituto Nacional del Derecho de Autor.",
+   "numero": "",
+   "organismo": "SECRETARIA DE CULTURA",
+   "fecha": "2026-12-16",
+   "areas": [
+    "propiedad-intelectual"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807812&fecha=16/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-1d2d5d4796",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo por el que se establecen acciones de simplificación y mejora administrativa a trámites que se realizan ante la Dirección del Registro Público del Derecho de Autor del Instituto Nacional del Derecho de Autor.",
+   "numero": "",
+   "organismo": "SECRETARIA DE CULTURA",
+   "fecha": "2026-12-17",
+   "areas": [
+    "propiedad-intelectual",
+    "identidad-digital"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807961&fecha=17/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-351a83cfbd",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "Resolución que modifica las Disposiciones de carácter general aplicables a las entidades de ahorro y crédito popular, organismos de integración, sociedades financieras comunitarias y organismos de integración financiera rural, a que se refiere la Ley de Ahorro y Crédito Popular.",
+   "numero": "",
+   "organismo": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+   "fecha": "2026-12-17",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [],
+   "motivo": "norma financiera o antilavado cuyo título no dice qué cambia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807947&fecha=17/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-441815623e",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "Resolución que modifica las Disposiciones de carácter general aplicables a las entidades y emisoras supervisadas por la Comisión Nacional Bancaria y de Valores que contraten servicios de auditoría externa de estados financieros básicos.",
+   "numero": "",
+   "organismo": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+   "fecha": "2026-12-17",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [],
+   "motivo": "norma financiera o antilavado cuyo título no dice qué cambia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807948&fecha=17/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-4a72f9ae85",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "Resolución que modifica las Disposiciones de carácter general aplicables a las instituciones de crédito (se reforman los artículos 2 Bis 22 y 57 Bis 1; se adiciona el Anexo 1-C Bis y se deroga del artículo 2 Bis 6, fracción I, el inciso i)).",
+   "numero": "",
+   "organismo": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+   "fecha": "2026-12-17",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [],
+   "motivo": "norma financiera o antilavado cuyo título no dice qué cambia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807951&fecha=17/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-80891a0639",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo por el que se reforman, adicionan y derogan diversas disposiciones del Estatuto Orgánico del Centro Nacional de Control de Energía.",
+   "numero": "",
+   "organismo": "CENTRO NACIONAL DE CONTROL DE ENERGIA",
+   "fecha": "2026-12-17",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807972&fecha=17/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-82d0a00af3",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "Resolución que modifica las Disposiciones de carácter general aplicables a las instituciones de crédito (se reforman los artículos 2 Bis 12. a, 2 Bis 14, 2 Bis 18, 2 Bis 98 e, 2 Bis 98 g, 56, y 118; y se sustituye el Anexo 18).",
+   "numero": "",
+   "organismo": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+   "fecha": "2026-12-17",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [],
+   "motivo": "norma financiera o antilavado cuyo título no dice qué cambia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807952&fecha=17/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-8875ce1817",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Aviso mediante el cual se da a conocer el Código de Conducta de la Procuraduría Federal del Consumidor.",
+   "numero": "",
+   "organismo": "PROCURADURIA FEDERAL DEL CONSUMIDOR",
+   "fecha": "2026-12-17",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807974&fecha=17/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-965cc99395",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo General número 16/2026-LAG, de nueve de diciembre de dos mil veintiséis, del Pleno de la Suprema Corte de Justicia de la Nación, por el que se levanta el aplazamiento de la resolución de las contradicciones de criterios radicadas en los Plenos Regionales, así como en los amparos directos y en los amparos en revisión del conocimiento de los Tribunales Colegiados de Circuito, en los que subsista el problema de constitucionalidad del Decreto, por el que se expide la Ley General en Materia de Humanidades, Ciencias, Tecnologías e Innovación, y se reforman y adicionan diversas disposiciones ",
+   "numero": "",
+   "organismo": "SUPREMA CORTE DE JUSTICIA DE LA NACION",
+   "fecha": "2026-12-17",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807984&fecha=17/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-e4fc12e155",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo por el que se establecen acciones de simplificación y mejora administrativa a trámites que se realizan ante la Dirección de Reservas de Derechos y la Dirección Jurídica del Instituto Nacional del Derecho de Autor.",
+   "numero": "",
+   "organismo": "SECRETARIA DE CULTURA",
+   "fecha": "2026-12-17",
+   "areas": [
+    "propiedad-intelectual",
+    "identidad-digital"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807962&fecha=17/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-2b17dbf34c",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo por el que se establecen acciones de simplificación para los trámites con las homoclaves COFEPRIS-04-010 y COFEPRIS-09-012, que se realizan ante la Comisión Federal para la Protección contra Riesgos Sanitarios.",
+   "numero": "",
+   "organismo": "SECRETARIA DE SALUD",
+   "fecha": "2026-12-18",
+   "areas": [
+    "identidad-digital"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808133&fecha=18/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-2c39905418",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 1,
+   "tipo": "decreto",
+   "titulo": "Decreto por el que se reforma el artículo 114 Octies y se adicionan los artículos 114 Nonies y 232 Septies de la Ley Federal del Derecho de Autor, en materia de responsabilidad secundaria para proveedores de servicios de Internet.",
+   "numero": "",
+   "organismo": "PRESIDENCIA DE LA REPUBLICA",
+   "fecha": "2026-12-18",
+   "areas": [
+    "propiedad-intelectual",
+    "plataformas"
+   ],
+   "afecta": [
+    "mx-lfda"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808217&fecha=18/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-4f56bfb1ac",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "otro",
+   "titulo": "Calendario del Presupuesto de Egresos para el ejercicio fiscal 2027 de la Agencia de Transformación Digital y Telecomunicaciones (ATDT).",
+   "numero": "",
+   "organismo": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
+   "fecha": "2026-12-18",
+   "areas": [
+    "telecom",
+    "identidad-digital"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808234&fecha=18/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-5ba2eb90d5",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "politica",
+   "titulo": "Programa Nacional de Actividades Espaciales.",
+   "numero": "",
+   "organismo": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
+   "fecha": "2026-12-18",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "norma de un regulador de la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808140&fecha=18/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-6b9637fda2",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo mediante el cual el Pleno de la Comisión Reguladora de Telecomunicaciones aprueba los días que serán considerados como inhábiles, así como los días en los que se suspenderá la atención al público en general de los actos, trámites y procedimientos administrativos, tramitados ante la Comisión Reguladora de Telecomunicaciones en diciembre de 2026 y en el año 2027.",
+   "numero": "",
+   "organismo": "COMISION REGULADORA DE TELECOMUNICACIONES",
+   "fecha": "2026-12-18",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808236&fecha=18/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-ba3d7c9dd7",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "Resolución que modifica las Disposiciones de carácter general aplicables a las instituciones de crédito.",
+   "numero": "",
+   "organismo": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+   "fecha": "2026-12-18",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [],
+   "motivo": "norma financiera o antilavado cuyo título no dice qué cambia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808107&fecha=18/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-c4d51319f9",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo por el que se reforman y adicionan diversas disposiciones de los Lineamientos de Operación del Programa \"Consultorios del Servicio Universal de Salud\" para el ejercicio fiscal 2026.",
+   "numero": "",
+   "organismo": "SECRETARIA DE SALUD",
+   "fecha": "2026-12-18",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808134&fecha=18/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-482d215eef",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Aviso por el que se da a conocer el Código de Conducta de la Administración del Sistema Portuario Nacional Lázaro Cárdenas, S.A. de C.V.",
+   "numero": "",
+   "organismo": "SECRETARIA DE MARINA",
+   "fecha": "2026-12-21",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808285&fecha=21/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-51b85e6e94",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Aviso mediante el cual se da a conocer el Código de Conducta del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.",
+   "numero": "",
+   "organismo": "INSTITUTO DE SEGURIDAD SOCIAL PARA LAS FUERZAS ARMADAS MEXICANAS",
+   "fecha": "2026-12-21",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808305&fecha=21/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-2d8e8ca4ef",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Código de Conducta de la Secretaría de Agricultura y Desarrollo Rural.",
+   "numero": "",
+   "organismo": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
+   "fecha": "2026-12-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808632&fecha=22/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-6ddd1d6cab",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Aviso por el que se da a conocer la página electrónica en la que puede ser consultado por el público en general el Código de Conducta de la Consejería Jurídica del Ejecutivo Federal.",
+   "numero": "",
+   "organismo": "CONSEJERIA JURIDICA DEL EJECUTIVO FEDERAL",
+   "fecha": "2026-12-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808649&fecha=22/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-b22300b9f5",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 3,
+   "tipo": "otro",
+   "titulo": "Programa de Conectividad en Sitios Públicos y en Áreas de Atención Prioritaria 2027.",
+   "numero": "",
+   "organismo": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
+   "fecha": "2026-12-22",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "norma de un regulador de la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808646&fecha=22/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-db28713b50",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 1,
+   "tipo": "decreto",
+   "titulo": "Decreto por el que se expide la Ley General en materia de Bienestar, Cuidado y Protección de los Animales y se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Sanidad Animal; de la Ley General de Vida Silvestre; de la Ley General del Equilibrio Ecológico y la Protección al Ambiente; de la Ley General de Protección Civil, y de la Ley Federal de Cine y el Audiovisual.",
+   "numero": "",
+   "organismo": "PRESIDENCIA DE LA REPUBLICA",
+   "fecha": "2026-12-22",
+   "areas": [
+    "propiedad-intelectual"
+   ],
+   "afecta": [
+    "mx-ley-cine-audiovisual-2026"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808619&fecha=22/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-e6aade2625",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud y se expide la Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar.",
+   "numero": "",
+   "organismo": "PRESIDENCIA DE LA REPUBLICA",
+   "fecha": "2026-12-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808618&fecha=22/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-078046e2f7",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo por el que se emiten los Lineamientos del Programa de Modernización de los Registros Públicos de la Propiedad y Catastros 2027.",
+   "numero": "",
+   "organismo": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
+   "fecha": "2026-12-23",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808819&fecha=23/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-3427c8bcba",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 3,
+   "tipo": "otro",
+   "titulo": "Programa de Cobertura Social 2027.",
+   "numero": "",
+   "organismo": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
+   "fecha": "2026-12-23",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "norma de un regulador de la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808828&fecha=23/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-3ecd6c1ab9",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 1,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo por el que se actualizan los montos de las operaciones y multas previstas en la Ley Federal de Protección al Consumidor para el año dos mil veintisiete.",
+   "numero": "",
+   "organismo": "PROCURADURIA FEDERAL DEL CONSUMIDOR",
+   "fecha": "2026-12-23",
+   "areas": [],
+   "afecta": [
+    "mx-lfpc"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808838&fecha=23/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-8bb1fc5a5f",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Código de Conducta de las Personas Servidoras Públicas del Instituto para la Protección al Ahorro Bancario.",
+   "numero": "",
+   "organismo": "INSTITUTO PARA LA PROTECCION AL AHORRO BANCARIO",
+   "fecha": "2026-12-23",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808832&fecha=23/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-a1b3662b63",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo por el que se establecen acciones de simplificación para trámites y servicios que se realizan ante el Registro Agrario Nacional, así como se expiden los formatos que se mencionan.",
+   "numero": "",
+   "organismo": "SECRETARIA DE DESARROLLO AGRARIO, TERRITORIAL Y URBANO",
+   "fecha": "2026-12-23",
+   "areas": [
+    "identidad-digital"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808824&fecha=23/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-c3a963c91f",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo por el que se establecen acciones de simplificación para trámites que se realizan ante el Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.",
+   "numero": "",
+   "organismo": "INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO",
+   "fecha": "2026-12-23",
+   "areas": [
+    "identidad-digital"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808840&fecha=23/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-d3fb6cd6b2",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 1,
+   "tipo": "decreto",
+   "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Protección al Consumidor; la Ley sobre el Contrato de Seguro; la Ley de Instituciones de Seguros y de Fianzas; la Ley de Protección y Defensa al Usuario de Servicios Financieros, y la Ley General de Salud.",
+   "numero": "",
+   "organismo": "PRESIDENCIA DE LA REPUBLICA",
+   "fecha": "2026-12-23",
+   "areas": [],
+   "afecta": [
+    "mx-lfpc"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808800&fecha=23/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "mx-3eb8cc4b72",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Código de Conducta de Financiera para el Bienestar.",
+   "numero": "",
+   "organismo": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+   "fecha": "2026-12-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808909&fecha=24/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-38f20cad41",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto Ejecutivo N° 24. QUE REGLAMENTA EL ARTÍCULO 50 DE LA LEY 82 DE 24 DE OCTUBRE DE 2013, QUE MODIFICA EL NUMERAL 2 DEL ARTÍCULO 333 DEL CÓDIGO PROCESAL PENAL, Y ESTABLECE LOS LINEAMIENTOS PARA LA IMPLEMENTACIÓN DE LA MEDIDA ESPECIAL DE PROTECCIÓN PARA VÍCTIMAS DE VIOLENCIA DOMÉSTICA Y OTROS DELITOS, MEDIANTE UN SISTEMA ELECTRÓNICO DE PROTECCIÓN DUAL",
+   "numero": "Decreto Ejecutivo N° 24",
+   "organismo": "MINISTERIO DE SEGURIDAD PÚBLICA",
+   "fecha": "2026-12-16",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30674/107014.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-c41857a80a",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto Ejecutivo N° 33. QUE ORDENA EL CIERRE EN TODO EL TERRITORIO NACIONAL DE LAS OFICINAS PÚBLICAS NACIONALES Y MUNICIPALES LOS DÍAS 24 Y 31 DE DICIEMBRE DE 2026, A PARTIR DE LAS DOCE (12) MEDIODÍA, CON MOTIVO DE LA CELEBRACIÓN DE LA NAVIDAD Y AÑO NUEVO Y SE DICTAN OTRAS DISPOSICIONES",
+   "numero": "Decreto Ejecutivo N° 33",
+   "organismo": "MINISTERIO DE GOBIERNO",
+   "fecha": "2026-12-16",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30674/107013.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-f99d1d08d6",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto Ejecutivo N° 25. QUE REGLAMENTA LAS TASAS, LOS COSTOS POR SERVICIO, LOS PLAZOS, LA CUSTODIA DE MARINOS Y LAS SANCIONES DE LOS TRÁMITES MIGRATORIOS MARÍTIMOS, Y DICTA OTRAS DISPOSICIONES",
+   "numero": "Decreto Ejecutivo N° 25",
+   "organismo": "MINISTERIO DE SEGURIDAD PÚBLICA",
+   "fecha": "2026-12-16",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30674/107009.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-034e4dac1c",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto N° 009. POR MEDIO DEL CUAL SE ORDENA LA SUSPENSIÓN DE ACTIVIDADES BAILABLES Y LA VENTA DE BEBIDAS ALCOHÓLICAS EN EL DISTRITO DE CHAME EL VEINTE (20) DE DICIEMBRE DE DOS MIL VEINTISEIS (2026) Y EL NUEVE (9) DE ENERO DE DOS MIL VEINTISIETE (2027), DÍAS DE DUELO EN EL PAÍS, SE MODIFICA EL DECRETO 008 DE 2026 Y SE DICTAN OTRAS DISPOSICIONES.",
+   "numero": "Decreto N° 009",
+   "organismo": "ALCALDÍA DE CHAME / PANAMÁ",
+   "fecha": "2026-12-17",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30675/106996.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-19d4065a12",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución AN N° 1498-ADM. POR LA CUAL SE FIJA LA TASA DE CONTROL, VIGILANCIA Y FISCALIZACIÓN QUE DEBEN PAGAR LOS CONCESIONARIOS DE LOS SERVICIOS BÁSICOS DE TELECOMUNICACIONES Y DEMÁS CONCESIONARIOS DE LOS SERVICIOS DE TELECOMUNICACIONES TIPO B EN EL AÑO 2027.",
+   "numero": "Resolución AN N° 1498-ADM",
+   "organismo": "AUTORIDAD NACIONAL DE LOS SERVICIOS PÚBLICOS",
+   "fecha": "2026-12-18",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30676_A/106950.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-8c06632834",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución AN N° 1497-ADM. POR LA CUAL SE FIJA LA TASA PARA CUBRIR LOS COSTOS DE OPERACIÓN Y MANTENIMIENTO DE LA IMPLEMENTACIÓN DE LA PORTABILIDAD NUMÉRICA, A FAVOR DE LA AUTORIDAD NACIONAL DE LOS SERVICIOS PÚBLICOS, QUE DEBEN PAGAR MENSUALMENTE LOS USUARIOS Y/O CLIENTES DE LOS CONCESIONARIOS DE LOS SERVICIOS BÁSICOS Y MÓVILES DE TELECOMUNICACIONES, PARA EL AÑO 2027.",
+   "numero": "Resolución AN N° 1497-ADM",
+   "organismo": "AUTORIDAD NACIONAL DE LOS SERVICIOS PÚBLICOS",
+   "fecha": "2026-12-18",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30676_A/106951.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-781ac7760c",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley N° 572. QUE MODIFICA ARTÍCULOS DE LA LEY 58 DE 1998, QUE ESTABLECE LA DIVISIÓN POLÍTICO-ADMINISTRATIVA DE LAS PROVINCIAS DE COCLÉ, HERRERA, LOS SANTOS Y VERAGUAS",
+   "numero": "Ley N° 572",
+   "organismo": "ASAMBLEA NACIONAL",
+   "fecha": "2026-12-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30677_A/107090.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-91f0ed8db0",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley N° 570. QUE MODIFICA Y ADICIONA ARTÍCULOS A LA LEY 28 DE 2014, QUE GARANTIZA LA PROTECCIÓN SOCIAL A LA POBLACIÓN QUE PADECE ENFERMEDADES RARAS, POCO FRECUENTES Y HUÉRFANAS",
+   "numero": "Ley N° 570",
+   "organismo": "ASAMBLEA NACIONAL",
+   "fecha": "2026-12-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30677_A/107089.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-bdce8444c3",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley N° 571. QUE MODIFICA LA LEY 54 DE 2011 PARA ESTABLECER LA SUBCATEGORÍA DE RESIDENTE PERMANENTE EN CALIDAD DE PROFESIONAL DEL DEPORTE DENTRO DE LA CATEGORÍA DE RESIDENTE PERMANENTE",
+   "numero": "Ley N° 571",
+   "organismo": "ASAMBLEA NACIONAL",
+   "fecha": "2026-12-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30677_A/107088.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-db341d6407",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución AN N° 21772-Telco. POR LA CUAL SE CANCELAN DE OFICIO LAS CONCESIONES OTORGADAS PARA PRESTAR EL SERVICIO DE TRANSPORTE DE TELECOMUNICACIONES, IDENTIFICADO CON EL No.200 Y EL SERVICIO DE VALOR AGREGADO DE TELECOMUNICACIONES, IDENTIFICADO CON EL No.400, A LA EMPRESA ABC BUSINESS COMPANY, S.A., LA CUAL MODIFICÓ SU RAZÓN SOCIAL, PASANDO A DENOMINARSE TELEFONICA PAN AMERICANA MCI PANAMA, S.A.",
+   "numero": "Resolución AN N° 21772-Telco",
+   "organismo": "AUTORIDAD NACIONAL DE LOS SERVICIOS PÚBLICOS",
+   "fecha": "2026-12-22",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30677/106815.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-401d2efbbc",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución N° DM-0757-2026. POR LA CUAL SE APRUEBAN Y ADOPTAN LAS POLÍTICAS DE SEGURIDAD INFORMÁTICA, VERSIÓN 1.0, DEL MINISTERIO DE AMBIENTE.",
+   "numero": "Resolución N° DM-0757-2026",
+   "organismo": "MINISTERIO DE AMBIENTE",
+   "fecha": "2026-12-23",
+   "areas": [
+    "ciberseguridad"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30678_C/106995.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-67c5b0d74a",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo N° CSU-003-2026. POR EL CUAL SE MODIFICAN Y DEROGAN DIVERSAS DISPOSICIONES DEL ESTATUTO ORGÁNICO DE LA UNIVERSIDAD ESPECIALIZADA DE LAS AMÉRICAS (UDELAS).",
+   "numero": "Acuerdo N° CSU-003-2026",
+   "organismo": "UNIVERSIDAD ESPECIALIZADA DE LAS AMÉRICAS (UDELAS)",
+   "fecha": "2026-12-23",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30678_C/106917.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-0c6d6e4bc9",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto Ejecutivo N° 20. QUE REGLAMENTA EN MATERIA DE ACUICULTURA, LA LEY 204 DE 18 DE MARZO DE 2021, QUE REGULA LA PESCA Y ACUICULTURA EN LA REPÚBLICA DE PANAMÁ Y DICTA OTRAS DISPOSICIONES",
+   "numero": "Decreto Ejecutivo N° 20",
+   "organismo": "MINISTERIO DE DESARROLLO AGROPECUARIO",
+   "fecha": "2026-12-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30679_A/107134.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-9649061a75",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolución de Gabinete N° 142. QUE MODIFICA EL ARTÍCULO 1 DE LA RESOLUCIÓN DE GABINETE N°. 113 DE 13 DE OCTUBRE DE 2026, QUE AUTORIZA AL MINISTERIO DE ECONOMÍA Y FINANZAS (MEF), EN REPRESENTACIÓN DE LA NACIÓN, PARA SUSCRIBIR EL CONTRATO DE CONCESIÓN ADMINISTRATIVA CON LA SOCIEDAD TRANS OCEAN SUBMARINE CABLE, CORP., PARA INSTALAR, OPERAR Y MANTENER, POR UN PERIODO DE VEINTE (20) AÑOS, PRORROGABLE POR IGUAL TÉRMINO, EL SISTEMA DE CABLE SUBMARINO TRANS OCEAN ONE, EN LA REPÚBLICA DE PANAMÁ, CON UN VALOR TOTAL ESTIMADO DE UN MILLÓN DOSCIENTOS VEINTICUATRO MIL TRESCIENTOS SETENTA Y DOS BALBOAS CON 0",
+   "numero": "Resolución de Gabinete N° 142",
+   "organismo": "CONSEJO DE GABINETE",
+   "fecha": "2026-12-24",
+   "areas": [
+    "telecom",
+    "soberania"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30679_A/107141.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pa-f694f231f2",
+   "cc": "pa",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo Municipal N° 08-26. POR MEDIO DEL CUAL SE ESTABLECEN LAS DISPOSICIONES PARA LA VERIFICACIÓN, UTILIZACIÓN Y REPROGRAMACIÓN DE LOS REMANENTES DE FONDOS PROVENIENTES DE PROYECTOS DE VIGENCIAS ANTERIORES DEL MUNICIPIO DE SANTA FE, DISTRITO DE SANTA FE, PROVINCIA DE DARIÉN, Y SE DICTAN OTRAS DISPOSICIONES.",
+   "numero": "Acuerdo Municipal N° 08-26",
+   "organismo": "CONSEJO MUNICIPAL DE SANTA FE / DARIÉN",
+   "fecha": "2026-12-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/12/30679/107095.pdf",
+   "fuentes": [
+    "pa_gaceta"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-a956150dec",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "RESOLUCIÓN MINISTERIAL N° 00440-2026-PRODUCE. Disponen la publicación del proyecto de Decreto Supremo que aprueba la obligatoriedad de la notificación vía casilla electrónica de los actos o actuaciones administrativas que se realicen en los procedimientos administrativos o servicios prestados en exclusividad u otros relacionados que deban ser notificados por el Instituto Nacional de Calidad (INACAL) aprueba el Reglamento de notificación vía casilla electrónica del INACAL y crea el Sistema de Notificación Electrónica del INACAL y su exposición de motivos",
+   "numero": "RESOLUCIÓN MINISTERIAL N° 00440-2026-PRODUCE",
+   "organismo": "PRODUCE",
+   "fecha": "2026-12-16",
+   "areas": [
+    "identidad-digital"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2584018-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-6b6b2837ff",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "RESOLUCIÓN N° 000164-2026-CD/OSIPTEL. Aprueban el Mandato que modifica la relación de provisión de facilidades de red entre Mayu Telecomunicaciones S.A.C. e Integratel Perú S.A.A.",
+   "numero": "RESOLUCIÓN N° 000164-2026-CD/OSIPTEL",
+   "organismo": "ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES",
+   "fecha": "2026-12-17",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2583946-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-d48e89af24",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "RESOLUCIÓN N° 000163 2026-CD/OSIPTEL. Aprueban la publicación para comentarios del Proyecto de Norma que modifica las Normas Complementarias aplicables a las Facilidades de Red de los Operadores de Infraestructura Móvil Rural",
+   "numero": "RESOLUCIÓN N° 000163 2026-CD/OSIPTEL",
+   "organismo": "ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES",
+   "fecha": "2026-12-17",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "norma de un regulador de la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2583945-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-e329db409b",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "RESOLUCIÓN N° 00289-2026-SUNARP/SN. Aprueban la implementación de la nueva versión de la plataforma informática denominada Módulo de Gestión Registral (versión 2.0)",
+   "numero": "RESOLUCIÓN N° 00289-2026-SUNARP/SN",
+   "organismo": "SUPERINTENDENCIA NACIONAL DE LOS REGISTROS PÚBLICOS",
+   "fecha": "2026-12-17",
+   "areas": [
+    "plataformas"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2584570-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-37090375d8",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "decreto",
+   "titulo": "DECRETO SUPREMO N° 053-2026-RE. Decreto Supremo que ratifica el Acuerdo de Asociación de Economía Digital y el Protocolo al Acuerdo de Asociación de Economía Digital",
+   "numero": "DECRETO SUPREMO N° 053-2026-RE",
+   "organismo": "RELACIONES EXTERIORES",
+   "fecha": "2026-12-18",
+   "areas": [
+    "plataformas"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585000-3",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-5186e75ae4",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "DECRETO SUPREMO N° 295-2026-EF. Decreto Supremo que aprueba los nuevos montos de la Escala Base del Incentivo Único - CAFAE para los servidores y funcionarios sujetos al régimen del Decreto Legislativo N° 276 de las entidades del Gobierno Nacional y Gobiernos Regionales así como los criterios y otras disposiciones para su implementación",
+   "numero": "DECRETO SUPREMO N° 295-2026-EF",
+   "organismo": "ECONOMÍA Y FINANZAS",
+   "fecha": "2026-12-18",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585000-2",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-760228bda9",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto-legislativo",
+   "titulo": "DECRETO LEGISLATIVO N° 1760. Decreto Legislativo que modifica e incorpora disposiciones a la Ley N° 31071 Ley de compras estatales de alimentos de origen en la agricultura familiar a fin de optimizar el régimen especial de contratación pública de alimentos provenientes de la agricultura familiar y fortalecer los servicios de articulación comercial de AGROMERCADO",
+   "numero": "DECRETO LEGISLATIVO N° 1760",
+   "organismo": "DECRETOS LEGISLATIVOS",
+   "fecha": "2026-12-18",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585002-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-a73fd913eb",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "DECRETO SUPREMO N° 294-2026-EF. Decreto Supremo que aprueba el nuevo Monto Único Consolidado (MUC) para los servidores y funcionarios sujetos al régimen del Decreto Legislativo N° 276 de las entidades del Gobierno Nacional y Gobiernos Regionales así como los criterios y otras disposiciones para su implementación",
+   "numero": "DECRETO SUPREMO N° 294-2026-EF",
+   "organismo": "ECONOMÍA Y FINANZAS",
+   "fecha": "2026-12-18",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585000-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-adf140f586",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "DECRETO SUPREMO N° 004-2026-MC. Decreto Supremo que declara en proceso de modernización y reorganización al Sector Cultura",
+   "numero": "DECRETO SUPREMO N° 004-2026-MC",
+   "organismo": "CULTURA",
+   "fecha": "2026-12-18",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585000-6",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-c66781ae08",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "LEY N° 32757. Ley de la Pequeña Minería y Minería Artesanal",
+   "numero": "LEY N° 32757",
+   "organismo": "CONGRESO DE LA REPÚBLICA",
+   "fecha": "2026-12-18",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/EX/2585383-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-d5789a1ce9",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "DECRETO DE URGENCIA N° 024-2026. Decreto de Urgencia que establece medidas excepcionales y temporales en materia económica y financiera que autorizan la transferencia excepcional de recursos al Fondo CRECER y al FEDETUR para promover el financiamiento de las MYPE y mitigar los efectos del Fenómeno El Niño 2026-2027 y dicta otras medidas",
+   "numero": "DECRETO DE URGENCIA N° 024-2026",
+   "organismo": "DECRETOS DE URGENCIA",
+   "fecha": "2026-12-18",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585002-2",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-e2a89d6ba3",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto-legislativo",
+   "titulo": "DECRETO LEGISLATIVO N° 1761. Decreto Legislativo que modifica el Código de Ejecución Penal aprobado por el Decreto Legislativo N° 654 a fin de fortalecer el régimen penitenciario prevenir la criminalidad y promover la reinserción social",
+   "numero": "DECRETO LEGISLATIVO N° 1761",
+   "organismo": "DECRETOS LEGISLATIVOS",
+   "fecha": "2026-12-19",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585391-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-0a1052bac8",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "DECRETO DE URGENCIA N° 025-2026. Decreto de Urgencia que establece medidas extraordinarias y temporales en materia económica y financiera para otorgar el Bono Extraordinario de Atención a Familias Damnificadas por intensas precipitaciones pluviales inundaciones y movimientos en masa asociados al Fenómeno El Niño 2026-2027",
+   "numero": "DECRETO DE URGENCIA N° 025-2026",
+   "organismo": "DECRETOS DE URGENCIA",
+   "fecha": "2026-12-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585819-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-f8ca83748b",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "DECRETO SUPREMO N° 306-2026-EF. Decreto Supremo que aprueba el incremento mensual denominado Negociación Colectiva Centralizada 2026-2027 para los servidores sujetos al régimen del Decreto Legislativo N° 276 de los gobiernos locales; consolida los incrementos mensuales bajo el concepto Incremento mensual 276 - GL; y dicta otras disposiciones",
+   "numero": "DECRETO SUPREMO N° 306-2026-EF",
+   "organismo": "ECONOMÍA Y FINANZAS",
+   "fecha": "2026-12-22",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585816-7",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-3dcb0d91fe",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "DECRETO SUPREMO N° 310-2026-EF. Decreto Supremo que aprueba el incremento mensual de los servidores directivos y funcionarios del régimen del Decreto Legislativo N° 728 de los gobiernos locales; consolida los incrementos mensuales bajo el concepto Incremento mensual 728 - GL; y dicta criterios y otras disposiciones necesarias para su implementación",
+   "numero": "DECRETO SUPREMO N° 310-2026-EF",
+   "organismo": "ECONOMÍA Y FINANZAS",
+   "fecha": "2026-12-23",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586278-3",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-135dba5c04",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "decreto",
+   "titulo": "DECRETO SUPREMO N° 023-2026-MTC. Decreto Supremo que aprueba el Reglamento del Decreto Legislativo N° 1723 Decreto Legislativo que establece reglas medidas y/o mecanismos para el adecuado uso de la numeración en llamadas y mensajes de texto y su trazabilidad a fin de evitar el anonimato y comunicaciones ilícitas en perjuicio de los usuarios de los servicios públicos de telecomunicaciones",
+   "numero": "DECRETO SUPREMO N° 023-2026-MTC",
+   "organismo": "TRANSPORTES Y COMUNICACIONES",
+   "fecha": "2026-12-24",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586748-5",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-d489d9fb22",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "LEY N° 32758. Ley que modifica la Ley 32712 -Ley que fomenta la colaboración entre los gobiernos regionales y los gobiernos locales a favor de la Policía Nacional del Perú y la Autoridad Marítima Nacional con la finalidad de fortalecer la seguridad ciudadana- y el Decreto Legislativo 1267 Ley de la Policía Nacional del Perú para precisar el ámbito de la referida colaboración impulsar la suscripción de los convenios y dar continuidad a las inversiones en trámite",
+   "numero": "LEY N° 32758",
+   "organismo": "CONGRESO DE LA REPÚBLICA",
+   "fecha": "2026-12-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586746-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-e9ecc5eea6",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "RESOLUCIÓN MINISTERIAL N° 404-2026-TR. Crean el Grupo de Trabajo Sectorial encargado de elaborar un anteproyecto de ley que regule las condiciones de trabajo de las personas que prestan servicios mediante plataformas digitales",
+   "numero": "RESOLUCIÓN MINISTERIAL N° 404-2026-TR",
+   "organismo": "TRABAJO Y PROMOCIÓN DEL EMPLEO",
+   "fecha": "2026-12-25",
+   "areas": [
+    "plataformas"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586943-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-f14c1f43b1",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "DECRETO DE URGENCIA N° 026-2026. Decreto de Urgencia que establece medidas extraordinarias en materia económica y financiera para la ejecución inmediata de intervenciones frente al Fenómeno El Niño 2026-2027 en distritos declarados en estado de emergencia a nivel nacional",
+   "numero": "DECRETO DE URGENCIA N° 026-2026",
+   "organismo": "DECRETOS DE URGENCIA",
+   "fecha": "2026-12-25",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586967-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-f9dfb08a24",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "RESOLUCIÓN N° 000173-2026-CD/OSIPTEL. Aprueban Norma que modifica el Procedimiento de emisión de mandato para la liberación de interferencias asociadas a la prestación de servicios públicos de telecomunicaciones para la ejecución de obras de infraestructura",
+   "numero": "RESOLUCIÓN N° 000173-2026-CD/OSIPTEL",
+   "organismo": "ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES",
+   "fecha": "2026-12-25",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586572-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-66a4e4603d",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "RESOLUCIÓN N° 000094-2026-PE/OSIPTEL. Delimitan ámbitos geográficos para la aplicación de las medidas extraordinarias y temporales aprobadas mediante Resolución N° 133-2026-CD/OSIPTEL",
+   "numero": "RESOLUCIÓN N° 000094-2026-PE/OSIPTEL",
+   "organismo": "ORGANISMO SUPERVISOR DE INVERSIÓN PRIVADA EN TELECOMUNICACIONES",
+   "fecha": "2026-12-26",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "norma de un regulador de la materia",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586785-1",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "sv-9ba2d5d4a6",
+   "cc": "sv",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Reformas a la Ley de Protección Civil, Prevención y Mitigación de Desastres.",
+   "numero": "",
+   "organismo": "",
+   "fecha": "2026-10-12",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.jurisprudencia.gob.sv/ddj/wp-content/uploads/2026/12/BoletinLegisNoviembre2026.pdf",
+   "fuentes": [
+    "sv_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "sv-381ba327ad",
+   "cc": "sv",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "ley",
+   "titulo": "Reformas a la Ley Especial de Exoneración de Pago del Precio Base y Tasa Anual Generada por la Concesión para la Explotación de Frecuencias del Espectro Radioeléctrico para Comunicaciones Satelitales.",
+   "numero": "",
+   "organismo": "",
+   "fecha": "2026-10-16",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.jurisprudencia.gob.sv/ddj/wp-content/uploads/2026/12/BoletinLegisNoviembre2026.pdf",
+   "fuentes": [
+    "sv_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "sv-b5cc1a9499",
+   "cc": "sv",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "otro",
+   "titulo": "Reformas a la Ordenanza reguladora para la ubicación, instalación y funcionamiento de torres, antenas, monopolos y cualquier estructura de telecomunicaciones y similares en el Municipio de Atiquizaya, Departamento de Ahuachapán.",
+   "numero": "",
+   "organismo": "",
+   "fecha": "2026-10-22",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.jurisprudencia.gob.sv/ddj/wp-content/uploads/2026/12/BoletinLegisNoviembre2026.pdf",
+   "fuentes": [
+    "sv_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "sv-76df145ae1",
+   "cc": "sv",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Reformas a la Ley Forestal.",
+   "numero": "",
+   "organismo": "",
+   "fecha": "2026-10-23",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.jurisprudencia.gob.sv/ddj/wp-content/uploads/2026/12/BoletinLegisNoviembre2026.pdf",
+   "fuentes": [
+    "sv_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "sv-ec25426b5e",
+   "cc": "sv",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley Especial Transitoria que Otorga Facilidades para el Cumplimiento Voluntario de Obligaciones Tributarias, Aduaneras, de Tránsito y Otras Multas.",
+   "numero": "",
+   "organismo": "",
+   "fecha": "2026-10-23",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.jurisprudencia.gob.sv/ddj/wp-content/uploads/2026/12/BoletinLegisNoviembre2026.pdf",
+   "fuentes": [
+    "sv_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "sv-fb75485182",
+   "cc": "sv",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Reformas a la Ley de Creación del Centro Nacional de Tecnología Agropecuaria y Forestal.",
+   "numero": "",
+   "organismo": "",
+   "fecha": "2026-11-06",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.jurisprudencia.gob.sv/ddj/wp-content/uploads/2026/12/BoletinLegisNoviembre2026.pdf",
+   "fuentes": [
+    "sv_boletin"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "uy-065cd6e5c1",
+   "cc": "uy",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Ley 20.557.- Establécese el derecho a ausentarse del lugar de trabajo para la asistencia de padres, madres y responsables a talleres educativos, eventos o actividades en centros educativos.",
+   "numero": "Ley 20.557",
+   "organismo": "PODER EJECUTIVO / CONSEJO DE MINISTROS",
+   "fecha": "2026-12-16",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/16/indice.pdf",
+   "fuentes": [
+    "uy_impo"
+   ],
+   "detectado": "2026-12-26"
+  },
+  {
+   "id": "uy-0eecabe47b",
+   "cc": "uy",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "decreto",
+   "titulo": "Decreto 4.746/026.- Promúlgase la Ordenanza 10/2026, “Transporte de Pasajeros en vehículos privados a través de plataformas electrónicas”.",
+   "numero": "Decreto 4.746/026",
+   "organismo": "INTENDENCIA DE LAVALLEJA - DIRECCIÓN DE TRÁNSITO / INTENDENCIA DE RIVERA",
+   "fecha": "2026-12-18",
+   "areas": [
+    "plataformas"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/18/indice.pdf",
+   "fuentes": [
+    "uy_impo"
+   ],
+   "detectado": "2026-12-26"
+  }
+ ]
 }
