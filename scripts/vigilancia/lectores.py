@@ -49,17 +49,30 @@ def pdf_a_texto(pdf: bytes, *opciones: str) -> str:
     return r.stdout.decode("utf-8", "replace")
 
 
+class LecturaParcial(Exception):
+    """Algunos días no se pudieron leer: lo leído sirve, pero hay que volver."""
+
+    def __init__(self, primer_dia: date, cuantos: int, causa: Exception):
+        super().__init__(f"faltaron {cuantos} días desde el {primer_dia} ({causa!r:.80})")
+        self.primer_dia = primer_dia
+
+
 def intentar_dias(desde: date, hasta: date, leer, por_semana: int = 5):
-    """Lee día por día. Un día que falla se salta, pero si fallan todos se avisa."""
-    bien, ultimo_error = 0, None
+    """Lee día por día. Un día sin edición (404) no es falla; los que fallan se
+    informan al final, para que la próxima corrida vuelva a leerlos."""
+    bien, fallidos, ultimo_error = 0, [], None
     for d in dias(desde, hasta, por_semana):
         try:
             yield from leer(d)
             bien += 1
         except (OSError, ValueError, HTTPException) as err:
             ultimo_error = err
+            if getattr(err, "code", 0) != 404:
+                fallidos.append(d)
     if not bien and ultimo_error:
         raise ultimo_error
+    if fallidos:
+        raise LecturaParcial(fallidos[0], len(fallidos), ultimo_error)
 
 
 # ---------------------------------------------------------------- Argentina
@@ -354,6 +367,24 @@ def co_proyectos(red: Red, desde: date, hasta: date):
 
 
 # ------------------------------------------------------------------ Ecuador
+# Comienzo de un acto en el índice ecuatoriano: su número o el verbo.
+EC_INICIO = re.compile(r"(?:N(?:o|ro)\.? ?|RESOLUCI[OÓ]N|ACUERDO|DECRETO|LEY\b|ORDENANZA|REGLAMENTO|EXTRACTO|FE DE ERRATAS|CONVENIO|CIRCULAR|C\.D\.|\d{1,4} Se\b|Se [a-z]|[A-Z]{2,}[\w./&-]*\d)")
+
+
+def unir_renglones(lineas):
+    """El índice corta un mismo acto en varios renglones: se vuelven a juntar.
+    También separa dos actos que quedaron en el mismo renglón."""
+    actos: list[list[str]] = []
+    for org, texto in lineas:
+        for k, parte in enumerate(re.split(r"\s(?=\d{1,4} Se [a-z])", texto)):
+            sigue = k == 0 and actos and actos[-1][0] == org and not EC_INICIO.match(parte)
+            if sigue:
+                actos[-1][1] += " " + parte
+            else:
+                actos.append([org, parte])
+    return actos
+
+
 def ec_registro(red: Red, desde: date, hasta: date):
     for pagina in range(1, 260):
         t = red.texto(f"https://www.registroficial.gob.ec/feed/?paged={pagina}")
@@ -382,8 +413,8 @@ def ec_registro(red: Red, desde: date, hasta: date):
                     bloques.append([organismo, "", linea])
             if "AUTÓNOMOS DESCENTRALIZADOS" in (cuerpo[1] if cuerpo else "")[:200]:
                 continue  # ordenanzas municipales
-            for org, num, tit in bloques:
-                yield {"titulo": f"{num} {tit}".strip(), "numero": num or tit.split(" ")[0], "organismo": org, "fecha": fecha, "url": url}
+            for org, tit in unir_renglones([(org, f"{num} {tit}".strip()) for org, num, tit in bloques]):
+                yield {"titulo": tit, "numero": tit.split(" Se ")[0][:60] if " Se " in tit[:80] else tit.split(" ")[0], "organismo": org, "fecha": fecha, "url": url}
         if not fechas or max(fechas) < str(desde):
             return
 
@@ -531,7 +562,7 @@ def uy_impo(red: Red, desde: date, hasta: date):
             m = re.match(r"(\d{1,3}) - (.*?)(?:\.{3,}|Pág\.|\(\d[\d.]*\*?R?\))", bloque, re.S)
             if m:
                 # El PDF justifica algunas líneas separando las letras: se vuelven a unir.
-                titulo = re.sub(r"\b(?:\w ){4,}\w\b", lambda x: x[0].replace(" ", ""), " ".join(m[2].split()))
+                titulo = re.sub(r"\b(?:\w ){4,}\w\b", lambda x: x[0].replace(" ", ""), " ".join(m[2].split("Editado por la Direcci")[0].split()))
                 yield {"titulo": titulo, "numero": titulo.split(".-")[0][:60], "organismo": organismo, "fecha": str(d), "url": url}
             resto = bloque[m.end():] if m else bloque
             mayus = [x.strip() for x in resto.splitlines() if x.strip().isupper() and len(x.strip()) > 8 and not re.search(r"\d", x)]

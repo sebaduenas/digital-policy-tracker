@@ -20,6 +20,8 @@ import urllib.request
 
 UA = "vigilancia-normativa/1.0"
 PAUSA = 1.5
+# Sitios que cortan la conexión tras muchas páginas seguidas: se les pide menos.
+PAUSA_SITIO = {"https://www.boletinoficial.gob.ar": 6}
 MAX_BYTES = 8_000_000
 
 
@@ -140,7 +142,7 @@ class Red:
                 if self.paginas >= self.tope:
                     raise TopeAlcanzado(f"tope de {self.tope} páginas")
                 self.paginas += 1
-            falta = self._ultima.get(sitio, -1e9) + max(self.pausa, demora) - time.monotonic()
+            falta = self._ultima.get(sitio, -1e9) + max(self.pausa, demora, PAUSA_SITIO.get(sitio, 0)) - time.monotonic()
             if falta > 0:
                 time.sleep(falta)
             try:

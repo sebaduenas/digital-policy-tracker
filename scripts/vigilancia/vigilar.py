@@ -32,7 +32,7 @@ from red import NoPermitido, Red, TopeAlcanzado
 
 SOLAPE = 4        # días que se releen, porque algunas fuentes publican tarde
 MAX_VENTANA = 60  # si estuvo detenida más que esto, el resto se revisa a mano
-MAX_DETALLES = 45
+MAX_DETALLES = 18
 
 # Países sin lectura automática: la fuente bloquea robots, no responde o no
 # publica en línea. La rutina de Claude los revisa por búsqueda una vez al mes.
@@ -110,8 +110,15 @@ def cosechar(nombres: list[str], estado: dict, red: Red, desde: date | None, has
         for n in lista:
             a, b = ventana(n, estado, hasta, desde)
             e = estado["fuentes"].setdefault(n, {})
+            items: list[dict] = []
             try:
-                items = list(lectores.leer(n, red, a, b))
+                for x in lectores.leer(n, red, a, b):
+                    items.append(x)
+            except lectores.LecturaParcial as err:
+                # Se aprovecha lo leído y la próxima corrida parte del primer día que faltó.
+                leido[n] = items
+                e |= {"leido_hasta": str(err.primer_dia - timedelta(1)), "items": len(items), "error": str(err)[:200], "error_desde": e.get("error_desde") or hoy}
+                continue
             except (NoPermitido, TopeAlcanzado) as err:
                 e |= {"error": f"{type(err).__name__}: {err}"[:200], "error_desde": e.get("error_desde") or hoy}
                 continue

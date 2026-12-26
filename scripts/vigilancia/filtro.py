@@ -103,7 +103,7 @@ AREAS: dict[str, re.Pattern] = {
         r"firmas? (?:electronic\w*|digita\w*)", r"assinaturas? (?:eletronic\w*|digita\w*)", r"signature electronique",
         r"certifica(?:dos?|cion|cao) digita\w*", r"certificados? electronicos?", r"\bicp-brasil\b", r"servicios de confianza", r"sellos? de tiempo",
         r"gobierno (?:digital|electronico|abierto)", r"governo (?:digital|eletronico)", r"transformaci?on digital", r"transformacao digital",
-        r"interoperabilidade?", r"tramit\w+ (?:digital\w*|electronic\w*|en linea|administrativ\w*)", r"simplificacion .{0,40}(?:digital|tramites)",
+        r"interoperabilidade?", r"interconexion .{0,30}(?:informacion|registros)", r"soluci?on(?:es)? tecnologica", r"tramit\w+ (?:digital\w*|electronic\w*|en linea|administrativ\w*)", r"simplificacion .{0,40}(?:digital|tramites)",
         r"procedimientos? administrativos? electronicos?", r"notificacion(?:es)? electronicas?", r"expedientes? (?:electronicos?|digitales?)", r"folio electronico", r"registro civil",
         r"ventanilla unica", r"clave unica", r"curp\b", r"plataforma unica de identidad", r"datos abiertos|dados abertos", r"gobernanza de (?:los )?datos|governanca de dados", r"firma manuscrita",
         r"documentos? electronicos?|documentos? eletronicos?", r"voto electronico"),
@@ -130,15 +130,15 @@ DIGITAL = re.compile(DIG + r"|\binternet\b|telecomunica|tecnologia|algoritm|\bda
 # en el organismo y en el título; valor: área por omisión.
 REGULADORES: list[tuple[re.Pattern, str]] = [(re.compile(e), a) for e, a in [
     (r"\banpd\b|\baaip\b|agencia de acceso a la informacion|\burcdp\b|\bspdp\b|proteccion de datos personales|agencia de proteccion de datos|\bprodhab\b|\bantai\b|protecao de dados", "pdp"),
-    (r"\banatel\b|\benacom\b|\bsubtel\b|subsecretaria de telecomunicaciones|\bcrc\b|comision de regulacion de comunicaciones|\bsutel\b|\barcotel\b|\bindotel\b|\bconatel\b|\bosiptel\b|\bursec\b|\bosinergmin-tel\b|\batt\b|\btelcor\b|\bsiget\b|superintendencia de telecomunicaciones|comision reguladora de telecomunicaciones|agencia de transformacion digital|\bmicitt\b|\bmincom\b|agencia nacional del espectro|tecnologias de la informacion y las? comunicacion|telecomunicaciones", "telecom"),
+    (r"\banatel\b|\benacom\b|\bsubtel\b|subsecretaria de telecomunicaciones|\bcrc\b|comision de regulacion de comunicaciones|\bsutel\b|\barcotel\b|\bindotel\b|\bconatel\b|\bosiptel\b|\bursec\b|\bosinergmin-tel\b|\batt\b|\btelcor\b|\bsiget\b|superintendencia de telecomunicaciones|comision reguladora de telecomunicaciones|agencia de transformacion digital|\bmicitt\b|\bmincom\b|agencia nacional del espectro|tecnologias de la informacion y las? comunicacion|(?<!transportes y )telecomunicaciones", "telecom"),
     (r"\banci\b|agencia nacional de ciberseguridad|centro nacional de ciberseguridad", "ciberseguridad"),
     (r"\bagesic\b|\bagetic\b|\bsegdi\b|gobierno digital|transformacion digital|\bogtic\b|\baig\b|innovacion gubernamental|\biti\b instituto nacional de tecnologia da informacao", "identidad-digital"),
-    (r"\binapi\b|\bindecopi\b|\binpi\b|\bimpi\b|\bdinapi\b|\bindautor\b|\bsenadi\b|derecho de autor|propiedad (?:intelectual|industrial)", "propiedad-intelectual"),
+    (r"\binapi\b|\binpi\b|\bimpi\b|\bdinapi\b|\bindautor\b|\bsenadi\b|derecho de autor|propiedad (?:intelectual|industrial)", "propiedad-intelectual"),
 ]]
 
 # Actos particulares o de gestión interna: no son normas generales.
 PARTICULAR = _exp(
-    r"nombr(?:a|ase|amiento)\b", r"design(?:a|ase|acion)\b", r"nomeia", r"exonera", r"acepta(?:se|cion)? .{0,20}renuncia", r"renuncia no voluntaria", r"cesa en", r"ces(?:e|ase) de",
+    r"nombr(?:an?|ase|amientos?)\b", r"design(?:an?|ase|ar|acion(?:es)?|ese)\b", r"nomeia", r"exonera\b", r"acepta(?:n|se|cion)? .{0,20}renuncia", r"renuncia (?:de|del) ", r"renuncia no voluntaria", r"cesa en", r"ces(?:e|ase) de",
     r"licitaci?on", r"licitacao", r"adjudica\w*", r"convocatoria (?:a|para) (?:la )?(?:licitacion|concurso|beca)", r"concurso (?:publico|de meritos|de antecedentes)", r"concurso n",
     r"viatic\w*", r"comision de servicio", r"autoriza (?:el |la )?(?:viaje|contratacion|gasto|transferencia (?:financiera|de recursos))", r"viaje (?:al|a la|de)", r"pasajes",
     r"inscripcion de la base de datos", r"base de datos de nombre", r"extradicion", r"pension (?:de|por)", r"condecora\w*|medalla", r"arriendo|arrendamiento",
@@ -148,7 +148,12 @@ PARTICULAR = _exp(
     r"(?:concesion|permiso|autorizacion) .{0,40}(?:a favor de|otorgad[ao] a)", r"solicitud de (?:concesion|modificacion)", r"calendario de sesiones", r"consejer[oa]s? .{0,30}regional",
     r"tipo de cambio", r"tasas? de interes interbancari\w*", r"costo porcentual promedio", r"cotizacion", r"personalidad juridica|personeria juridica", r"ratifica .{0,30}(?:nombramiento|como)",
     r"aviso (?:de inicio|por el que se da a conocer el (?:extracto|domicilio))", r"extracto (?:de la solicitud|del titulo|de concesion)", r"emplazamiento", r"fe de erratas", r"delegacion de firma",
-    r"calificacion .{0,30}(?:fabricante|proveedor)", r"dia (?:nacional|internacional|de la|del)\b", r"semana nacional", r"declara (?:de interes (?:nacional|cultural|turistico)|monumento|huesped)", r"denomina\w*|nomina .{0,20}(?:puente|calle|rodovia|trecho)")
+    r"recursos? de (?:reposicion|apelacion|reconsideracion|revision|queja|revocatoria)", r"recupera\w* .{0,30}codigo", r"(?:asigna|niega la asignacion|devolucion)\w* .{0,60}(?:codigos?|numeros?|numeracion|canal(?:es)?|identidad|frecuencias?|indicativo)\b",
+    r"archiva una actuacion", r"desistimiento", r"solucion de controversias", r"oferta basica de interconexion", r"mandato de (?:comparticion|interconexion|acceso)", r"barreras? burocraticas?", r"comite de seguridad de la informacion", r"politica de seguridad de la informacion", r"otorgan? a la empresa", r"terminacion de una relacion de acceso", r"investigacion administrativa",
+    r"convenio de coordinacion", r"certifica extincion", r"feria\b", r"corrige un error formal", r"clasificador de cargos", r"clasifica la mercancia", r"antidumping|dumping", r"transferencia de concesion",
+    r"indicacion geografica|denominacion de origen", r"jubilacion", r"mision (?:oficial|en el exterior)", r"permisos? anual(?:es)?", r"bloqueo electronico temporal", r"g\.i\.t\.", r"ref:\d+", r"suspend\w+ (?:las labores|los plazos)", r"dias inhabiles", r"transferencia financiera",
+    r"procedimiento (?:sancionador|ordinario)", r"proyecto emblematico", r"notificase", r"comite de gestion de calidad", r"autoriza(?:n|se)? (?:viaje|a [a-z ]{0,40}s\.?a\b|mision|transferencia)", r"delega(?:n|se)?\b .{0,60}(?:facultad|atribucion|funcion|representante|viceministr)", r"destaque|destacar a",
+    r"condiciones de referencia presentadas", r"consejos? de salarios?", r"calificacion .{0,30}(?:fabricante|proveedor)", r"dia (?:nacional|internacional|de la|del)\b", r"semana nacional", r"declara (?:de interes (?:nacional|cultural|turistico)|monumento|huesped)", r"denomina\w*|nomina .{0,20}(?:puente|calle|rodovia|trecho)")
 
 # Leyes sin contenido regulatorio: homenajes, patrimonio, nombres, festividades,
 # préstamos, presupuesto y convenios de rutina.
@@ -164,10 +169,25 @@ LEYES = {"ley", "decreto-legislativo", "medida-provisoria", "dfl", "ley-compleme
 CENTRALES = LEYES | {"decreto", "politica", "reglamento", "acuerdo"}
 
 
+# Cuando el acto dicta o reforma una ley, un término débil basta: son pocas y
+# "Ley de Cine" pesa más que "autoriza rodaje cinematográfico".
+DICTA_LEY = re.compile(r"^(?:ley|lei)\b|(?:expide|crea|promulga|sanciona|reform\w+|modifica\w*|adicionan?) .{0,80}\bley\b")
+
+
+# Nombres de organismos que contienen la materia sin tratarla.
+NOMBRE_PROPIO = re.compile(r"(?:defensa de la competencia y (?:de la )?proteccion de la propiedad intelectual|(?:ministerio|secretari\w+ regional(?:es)? ministerial(?:es)?) de transportes y telecomunicaciones)")
+
+# Hay reguladores que publican sobre todo permisos, sanciones y actos internos:
+# de ellos solo interesa lo que suena a regla general.
+CASUISTICOS = re.compile(r"\b(?:ursec|urcdp)\b")
+GENERAL = _exp(r"reglament\w*", r"normas?\b", r"criterios?", r"requisitos", r"instructivo", r"guias?\b", r"clausulas", r"lineamientos", r"obligacion\w*", r"condiciones", r"plan (?:nacional|de)", r"estandar\w*",
+               r"dictamen", r"proyecto de", r"consulta publica", r"regimen", r"aprob\w+ (?:el|la|los|las) ", r"nuevo sistema", r"procedimientos? (?:para|de)")
+
+
 def areas_de(texto: str) -> list[str]:
-    n = normalizar(texto)
+    n = NOMBRE_PROPIO.sub(" ", normalizar(texto))
     n_sin_debiles = DEBILES.sub(" ", n)
-    digital = bool(DIGITAL.search(n_sin_debiles))
+    digital = bool(DIGITAL.search(n_sin_debiles) or DICTA_LEY.search(n))
     halladas = []
     for area, exp in AREAS.items():
         if exp.search(n_sin_debiles) or (digital and exp.search(n)):
@@ -271,12 +291,16 @@ def clasificar(item: dict, catalogo: dict[str, list[tuple[str, str, str, str]]])
     es_ley = tipo in LEYES
     if not es_ley and PARTICULAR.search(n):
         return {**r, "decision": "descartado", "motivo": "acto particular o de gestión interna"}
+    if CASUISTICOS.search(normalizar(organismo)) and not GENERAL.search(n):
+        return {**r, "decision": "descartado", "motivo": "acto particular o de gestión interna"}
     if afectadas:
         return {**r, "decision": "cambio", "motivo": "menciona una norma con ficha"}
     if areas:
         if es_ley and PARTICULAR.search(n) and not DIGITAL.search(n):
             return {**r, "decision": "descartado", "motivo": "acto particular o de gestión interna"}
         return {**r, "decision": "candidato", "motivo": "materia en el título"}
+    if re.match(r"circular \d+/\d{4},? dirigida a", n):
+        return {**r, "areas": ["fintech"], "decision": "revisar", "motivo": "circular del banco central sin materia en el título"}
     if reg:
         return {**r, "decision": "candidato", "motivo": "norma de un regulador de la materia"}
     if es_ley and PROTOCOLAR.search(n):
