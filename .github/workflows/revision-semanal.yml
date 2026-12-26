@@ -6,8 +6,6 @@ on:
   schedule:
     - cron: "17 9 * * 1" # lunes, 06:17 en Chile (05:17 en invierno)
     - cron: "17 9 * * 2" # martes: solo reintenta las fuentes que fallaron el lunes
-  push: # TEMPORAL: prueba en la rama
-    branches: [vigilancia-semanal]
   workflow_dispatch:
     inputs:
       desde:
@@ -43,8 +41,8 @@ jobs:
         id: leer
         env:
           CRON: ${{ github.event.schedule }}
-          DESDE: ${{ inputs.desde || '2026-07-20' }}
-          FUENTES: ${{ inputs.fuentes || 'br_movimientos,co_leyes,co_proyectos' }}
+          DESDE: ${{ inputs.desde }}
+          FUENTES: ${{ inputs.fuentes }}
         run: |
           args=(--datos ../datos)
           [ -n "$DESDE" ] && args+=(--desde "$DESDE")

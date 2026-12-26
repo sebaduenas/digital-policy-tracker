@@ -64,5 +64,34 @@ with tempfile.TemporaryDirectory() as tmp:
     r = subprocess.run([sys.executable, str(Path(__file__).with_name("cola.py")), "--datos", tmp, "borrador", cid, str(datos / "malo.mdx")], capture_output=True, text=True)
     assert r.returncode == 1 and "falta" in r.stderr, r
 
+# Vocabulario que falló en la medición de 2026
+caso = lambda titulo, organismo="", cc="pe": filtro.clasificar({"cc": cc, "titulo": titulo, "organismo": organismo}, {})["decision"]
+assert caso("CIRCULAR N° 0017-2026-BCRP. Reglamento del Servicio de Pagos Inmediatos con Alias") == "candidato"
+assert caso("Decreto 991 de 2026. Por el cual se reglamenta la afiliación, cotización y pago de aportes para los trabajadores digitales en servicios de reparto") == "candidato"
+assert caso("Resolución que modifica las Disposiciones de carácter general aplicables a las instituciones de crédito.") == "revisar"
+assert caso("SPDP-SPD-2026-0037-R Se reforma la Resolución No. SPDP-SPD-2026-0009-R", "DATOS PERSONALES", "ec") == "candidato"
+assert caso("Resolución exenta número 26, de 2026.- Prohíbe circulación de vehículos motorizados", "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES", "cl") == "descartado"
+assert caso("Resolución CRC 8251 de 2026. Por la cual se recupera el código corto 893261", "CRC, Comisión de Regulación de Comunicaciones", "co") == "descartado"
+
+# El índice ecuatoriano corta los actos en varios renglones
+assert lectores.unir_renglones([("P", "426 Se fusiona el Ministerio de"), ("P", "Telecomunicaciones 427 Se fusiona el Ministerio"), ("P", "de Desarrollo")]) == [
+    ["P", "426 Se fusiona el Ministerio de Telecomunicaciones"], ["P", "427 Se fusiona el Ministerio de Desarrollo"]]
+
+
+# Un día que falla no se pierde: queda anotado para la próxima corrida
+def _leer(d):
+    if d.day == 6:
+        raise OSError("corte")
+    yield d.day
+
+
+leidos = []
+try:
+    for x in lectores.intentar_dias(date(2026, 1, 5), date(2026, 1, 8), _leer):
+        leidos.append(x)
+    raise AssertionError("debió avisar")
+except lectores.LecturaParcial as err:
+    assert leidos == [5, 7, 8] and err.primer_dia == date(2026, 1, 6)
+
 assert len(catalogo.leer_fichas()) >= 300 and len({n[:2] for n in lectores.FUENTES} | set(vigilar.ASISTIDOS)) == 20
 print("vigilancia: todo en orden")

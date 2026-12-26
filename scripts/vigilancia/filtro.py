@@ -49,7 +49,7 @@ AREAS: dict[str, re.Pattern] = {
         r"crimes? (?:ciberneticos?|digitais|informaticos?)", r"datos informaticos", r"infraestructuras? criticas?",
         r"infraestruturas? criticas?", r"incidentes? (?:ciberneticos?|informaticos?|de seguridad)",
         r"fraudes? (?:electronic\w*|eletronic\w*|informatic\w*|digita\w*|bancari\w*|cibernetic\w*)",
-        r"estafas? (?:electronic\w*|informatic\w*|digita\w*|virtual\w*|bancari\w*)", r"golpes? digita\w*",
+        r"estafas? (?:electronic\w*|informatic\w*|digita\w*|virtual\w*|bancari\w*)", r"provas? digita\w*|evidencia digital|investigac\w+ digita\w*", r"golpes? digita\w*",
         r"phishing|smishing|vishing", r"operadores? de importancia vital", r"\bcsirts?\b|\bcerts?\b",
         r"continuidad (?:operativa|operacional|tecnologica)", r"riesgos? tecnologicos?",
         r"extors\w+ .{0,60}(?:telefon\w*|" + DIG + ")"),
@@ -59,7 +59,7 @@ AREAS: dict[str, re.Pattern] = {
         r"patentes?\b(?! de (?:comercio|invalidez|circulacion|sanidad|navegacion|alcohol))",
         r"cooperacion en materia de patentes", r"marcas? (?:comercia\w*|de fabrica|registradas?)",
         r"derechos? conexos", r"gestion colectiva", r"obtenciones vegetales", r"programas? de computador\w*",
-        r"software", r"cinematogra\w*|audiovisua\w*", r"secretos? (?:industrial\w*|empresarial\w*|comercial\w*)"),
+        r"software", r"\bcine\b", r"cinematogra\w*|audiovisua\w*", r"secretos? (?:industrial\w*|empresarial\w*|comercial\w*)"),
     "plataformas": _exp(
         r"plataformas? (?:" + DIG + r"|de (?:servicios|reparto|entrega|transporte|intermediacion|streaming|video|comercio|apuestas|juego))",
         r"plataformas? .{0,40}" + DIG, r"redes sociales", r"redes sociais", r"reseaux sociaux",
@@ -68,7 +68,7 @@ AREAS: dict[str, re.Pattern] = {
         r"intermediarios? (?:de internet|digita\w*)", r"proveedores? de (?:servicios de )?internet",
         r"provedores? de (?:aplicac\w*|internet|conexao)", r"marco civil da internet", r"\binternet\b",
         r"desinformaci?on", r"desinformacao", r"noticias falsas", r"contenidos? (?:digita\w*|en linea|ilicit\w*)",
-        r"conteudos? (?:digita\w*|ilicit\w*)", r"violencia (?:digital|telematica|cibernetica)", r"ciberacoso|ciberviolencia",
+        r"conteudos? (?:digita\w*|ilicit\w*)", r"medios (?:digitales|electronicos|telematicos)", r"entornos? (?:digitales|virtuales|en linea)", r"trabajador\w* digita\w*|repartidor\w*", r"violencia (?:digital|telematica|cibernetica)", r"ciberacoso|ciberviolencia",
         r"apuestas? (?:deportivas? )?(?:en linea|online|electronic\w*|remot\w*|digita\w*|virtual\w*)", r"apuestas deportivas",
         r"apostas? (?:de quota fixa|online|eletronic\w*|virtua\w*)", r"juegos? (?:de azar )?(?:en linea|online|remotos|virtuales|de suerte y azar .{0,30}internet)",
         r"video ?juegos?", r"trabaj\w+ .{0,50}plataformas?", r"publicidad (?:digital|en internet|en linea)", r"influencers?|influenciador\w*",
@@ -79,11 +79,11 @@ AREAS: dict[str, re.Pattern] = {
         r"(?:finanzas|banca|sistema de finanzas) abiertas?", r"open (?:finance|banking|insurance)",
         r"pagos? (?:digita\w*|electronic\w*|instantane\w*|inmediat\w*|movil\w*|en tiempo real|interoperable\w*)",
         r"pagamentos? (?:instantane\w*|digita\w*|eletronic\w*)", r"arranjos? de pagamento", r"instituic\w+ de pagamento",
-        r"\bpix\b", r"\bspei\b", r"\bcodi\b|\bdimo\b", r"sistemas? (?:nacional )?de pagos?", r"servicios? de pagos?\b", r"servicos? de pagamento",
+        r"\bpix\b", r"\bspei\b", r"\bcodi\b|\bdimo\b", r"sistemas? (?:nacional )?de pagos?", r"servicios? de pagos?\b(?! (?:inmediat|digital|electron))", r"servicos? de pagamento",
         r"proveedores? de servicios de pago", r"tarjetas? de pago", r"dinero electronico", r"moeda eletronica",
         r"billeteras?", r"carteras? digita\w*", r"transferencias? (?:electronic\w*|inmediat\w*|interbancari\w*|movil\w*|de fondos)",
         r"financiamiento (?:colectivo|participativo)", r"crowdfunding", r"prestamistas? digita\w*|creditos? digita\w*",
-        r"corresponsales? digita\w*", r"sandbox|arenero|espacio controlado de prueba|ambiente controlado", r"cuentas? mula", r"mercados? de prediccion",
+        r"corresponsales? digita\w*", r"banking as a service|\bbaas\b", r"aceptacion de pagos", r"medios de disposicion", r"inclusion financiera", r"autocustodi\w*", r"sandbox|arenero|espacio controlado de prueba|ambiente controlado", r"cuentas? mula", r"mercados? de prediccion",
         r"\bqr\b", r"bancos? digita\w*", r"computacion en la nube"),
     "telecom": _exp(
         r"telecom\w*", r"espectro (?:radio\w*|electromagn\w*)?", r"radio ?electric\w*", r"radioeletric\w*", r"radiofrecuencia\w*|radiofrequencia\w*",
@@ -105,7 +105,7 @@ AREAS: dict[str, re.Pattern] = {
         r"gobierno (?:digital|electronico|abierto)", r"governo (?:digital|eletronico)", r"transformaci?on digital", r"transformacao digital",
         r"interoperabilidade?", r"interconexion .{0,30}(?:informacion|registros)", r"soluci?on(?:es)? tecnologica", r"tramit\w+ (?:digital\w*|electronic\w*|en linea|administrativ\w*)", r"simplificacion .{0,40}(?:digital|tramites)",
         r"procedimientos? administrativos? electronicos?", r"notificacion(?:es)? electronicas?", r"expedientes? (?:electronicos?|digitales?)", r"folio electronico", r"registro civil",
-        r"ventanilla unica", r"clave unica", r"curp\b", r"plataforma unica de identidad", r"datos abiertos|dados abertos", r"gobernanza de (?:los )?datos|governanca de dados", r"firma manuscrita",
+        r"ventanilla unica", r"clave unica", r"registro nacional de poblacion", r"curp\b", r"plataforma unica de identidad", r"datos abiertos|dados abertos", r"gobernanza de (?:los )?datos|governanca de dados", r"firma manuscrita",
         r"documentos? electronicos?|documentos? eletronicos?", r"voto electronico"),
     "menores-online": _exp(
         r"(?:nin[oa]s?|menores|adolescentes|criancas?|infancia|enfants|mineurs).{0,90}" + DIG,
@@ -120,7 +120,7 @@ AREAS: dict[str, re.Pattern] = {
 DEBILES = _exp(
     r"frecuencias?\b", r"numeracion", r"interconexion", r"telefon\w*", r"software", r"registro civil", r"espectro\b(?! radio)",
     r"bases? de datos", r"banco de datos", r"ventanilla unica", r"conectividad\w*", r"audiovisua\w*", r"cinematogra\w*", r"biometri\w*",
-    r"servicios? de pagos?\b", r"transferencias? de fondos", r"patentes?\b", r"marcas? \w+", r"continuidad (?:operativa|operacional)", r"robotica",
+    r"servicios? de pagos?\b", r"medios electronicos", r"transferencias? de fondos", r"patentes?\b", r"marcas? \w+", r"continuidad (?:operativa|operacional)", r"robotica",
     r"tramit\w+ administrativ\w*", r"servicio universal", r"incidentes? de seguridad", r"obtenciones vegetales", r"frecuencia\b", r"satel\w*", r"clausulas contractuales",
     r"infraestructuras? criticas?", r"antenas?\b", r"servicios? moviles?", r"servicios? digita\w*", r"tecnologias? de (?:la )?informacion",
     r"tarjetas? de pago", r"apuestas deportivas", r"privacidade?\b", r"simplificacion")
@@ -146,14 +146,16 @@ PARTICULAR = _exp(
     r"reasignacion|encarg(?:a|atura) .{0,30}(?:funciones|puesto|despacho)", r"promocion(?:es)? de personal", r"plantas? de personal", r"cuadro para asignacion", r"asciende", r"homologa(?:cion)? de (?:equipo|acta|acuerdo)", r"convenio colectivo",
     r"(?:otorga|renueva|transfiere|cancela|modifica|extingue|caduca)\w* .{0,60}(?:concesion|permiso|licencia|autorizacion)\b.{0,60}(?:a |al |de |favor)",
     r"(?:concesion|permiso|autorizacion) .{0,40}(?:a favor de|otorgad[ao] a)", r"solicitud de (?:concesion|modificacion)", r"calendario de sesiones", r"consejer[oa]s? .{0,30}regional",
-    r"tipo de cambio", r"tasas? de interes interbancari\w*", r"costo porcentual promedio", r"cotizacion", r"personalidad juridica|personeria juridica", r"ratifica .{0,30}(?:nombramiento|como)",
+    r"tipo de cambio", r"tasas? de interes interbancari\w*", r"costo porcentual promedio", r"cotizacion(?:es)? (?:de|del) ", r"personalidad juridica|personeria juridica", r"ratifica .{0,30}(?:nombramiento|como)",
     r"aviso (?:de inicio|por el que se da a conocer el (?:extracto|domicilio))", r"extracto (?:de la solicitud|del titulo|de concesion)", r"emplazamiento", r"fe de erratas", r"delegacion de firma",
     r"recursos? de (?:reposicion|apelacion|reconsideracion|revision|queja|revocatoria)", r"recupera\w* .{0,30}codigo", r"(?:asigna|niega la asignacion|devolucion)\w* .{0,60}(?:codigos?|numeros?|numeracion|canal(?:es)?|identidad|frecuencias?|indicativo)\b",
     r"archiva una actuacion", r"desistimiento", r"solucion de controversias", r"oferta basica de interconexion", r"mandato de (?:comparticion|interconexion|acceso)", r"barreras? burocraticas?", r"comite de seguridad de la informacion", r"politica de seguridad de la informacion", r"otorgan? a la empresa", r"terminacion de una relacion de acceso", r"investigacion administrativa",
     r"convenio de coordinacion", r"certifica extincion", r"feria\b", r"corrige un error formal", r"clasificador de cargos", r"clasifica la mercancia", r"antidumping|dumping", r"transferencia de concesion",
     r"indicacion geografica|denominacion de origen", r"jubilacion", r"mision (?:oficial|en el exterior)", r"permisos? anual(?:es)?", r"bloqueo electronico temporal", r"g\.i\.t\.", r"ref:\d+", r"suspend\w+ (?:las labores|los plazos)", r"dias inhabiles", r"transferencia financiera",
     r"procedimiento (?:sancionador|ordinario)", r"proyecto emblematico", r"notificase", r"comite de gestion de calidad", r"autoriza(?:n|se)? (?:viaje|a [a-z ]{0,40}s\.?a\b|mision|transferencia)", r"delega(?:n|se)?\b .{0,60}(?:facultad|atribucion|funcion|representante|viceministr)", r"destaque|destacar a",
-    r"condiciones de referencia presentadas", r"consejos? de salarios?", r"calificacion .{0,30}(?:fabricante|proveedor)", r"dia (?:nacional|internacional|de la|del)\b", r"semana nacional", r"declara (?:de interes (?:nacional|cultural|turistico)|monumento|huesped)", r"denomina\w*|nomina .{0,20}(?:puente|calle|rodovia|trecho)")
+    r"condiciones de referencia presentadas", r"consejos? de salarios?", r"prorrogase el plazo", r"deniegase", r"ampliacion de oficio de plazos", r"manual de organizacion", r"avoca conocimiento", r"derecho de peticion",
+    r"(?:conforma|crea|integra)\w* (?:el|la|un|una) (?:comite|comision|grupo de trabajo) (?:de|para) .{0,40}(?:institucional|proteccion de datos|tecnologias|seguridad)", r"prohibe transitoriamente la comercializacion", r"retirar del comercio",
+    r"delegan? (?:en|al?)\b", r"expropiacion", r"perfiles de puestos", r"compra directa", r"incorporacion de diversas autoridades", r"calificacion .{0,30}(?:fabricante|proveedor)", r"dia (?:nacional|internacional|de la|del)\b", r"semana nacional", r"declara (?:de interes (?:nacional|cultural|turistico)|monumento|huesped)", r"denominase|nomina .{0,20}(?:puente|calle|rodovia|trecho)")
 
 # Leyes sin contenido regulatorio: homenajes, patrimonio, nombres, festividades,
 # préstamos, presupuesto y convenios de rutina.
@@ -164,6 +166,10 @@ PROTOCOLAR = _exp(
     r"presupuesto (?:general|de la nacion|del estado|de rentas)", r"creditos? (?:extraordinario|suplementar|especial)", r"abre (?:ao|credito)", r"servicios aereos", r"nacionalidad por gracia", r"doble (?:tributacion|imposicion)",
     r"declara .{0,60}(?:festival|feria|carnaval|fiesta|semana santa)", r"carrera (?:administrativa|publica) ", r"area verde|predio|terreno|inmueble")
 
+
+# Reformas a compilaciones financieras: el título nunca dice la materia y ahí
+# van la biometría bancaria, las tarjetas y los activos virtuales.
+RESERVADO = re.compile(r"disposiciones de caracter general (?:aplicables a las (?:instituciones|entidades|redes)|a que se refiere)|reglas de caracter general a que se refiere|codificacion de resoluciones|gestion de conducta de mercado|circular n?.{0,3}3\.978")
 
 LEYES = {"ley", "decreto-legislativo", "medida-provisoria", "dfl", "ley-complementaria", "decreto-ley", "dnu"}
 CENTRALES = LEYES | {"decreto", "politica", "reglamento", "acuerdo"}
@@ -190,7 +196,9 @@ def areas_de(texto: str) -> list[str]:
     digital = bool(DIGITAL.search(n_sin_debiles) or DICTA_LEY.search(n))
     halladas = []
     for area, exp in AREAS.items():
-        if exp.search(n_sin_debiles) or (digital and exp.search(n)):
+        # Un hallazgo que es solo un término débil exige contexto digital; si el
+        # hallazgo es más largo ("pagos inmediatos", "ley de cine") vale por sí mismo.
+        if any(digital or not DEBILES.fullmatch(m[0]) for m in exp.finditer(n)):
             halladas.append(area)
     return halladas
 
@@ -202,6 +210,9 @@ def regulador(organismo: str, titulo: str = "") -> str | None:
     for exp, area in REGULADORES:
         if exp.search(n):
             return area
+    m = re.match(r"(?:RESOLUCI[OÓ]N )?(?:No\. )?(SPDP|ARCOTEL|SENADI|MINTEL)-", titulo)
+    if m:
+        return {"SPDP": "pdp", "ARCOTEL": "telecom", "SENADI": "propiedad-intelectual", "MINTEL": "identidad-digital"}[m[1]]
     inicio = normalizar(titulo)[:60]
     for exp, area in REGULADORES:
         if re.match(r"(?:resolucion|resolucao|circular)[^a-z]{0,3}\w*[ /]*(?:" + exp.pattern + ")", inicio):
@@ -301,6 +312,8 @@ def clasificar(item: dict, catalogo: dict[str, list[tuple[str, str, str, str]]])
         return {**r, "decision": "candidato", "motivo": "materia en el título"}
     if re.match(r"circular \d+/\d{4},? dirigida a", n):
         return {**r, "areas": ["fintech"], "decision": "revisar", "motivo": "circular del banco central sin materia en el título"}
+    if RESERVADO.search(n):
+        return {**r, "areas": areas or ["fintech"], "decision": "revisar", "motivo": "norma financiera o antilavado cuyo título no dice qué cambia"}
     if reg:
         return {**r, "decision": "candidato", "motivo": "norma de un regulador de la materia"}
     if es_ley and PROTOCOLAR.search(n):

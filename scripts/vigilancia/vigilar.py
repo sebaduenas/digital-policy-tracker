@@ -255,7 +255,7 @@ def main() -> int:
     ap.add_argument("--hasta", type=date.fromisoformat, default=datetime.now(timezone.utc).date())
     ap.add_argument("--fuentes")
     ap.add_argument("--pendientes", action="store_true", help="solo las fuentes que fallaron en la última lectura")
-    ap.add_argument("--tope", type=int, default=320, help="máximo de páginas de la corrida")
+    ap.add_argument("--tope", type=int, default=200, help="máximo de páginas de la corrida")
     ap.add_argument("--sin-red", action="store_true", help="solo recalcula alertas y resumen")
     args = ap.parse_args()
 
