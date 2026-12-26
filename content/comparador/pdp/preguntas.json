@@ -1,0 +1,342 @@
+{
+  "materia": "pdp",
+  "nombre": "Protección de datos personales",
+  "version": "1.1.0",
+  "fechaCorte": "2026-12-26",
+  "sujeto": "Responsable privado, de cualquier sector, que trata datos personales.",
+  "preguntas": [
+    {
+      "id": "ley-general",
+      "titulo": "Ley general de datos personales",
+      "pregunta": "¿Tiene el país una ley general de protección de datos personales?",
+      "resumen": "Catorce países tienen ley general vigente. Paraguay ya aprobó la suya, que rige desde el 27 de noviembre de 2027. Bolivia, Guatemala, Honduras y Venezuela solo tienen reglas parciales.",
+      "tipo": "categoria",
+      "definicion": "Ley de alcance transversal que fija principios, derechos del titular y obligaciones para responsables de cualquier sector. Un hábeas data constitucional o legal por sí solo no basta. Dos leyes separadas, una para privados y otra para el sector público, cuentan como régimen general.",
+      "valores": [
+        {
+          "id": "general",
+          "etiqueta": "Ley general"
+        },
+        {
+          "id": "parcial",
+          "etiqueta": "Solo reglas sectoriales o parciales"
+        },
+        {
+          "id": "sin-ley",
+          "etiqueta": "Sin ley"
+        }
+      ],
+      "casosDificiles": [
+        "Parcial exige una ley con reglas de tratamiento aplicables a un sector o a un tipo de datos (crédito, telecomunicaciones, órganos públicos). Si solo hay reglas constitucionales o penales, el valor es Sin ley.",
+        "Las leyes publicadas que aún no rigen se informan aparte, con su fecha."
+      ],
+      "alcanceEnValor": true
+    },
+    {
+      "id": "autoridad",
+      "titulo": "Autoridad de control",
+      "pregunta": "¿Qué órgano fiscaliza el tratamiento de datos personales?",
+      "resumen": "Ocho países tienen una autoridad con autonomía legal y cuatro, un órgano dentro del gobierno. La ley que rige hoy en Chile no contempla ninguna; la nueva, desde el 15 de octubre de 2027, crea una.",
+      "tipo": "categoria",
+      "definicion": "Órgano administrativo con facultad legal de fiscalizar y sancionar el tratamiento de datos por privados. Se clasifica según lo que dice la norma de su creación, no según su independencia real.",
+      "valores": [
+        {
+          "id": "autonoma",
+          "etiqueta": "Autoridad con autonomía legal"
+        },
+        {
+          "id": "dependiente",
+          "etiqueta": "Órgano dentro de un ministerio o del gobierno central"
+        },
+        {
+          "id": "sectorial",
+          "etiqueta": "Solo supervisión sectorial"
+        },
+        {
+          "id": "ninguna",
+          "etiqueta": "Ninguna autoridad"
+        }
+      ],
+      "casosDificiles": [
+        "Autonomía legal: la norma le reconoce autonomía funcional, técnica o administrativa, o personalidad jurídica propia, aunque esté adscrita a otro órgano.",
+        "Si la ley creó la autoridad y no consta en fuente oficial que esté funcionando, se codifica lo que dice la ley y se explica en la nota."
+      ],
+      "alcanceEnValor": true
+    },
+    {
+      "id": "aviso-autoridad",
+      "titulo": "Plazo para avisar una brecha a la autoridad",
+      "pregunta": "¿En cuánto tiempo hay que avisar una brecha de seguridad a la autoridad de datos?",
+      "resumen": "Perú exige avisar en 48 horas; El Salvador, Panamá y Uruguay, en 72. Seis países con ley general no exigen este aviso hoy: Argentina, Chile, Cuba, México, Nicaragua y República Dominicana.",
+      "tipo": "plazo",
+      "unidadOrden": "horas",
+      "definicion": "Plazo máximo, contado desde que el responsable conoce el incidente, para notificar a la autoridad de protección de datos una vulneración que afecta datos personales.",
+      "valores": [
+        {
+          "id": "plazo",
+          "etiqueta": "Plazo numérico"
+        },
+        {
+          "id": "sin-numero",
+          "etiqueta": "Deber de avisar sin plazo numérico"
+        }
+      ],
+      "casosDificiles": [
+        "Se busca en la ley, su reglamento y las normas generales obligatorias de la autoridad. Una guía o recomendación no crea el deber.",
+        "No cuentan los avisos de ciberseguridad a un CSIRT ni a una autoridad que la norma no identifica como la de datos. Van en la nota.",
+        "Para ordenar, un día vale 24 horas y un día hábil 33,6 horas (7/5 de día corrido). El valor mostrado es siempre el de la norma."
+      ]
+    },
+    {
+      "id": "aviso-titulares",
+      "titulo": "Plazo para avisar una brecha a los titulares",
+      "pregunta": "¿En cuánto tiempo hay que avisar una brecha a las personas afectadas?",
+      "resumen": "Perú fija 48 horas; El Salvador y Panamá, 72. México y Uruguay exigen avisar de inmediato, sin un número de horas.",
+      "tipo": "plazo",
+      "unidadOrden": "horas",
+      "definicion": "Plazo máximo para comunicar la vulneración a los titulares de los datos afectados, cuando la norma obliga a hacerlo.",
+      "valores": [
+        {
+          "id": "plazo",
+          "etiqueta": "Plazo numérico"
+        },
+        {
+          "id": "sin-numero",
+          "etiqueta": "Deber de avisar sin plazo numérico"
+        }
+      ],
+      "casosDificiles": [
+        "Mismas reglas que el aviso a la autoridad.",
+        "Si el deber existe solo para ciertas brechas (alto riesgo, datos sensibles), se codifica y el supuesto va en el detalle."
+      ]
+    },
+    {
+      "id": "multa-maxima",
+      "titulo": "Multa máxima",
+      "pregunta": "¿Cuál es la multa más alta por infringir la ley de datos?",
+      "resumen": "Entre las que se pueden convertir a dólares, va de unos US$ 61 en Argentina a unos US$ 8,9 millones en Brasil. Ecuador la fija solo como porcentaje de los ingresos, sin tope en monto.",
+      "tipo": "multa",
+      "unidadOrden": "USD",
+      "definicion": "Tope de la multa no penal por una infracción, impuesta por la autoridad o, si no la hay, por un juez civil, aplicable a un responsable privado.",
+      "valores": [
+        {
+          "id": "monto",
+          "etiqueta": "Tope en monto"
+        },
+        {
+          "id": "porcentaje",
+          "etiqueta": "Solo porcentaje de ingresos"
+        },
+        {
+          "id": "mixta",
+          "etiqueta": "Porcentaje de ingresos con tope en monto"
+        }
+      ],
+      "casosDificiles": [
+        "No se suman recargos por reincidencia, multas diarias ni multas penales. Si existen, van en la nota.",
+        "Si la ley fija el mayor o el menor entre un monto y un porcentaje, se informa la fórmula.",
+        "Las unidades locales (UTM, UIT, UMA, salarios) se convierten a moneda local con el valor oficial vigente a la fecha de corte y luego a dólares. Se muestran el valor original, el tipo de cambio y su fecha. Si la unidad es ambigua o el valor no se confirmó en fuente oficial, no se convierte y se dice por qué.",
+        "Las multas en porcentaje sin tope no se convierten a dólares y se ordenan aparte."
+      ],
+      "ordenInicial": "desc"
+    },
+    {
+      "id": "plazo-acceso",
+      "titulo": "Plazo para responder una solicitud de acceso",
+      "pregunta": "¿Cuántos días hay para responder a quien pide acceder a sus datos?",
+      "resumen": "Entre los países con ley general, va de 2 días hábiles en Chile a 20 días hábiles en El Salvador, México y Perú. La nueva ley chilena lo sube a 30 días corridos.",
+      "tipo": "plazo",
+      "unidadOrden": "días corridos",
+      "definicion": "Plazo máximo base para que el responsable responda una solicitud de acceso del titular, sin contar prórrogas.",
+      "valores": [
+        {
+          "id": "plazo",
+          "etiqueta": "Plazo numérico"
+        },
+        {
+          "id": "sin-numero",
+          "etiqueta": "Derecho de acceso sin plazo numérico"
+        }
+      ],
+      "casosDificiles": [
+        "Si la norma habla de días sin decir cuáles y el derecho local define la regla en la misma norma, se aplica esa regla. Si no se pudo confirmar, la unidad es días a secas y se ordena como días corridos.",
+        "Si hay un plazo para comunicar la decisión y otro para hacerla efectiva, se codifica el primero y el segundo va en la nota."
+      ]
+    },
+    {
+      "id": "delegado",
+      "titulo": "Delegado de protección de datos",
+      "pregunta": "¿Es obligatorio nombrar un delegado de protección de datos?",
+      "resumen": "Brasil, Colombia y México lo exigen en general; Ecuador, Perú y Uruguay, en ciertos supuestos. Panamá lo prevé como voluntario.",
+      "tipo": "categoria",
+      "definicion": "Persona o unidad encargada de supervisar el cumplimiento, cualquiera sea su nombre legal (encarregado, oficial, delegado).",
+      "valores": [
+        {
+          "id": "obligatorio",
+          "etiqueta": "Obligatorio para todos, con o sin excepciones"
+        },
+        {
+          "id": "supuestos",
+          "etiqueta": "Obligatorio en ciertos supuestos"
+        },
+        {
+          "id": "voluntario",
+          "etiqueta": "Previsto como voluntario"
+        }
+      ],
+      "casosDificiles": [
+        "Cuenta como obligatoria la designación de una persona o área de datos personales aunque su única tarea escrita sea tramitar las solicitudes de los titulares. La nota lo dice."
+      ]
+    },
+    {
+      "id": "evaluacion-impacto",
+      "titulo": "Evaluación de impacto",
+      "pregunta": "¿Exige la norma evaluar el impacto antes de tratamientos riesgosos?",
+      "resumen": "Colombia, Ecuador, El Salvador y Uruguay la exigen, siempre o en ciertos supuestos. En Brasil la autoridad puede pedirla. En Panamá y Perú es voluntaria.",
+      "tipo": "categoria",
+      "definicion": "Deber de hacer una evaluación de impacto en protección de datos.",
+      "valores": [
+        {
+          "id": "supuestos",
+          "etiqueta": "Obligatoria, siempre o en ciertos supuestos"
+        },
+        {
+          "id": "requerimiento",
+          "etiqueta": "La autoridad puede exigirla"
+        },
+        {
+          "id": "voluntaria",
+          "etiqueta": "Prevista como voluntaria"
+        }
+      ],
+      "casosDificiles": [
+        "Si es obligatoria en ciertos supuestos y además la autoridad puede pedirla, prevalece Obligatoria.",
+        "Una evaluación exigida por otra ley, por ejemplo la de menores en entornos digitales, va en la nota."
+      ]
+    },
+    {
+      "id": "portabilidad",
+      "titulo": "Derecho a la portabilidad",
+      "pregunta": "¿Reconoce la norma el derecho a la portabilidad de los datos?",
+      "resumen": "Cinco países la reconocen hoy en su ley general: Brasil, Ecuador, El Salvador, Panamá y Perú. Las nuevas leyes de Chile y Paraguay la suman desde 2027.",
+      "tipo": "categoria",
+      "definicion": "Derecho a recibir los datos en un formato reutilizable o a que pasen a otro responsable.",
+      "valores": [
+        {
+          "id": "si",
+          "etiqueta": "Reconocido"
+        }
+      ],
+      "casosDificiles": [
+        "La portabilidad numérica, financiera o de historia clínica no cuenta."
+      ]
+    },
+    {
+      "id": "decisiones-automatizadas",
+      "titulo": "Decisiones automatizadas",
+      "pregunta": "¿Qué puede hacer una persona frente a una decisión automatizada?",
+      "resumen": "Siete países dan derecho a oponerse o a no quedar sujeto: Cuba, Ecuador, El Salvador, México, Panamá, Perú y Uruguay. Argentina y Brasil dan derecho a pedir revisión o explicación.",
+      "tipo": "categoria",
+      "definicion": "Derecho específico frente a decisiones basadas en tratamiento automatizado o elaboración de perfiles.",
+      "valores": [
+        {
+          "id": "oposicion",
+          "etiqueta": "Derecho a oponerse o a no quedar sujeto"
+        },
+        {
+          "id": "revision",
+          "etiqueta": "Derecho a pedir revisión o explicación"
+        },
+        {
+          "id": "solo-publico",
+          "etiqueta": "Límite solo para decisiones judiciales o administrativas"
+        }
+      ],
+      "casosDificiles": [
+        "Si la norma da ambos derechos, prevalece el de oponerse y el detalle menciona la revisión.",
+        "El derecho general de oposición, sin mención a decisiones automatizadas o perfiles, no cuenta."
+      ]
+    },
+    {
+      "id": "edad-consentimiento",
+      "titulo": "Edad para consentir",
+      "pregunta": "¿Desde qué edad puede una persona consentir por sí misma el tratamiento de sus datos?",
+      "resumen": "Donde la ley fija una edad, va de 12 años en Brasil a 18 en Colombia y Panamá. Seis países con ley general no tienen una regla sobre esto.",
+      "tipo": "numero",
+      "unidadOrden": "años",
+      "definicion": "Edad desde la cual la norma de datos admite el consentimiento sin representante.",
+      "valores": [
+        {
+          "id": "edad",
+          "etiqueta": "Edad fijada por la norma"
+        },
+        {
+          "id": "sin-numero",
+          "etiqueta": "Regla de consentimiento sin edad fija"
+        }
+      ],
+      "casosDificiles": [
+        "Si la norma exige la autorización del representante para niños, niñas y adolescentes o menores de edad sin distinguir, el valor es 18.",
+        "Regla de consentimiento sin edad fija exige una regla sobre quién consiente. La sola mención de los menores como grupo vulnerable, o de quién ejerce sus derechos, se codifica como No lo regula.",
+        "Si hay una edad general y otra para datos sensibles o servicios de información, se codifica la general y la otra va en el detalle."
+      ]
+    },
+    {
+      "id": "registro-bases",
+      "titulo": "Registro de bases de datos",
+      "pregunta": "¿Hay que inscribir las bases de datos ante la autoridad?",
+      "resumen": "Argentina, Cuba, Ecuador, Nicaragua, Perú y Uruguay exigen inscribir las bases de datos. Colombia y Costa Rica, en ciertos supuestos.",
+      "tipo": "categoria",
+      "definicion": "Deber del responsable privado de inscribir o declarar sus bases de datos o tratamientos ante un registro administrado por la autoridad.",
+      "valores": [
+        {
+          "id": "obligatorio",
+          "etiqueta": "Obligatorio para todos, con o sin excepciones"
+        },
+        {
+          "id": "supuestos",
+          "etiqueta": "Obligatorio en ciertos supuestos"
+        },
+        {
+          "id": "interno",
+          "etiqueta": "Solo registro interno de actividades"
+        }
+      ],
+      "casosDificiles": [
+        "El registro interno de actividades de tratamiento que lleva el propio responsable no es inscripción ante la autoridad."
+      ]
+    }
+  ],
+  "fuera": [
+    {
+      "tema": "Transferencias internacionales",
+      "motivo": "Los mecanismos se combinan (adecuación, cláusulas, consentimiento, autorización) y un solo valor por país engañaría. Necesita su propia tabla."
+    },
+    {
+      "tema": "Bases de licitud e interés legítimo",
+      "motivo": "Los nombres coinciden entre países, pero el alcance cambia con la jurisprudencia, que aquí no se codifica."
+    },
+    {
+      "tema": "Alcance extraterritorial",
+      "motivo": "Los criterios de conexión son varios y no se reducen a sí o no."
+    },
+    {
+      "tema": "Datos sensibles",
+      "motivo": "Son listas largas, que conviene comparar categoría por categoría."
+    },
+    {
+      "tema": "Delitos y penas",
+      "motivo": "Suelen estar en el código penal y no en la ley de datos."
+    },
+    {
+      "tema": "Multas aplicadas en la práctica",
+      "motivo": "Mide la fiscalización, no la norma, y los registros de sanciones no son comparables."
+    }
+  ],
+  "reglasComunes": [
+    "La respuesta sale de la ley de datos, su reglamento y las normas generales obligatorias de la autoridad. Una ley especial que toca el tema para un caso concreto va en la nota y no cambia el valor.",
+    "Si el país tiene ley general, una regla que alcanza solo a un sector se informa con ese alcance y no se compara como si fuera general.",
+    "Si el país no tiene ley general, se informan sus reglas parciales con su alcance (un sector o solo órganos públicos).",
+    "Los proyectos de ley no se codifican."
+  ]
+}
