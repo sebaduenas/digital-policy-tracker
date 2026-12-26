@@ -19,19 +19,22 @@ branches:
   - privado
 publicationDate: 2014-04-24
 effectiveDate: 2014-06-23
+lastStatusChange: 2026-06-17
 enforcingAuthority:
   - Comitê Gestor da Internet (CGI.br)
   - Anatel
   - Senacon
+  - Agência Nacional de Proteção de Dados (ANPD), para los deberes de los proveedores de aplicaciones (Decreto 12.975/2026)
 applicationScope: "Regula los principios, garantías, derechos y deberes para el uso de internet en Brasil y establece directrices para la actuación de la Unión, los estados y los municipios."
-summary: "Carta de derechos y deberes para la internet brasileña. Pionera a nivel mundial, regula neutralidad de red, libertad de expresión, privacidad, retención de registros y responsabilidad de intermediarios. Fue elaborada mediante un proceso de consulta pública abierto y participativo."
+summary: "Carta de derechos y deberes para la internet brasileña. Pionera a nivel mundial, regula neutralidad de red, libertad de expresión, privacidad, retención de registros y responsabilidad de intermediarios. Fue elaborada mediante un proceso de consulta pública abierto y participativo. En junio de 2025 el Supremo Tribunal Federal declaró parcialmente inconstitucional el artículo 19 y amplió la responsabilidad de las plataformas; en junio de 2026 ajustó esas tesis."
 keyProvisions:
   - "Reconocimiento del acceso a internet como esencial para el ejercicio de la ciudadanía."
   - "Principio de neutralidad de red con excepciones técnicas tasadas."
-  - "Régimen de responsabilidad subjetiva de proveedores de aplicaciones por contenido de terceros, sujeto a orden judicial específica (artículo 19)."
+  - "Régimen de responsabilidad subjetiva de proveedores de aplicaciones por contenido de terceros, sujeto a orden judicial específica (artículo 19). Desde la decisión del STF de junio de 2025 (Temas 987 y 533) la orden judicial ya no es la regla general: se mantiene, entre otros casos, para las ofensas al honor."
   - "Régimen específico para contenido íntimo no consentido (artículo 21)."
   - "Obligaciones de guarda de registros de conexión (12 meses) y de acceso a aplicaciones (6 meses)."
   - "Protección de datos personales y privacidad como principios estructurantes."
+  - "Reglamentada por el Decreto 8.771/2016, modificado por el Decreto 12.975/2026, que fija deberes de los proveedores de aplicaciones y encarga su fiscalización a la ANPD."
 tags:
   - marco-civil
   - neutralidad-de-red
@@ -39,17 +42,29 @@ tags:
   - articulo-19
   - retencion-registros
   - moderacion
+relatedRegulations:
+  - br-decreto-12976
+  - br-decreto-12975
+  - br-pl-2630
 officialUrl: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
 editor: Policy Tracker LATAM
-lastUpdated: "2026-05-22T00:00:00Z"
-version: "1.1.0"
-confidenceLevel: alto
+lastUpdated: "2026-12-26T00:00:00Z"
+version: "1.2.0"
+confidenceLevel: medio
 hasCriticalAnalysis: true
 sources:
   - type: oficial
     title: "Marco Civil en Planalto"
     url: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
-    accessedOn: "2026-05-22"
+    accessedOn: "2026-12-26"
+  - type: oficial
+    title: "Decreto 12.975/2026 en Planalto"
+    url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12975.htm
+    accessedOn: "2026-12-26"
+  - type: doctrina
+    title: "Mattos Filho: el STF concluye el análisis del régimen de responsabilidad de plataformas"
+    url: https://www.mattosfilho.com.br/unico/stf-atualiza-teses-fixadas/
+    accessedOn: "2026-12-26"
 ---
 
 ## Importancia
@@ -58,12 +73,18 @@ El Marco Civil convirtió a Brasil en el primer país de la región en adoptar u
 
 ## Disposiciones clave
 
-El **artículo 19** es la piedra angular del régimen de responsabilidad de intermediarios: los proveedores de aplicaciones de internet solo pueden ser responsabilizados civilmente por daños derivados de contenido de terceros si, tras una orden judicial específica, no toman las providencias para retirar dicho contenido. Esta regla diferencia a Brasil de otras jurisdicciones (notice and takedown) y ha sido objeto de intenso debate constitucional ante el STF.
+El **artículo 19** fue la piedra angular del régimen de responsabilidad de intermediarios. Según su texto, los proveedores de aplicaciones de internet solo pueden ser responsabilizados civilmente por daños derivados de contenido de terceros si, tras una orden judicial específica, no toman las providencias para retirar dicho contenido. Esta regla diferencia a Brasil de otras jurisdicciones (notice and takedown) y fue objeto de intenso debate constitucional ante el STF, que en junio de 2025 la declaró parcialmente inconstitucional. El texto de la ley no ha cambiado, pero debe leerse con las tesis del tribunal.
 
 La **neutralidad de red** está consagrada de forma estricta, con excepciones técnicas establecidas por decreto reglamentario (Decreto 8.771/2016).
 
+## Estado actual
+
+- **Junio de 2025**: el STF fija las tesis de los Temas 987 y 533 sobre el artículo 19.
+- **20 de mayo de 2026**: el Decreto 12.975/2026 modifica el Decreto 8.771/2016. Fija deberes de los proveedores de aplicaciones y da a la ANPD su fiscalización. Rige desde el 20 de julio de 2026.
+- **Junio de 2026**: el STF resuelve los recursos de aclaración y ajusta las tesis. La orden judicial previa se mantiene para las ofensas al honor y para servicios como el correo electrónico y la mensajería privada. Los proveedores tienen sesenta días para implementar los deberes de cuidado frente a la circulación masiva de contenido ilícito grave.
+
 ## Comentario editorial
 
-El Marco Civil enfrenta hoy presiones sustanciales de actualización. La discusión del PL 2630/2020 ("Fake News") y la sentencia pendiente del STF en el RE 1.037.396 (Tema 987 de Repercusión General) podrían modificar materialmente el régimen del artículo 19. Las plataformas argumentan que es el modelo que mejor protege la libertad de expresión; los críticos sostienen que es inadecuado frente a escala algorítmica y desinformación coordinada.
+El Marco Civil enfrenta hoy presiones sustanciales de actualización. La sentencia del STF en el RE 1.037.396 (Tema 987 de Repercusión General) modificó materialmente el régimen del artículo 19, mientras el PL 2630/2020 ("Fake News") sigue detenido en la Cámara de Diputados. Las plataformas argumentan que es el modelo que mejor protege la libertad de expresión; los críticos sostienen que es inadecuado frente a escala algorítmica y desinformación coordinada.
 
 Otro debate abierto es la articulación con la **LGPD**: aunque ambas normas son compatibles, hay zonas grises (por ejemplo, el régimen de retención de registros frente al principio de minimización) que requieren reglas más finas.
