@@ -43,8 +43,8 @@ jobs:
         id: leer
         env:
           CRON: ${{ github.event.schedule }}
-          DESDE: ${{ inputs.desde || '2026-12-07' }}
-          FUENTES: ${{ inputs.fuentes || 'br_movimientos' }}
+          DESDE: ${{ inputs.desde || '2026-07-20' }}
+          FUENTES: ${{ inputs.fuentes || 'br_movimientos,co_leyes,co_proyectos' }}
         run: |
           args=(--datos ../datos)
           [ -n "$DESDE" ] && args+=(--desde "$DESDE")

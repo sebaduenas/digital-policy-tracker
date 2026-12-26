@@ -326,6 +326,21 @@ def _co_senado(red: Red, archivo: str, campos: dict) -> list[dict]:
     return r.get("data") or []
 
 
+def co_leyes(red: Red, desde: date, hasta: date):
+    """Leyes sancionadas. Casi todos los títulos empiezan con "por", así que
+    esa palabra trae el listado completo en una sola consulta."""
+    for p in _co_senado(red, "search_lys.php", {"palabra_clave": "por"}):
+        f = str(p.get("fecha") or "")
+        m = re.search(r"(\d{4})-(\d\d)-(\d\d)", f) or re.search(r"(?P<d>\d\d)/(?P<m>\d\d)/(?P<a>\d{4})", f)
+        if not m:
+            continue
+        fecha = m[0] if "-" in m[0] else f"{m['a']}-{m['m']}-{m['d']}"
+        if str(desde) <= fecha <= str(hasta):
+            n = limpio(str(p.get("numero_ley") or ""))
+            yield {"titulo": f"Ley {n} de {fecha[:4]}. {limpio(p.get('titulo'))}", "numero": f"Ley {re.split(r'[ /-]', n)[0]} de {fecha[:4]}", "tipo": "ley",
+                   "organismo": "Congreso de la República", "fecha": fecha, "url": "https://leyes.senado.gov.co/"}
+
+
 def co_proyectos(red: Red, desde: date, hasta: date):
     """Proyectos de la legislatura en curso. El servicio no informa la fecha de
     ingreso, así que la novedad se detecta comparando con lo ya visto."""
@@ -570,6 +585,7 @@ FUENTES: dict[str, tuple] = {f.__name__: (f, nombre, dias_vacia) for f, nombre, 
     (cl_mociones, "Congreso de Chile, mociones", 45),
     (co_crc, "CRC de Colombia, normatividad", 45),
     (co_mintic, "Normograma de MinTIC de Colombia", 60),
+    (co_leyes, "Senado de Colombia, leyes sancionadas", 90),
     (co_proyectos, "Senado de Colombia, proyectos de ley", 60),
     (do_decretos, "Presidencia de República Dominicana, decretos", 30),
     (ec_registro, "Registro Oficial de Ecuador", 10),
