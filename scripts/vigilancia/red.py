@@ -111,12 +111,19 @@ class Red:
 
     def _reglas(self, sitio: str) -> tuple[list | None, float]:
         if sitio not in self._robots:
-            try:
-                txt = self._bajar(sitio + "/robots.txt").decode("utf-8", "replace")
-                es_html = "<html" in txt[:3000].lower() or "<!doctype" in txt[:300].lower()
-                self._robots[sitio] = ([], 0.0) if es_html else leer_reglas(txt)
-            except urllib.error.HTTPError as err:
-                self._robots[sitio] = ([], 0.0) if err.code in (404, 410) else (None, 0.0)
+            for intento in range(3):
+                try:
+                    txt = self._bajar(sitio + "/robots.txt").decode("utf-8", "replace")
+                    es_html = "<html" in txt[:3000].lower() or "<!doctype" in txt[:300].lower()
+                    self._robots[sitio] = ([], 0.0) if es_html else leer_reglas(txt)
+                    break
+                except urllib.error.HTTPError as err:
+                    self._robots[sitio] = ([], 0.0) if err.code in (404, 410) else (None, 0.0)
+                    break
+                except (OSError, http.client.HTTPException):
+                    if intento == 2:
+                        raise
+                    time.sleep(8)
         return self._robots[sitio]
 
     def pedir(self, url: str, datos: bytes | None = None, intentos: int = 2,

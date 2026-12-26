@@ -5,6 +5,7 @@ name: Revisión semanal de normas
 on:
   schedule:
     - cron: "17 9 * * 1" # lunes, 06:17 en Chile (05:17 en invierno)
+    - cron: "17 9 * * 2" # martes: solo reintenta las fuentes que fallaron el lunes
   push: # TEMPORAL: prueba en la rama
     branches: [vigilancia-semanal]
   workflow_dispatch:
@@ -41,12 +42,14 @@ jobs:
       - name: Leer las fuentes
         id: leer
         env:
+          CRON: ${{ github.event.schedule }}
           DESDE: ${{ inputs.desde }}
           FUENTES: ${{ inputs.fuentes || 'br_movimientos' }}
         run: |
           args=(--datos ../datos)
           [ -n "$DESDE" ] && args+=(--desde "$DESDE")
           [ -n "$FUENTES" ] && args+=(--fuentes "$FUENTES")
+          [ "$CRON" = "17 9 * * 2" ] && args+=(--pendientes)
           python3 scripts/vigilancia/vigilar.py "${args[@]}"
       - name: Guardar la cola
         if: always() && steps.leer.outcome != 'skipped'
