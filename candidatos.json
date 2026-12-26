@@ -9,7 +9,7 @@
    "prioridad": 3,
    "tipo": "ley",
    "titulo": "OBLIGATORIEDAD DE MEDIDAS DE SEGURIDAD EN DEPORTE Y ACTIVIDADES RECREATIVAS “LEY JOAQUÍN”. Ley 27832 Disposiciones",
-   "numero": "",
+   "numero": "Ley 27832",
    "organismo": "OBLIGATORIEDAD DE MEDIDAS DE SEGURIDAD EN DEPORTE Y ACTIVIDADES RECREATIVAS “LEY JOAQUÍN”",
    "fecha": "2026-12-16",
    "areas": [],
@@ -29,7 +29,7 @@
    "prioridad": 3,
    "tipo": "ley",
    "titulo": "FORTALECIMIENTO, SOSTENIBILIDAD Y EFICIENCIA PERMANENTE DEL SISTEMA DE DISCAPACIDAD. Ley 27829 Disposiciones",
-   "numero": "",
+   "numero": "Ley 27829",
    "organismo": "FORTALECIMIENTO, SOSTENIBILIDAD Y EFICIENCIA PERMANENTE DEL SISTEMA DE DISCAPACIDAD",
    "fecha": "2026-12-16",
    "areas": [],
@@ -75,7 +75,7 @@
    "prioridad": 3,
    "tipo": "ley",
    "titulo": "LEY DE IMPUESTO AL VALOR AGREGADO. Ley 27835 Modificación",
-   "numero": "",
+   "numero": "Ley 27835",
    "organismo": "LEY DE IMPUESTO AL VALOR AGREGADO",
    "fecha": "2026-12-21",
    "areas": [],
@@ -88,27 +88,6 @@
    "detectado": "2026-12-26"
   },
   {
-   "id": "ar-10bee5dc78",
-   "cc": "ar",
-   "estado": "nuevo",
-   "clase": "revisar",
-   "prioridad": 3,
-   "tipo": "decreto",
-   "titulo": "Decreto 1510/2026. PROCEDIMIENTOS ADMINISTRATIVOS. Recházase recurso",
-   "numero": "Decreto 1510/2026",
-   "organismo": "PROCEDIMIENTOS ADMINISTRATIVOS",
-   "fecha": "2026-12-21",
-   "areas": [],
-   "afecta": [],
-   "motivo": "ley o decreto cuyo título no revela la materia",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352095/20261221",
-   "fuentes": [
-    "ar_boletin"
-   ],
-   "detectado": "2026-12-26",
-   "detalle": "<> PROCEDIMIENTOS ADMINISTRATIVOS Decreto 1510/2026 DECTO-2026-1510-APN-PTE - Recházase recurso. table tr td {border: 1px solid grey; border-spacing: 0px; border-collapse: collapse; padding: 5px; font-size: 12px; text-align: center;} Ciudad de Buenos Aires, 18/12/2026 VISTO el Expediente N° EX-2025-32411584-APN-DANAYF#MCH, la Ley N° 25.164 y sus modificaciones, los Decretos Nros. 1421 del 8 de agosto de 2002 y sus modificatorios y 151 del 28 de febrero de 2025 y las Resoluciones del entonces MINISTERIO DE DESARROLLO SOCIAL N° 2392 del 1° de diciembre de 2023, de la SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA del MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO N° 1 del 8"
-  },
-  {
    "id": "ar-302f811b64",
    "cc": "ar",
    "estado": "nuevo",
@@ -116,7 +95,7 @@
    "prioridad": 3,
    "tipo": "ley",
    "titulo": "CÓDIGO PENAL DE LA NACIÓN. Ley 27837 Modificación",
-   "numero": "",
+   "numero": "Ley 27837",
    "organismo": "CÓDIGO PENAL DE LA NACIÓN",
    "fecha": "2026-12-21",
    "areas": [],
@@ -136,7 +115,7 @@
    "prioridad": 3,
    "tipo": "ley",
    "titulo": "CONVENIO. Ley 27841 Aprobación",
-   "numero": "",
+   "numero": "Ley 27841",
    "organismo": "CONVENIO",
    "fecha": "2026-12-21",
    "areas": [],
@@ -149,27 +128,6 @@
    "detectado": "2026-12-26"
   },
   {
-   "id": "ar-54796fff93",
-   "cc": "ar",
-   "estado": "nuevo",
-   "clase": "revisar",
-   "prioridad": 3,
-   "tipo": "decreto",
-   "titulo": "Decreto 1509/2026. PROCEDIMIENTOS ADMINISTRATIVOS. Recházase recurso",
-   "numero": "Decreto 1509/2026",
-   "organismo": "PROCEDIMIENTOS ADMINISTRATIVOS",
-   "fecha": "2026-12-21",
-   "areas": [],
-   "afecta": [],
-   "motivo": "ley o decreto cuyo título no revela la materia",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352096/20261221",
-   "fuentes": [
-    "ar_boletin"
-   ],
-   "detectado": "2026-12-26",
-   "detalle": "<> PROCEDIMIENTOS ADMINISTRATIVOS Decreto 1509/2026 DECTO-2026-1509-APN-PTE - Recházase recurso. table tr td {border: 1px solid grey; border-spacing: 0px; border-collapse: collapse; padding: 5px; font-size: 12px; text-align: center;} Ciudad de Buenos Aires, 18/12/2026 VISTO el Expediente Nº EX-2025-29147905-APN-DANAYF#MCH, la Ley N° 25.164 y sus modificaciones, el Decreto N° 1421 del 8 de agosto de 2002 y sus modificatorios y las Resoluciones del entonces MINISTERIO DE DESARROLLO SOCIAL N° 2423 del 4 de diciembre de 2023, de la SECRETARÍA DE TRANSFORMACIÓN DEL ESTADO Y FUNCIÓN PÚBLICA del MINISTERIO DE DESREGULACIÓN Y TRANSFORMACIÓN DEL ESTADO N° 1 del 8 de agosto de 2024, de la SECRETARÍA N"
-  },
-  {
    "id": "ar-8748a5d668",
    "cc": "ar",
    "estado": "nuevo",
@@ -177,7 +135,7 @@
    "prioridad": 3,
    "tipo": "ley",
    "titulo": "ACUERDOS. Ley 27838 Aprobación",
-   "numero": "",
+   "numero": "Ley 27838",
    "organismo": "ACUERDOS",
    "fecha": "2026-12-21",
    "areas": [],
@@ -197,7 +155,7 @@
    "prioridad": 3,
    "tipo": "ley",
    "titulo": "PROTOCOLOS. Ley 27839 Aprobación",
-   "numero": "",
+   "numero": "Ley 27839",
    "organismo": "PROTOCOLOS",
    "fecha": "2026-12-21",
    "areas": [],
@@ -217,37 +175,13 @@
    "prioridad": 3,
    "tipo": "ley",
    "titulo": "ACUERDOS. Ley 27840 Aprobación",
-   "numero": "",
+   "numero": "Ley 27840",
    "organismo": "ACUERDOS",
    "fecha": "2026-12-21",
    "areas": [],
    "afecta": [],
    "motivo": "ley o decreto cuyo título no revela la materia",
    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352075/20261221",
-   "fuentes": [
-    "ar_boletin"
-   ],
-   "detectado": "2026-12-26"
-  },
-  {
-   "id": "ar-fd681f8236",
-   "cc": "ar",
-   "estado": "nuevo",
-   "clase": "cambio",
-   "prioridad": 1,
-   "tipo": "ley",
-   "titulo": "PREVENCIÓN DE LUDOPATÍA Y REGULACIÓN DE JUEGOS DE AZAR Y APUESTAS EN LÍNEA. Ley 27834 Disposiciones",
-   "numero": "",
-   "organismo": "PREVENCIÓN DE LUDOPATÍA Y REGULACIÓN DE JUEGOS DE AZAR Y APUESTAS EN LÍNEA",
-   "fecha": "2026-12-21",
-   "areas": [
-    "plataformas"
-   ],
-   "afecta": [
-    "ar-ley-27834"
-   ],
-   "motivo": "menciona una norma con ficha",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352069/20261221",
    "fuentes": [
     "ar_boletin"
    ],
@@ -906,26 +840,6 @@
    "detectado": "2026-12-26"
   },
   {
-   "id": "ec-85c642f4ec",
-   "cc": "ec",
-   "estado": "nuevo",
-   "clase": "revisar",
-   "prioridad": 3,
-   "tipo": "ley",
-   "titulo": "SENAE-SENAE-2026-0094-RE Se expide el Código de Ética Institucional",
-   "numero": "SENAE-SENAE-2026-0094-RE",
-   "organismo": "SERVICIO NACIONAL DE ADUANA DEL ECUADOR",
-   "fecha": "2026-12-23",
-   "areas": [],
-   "afecta": [],
-   "motivo": "ley o decreto cuyo título no revela la materia",
-   "url": "https://www.registroficial.gob.ec/cuarto-suplemento-no-435/",
-   "fuentes": [
-    "ec_registro"
-   ],
-   "detectado": "2026-12-26"
-  },
-  {
    "id": "ec-25317ff6db",
    "cc": "ec",
    "estado": "nuevo",
@@ -1010,26 +924,6 @@
    "afecta": [],
    "motivo": "materia en el título",
    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807813&fecha=16/12/2026",
-   "fuentes": [
-    "mx_dof"
-   ],
-   "detectado": "2026-12-26"
-  },
-  {
-   "id": "mx-e3d1e9c399",
-   "cc": "mx",
-   "estado": "nuevo",
-   "clase": "revisar",
-   "prioridad": 3,
-   "tipo": "ley",
-   "titulo": "Aviso por el que se dan a conocer las páginas electrónicas en las que puede ser consultado el Código de Conducta del Fideicomiso para la Cineteca Nacional (FICINE).",
-   "numero": "",
-   "organismo": "SECRETARIA DE CULTURA",
-   "fecha": "2026-12-16",
-   "areas": [],
-   "afecta": [],
-   "motivo": "ley o decreto cuyo título no revela la materia",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807814&fecha=16/12/2026",
    "fuentes": [
     "mx_dof"
    ],
@@ -1189,26 +1083,6 @@
    "detectado": "2026-12-26"
   },
   {
-   "id": "mx-8875ce1817",
-   "cc": "mx",
-   "estado": "nuevo",
-   "clase": "revisar",
-   "prioridad": 3,
-   "tipo": "ley",
-   "titulo": "Aviso mediante el cual se da a conocer el Código de Conducta de la Procuraduría Federal del Consumidor.",
-   "numero": "",
-   "organismo": "PROCURADURIA FEDERAL DEL CONSUMIDOR",
-   "fecha": "2026-12-17",
-   "areas": [],
-   "afecta": [],
-   "motivo": "ley o decreto cuyo título no revela la materia",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5807974&fecha=17/12/2026",
-   "fuentes": [
-    "mx_dof"
-   ],
-   "detectado": "2026-12-26"
-  },
-  {
    "id": "mx-965cc99395",
    "cc": "mx",
    "estado": "nuevo",
@@ -1299,29 +1173,6 @@
    "detectado": "2026-12-26"
   },
   {
-   "id": "mx-4f56bfb1ac",
-   "cc": "mx",
-   "estado": "nuevo",
-   "clase": "candidato",
-   "prioridad": 2,
-   "tipo": "otro",
-   "titulo": "Calendario del Presupuesto de Egresos para el ejercicio fiscal 2027 de la Agencia de Transformación Digital y Telecomunicaciones (ATDT).",
-   "numero": "",
-   "organismo": "AGENCIA DE TRANSFORMACION DIGITAL Y TELECOMUNICACIONES",
-   "fecha": "2026-12-18",
-   "areas": [
-    "telecom",
-    "identidad-digital"
-   ],
-   "afecta": [],
-   "motivo": "materia en el título",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808234&fecha=18/12/2026",
-   "fuentes": [
-    "mx_dof"
-   ],
-   "detectado": "2026-12-26"
-  },
-  {
    "id": "mx-5ba2eb90d5",
    "cc": "mx",
    "estado": "nuevo",
@@ -1338,28 +1189,6 @@
    "afecta": [],
    "motivo": "norma de un regulador de la materia",
    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808140&fecha=18/12/2026",
-   "fuentes": [
-    "mx_dof"
-   ],
-   "detectado": "2026-12-26"
-  },
-  {
-   "id": "mx-6b9637fda2",
-   "cc": "mx",
-   "estado": "nuevo",
-   "clase": "candidato",
-   "prioridad": 1,
-   "tipo": "acuerdo",
-   "titulo": "Acuerdo mediante el cual el Pleno de la Comisión Reguladora de Telecomunicaciones aprueba los días que serán considerados como inhábiles, así como los días en los que se suspenderá la atención al público en general de los actos, trámites y procedimientos administrativos, tramitados ante la Comisión Reguladora de Telecomunicaciones en diciembre de 2026 y en el año 2027.",
-   "numero": "",
-   "organismo": "COMISION REGULADORA DE TELECOMUNICACIONES",
-   "fecha": "2026-12-18",
-   "areas": [
-    "telecom"
-   ],
-   "afecta": [],
-   "motivo": "materia en el título",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808236&fecha=18/12/2026",
    "fuentes": [
     "mx_dof"
    ],
@@ -1402,86 +1231,6 @@
    "afecta": [],
    "motivo": "ley o decreto cuyo título no revela la materia",
    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808134&fecha=18/12/2026",
-   "fuentes": [
-    "mx_dof"
-   ],
-   "detectado": "2026-12-26"
-  },
-  {
-   "id": "mx-482d215eef",
-   "cc": "mx",
-   "estado": "nuevo",
-   "clase": "revisar",
-   "prioridad": 3,
-   "tipo": "ley",
-   "titulo": "Aviso por el que se da a conocer el Código de Conducta de la Administración del Sistema Portuario Nacional Lázaro Cárdenas, S.A. de C.V.",
-   "numero": "",
-   "organismo": "SECRETARIA DE MARINA",
-   "fecha": "2026-12-21",
-   "areas": [],
-   "afecta": [],
-   "motivo": "ley o decreto cuyo título no revela la materia",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808285&fecha=21/12/2026",
-   "fuentes": [
-    "mx_dof"
-   ],
-   "detectado": "2026-12-26"
-  },
-  {
-   "id": "mx-51b85e6e94",
-   "cc": "mx",
-   "estado": "nuevo",
-   "clase": "revisar",
-   "prioridad": 3,
-   "tipo": "ley",
-   "titulo": "Aviso mediante el cual se da a conocer el Código de Conducta del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.",
-   "numero": "",
-   "organismo": "INSTITUTO DE SEGURIDAD SOCIAL PARA LAS FUERZAS ARMADAS MEXICANAS",
-   "fecha": "2026-12-21",
-   "areas": [],
-   "afecta": [],
-   "motivo": "ley o decreto cuyo título no revela la materia",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808305&fecha=21/12/2026",
-   "fuentes": [
-    "mx_dof"
-   ],
-   "detectado": "2026-12-26"
-  },
-  {
-   "id": "mx-2d8e8ca4ef",
-   "cc": "mx",
-   "estado": "nuevo",
-   "clase": "revisar",
-   "prioridad": 3,
-   "tipo": "ley",
-   "titulo": "Código de Conducta de la Secretaría de Agricultura y Desarrollo Rural.",
-   "numero": "",
-   "organismo": "SECRETARIA DE AGRICULTURA Y DESARROLLO RURAL",
-   "fecha": "2026-12-22",
-   "areas": [],
-   "afecta": [],
-   "motivo": "ley o decreto cuyo título no revela la materia",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808632&fecha=22/12/2026",
-   "fuentes": [
-    "mx_dof"
-   ],
-   "detectado": "2026-12-26"
-  },
-  {
-   "id": "mx-6ddd1d6cab",
-   "cc": "mx",
-   "estado": "nuevo",
-   "clase": "revisar",
-   "prioridad": 3,
-   "tipo": "ley",
-   "titulo": "Aviso por el que se da a conocer la página electrónica en la que puede ser consultado por el público en general el Código de Conducta de la Consejería Jurídica del Ejecutivo Federal.",
-   "numero": "",
-   "organismo": "CONSEJERIA JURIDICA DEL EJECUTIVO FEDERAL",
-   "fecha": "2026-12-22",
-   "areas": [],
-   "afecta": [],
-   "motivo": "ley o decreto cuyo título no revela la materia",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808649&fecha=22/12/2026",
    "fuentes": [
     "mx_dof"
    ],
@@ -1618,26 +1367,6 @@
    "detectado": "2026-12-26"
   },
   {
-   "id": "mx-8bb1fc5a5f",
-   "cc": "mx",
-   "estado": "nuevo",
-   "clase": "revisar",
-   "prioridad": 3,
-   "tipo": "ley",
-   "titulo": "Código de Conducta de las Personas Servidoras Públicas del Instituto para la Protección al Ahorro Bancario.",
-   "numero": "",
-   "organismo": "INSTITUTO PARA LA PROTECCION AL AHORRO BANCARIO",
-   "fecha": "2026-12-23",
-   "areas": [],
-   "afecta": [],
-   "motivo": "ley o decreto cuyo título no revela la materia",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808832&fecha=23/12/2026",
-   "fuentes": [
-    "mx_dof"
-   ],
-   "detectado": "2026-12-26"
-  },
-  {
    "id": "mx-a1b3662b63",
    "cc": "mx",
    "estado": "nuevo",
@@ -1698,26 +1427,6 @@
    ],
    "motivo": "menciona una norma con ficha",
    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808800&fecha=23/12/2026",
-   "fuentes": [
-    "mx_dof"
-   ],
-   "detectado": "2026-12-26"
-  },
-  {
-   "id": "mx-3eb8cc4b72",
-   "cc": "mx",
-   "estado": "nuevo",
-   "clase": "revisar",
-   "prioridad": 3,
-   "tipo": "ley",
-   "titulo": "Código de Conducta de Financiera para el Bienestar.",
-   "numero": "",
-   "organismo": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
-   "fecha": "2026-12-24",
-   "areas": [],
-   "afecta": [],
-   "motivo": "ley o decreto cuyo título no revela la materia",
-   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808909&fecha=24/12/2026",
    "fuentes": [
     "mx_dof"
    ],
