@@ -16,5 +16,4 @@
 
 ## Alertas
 
-- Cámara de Diputados de Brasil, proyectos aprobados en votación: no se pudo leer desde el 2026-12-26 (URLError(TimeoutError('timed out')))
 - Ley 21.719 (Chile): figura con vigencia diferida, pero su fecha (2026-12-01) ya pasó [cl-21719]

@@ -11,8 +11,8 @@
   "br_movimientos": {
    "leido_hasta": "2026-12-26",
    "items": 0,
-   "error": "URLError(TimeoutError('timed out'))",
-   "error_desde": "2026-12-26"
+   "error": "",
+   "error_desde": ""
   }
  },
  "corridas": [
@@ -31,6 +31,16 @@
    "paginas": 0,
    "fuentes_ok": 0,
    "fuentes_mal": 1,
+   "leidos": 0,
+   "nuevos": 0,
+   "seguimiento": 0,
+   "descartados": 0
+  },
+  {
+   "fecha": "2026-12-26",
+   "paginas": 1,
+   "fuentes_ok": 1,
+   "fuentes_mal": 0,
    "leidos": 0,
    "nuevos": 0,
    "seguimiento": 0,
