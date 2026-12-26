@@ -29,6 +29,7 @@ const LEGAL_FORCE: Record<Status, string> = {
   "aprobado-pendiente-promulgacion": "https://schema.org/NotInForce",
   "veto-pendiente": "https://schema.org/NotInForce",
   "proyecto-en-discusion": "https://schema.org/NotInForce",
+  "tramite-concluido": "https://schema.org/NotInForce",
   derogado: "https://schema.org/NotInForce",
 };
 

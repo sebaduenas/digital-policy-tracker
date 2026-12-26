@@ -2503,6 +2503,11 @@
      "ahora": "La propuesta fue presentada de nuevo como PL 025 de 2026 Cámara",
      "antes": "(vacío)",
      "campo": "Continuidad"
+    },
+    {
+     "ahora": "Trámite concluido",
+     "antes": "Proyecto en discusión",
+     "campo": "Estado"
     }
    ],
    "fecha": "2026-12-26"
@@ -2747,6 +2752,11 @@
      "ahora": "\"Ley de Protección de Datos Personales\"",
      "antes": "\"Reforma Integral a la Ley 8968\"",
      "campo": "Título"
+    },
+    {
+     "ahora": "Trámite concluido",
+     "antes": "Proyecto en discusión",
+     "campo": "Estado"
     }
    ],
    "fecha": "2026-12-26"
@@ -2806,6 +2816,11 @@
      "ahora": "2023-07-31",
      "antes": "2023-04-20",
      "campo": "Último movimiento"
+    },
+    {
+     "ahora": "Trámite concluido",
+     "antes": "Proyecto en discusión",
+     "campo": "Estado"
     }
    ],
    "fecha": "2026-12-26"
@@ -3555,6 +3570,11 @@
      "ahora": "Era uno de varios proyectos; el debate sigue en otro de 2026",
      "antes": "Decía que consolidaba todas las iniciativas previas",
      "campo": "Contenido"
+    },
+    {
+     "ahora": "Trámite concluido",
+     "antes": "Proyecto en discusión",
+     "campo": "Estado"
     }
    ],
    "fecha": "2026-12-26"
@@ -3616,6 +3636,11 @@
      "ahora": "2024-02-27",
      "antes": "2024-03-05",
      "campo": "Ingreso"
+    },
+    {
+     "ahora": "Trámite concluido",
+     "antes": "Proyecto en discusión",
+     "campo": "Estado"
     }
    ],
    "fecha": "2026-12-26"
