@@ -1,0 +1,1440 @@
+[
+  {
+    "slug": "ar/ley-27847-super-rigi",
+    "etapa": "aprobado",
+    "etapaLocal": "Sancionado, pendiente de promulgación",
+    "camaraActual": "Poder Ejecutivo Nacional",
+    "ingreso": {
+      "fecha": "2026-05-26",
+      "fuente": "https://www.parlamentario.com/2026/05/26/el-gobierno-envio-al-congreso-el-super-rigi-un-nuevo-esquema-de-incentivos-para-megainversiones-en-industrias-del-futuro/",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-12-22",
+      "que": "Diputados aceptó los cambios del Senado y quedó sancionada como Ley 27.847",
+      "fuente": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/6.26/CD/PL",
+      "fuenteTipo": "oficial"
+    },
+    "proximo": {
+      "que": "Vence el plazo de diez días útiles del Poder Ejecutivo para promulgar o vetar",
+      "fuente": "https://www.argentina.gob.ar/normativa/nacional/ley-24430-804/texto"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló promulgación ni publicación al 26-dic-2026. No se conoce la fecha en que el Ejecutivo recibió la ley, por eso el vencimiento va sin fecha. El ingreso es la fecha de la nota de prensa sobre el envío a Diputados."
+  },
+  {
+    "slug": "ar/proyecto-1751-d-2026-datos-personales",
+    "etapa": "ingreso",
+    "etapaLocal": "Ingresado en la Cámara de Diputados",
+    "camaraActual": "Cámara de Diputados",
+    "ingreso": {
+      "fecha": "2026-01-01",
+      "precision": "anio",
+      "fuente": "https://iapp.org/news/a/se-impulsa-un-nuevo-proyecto-de-reforma-del-r-gimen-de-protecci-n-de-datos-en-argentina",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-01-01",
+      "precision": "anio",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://iapp.org/news/a/se-impulsa-un-nuevo-proyecto-de-reforma-del-r-gimen-de-protecci-n-de-datos-en-argentina",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Día de ingreso, giro a comisiones y dictamen: la página del expediente en Diputados no admite lectura. Solo consta que ingresó en 2026, antes del 2 de junio."
+  },
+  {
+    "slug": "ar/proyecto-2130-d-2025-inteligencia-artificial",
+    "etapa": "comision",
+    "etapaLocal": "Dictamen de la Comisión de Ciencia, sin llegar al recinto",
+    "camaraActual": "Cámara de Diputados",
+    "ingreso": {
+      "fecha": "2025-01-01",
+      "precision": "anio",
+      "fuente": "https://www.parlamentario.com/2025/05/09/gollan-propone-la-creacion-de-un-amplio-marco-normativo-de-la-ia/",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2025-11-11",
+      "que": "La Comisión de Ciencia firmó dictamen de mayoría; faltaban otras comisiones",
+      "fuente": "https://www.parlamentario.com/2025/11/11/con-rechazo-del-oficialismo-avanzo-un-proyecto-sobre-marco-regulatorio-de-la-ia/",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Día de ingreso (consta presentado al 9-may-2025). Si el dictamen cayó con la renovación de la Cámara en diciembre de 2025: la prensa lo anticipó, sin acto oficial hallado. Por esa duda se usa la etapa comisión."
+  },
+  {
+    "slug": "ar/proyecto-3397-d-2026-datos-personales",
+    "etapa": "ingreso",
+    "etapaLocal": "Ingresado en la Cámara de Diputados",
+    "camaraActual": "Cámara de Diputados",
+    "ingreso": {
+      "fecha": "2026-07-16",
+      "fuente": "https://digitalpolicyalert.org/event/42320-chamber-of-deputies-introduced-personal-data-protection-law-bill-no-3397-d-2026-including-data-protection-regulation",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-07-16",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://digitalpolicyalert.org/event/42320-chamber-of-deputies-introduced-personal-data-protection-law-bill-no-3397-d-2026-including-data-protection-regulation",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Giro a comisiones y dictamen: la página del expediente en Diputados no se dejó leer."
+  },
+  {
+    "slug": "ar/proyecto-pe-193-26-sociedades-automatizadas",
+    "etapa": "comision",
+    "etapaLocal": "En la Comisión de Legislación General, sin dictamen",
+    "camaraActual": "Senado de la Nación",
+    "ingreso": {
+      "fecha": "2026-06-01",
+      "fuente": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/193.26/PE/PL",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-08-26",
+      "que": "La Comisión de Legislación General lo trató en reunión",
+      "fuente": "https://www.senado.gob.ar/micrositios/nota/24242/noticias",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La reunión del 26-ago-2026 consta en la ficha como fuente oficial leída; hoy no se pudo releer. El expediente, leído hoy, no registra egreso de comisión ni dictamen."
+  },
+  {
+    "slug": "ar/proyecto-pe-367-26-acuerdo-estados-unidos",
+    "etapa": "informe",
+    "etapaLocal": "Con dictamen (Orden del Día 576/26), pendiente del recinto",
+    "camaraActual": "Senado de la Nación",
+    "ingreso": {
+      "fecha": "2026-12-01",
+      "fuente": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/367.26/PE/PL",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-22",
+      "que": "El Senado postergó la sesión por falta de quórum; el acuerdo no se votó",
+      "fuente": "https://www.lanacion.com.ar/politica/el-gobierno-debio-postergar-en-el-senado-el-tratamiento-del-acuerdo-entre-la-argentina-y-estados-nid22122026/",
+      "fuenteTipo": "secundaria"
+    },
+    "proximo": {
+      "que": "Nueva convocatoria a sesiones extraordinarias prevista para febrero",
+      "fecha": "2027-02-01",
+      "precision": "mes",
+      "fuente": "https://www.lanacion.com.ar/politica/el-gobierno-debio-postergar-en-el-senado-el-tratamiento-del-acuerdo-entre-la-argentina-y-estados-nid22122026/"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El día de la nueva sesión no está fijado. El expediente oficial muestra el dictamen como pendiente y no registra la sesión caída."
+  },
+  {
+    "slug": "ar/proyecto-s-2044-26-juego-ilegal",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Aprobado por ambas cámaras con textos distintos",
+    "camaraActual": "Senado de la Nación",
+    "ingreso": {
+      "fecha": "2026-11-25",
+      "fuente": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2044.26/S/PL",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-23",
+      "que": "Nueva entrada en el Senado, un día después de que Diputados lo modificó",
+      "fuente": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2044.26/S/PL",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El expediente registra una entrada del 23-dic-2026 sin explicar su motivo; se interpreta como el regreso desde Diputados. No hay fecha para la votación final del Senado."
+  },
+  {
+    "slug": "bo/anteproyecto-ley-proteccion-datos-personales",
+    "etapa": "sin-ingreso",
+    "etapaLocal": "Anteproyecto del Ejecutivo",
+    "verificado": "2026-12-26",
+    "noConfirmado": "No consta su ingreso a la Asamblea ni un trámite fechable. La Vicepresidencia anunció en diciembre de 2026 otro proyecto, sobre datos e inteligencia artificial, también sin presentar. El PL 538/2025-2026 es un proyecto distinto."
+  },
+  {
+    "slug": "bo/proyecto-ley-066-acceso-informacion-publica",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "En revisión, Comisión de Constitución de Diputados",
+    "camaraActual": "Cámara de Diputados",
+    "movimiento": {
+      "fecha": "2026-08-27",
+      "que": "El Senado lo aprobó y pasó a la Cámara de Diputados",
+      "fuente": "https://correodelsur.com/sociedad/20261210/senadora-chapeton-ley-de-acceso-a-la-informacion-nacio-del-pulso-de-la-calle.html",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Fecha de presentación en el Senado. La lista oficial de Diputados lo muestra en revisión, sin fechas ni informe. Al 10-dic-2026 la prensa lo situaba en la Comisión de Constitución."
+  },
+  {
+    "slug": "bo/proyecto-ley-178-inteligencia-artificial",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Proyecto de ley en revisión",
+    "camaraActual": "Cámara de Diputados",
+    "movimiento": {
+      "fecha": "2025-10-22",
+      "que": "El Senado lo aprobó y lo remitió a la Cámara de Diputados",
+      "fuente": "https://correodelsur.com/politica/20251023/senado-aprueba-proyecto-de-ley-para-regular-el-uso-de-inteligencia-artificial-en-bolivia.html",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Fecha de presentación: el 1-abr-2025 de la ficha no se confirmó y el nombre del archivo del Senado sugiere febrero de 2025. La lista oficial de Diputados lo mantiene en revisión, sin informe de comisión."
+  },
+  {
+    "slug": "bo/proyecto-ley-estrategia-nacional-ciberseguridad",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Remitido a Diputados en 2017, sin trámite activo",
+    "camaraActual": "Cámara de Diputados",
+    "movimiento": {
+      "fecha": "2017-01-12",
+      "que": "El Senado lo aprobó y lo remitió a la Cámara de Diputados",
+      "fuente": "https://web.senado.gob.bo/prensa/noticias/aprueban-pl-que-declara-prioridad-nacional-la-elaboraci%C3%B3n-e-implementaci%C3%B3n-de-la",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La aprobación del Senado del 12-ene-2017 viene de la ficha: la nota del Senado no se dejó leer y no se halló otra fuente. No figura entre los proyectos en revisión de Diputados. No hay acto de archivo publicado, por eso no se marca archivado."
+  },
+  {
+    "slug": "br/pl-2331-2022-streaming",
+    "etapa": "aprobado",
+    "etapaLocal": "Remitido a sanción presidencial",
+    "camaraActual": "Presidencia de la República",
+    "ingreso": {
+      "fecha": "2022-08-23",
+      "fuente": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154545",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-15",
+      "que": "El Senado lo envió a sanción presidencial",
+      "fuente": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663",
+      "fuenteTipo": "oficial"
+    },
+    "proximo": {
+      "que": "Vence el plazo de sanción o veto",
+      "fecha": "2027-01-06",
+      "fuente": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló sanción ni veto en las búsquedas del 26-dic-2026."
+  },
+  {
+    "slug": "br/pl-2338-marco-da-ia",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "En urgencia, espera votación en el Plenario",
+    "camaraActual": "Câmara dos Deputados",
+    "ingreso": {
+      "fecha": "2023-05-03",
+      "fuente": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-2338-2023",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-21",
+      "que": "La Cámara aplazó la votación en el Plenario",
+      "fuente": "https://www.camara.leg.br/radio/programas/a-voz-do-brasil/1332068-deputados-adiam-regulamentacao-da-inteligencia-artificial-para-fevereiro",
+      "fuenteTipo": "oficial"
+    },
+    "proximo": {
+      "que": "Votación prevista en el Plenario de la Cámara",
+      "fecha": "2027-02-01",
+      "precision": "mes",
+      "fuente": "https://www.camara.leg.br/radio/programas/a-voz-do-brasil/1332068-deputados-adiam-regulamentacao-da-inteligencia-artificial-para-fevereiro"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El día de la votación en febrero no está fijado."
+  },
+  {
+    "slug": "br/pl-2338-marco-ia",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "En urgencia, espera votación en el Plenario",
+    "camaraActual": "Câmara dos Deputados",
+    "ingreso": {
+      "fecha": "2023-05-03",
+      "fuente": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-2338-2023",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-21",
+      "que": "La Cámara aplazó la votación en el Plenario",
+      "fuente": "https://www.camara.leg.br/radio/programas/a-voz-do-brasil/1332068-deputados-adiam-regulamentacao-da-inteligencia-artificial-para-fevereiro",
+      "fuenteTipo": "oficial"
+    },
+    "proximo": {
+      "que": "Votación prevista en el Plenario de la Cámara",
+      "fecha": "2027-02-01",
+      "precision": "mes",
+      "fuente": "https://www.camara.leg.br/radio/programas/a-voz-do-brasil/1332068-deputados-adiam-regulamentacao-da-inteligencia-artificial-para-fevereiro"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El día de la votación en febrero no está fijado."
+  },
+  {
+    "slug": "br/pl-2630-fake-news",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Listo para la pauta del Plenario",
+    "camaraActual": "Câmara dos Deputados",
+    "ingreso": {
+      "fecha": "2020-05-13",
+      "fuente": "https://www25.senado.leg.br/web/atividade/materias/-/materia/141944",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2024-04-24",
+      "que": "Se presentó un pedido para unirle el PL 847/2019",
+      "fuente": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26"
+  },
+  {
+    "slug": "br/pl-4675-2025-mercados-digitais",
+    "etapa": "aprobado",
+    "etapaLocal": "Remitido a sanción presidencial",
+    "camaraActual": "Presidencia de la República",
+    "ingreso": {
+      "fecha": "2025-09-18",
+      "fuente": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4675-2025",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-18",
+      "que": "La Casa Civil recibió el texto para sanción presidencial",
+      "fuente": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4675-2025",
+      "fuenteTipo": "oficial"
+    },
+    "proximo": {
+      "que": "Vence el plazo de sanción o veto",
+      "fecha": "2027-01-11",
+      "fuente": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4675-2025"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló sanción ni veto en las búsquedas del 26-dic-2026."
+  },
+  {
+    "slug": "br/pl-4752-2025-marco-ciberseguridad",
+    "etapa": "comision",
+    "etapaLocal": "En la Comisión de Ciencia y Tecnología, con relator",
+    "camaraActual": "Senado Federal",
+    "ingreso": {
+      "fecha": "2025-09-24",
+      "fuente": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170613",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-09-04",
+      "que": "Se recibieron tres enmiendas y pasaron al relator, senador Jorge Seif",
+      "fuente": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170613",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26"
+  },
+  {
+    "slug": "br/pl-4932-2023-segregacion-criptoactivos",
+    "etapa": "aprobado",
+    "etapaLocal": "Remitido a sanción presidencial",
+    "camaraActual": "Presidencia de la República",
+    "ingreso": {
+      "fecha": "2023-10-10",
+      "fuente": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4932-2023",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-18",
+      "que": "La Casa Civil recibió el texto para sanción presidencial",
+      "fuente": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4932-2023",
+      "fuenteTipo": "oficial"
+    },
+    "proximo": {
+      "que": "Vence el plazo de sanción o veto",
+      "fecha": "2027-01-11",
+      "fuente": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4932-2023",
+      "calculada": true
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La página oficial no indica el plazo de sanción. No se halló sanción ni veto en las búsquedas del 26-dic-2026."
+  },
+  {
+    "slug": "cl/proyecto-direcciones-ip-boletin-16858",
+    "etapa": "informe",
+    "etapaLocal": "Primer trámite, aprobado en general y de vuelta en comisión",
+    "camaraActual": "Cámara de Diputadas y Diputados",
+    "ingreso": {
+      "fecha": "2024-05-14",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=17466&prmBOLETIN=16858-15",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-21",
+      "que": "El Ejecutivo renovó la urgencia simple",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=17466&prmBOLETIN=16858-15",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26"
+  },
+  {
+    "slug": "cl/proyecto-entornos-digitales-menores-boletin-18224",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Segundo trámite constitucional",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2026-04-27",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18893",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-21",
+      "que": "El Ejecutivo hizo presente la urgencia simple",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18893",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Avance en comisiones del Senado: senado.cl no se dejó leer."
+  },
+  {
+    "slug": "cl/proyecto-entornos-digitales-menores-boletin-18224-18",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Segundo trámite constitucional",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2026-04-27",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18893",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-21",
+      "que": "El Ejecutivo hizo presente la urgencia simple",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18893",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Avance en comisiones del Senado: senado.cl no se dejó leer."
+  },
+  {
+    "slug": "cl/proyecto-firma-electronica-boletin-18286",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Segundo trámite constitucional",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2026-06-02",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18962",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-21",
+      "que": "El Ejecutivo renovó la urgencia suma",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18962",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Avance en comisiones del Senado: senado.cl no se dejó leer."
+  },
+  {
+    "slug": "cl/proyecto-ia-boletin-16821",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Segundo trámite constitucional, aprobado en general",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2024-05-07",
+      "fuente": "https://www.camara.cl/legislacion/proyectosdeley/tramitacion.aspx?prmID=17429&prmBOLETIN=16821-19",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-22",
+      "que": "La Sala del Senado lo aprobó en general",
+      "fuente": "https://www.latercera.com/nacional/noticia/senado-da-luz-verde-a-proyecto-de-inteligencia-artificial-tras-cambios-sustanciales-del-gobierno-al-texto-aprobado-por-la-camara/",
+      "fuenteTipo": "secundaria"
+    },
+    "proximo": {
+      "que": "Vence el plazo de indicaciones",
+      "fecha": "2027-01-08",
+      "fuente": "https://www.latercera.com/nacional/noticia/senado-da-luz-verde-a-proyecto-de-inteligencia-artificial-tras-cambios-sustanciales-del-gobierno-al-texto-aprobado-por-la-camara/"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La votación y el plazo vienen de prensa: senado.cl no se dejó leer y la ficha de la Cámara llega hasta la urgencia del 16-dic-2026."
+  },
+  {
+    "slug": "cl/proyecto-imitaciones-digitales-ia-boletin-17795",
+    "etapa": "informe",
+    "etapaLocal": "Primer trámite, segundo informe de comisión",
+    "camaraActual": "Cámara de Diputadas y Diputados",
+    "ingreso": {
+      "fecha": "2025-08-21",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18447&prmBOLETIN=17795-19",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-22",
+      "que": "Se ingresó el segundo informe de la Comisión de Futuro",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18447&prmBOLETIN=17795-19",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Sin fecha para la votación en particular. El resumen de la Sala del 24-dic-2026 no lo menciona entre lo votado esa semana."
+  },
+  {
+    "slug": "cl/proyecto-imitaciones-digitales-ia-boletin-17795-19",
+    "etapa": "informe",
+    "etapaLocal": "Primer trámite, segundo informe de comisión",
+    "camaraActual": "Cámara de Diputadas y Diputados",
+    "ingreso": {
+      "fecha": "2025-08-21",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18447&prmBOLETIN=17795-19",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-22",
+      "que": "Se ingresó el segundo informe de la Comisión de Futuro",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18447&prmBOLETIN=17795-19",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Sin fecha para la votación en particular. El resumen de la Sala del 24-dic-2026 no lo menciona entre lo votado esa semana."
+  },
+  {
+    "slug": "cl/proyecto-ley-ia-boletin-16821-19",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Segundo trámite constitucional, aprobado en general",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2024-05-07",
+      "fuente": "https://www.camara.cl/legislacion/proyectosdeley/tramitacion.aspx?prmID=17429&prmBOLETIN=16821-19",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-22",
+      "que": "La Sala del Senado lo aprobó en general",
+      "fuente": "https://www.latercera.com/nacional/noticia/senado-da-luz-verde-a-proyecto-de-inteligencia-artificial-tras-cambios-sustanciales-del-gobierno-al-texto-aprobado-por-la-camara/",
+      "fuenteTipo": "secundaria"
+    },
+    "proximo": {
+      "que": "Vence el plazo de indicaciones",
+      "fecha": "2027-01-08",
+      "fuente": "https://www.latercera.com/nacional/noticia/senado-da-luz-verde-a-proyecto-de-inteligencia-artificial-tras-cambios-sustanciales-del-gobierno-al-texto-aprobado-por-la-camara/"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La votación y el plazo vienen de prensa: senado.cl no se dejó leer y la ficha de la Cámara llega hasta la urgencia del 16-dic-2026."
+  },
+  {
+    "slug": "cl/proyecto-medidas-tecnologicas-proteccion-boletin-14767",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Segundo trámite constitucional, con informe de comisión",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2021-12-22",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=15262&prmBOLETIN=14767-03",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-21",
+      "que": "El Ejecutivo renovó la urgencia suma",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=15262&prmBOLETIN=14767-03",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Fecha de votación en la Sala del Senado."
+  },
+  {
+    "slug": "cl/proyecto-redes-sociales-menores-boletin-18277",
+    "etapa": "ingreso",
+    "etapaLocal": "Primer trámite constitucional",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2026-05-20",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18954&prmBOLETIN=18277-04",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-05-20",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18954&prmBOLETIN=18277-04",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La ficha de la Cámara solo muestra el ingreso. El expediente del Senado no se dejó leer, así que podría faltar algún trámite de comisión."
+  },
+  {
+    "slug": "cl/proyecto-redes-sociales-menores-boletin-18277-04",
+    "etapa": "ingreso",
+    "etapaLocal": "Primer trámite constitucional",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2026-05-20",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18954&prmBOLETIN=18277-04",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-05-20",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18954&prmBOLETIN=18277-04",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La ficha de la Cámara solo muestra el ingreso. El expediente del Senado no se dejó leer, así que podría faltar algún trámite de comisión."
+  },
+  {
+    "slug": "cl/proyecto-sello-distintivo-ia-boletin-17810",
+    "etapa": "ingreso",
+    "etapaLocal": "Primer trámite constitucional",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2025-09-02",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18461&prmBOLETIN=17810-19",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2025-09-02",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18461&prmBOLETIN=17810-19",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La ficha de la Cámara solo muestra el ingreso. El expediente del Senado no se dejó leer, así que podría faltar algún trámite de comisión."
+  },
+  {
+    "slug": "cl/proyecto-sello-distintivo-ia-boletin-17810-19",
+    "etapa": "ingreso",
+    "etapaLocal": "Primer trámite constitucional",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2025-09-02",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18461&prmBOLETIN=17810-19",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2025-09-02",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18461&prmBOLETIN=17810-19",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La ficha de la Cámara solo muestra el ingreso. El expediente del Senado no se dejó leer, así que podría faltar algún trámite de comisión."
+  },
+  {
+    "slug": "cl/proyecto-sello-rastreable-ia-boletin-17618",
+    "etapa": "ingreso",
+    "etapaLocal": "Primer trámite constitucional",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2025-06-17",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18265",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2025-06-17",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18265",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La ficha de la Cámara solo muestra el ingreso. El expediente del Senado no se dejó leer, así que podría faltar algún trámite de comisión."
+  },
+  {
+    "slug": "cl/proyecto-sello-rastreable-ia-boletin-17618-19",
+    "etapa": "ingreso",
+    "etapaLocal": "Primer trámite constitucional",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2025-06-17",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18265",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2025-06-17",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18265",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La ficha de la Cámara solo muestra el ingreso. El expediente del Senado no se dejó leer, así que podría faltar algún trámite de comisión."
+  },
+  {
+    "slug": "co/proyecto-ley-025-2026-ia",
+    "etapa": "informe",
+    "etapaLocal": "Ponencia positiva para primer debate",
+    "camaraActual": "Cámara de Representantes",
+    "ingreso": {
+      "fecha": "2026-07-21",
+      "fuente": "https://www.camara.gov.co/inteligencia-artificial-2/",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-10-01",
+      "que": "Publicación de la ponencia positiva para primer debate en la Gaceta 1445",
+      "fuente": "https://www.redjurista.com/Compilaciones2018/gacetasCongreso/2026/gc_1445_2026.pdf",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La página de la Cámara, actualizada el 17-dic-2026, lo muestra en trámite en comisión y sin texto aprobado. No indica fecha de votación."
+  },
+  {
+    "slug": "co/proyecto-ley-043-2025-ia",
+    "etapa": "archivado",
+    "etapaLocal": "Archivado (art. 190 de la Ley 5 de 1992)",
+    "camaraActual": "Cámara de Representantes y Senado de la República",
+    "ingreso": {
+      "fecha": "2025-07-28",
+      "fuente": "https://www.camara.gov.co/wp-content/uploads/2025/12/proyectos-ley/publicaciones/proyecto-35981/PPDSC-PL-043-25S-324-25C-INTELIGENCIA-ARTIFICIAL-SC.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La Cámara lo muestra archivado, sin decir el día. Su página se actualizó por última vez el 1-jul-2026. Esa misma página da otras fechas de radicación (29-oct-2025 en Senado y 10-sep-2025 en Cámara); se mantiene la de la ficha, que cita el texto radicado."
+  },
+  {
+    "slug": "co/proyecto-ley-043-ia",
+    "etapa": "archivado",
+    "etapaLocal": "Archivado (art. 190 de la Ley 5 de 1992)",
+    "camaraActual": "Cámara de Representantes y Senado de la República",
+    "ingreso": {
+      "fecha": "2025-07-28",
+      "fuente": "https://www.camara.gov.co/wp-content/uploads/2025/12/proyectos-ley/publicaciones/proyecto-35981/PPDSC-PL-043-25S-324-25C-INTELIGENCIA-ARTIFICIAL-SC.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La Cámara lo muestra archivado, sin decir el día. Su página se actualizó por última vez el 1-jul-2026. Esa misma página da otras fechas de radicación (29-oct-2025 en Senado y 10-sep-2025 en Cámara); se mantiene la de la ficha, que cita el texto radicado."
+  },
+  {
+    "slug": "co/proyecto-ley-047-2024-semiconductores",
+    "etapa": "aprobado",
+    "etapaLocal": "Pendiente de sanción presidencial",
+    "camaraActual": "Presidencia de la República",
+    "ingreso": {
+      "fecha": "2024-07-26",
+      "fuente": "https://www.camara.gov.co/fomento-industria-electronica-y-semiconductores-041/",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-06-23",
+      "que": "El Senado informó que terminó sus debates y que espera la firma presidencial",
+      "fuente": "https://www.senado.gov.co/index.php/component/content/article/13-senadores/7431-colombia-entrara-a-la-industria-global-de-microchips-gracias-a-ley-de-la-senadora-ana-maria-castaneda",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló sanción, objeción ni número de ley. La Cámara lo aprobó el 10-jun-2026 y el informe de conciliación es del 12-jun-2026; no se halló el día en que se votó la conciliación."
+  },
+  {
+    "slug": "co/proyecto-ley-083-2026-redes-sociales-menores",
+    "etapa": "informe",
+    "etapaLocal": "Ponencia positiva para primer debate",
+    "camaraActual": "Cámara de Representantes",
+    "ingreso": {
+      "fecha": "2026-07-22",
+      "fuente": "https://www.camara.gov.co/regulacion-de-redes-sociales",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-10-01",
+      "que": "La Cámara publicó la adhesión de un segundo ponente a la ponencia positiva (Gaceta 1436)",
+      "fuente": "https://www.camara.gov.co/regulacion-de-redes-sociales",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La fecha del movimiento es la de la última actualización de la página de la Cámara. No se halló votación en primer debate."
+  },
+  {
+    "slug": "co/proyecto-ley-217-2026-ley-olimpia",
+    "etapa": "informe",
+    "etapaLocal": "Ponencia positiva para primer debate",
+    "camaraActual": "Cámara de Representantes",
+    "ingreso": {
+      "fecha": "2026-07-20",
+      "fuente": "https://apicongresovisible.uniandes.edu.co/uploads/proyecto-ley/15844/1187/26.pdf",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-10-23",
+      "que": "Publicación de la ponencia positiva para primer debate en la Gaceta 1627",
+      "fuente": "https://www.redjurista.com/Compilaciones2018/gacetasCongreso/2026/gc_1627_2026.pdf",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El ingreso es la fecha de la carta de radicación, publicada en la Gaceta 1187; la página de la Cámara dice 13-sep-2026, posterior a esa Gaceta. No se halló votación en comisión. No figura en el orden del día de la Comisión Primera del 25-nov-2026."
+  },
+  {
+    "slug": "co/proyecto-ley-282-2026-reforma-datos",
+    "etapa": "comision",
+    "etapaLocal": "Ponentes designados para primer debate",
+    "camaraActual": "Cámara de Representantes",
+    "ingreso": {
+      "fecha": "2026-08-26",
+      "fuente": "https://www.camara.gov.co/proteccion-de-datos-personales/",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-09-23",
+      "que": "La página de la Cámara registra coordinadores y ponentes para primer debate en la Comisión Primera",
+      "fuente": "https://www.camara.gov.co/proteccion-de-datos-personales/",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La fecha del movimiento es la de la última actualización de la página. No se halló ponencia publicada."
+  },
+  {
+    "slug": "cr/proyecto-23097-reforma-pdp",
+    "etapa": "archivado",
+    "etapaLocal": "Archivado",
+    "camaraActual": "Asamblea Legislativa",
+    "ingreso": {
+      "fecha": "2022-05-09",
+      "fuente": "https://delfino.cr/asamblea/proyecto/23097",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2024-10-17",
+      "que": "Se devolvió al trámite de primer debate, tras aprobarse el 14-oct-2024; luego se archivó",
+      "fuente": "https://delfino.cr/asamblea/proyecto/23097",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Fecha y motivo del archivo. El sistema de la Asamblea no se dejó leer; los datos vienen del seguimiento de Delfino.cr."
+  },
+  {
+    "slug": "cr/proyecto-23736-transporte-plataformas",
+    "etapa": "informe",
+    "etapaLocal": "Dictaminado, en el plenario para primer debate",
+    "camaraActual": "Asamblea Legislativa",
+    "ingreso": {
+      "fecha": "2023-05-03",
+      "fuente": "https://delfino.cr/asamblea/proyecto/23736",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-12-11",
+      "que": "El Gobierno lo volvió a convocar a sesiones extraordinarias, dos días después de retirarlo",
+      "fuente": "https://www.nacion.com/politica/gobierno-vuelve-a-convocar-proyecto-de-ley-que/MR7KT4AHGBB5DNYZCSYIDRPQ2U/story/",
+      "fuenteTipo": "secundaria"
+    },
+    "proximo": {
+      "que": "Terminan las sesiones extraordinarias",
+      "fecha": "2027-01-31",
+      "fuente": "https://delfino.cr/2026/12/uber-celebra-retiro-de-proyecto-para-regular-plataformas-de-transporte-y-pide-ampliar-dialogo"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló votación en plenario al 26-dic-2026. Las fuentes difieren en el día del retiro (9 o 10 de diciembre). El primer dictamen es del 20-mar-2024. El sistema de la Asamblea no se dejó leer; los datos vienen del seguimiento de Delfino.cr."
+  },
+  {
+    "slug": "cr/proyecto-23771-regulacion-ia",
+    "etapa": "informe",
+    "etapaLocal": "Dictamen afirmativo de mayoría",
+    "camaraActual": "Asamblea Legislativa",
+    "ingreso": {
+      "fecha": "2023-05-30",
+      "fuente": "https://delfino.cr/asamblea/proyecto/23771",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2024-09-12",
+      "que": "Dictamen afirmativo de mayoría en la Comisión de Ciencia, Tecnología y Educación",
+      "fuente": "https://delfino.cr/asamblea/proyecto/23771",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El sistema de la Asamblea no se dejó leer; los datos vienen del seguimiento de Delfino.cr."
+  },
+  {
+    "slug": "cr/proyecto-23919-promocion-responsable-ia",
+    "etapa": "informe",
+    "etapaLocal": "Dictamen afirmativo de mayoría",
+    "camaraActual": "Asamblea Legislativa",
+    "ingreso": {
+      "fecha": "2023-09-06",
+      "fuente": "https://delfino.cr/asamblea/proyecto/23919",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2025-03-06",
+      "que": "Dictamen afirmativo de mayoría en la Comisión de Ciencia, Tecnología y Educación",
+      "fuente": "https://delfino.cr/asamblea/proyecto/23919",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El sistema de la Asamblea no se dejó leer; los datos vienen del seguimiento de Delfino.cr."
+  },
+  {
+    "slug": "cr/proyecto-24007-ciberseguridad",
+    "etapa": "archivado",
+    "etapaLocal": "Archivado",
+    "camaraActual": "Asamblea Legislativa",
+    "ingreso": {
+      "fecha": "2022-08-22",
+      "fuente": "https://delfino.cr/asamblea/proyecto/23292",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2023-07-31",
+      "que": "Se recibió el informe de Servicios Técnicos; luego se archivó sin votarse en plenario",
+      "fuente": "https://delfino.cr/asamblea/proyecto/23292",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Fecha y motivo del archivo. El expediente correcto es el 23.292. El sistema de la Asamblea no se dejó leer; los datos vienen del seguimiento de Delfino.cr."
+  },
+  {
+    "slug": "cr/proyecto-24484-implementacion-ia",
+    "etapa": "informe",
+    "etapaLocal": "Dictamen afirmativo unánime",
+    "camaraActual": "Asamblea Legislativa",
+    "ingreso": {
+      "fecha": "2024-08-06",
+      "fuente": "https://delfino.cr/asamblea/proyecto/24484",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2025-10-23",
+      "que": "Dictamen afirmativo unánime en la Comisión de Ciencia, Tecnología y Educación",
+      "fuente": "https://delfino.cr/asamblea/proyecto/24484",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La copia leída de Delfino.cr es del 25-oct-2026. El sistema de la Asamblea no se dejó leer; los datos vienen del seguimiento de Delfino.cr."
+  },
+  {
+    "slug": "cr/proyecto-25336-menores-plataformas-digitales",
+    "etapa": "informe",
+    "etapaLocal": "Dictamen afirmativo unánime",
+    "camaraActual": "Asamblea Legislativa",
+    "ingreso": {
+      "fecha": "2025-12-09",
+      "fuente": "https://delfino.cr/asamblea/proyecto/25336",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-09-01",
+      "que": "Se recibió el informe de Servicios Técnicos, con el proyecto ya dictaminado",
+      "fuente": "https://delfino.cr/asamblea/proyecto/25336",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La copia leída de Delfino.cr es del 24-oct-2026. El sistema de la Asamblea no se dejó leer; los datos vienen del seguimiento de Delfino.cr."
+  },
+  {
+    "slug": "do/proyecto-ley-administracion-digital-2026",
+    "etapa": "ingreso",
+    "etapaLocal": "Depositado en el Senado",
+    "camaraActual": "Senado de la República Dominicana",
+    "ingreso": {
+      "fecha": "2026-12-17",
+      "fuente": "https://eldinero.com.do/?p=392267",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-12-17",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://eldinero.com.do/?p=392267",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La fecha es la de la nota de prensa; el depósito pudo ser ese día o poco antes. No se halló número de iniciativa ni envío a comisión."
+  },
+  {
+    "slug": "do/proyecto-ley-ciberseguridad-2024",
+    "etapa": "informe",
+    "etapaLocal": "Aprobado en primera lectura y devuelto a comisión",
+    "camaraActual": "Cámara de Diputados",
+    "ingreso": {
+      "fecha": "2026-03-18",
+      "fuente": "https://camaradediputados.gob.do/download/1936/2026-plo-ordenes-del-dia-conocidos-por-el-pleno/28859/sesion-50-del-viernes-24-de-julio-de-2026.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-07-24",
+      "que": "Se aprobó en primera lectura y el mismo día volvió a comisión para unirlo con otras iniciativas",
+      "fuente": "https://camaradediputados.gob.do/download/1936/2026-plo-ordenes-del-dia-conocidos-por-el-pleno/28859/sesion-50-del-viernes-24-de-julio-de-2026.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló el trámite posterior: las órdenes del día del 28-oct y 3-nov de 2026 lo mencionan en el buscador, pero no se dejaron leer."
+  },
+  {
+    "slug": "do/proyecto-ley-inteligencia-artificial-2024",
+    "etapa": "comision",
+    "etapaLocal": "En comisión del Senado, con acuerdo de fusión",
+    "camaraActual": "Senado de la República Dominicana",
+    "movimiento": {
+      "fecha": "2026-10-06",
+      "que": "La Comisión de Educación Superior analizó el proyecto de uso ético y seguro de la IA",
+      "fuente": "https://www.senadord.gob.do/comision-de-educacion-superior-del-senado-analiza-proyecto-de-ley-que-regular-el-uso-etico-y-seguro-de-la-inteligencia-artificial/",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La fecha de ingreso de la ficha (26-feb-2025) es del proyecto de Omar Fernández, que caducó en enero de 2026. No se halló la de las iniciativas vigentes, presentadas después."
+  },
+  {
+    "slug": "do/proyecto-ley-proteccion-datos-2026",
+    "etapa": "comision",
+    "etapaLocal": "En la Comisión de Justicia y Derechos Humanos",
+    "camaraActual": "Senado de la República Dominicana",
+    "ingreso": {
+      "fecha": "2026-01-19",
+      "fuente": "https://www.senadord.gob.do/Descargas/1379/orden-del-dia/55456/agenda-ordinaria-00105-plo-24-03-2026-se",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-03-24",
+      "que": "Entró en la agenda del pleno con destino a la Comisión de Justicia y Derechos Humanos",
+      "fuente": "https://www.senadord.gob.do/Descargas/1379/orden-del-dia/55456/agenda-ordinaria-00105-plo-24-03-2026-se",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló ningún movimiento posterior a marzo de 2026 en el sitio del Senado."
+  },
+  {
+    "slug": "ec/proyecto-ley-cedula-digital-2026",
+    "etapa": "informe",
+    "etapaLocal": "Primer debate realizado; en comisión",
+    "camaraActual": "Asamblea Nacional",
+    "movimiento": {
+      "fecha": "2026-11-11",
+      "que": "La Comisión de Justicia recibió aportes de ministerios para las reformas",
+      "fuente": "https://www.asambleanacional.gob.ec/es/noticia/120761-comision-de-justicia-recibe-aportes-para-fortalecer-las",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló el día de presentación; el CAL lo calificó el 6-feb-2026. El primer debate fue el 17-sep-2026, sin votación. No se halló informe para segundo debate."
+  },
+  {
+    "slug": "ec/proyecto-ley-ia-gobernanza-2026",
+    "etapa": "comision",
+    "etapaLocal": "En la Comisión de Educación",
+    "camaraActual": "Asamblea Nacional",
+    "ingreso": {
+      "fecha": "2026-09-01",
+      "fuente": "https://www.asambleanacional.gob.ec/es/node/118939",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-16",
+      "que": "La Comisión de Educación recibió aportes de especialistas sobre el proyecto",
+      "fuente": "https://www.asambleanacional.gob.ec/es/noticia/121140-educacion-recoge-propuestas-para-impulsar-la",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26"
+  },
+  {
+    "slug": "ec/proyecto-ley-menores-redes-sociales-2026",
+    "etapa": "informe",
+    "etapaLocal": "Primer debate iniciado y suspendido",
+    "camaraActual": "Asamblea Nacional",
+    "ingreso": {
+      "fecha": "2025-12-01",
+      "precision": "mes",
+      "fuente": "https://www.asambleanacional.gob.ec/es/node/111910",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-08-13",
+      "que": "El Pleno inició el primer debate y la presidencia lo suspendió",
+      "fuente": "https://www.asambleanacional.gob.ec/es/node/119922",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Consta que se presentó en diciembre de 2025, sin día exacto (la nota oficial es del 31-dic-2025). Que esa iniciativa de Katherine Pacheco sea el texto debatido se infiere por título y materia. La comisión aprobó el informe el 16-may-2026. No se halló la reanudación del debate."
+  },
+  {
+    "slug": "ec/proyecto-ley-organica-ia",
+    "etapa": "archivado",
+    "etapaLocal": "Archivado por el Pleno en primer debate",
+    "camaraActual": "Asamblea Nacional",
+    "ingreso": {
+      "fecha": "2024-06-20",
+      "fuente": "https://www.asambleanacional.gob.ec/es/multimedios-legislativos/97303-proyecto-de-ley-organica-de-regulacion",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-09-15",
+      "que": "El Pleno archivó el proyecto con 88 votos",
+      "fuente": "https://www.asambleanacional.gob.ec/es/noticia/119354-pleno-archiva-proyecto-de-ley-de-inteligencia",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26"
+  },
+  {
+    "slug": "gt/iniciativa-6347-ciberseguridad",
+    "etapa": "ley",
+    "etapaLocal": "Decreto 26-2026, suspendido por la Corte",
+    "camaraActual": "Congreso de la República de Guatemala",
+    "ingreso": {
+      "fecha": "2024-02-27",
+      "fuente": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/ea912-6347.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-11-17",
+      "que": "Se publicó como Decreto 26-2026; la Corte de Constitucionalidad lo suspendió el 16-dic-2026",
+      "fuente": "https://gt.vlex.com/vid/decreto-no-26-2026-1140242638",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El ingreso es la fecha de la carta con que se entregó; el Pleno la conoció el 5-mar-2024. No se sabe cuándo resolverá la Corte el fondo del amparo."
+  },
+  {
+    "slug": "gt/iniciativa-6464-proteccion-datos-derechos-digitales",
+    "etapa": "comision",
+    "etapaLocal": "En comisión, sin dictamen",
+    "camaraActual": "Congreso de la República de Guatemala",
+    "ingreso": {
+      "fecha": "2024-10-29",
+      "fuente": "https://emisorasunidas.com/nacional/2026/07/16/comision-de-asuntos-de-seguridad-analiza-iniciativa-de-ley-de-proteccion-de-datos-personales/",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-07-16",
+      "que": "La Comisión de Asuntos de Seguridad Nacional siguió su estudio y revisó el artículo 18",
+      "fuente": "https://emisorasunidas.com/nacional/2026/07/16/comision-de-asuntos-de-seguridad-analiza-iniciativa-de-ley-de-proteccion-de-datos-personales/",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El sitio del Congreso no se dejó leer. No se halló dictamen ni movimiento posterior a julio de 2026."
+  },
+  {
+    "slug": "gt/iniciativa-6572-proteccion-datos",
+    "etapa": "comision",
+    "etapaLocal": "En comisión, sin dictamen",
+    "camaraActual": "Congreso de la República de Guatemala",
+    "ingreso": {
+      "fecha": "2025-07-08",
+      "fuente": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/1c48c-6572.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2025-08-05",
+      "que": "El Pleno la conoció y la pasó a la Comisión de Educación, Ciencia y Tecnología",
+      "fuente": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/1c48c-6572.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El sitio del Congreso no se dejó leer; se usó la copia oficial bajada en junio de 2026. El ingreso es la fecha de la carta con que se entregó. No se halló dictamen."
+  },
+  {
+    "slug": "gt/iniciativa-6657-prodigi-deepfakes-ia",
+    "etapa": "ingreso",
+    "etapaLocal": "Presentada, sin lectura en el Pleno conocida",
+    "camaraActual": "Congreso de la República de Guatemala",
+    "ingreso": {
+      "fecha": "2025-12-03",
+      "fuente": "https://lahora.gt/nacionales/ypena/2025/12/03/julio-portillo-propone-iniciativa-de-ley-para-multar-hasta-con-q500-mil-contenido-falso-hecho-con-ia/",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2025-12-03",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://lahora.gt/nacionales/ypena/2025/12/03/julio-portillo-propone-iniciativa-de-ley-para-multar-hasta-con-q500-mil-contenido-falso-hecho-con-ia/",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La fecha es la de la nota de prensa; no consta el día exacto de presentación. El sitio del Congreso no se dejó leer."
+  },
+  {
+    "slug": "hn/anteproyecto-ley-proteccion-datos-personales-habeas-data",
+    "etapa": "informe",
+    "etapaLocal": "Tercer debate sin terminar desde 2018",
+    "camaraActual": "Congreso Nacional de Honduras",
+    "movimiento": {
+      "fecha": "2018-04-22",
+      "que": "El Pleno llevaba aprobados 7 de 96 artículos en su último debate, que no terminó",
+      "fuente": "https://www.laprensa.hn/honduras/congreso-aprobacion-ley-proteccion-datos-DDLP1171406",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló la fecha de ingreso. El día es el de la nota de prensa. No consta archivo formal, aunque el Congreso se renovó en 2022 y 2026. En 2026 se presentaron otros dos proyectos sobre la materia (29 de abril y 28 de octubre)."
+  },
+  {
+    "slug": "mx/iniciativa-ley-federal-ciberseguridad",
+    "etapa": "ingreso",
+    "etapaLocal": "Presentada, sin dictamen conocido",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2024-02-14",
+      "fuente": "https://infosen.senado.gob.mx/sgsp/gaceta/65/3/2024-02-14-1/assets/documentos/Inic_Morena_diversos_senadores_art_211_CPF.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2024-02-14",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://infosen.senado.gob.mx/sgsp/gaceta/65/3/2024-02-14-1/assets/documentos/Inic_Morena_diversos_senadores_art_211_CPF.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Se presentó en la legislatura que terminó en agosto de 2024. No se pudo comprobar en el Senado el turno a comisiones ni si fue desechada."
+  },
+  {
+    "slug": "mx/iniciativa-ley-federal-ia",
+    "etapa": "comision",
+    "etapaLocal": "Turnada a comisiones unidas",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2026-12-10",
+      "fuente": "https://mobiletime.la/noticias/15/12/2026/ley-general-de-inteligencia-artificial/",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-12-10",
+      "que": "Se presentó la iniciativa plural y pasó a las comisiones de Inteligencia Artificial y Estudios Legislativos",
+      "fuente": "https://mobiletime.la/noticias/15/12/2026/ley-general-de-inteligencia-artificial/",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El sitio del Senado no se dejó leer: la fecha y el turno vienen de prensa."
+  },
+  {
+    "slug": "mx/minuta-datos-personales-menores-2026",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Minuta en la cámara revisora",
+    "camaraActual": "Cámara de Diputados",
+    "ingreso": {
+      "fecha": "2025-12-09",
+      "fuente": "https://digitalpolicyalert.org/change/22461-data-protection-regulation-in-bill-amending-articles-8-12-and-16-of-the-federal-law-on-the-protection-of-personal-data-held-by-private-parties-on-protection-of-minors-in-digital-environments",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-10-20",
+      "que": "El Senado la aprobó por unanimidad y la envió a la Cámara de Diputados",
+      "fuente": "https://www.diputados.gob.mx/LeyesBiblio/senclave/66/CS-LXVI-III-1P-19/01_minuta_a3_19_27ct26.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Diputados la listaba como pendiente al 21-dic-2026. El nombre del archivo oficial sugiere que llegó el 27-oct-2026. No se halló el turno a comisiones. El ingreso viene de Digital Policy Alert; el sitio del Senado no se dejó leer."
+  },
+  {
+    "slug": "mx/minuta-delitos-inteligencia-artificial-2026",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Minuta en la cámara revisora",
+    "camaraActual": "Senado de la República",
+    "movimiento": {
+      "fecha": "2026-09-02",
+      "que": "La minuta pasó a las comisiones unidas de Justicia, Inteligencia Artificial y Estudios Legislativos, Segunda",
+      "fuente": "https://irp.cdn-website.com/81280eda/files/uploaded/Reporte+Mensual+AIMX+SEP+2026.pdf",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Diputados la aprobó el 29-abr-2026 y la lista como pendiente en el Senado. No se halló la fecha de presentación de las iniciativas de origen. El turno viene de un reporte sectorial."
+  },
+  {
+    "slug": "mx/minuta-transparencia-precios-plataformas-2026",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Minuta en la cámara revisora",
+    "camaraActual": "Senado de la República",
+    "ingreso": {
+      "fecha": "2026-09-14",
+      "fuente": "https://irp.cdn-website.com/81280eda/files/uploaded/Reporte+Mensual+AIMX+SEP+2026.pdf",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-12-08",
+      "que": "La Cámara de Diputados la aprobó por unanimidad y la envió al Senado",
+      "fuente": "https://www.diputados.gob.mx/LeyesBiblio/iniclave/66/CD-LXVI-III-1P-160/01_minuta_160_08dic26.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El ingreso es la publicación de la iniciativa de Ricardo Monreal en la Gaceta de Diputados, según un reporte sectorial. No se halló el turno a comisiones en el Senado."
+  },
+  {
+    "slug": "pa/proyecto-426-proteccion-digital-menores",
+    "etapa": "informe",
+    "etapaLocal": "Pendiente de segundo debate en el pleno",
+    "camaraActual": "Asamblea Nacional",
+    "movimiento": {
+      "fecha": "2026-08-13",
+      "que": "Figuró en el orden del día del pleno para segundo debate; no se trató",
+      "fuente": "https://s3-legispan.asamblea.gob.pa/legispan/ACTAS/2020/2026/PLENO/2026_8_13_A_PLENO.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló la fecha de presentación. La primera constancia es del 14-oct-2025, citado a primer debate en comisión. No se halló la fecha del primer debate; ya figuraba para segundo debate el 21-abr-2026."
+  },
+  {
+    "slug": "pa/proyecto-487-ley-marco-fintech",
+    "etapa": "ingreso",
+    "etapaLocal": "Presentado, sin primer debate conocido",
+    "camaraActual": "Asamblea Nacional",
+    "ingreso": {
+      "fecha": "2026-01-13",
+      "fuente": "https://lexlatin.com/entrevistas/anteproyecto-ley-314-panama-regular-fintech-inversion",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-01-13",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://lexlatin.com/entrevistas/anteproyecto-ley-314-panama-regular-fintech-inversion",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "La fecha es la del anteproyecto 314; que sea el mismo texto que el proyecto 487 se infiere por materia y fecha. No aparece para segundo debate en el orden del día del 13-ago-2026."
+  },
+  {
+    "slug": "pa/proyecto-588-gobernanza-ia",
+    "etapa": "informe",
+    "etapaLocal": "Aprobado en primer debate; falta el segundo",
+    "camaraActual": "Asamblea Nacional",
+    "movimiento": {
+      "fecha": "2026-08-13",
+      "que": "Figuró en el orden del día del pleno para segundo debate; no se trató",
+      "fuente": "https://s3-legispan.asamblea.gob.pa/legispan/ACTAS/2020/2026/PLENO/2026_8_13_A_PLENO.pdf",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló la fecha de presentación. El primer debate se informó el 15-abr-2026. No se halló movimiento posterior al 13-ago-2026."
+  },
+  {
+    "slug": "pe/proyecto-ley-447-2026-violencia-digital-ia",
+    "etapa": "informe",
+    "etapaLocal": "Dictamen de comisión, pendiente del Pleno",
+    "camaraActual": "Cámara de Diputados",
+    "movimiento": {
+      "fecha": "2026-12-01",
+      "que": "La Comisión de Justicia aprobó el dictamen por unanimidad; falta el Pleno de Diputados",
+      "fuente": "https://comunicaciones.congreso.gob.pe/despacho-informa/482815/",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló el día de presentación. La prensa informó del proyecto 6, unido a este, el 6-ago-2026, y del 447 el 29-sep-2026. No se halló votación en el Pleno."
+  },
+  {
+    "slug": "pe/proyecto-ley-498-2026-menores-entornos-digitales",
+    "etapa": "informe",
+    "etapaLocal": "Dictamen de comisión, pendiente del Pleno",
+    "camaraActual": "Cámara de Diputados",
+    "movimiento": {
+      "fecha": "2026-12-07",
+      "que": "La Comisión de Defensa del Consumidor aprobó el dictamen; espera entrar a la agenda del Pleno",
+      "fuente": "https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-para-fortalecer-la-proteccion-de-ninas-ninos-y-adolescentes-en-los-entornos-digitales/",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló el día de presentación. El proyecto 498 ya era público el 3-oct-2026 (LP Derecho). El Congreso confirmó el 23-dic-2026 que sigue en espera de agenda."
+  },
+  {
+    "slug": "py/proyecto-infraestructuras-criticas",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Media sanción del Senado",
+    "camaraActual": "Cámara de Diputados",
+    "ingreso": {
+      "fecha": "2024-12-02",
+      "fuente": "https://www.ultimahora.com/dan-via-libre-a-una-iniciativa-sobre-infraestructura-critica-que-implica",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-12-17",
+      "que": "Quedó en la agenda de la sesión extraordinaria de Diputados del 21 de diciembre",
+      "fuente": "https://diputados.gov.py/noticias/noticias/3473",
+      "fuenteTipo": "oficial"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Si Diputados lo votó, aprobó o postergó el 21-dic-2026: la prensa de esa sesión informa de otros proyectos y no lo menciona. El Senado le dio media sanción el 16-dic-2026."
+  },
+  {
+    "slug": "py/proyecto-inteligencia-artificial-senado",
+    "etapa": "comision",
+    "etapaLocal": "En estudio en comisiones",
+    "camaraActual": "Cámara de Senadores",
+    "ingreso": {
+      "fecha": "2025-05-05",
+      "fuente": "https://www.lanacion.com.py/politica/2025/05/15/senado-analiza-regulacion-de-la-inteligencia-artificial-ante-eventuales-riesgos/",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2025-06-26",
+      "que": "Audiencia pública en la Comisión de Ciencia y Tecnología",
+      "fuente": "https://www.lanacion.com.py/politica/2025/06/26/senado-avanza-en-legislaciones-que-serviran-de-base-para-control-del-uso-del-ia/",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El expediente oficial no admite lectura automática. No se halló dictamen ni votación posterior."
+  },
+  {
+    "slug": "py/proyecto-redes-sociales-menores-16",
+    "etapa": "ingreso",
+    "etapaLocal": "Presentado en el Senado",
+    "camaraActual": "Cámara de Senadores",
+    "ingreso": {
+      "fecha": "2026-03-01",
+      "precision": "mes",
+      "fuente": "https://www.hoy.com.py/nacionales/2026/03/17/paraguay-busca-prohibir-uso-de-redes-sociales-en-menores-de-16-anos",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-03-01",
+      "precision": "mes",
+      "que": "Ingreso; sin movimiento posterior registrado",
+      "fuente": "https://www.hoy.com.py/nacionales/2026/03/17/paraguay-busca-prohibir-uso-de-redes-sociales-en-menores-de-16-anos",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "Día de ingreso, número de expediente y trabajo de comisión: la nota y el expediente oficiales no se dejaron leer. En septiembre de 2026 su autor pidió priorizarlo; no se halló votación."
+  },
+  {
+    "slug": "uy/ley-competitividad-finanzas-abiertas",
+    "etapa": "aprobado",
+    "etapaLocal": "Sancionado, pendiente de promulgación",
+    "camaraActual": "Poder Ejecutivo",
+    "ingreso": {
+      "fecha": "2026-06-01",
+      "precision": "mes",
+      "fuente": "https://www.gub.uy/ministerio-economia-finanzas/comunicacion/noticias/poder-ejecutivo-presenta-proyecto-ley-competitividad-reduccion-del-costo-vida",
+      "fuenteTipo": "oficial"
+    },
+    "movimiento": {
+      "fecha": "2026-12-15",
+      "que": "El Senado dio la aprobación final",
+      "fuente": "https://dplnews.com/uruguay-aprueba-sistema-finanzas-abiertas/",
+      "fuenteTipo": "secundaria"
+    },
+    "proximo": {
+      "que": "Vence el plazo de diez días del Poder Ejecutivo para observar la ley",
+      "fuente": "https://uruguay.justia.com/nacionales/constitucion-de-la-republica-de-uruguay/seccion-vii/capitulo-iii"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló promulgación, número ni publicación. No se conoce la fecha en que el Ejecutivo recibió la ley; el plazo podría estar por vencer. Tampoco el día de ingreso: el Gobierno presentó el proyecto en público el 10-jun-2026."
+  },
+  {
+    "slug": "uy/proyecto-imagenes-sexuales-falsas-ia",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Aprobado en Diputados, en estudio en el Senado",
+    "camaraActual": "Cámara de Senadores",
+    "ingreso": {
+      "fecha": "2025-07-04",
+      "fuente": "https://vamosuruguay.com.uy/PDF/proyectodeley/2025/Gabriel%20Gurmendez/Proyecto%20de%20Ley%20Manipluaci%C3%B3n%20o%20Generaci%C3%B3n%20de%20Im%C3%A1genes%20Sexuales%20Falsas.pdf",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-10-27",
+      "que": "La comisión del Senado dijo que lo analizará junto con una ley de violencia digital",
+      "fuente": "https://www.busqueda.com.uy/informacion/gurmendez-reclama-aprobar-la-ley-contra-los-deepfakes-sexuales-y-advierte-que-pueden-ocurrir-hechos-graves-n5418917",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "El ingreso es la fecha de firma del texto en el repartido. Las fechas en que la comisión del Senado lo aprobó y en que volvió del plenario no se hallaron. Sin votación posterior conocida."
+  },
+  {
+    "slug": "ve/proyecto-ley-inteligencia-artificial",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Aprobado en primera discusión",
+    "camaraActual": "Asamblea Nacional",
+    "movimiento": {
+      "fecha": "2024-11-19",
+      "que": "La Asamblea Nacional lo aprobó en primera discusión",
+      "fuente": "https://diariolibre.com/mundo/america-latina/2024/11/19/ley-sobre-uso-de-ia-en-venezuela-esta-casi-lista/2917148",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló la fecha de ingreso ni segunda discusión. La Asamblea cambió en enero de 2026 y no se sabe si el proyecto sigue vivo. El 16-abr-2026 el Ministerio de Ciencia anunció que presentaría una ley de IA; no consta que se entregara. El sitio de la Asamblea no se dejó leer."
+  },
+  {
+    "slug": "ve/proyecto-reforma-ley-contra-el-odio",
+    "etapa": "primera-aprobacion",
+    "etapaLocal": "Aprobado en primera discusión",
+    "camaraActual": "Asamblea Nacional",
+    "ingreso": {
+      "fecha": "2026-09-29",
+      "fuente": "https://eldiario.com/2026/09/29/reforma-ley-contra-odio/",
+      "fuenteTipo": "secundaria"
+    },
+    "movimiento": {
+      "fecha": "2026-11-03",
+      "que": "La Asamblea Nacional lo aprobó en primera discusión; falta la segunda",
+      "fuente": "https://eldiario.com/2026/11/03/an-aprobo-proyecto-de-ley-de-reforma-de-la-ley-contra-el-odio/",
+      "fuenteTipo": "secundaria"
+    },
+    "verificado": "2026-12-26",
+    "noConfirmado": "No se halló segunda discusión; la prensa del 21-dic-2026 dice que sigue en discusión. El sitio de la Asamblea no se dejó leer. El Tribunal Supremo lo declaró conforme a la Constitución el 15-oct-2026."
+  }
+]

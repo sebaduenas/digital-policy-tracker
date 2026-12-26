@@ -20,6 +20,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE}/dashboard`, lastModified: now, priority: 0.7 },
     { url: `${SITE}/novedades`, lastModified: now, priority: 0.7 },
     { url: `${SITE}/comparar`, lastModified: now, priority: 0.7 },
+    { url: `${SITE}/calendario`, lastModified: now, priority: 0.8 },
+    { url: `${SITE}/proyectos`, lastModified: now, priority: 0.8 },
     { url: `${SITE}/metodologia`, lastModified: now, priority: 0.6 },
     { url: `${SITE}/glosario`, lastModified: now, priority: 0.6 },
     { url: `${SITE}/about`, lastModified: now, priority: 0.5 },
