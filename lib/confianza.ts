@@ -1,3 +1,13 @@
+/**
+ * Primera revisión que asignó el nivel con los criterios de abajo. Las fichas
+ * anteriores no lo muestran, porque el suyo no se contrastó.
+ */
+const PRIMERA_REVISION = "2026-12-26";
+
+export function muestraConfianza(lastUpdated: string): boolean {
+  return lastUpdated.slice(0, 10) >= PRIMERA_REVISION;
+}
+
 export const CONFIDENCE = {
   alto: {
     label: "Alto",

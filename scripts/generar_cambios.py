@@ -75,7 +75,15 @@ def main():
                 })
                 cambios[ficha["slug"]] = lista
 
+    pendientes = []
     for cc, registro in por_pais.items():
+        # La revisión de un país se anuncia cuando sus correcciones ya están publicadas.
+        if any(
+            r["tipo"] == "corregida" and fichas[(cc, n)]["fecha"] != args.fecha
+            for n, r in registro.items()
+        ):
+            pendientes.append(cc.upper())
+            continue
         total = sum(1 for c, _ in fichas if c == cc)
         no_confirmadas = sum(r["tipo"] == "no-confirmada" for r in registro.values())
         secundarias = sum(
@@ -95,6 +103,8 @@ def main():
     guardar(CAMBIOS, cambios)
     guardar(REVISIONES, revisiones)
     print(f"{len(cambios)} fichas con cambios; {len(revisiones)} países revisados")
+    if pendientes:
+        print("Con correcciones sin publicar: " + ", ".join(sorted(pendientes)), file=sys.stderr)
     if sin_ficha:
         print(f"{len(sin_ficha)} entradas sin ficha publicada (se omiten)", file=sys.stderr)
 

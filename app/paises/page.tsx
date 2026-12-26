@@ -34,8 +34,7 @@ export default async function CountriesIndex() {
         </h1>
         <p className="mt-2 text-fg-muted max-w-2xl">
           {withFichas.length} de {all.length} jurisdicciones de América Latina
-          con fichas publicadas. Listado por región y orden alfabético, con la
-          fecha en que se revisaron sus fichas por última vez.
+          con fichas publicadas. Listado por región y orden alfabético.
         </p>
       </header>
 

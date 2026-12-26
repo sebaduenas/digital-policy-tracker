@@ -60,7 +60,7 @@ export const CAMBIOS_SITIO: { fecha: string; texto: string }[] = [
   {
     fecha: "2026-12-26",
     texto:
-      "Página de novedades, canal RSS, fecha de última revisión por país y nivel de confianza en cada ficha.",
+      "Página de novedades, canal RSS, fuentes oficiales de los 20 países y metodología actualizada.",
   },
 ];
 
@@ -73,6 +73,11 @@ export function getCambios(slug: string): EntradaCambios[] {
 
 export function getRevision(country: CountryCode): Revision | undefined {
   return revisiones[country];
+}
+
+/** Hay países con su revisión publicada: la metodología la menciona solo entonces. */
+export function hayRevisiones(): boolean {
+  return Object.keys(revisiones).length > 0;
 }
 
 export async function getNovedades(): Promise<{

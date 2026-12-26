@@ -3,6 +3,7 @@ import Link from "next/link";
 import { AREAS, COUNTRIES, type CountryCode } from "@/lib/taxonomy";
 import { FUENTES_OFICIALES } from "@/lib/fuentes";
 import { CONFIDENCE } from "@/lib/confianza";
+import { hayRevisiones } from "@/lib/novedades";
 
 export const metadata: Metadata = {
   title: "Metodología",
@@ -123,28 +124,35 @@ export default function MetodologiaPage() {
         </p>
         <p>
           <strong>Con qué frecuencia.</strong> No hay una frecuencia fija. El
-          catálogo se cargó entre el 22 de mayo y el 3 de junio de 2026 y tuvo
-          una revisión general el 26 de diciembre de 2026, en la que se
-          contrastaron las fichas existentes y se agregaron normas que faltaban.
-          La fecha de la última revisión de cada país aparece en{" "}
-          <Link href="/paises">Países</Link> y los cambios publicados en{" "}
+          catálogo se cargó entre el 22 de mayo y el 3 de junio de 2026.{" "}
+          {hayRevisiones() && (
+            <>
+              El 26 de diciembre de 2026 se contrastaron las fichas existentes y
+              se agregaron normas que faltaban; la fecha de la última revisión
+              de cada país aparece en <Link href="/paises">Países</Link>.{" "}
+            </>
+          )}
+          Los cambios publicados están en{" "}
           <Link href="/novedades">Novedades</Link>.
         </p>
         <p>
           <strong>Cómo se redactan.</strong> Las fichas se preparan con
           asistencia de inteligencia artificial, que busca, resume y contrasta
           con la publicación enlazada. Puede haber errores: por eso cada ficha
-          muestra su fuente y su nivel de confianza.
+          muestra su fuente.
         </p>
         <p>
           <strong>Cómo se versionan.</strong> Los cambios de una ficha suben su
-          número de versión y su fecha de actualización. Desde diciembre de 2026
-          cada ficha corregida muestra qué decía antes. Si encuentras un error,{" "}
+          número de versión y su fecha de actualización. Las fichas
+          corregidas desde diciembre de 2026 muestran qué decían antes. Si encuentras un error,{" "}
           <a href="mailto:sebastian.duenas@uc.cl">escríbenos</a>.
         </p>
 
         <h2 id="confianza">7. Niveles de confianza</h2>
-        <p>Cada ficha muestra su nivel en el recuadro «Ficha»:</p>
+        <p>
+          Las fichas revisadas desde el 26 de diciembre de 2026 muestran su nivel
+          en el recuadro «Ficha». Las anteriores aún no lo tienen.
+        </p>
         <ul>
           {Object.values(CONFIDENCE).map((c) => (
             <li key={c.label}>
