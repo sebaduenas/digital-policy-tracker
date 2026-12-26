@@ -25,6 +25,12 @@ export function MainFooter() {
           )}
         </div>
         <nav className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-fg-muted md:col-span-1">
+          <Link className="hover:text-fg" href="/calendario">
+            {t("nav.calendar")}
+          </Link>
+          <Link className="hover:text-fg" href="/proyectos">
+            {t("nav.bills")}
+          </Link>
           <Link className="hover:text-fg" href="/novedades">
             {t("nav.news")}
           </Link>
