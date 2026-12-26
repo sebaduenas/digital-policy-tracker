@@ -1,7 +1,7 @@
 ---
 id: cl-21663
 slug: cl/ley-21663-marco-ciberseguridad
-officialTitle: "Ley N° 21.663 Marco sobre Ciberseguridad e Infraestructura Crítica de la Información"
+officialTitle: "Ley N° 21.663, Ley Marco de Ciberseguridad"
 shortTitle: "Ley Marco de Ciberseguridad (Chile)"
 aliases:
   - "Ley de Ciberseguridad Chile"
@@ -24,13 +24,14 @@ enforcingAuthority:
 applicationScope: "Aplica a operadores de servicios esenciales y operadores de importancia vital del sector público y privado en Chile."
 summary: "Crea la Agencia Nacional de Ciberseguridad (ANCI) y establece un marco institucional de gobernanza, gestión de riesgos y respuesta a incidentes para infraestructura crítica de información en Chile, integrando deberes de notificación, fiscalización y sanciones."
 keyProvisions:
-  - "Crea la Agencia Nacional de Ciberseguridad (ANCI) como organismo técnico autónomo."
+  - "Crea la Agencia Nacional de Ciberseguridad (ANCI) como servicio público descentralizado de carácter técnico, que se relaciona con el Presidente a través del ministerio encargado de la seguridad pública."
   - "Define operadores de importancia vital (OIV) y operadores de servicios esenciales (OSE)."
-  - "Obligación de reportar incidentes de ciberseguridad de impacto significativo a la ANCI y al CSIRT Nacional."
+  - "Reporte de incidentes de efecto significativo al CSIRT Nacional (artículo 9): alerta temprana en 3 horas, actualización en 72 horas (24 si un OIV ve afectado su servicio esencial) e informe final en 15 días corridos."
   - "Establece deberes de gestión de riesgos, planes de continuidad y auditorías periódicas."
-  - "Crea el Equipo Nacional de Respuesta a Incidentes de Seguridad Informática (CSIRT Nacional)."
-  - "Régimen sancionatorio con multas de hasta 40.000 UTM para infracciones gravísimas."
-penalties: "Multas escalonadas de 5.000 a 40.000 UTM para infracciones gravísimas, incluyendo posible inhabilitación temporal."
+  - "Crea, dentro de la ANCI, el Equipo Nacional de Respuesta a Incidentes de Seguridad Informática (CSIRT Nacional)."
+  - "Régimen sancionatorio con multas de hasta 20.000 UTM, o 40.000 UTM si el infractor es un OIV."
+  - "Vigencia escalonada: la ANCI opera desde el 1 de enero de 2025, y las obligaciones de reporte y el régimen de infracciones rigen desde el 1 de marzo de 2025."
+penalties: "Multas (artículo 40): leves, hasta 5.000 UTM; graves, hasta 10.000 UTM; gravísimas, hasta 20.000 UTM. Los topes se duplican para los operadores de importancia vital: 10.000, 20.000 y 40.000 UTM."
 tags:
   - ciberseguridad
   - anci
@@ -39,16 +40,38 @@ tags:
   - notificacion-incidentes
   - sectores-esenciales
 officialUrl: https://www.bcn.cl/leychile/navegar?idNorma=1202434
+relatedRegulations:
+  - cl-decreto-295-2024
+  - cl-decreto-285-2024
+  - cl-anci-ig-3-4-2025
+  - cl-decreto-2-2025-defensa
+  - cl-21459
 editor: Policy Tracker LATAM
-lastUpdated: "2026-05-22T00:00:00Z"
-version: "1.1.0"
+lastUpdated: "2026-12-26T00:00:00Z"
+version: "1.3.0"
 confidenceLevel: alto
 hasCriticalAnalysis: true
 sources:
   - type: oficial
     title: "Texto Ley N° 21.663 en BCN"
     url: https://www.bcn.cl/leychile/navegar?idNorma=1202434
-    accessedOn: "2026-05-22"
+    accessedOn: "2026-12-26"
+  - type: oficial
+    title: "Decreto 295, reglamento de reporte de incidentes, en BCN"
+    url: "https://www.bcn.cl/leychile/navegar?idNorma=1211466"
+    accessedOn: "2026-12-26"
+  - type: oficial
+    title: "Decreto 285, reglamento de calificación de OIV, en BCN"
+    url: "https://www.bcn.cl/leychile/navegar?idNorma=1211764"
+    accessedOn: "2026-12-26"
+  - type: oficial
+    title: "ANCI finaliza el primer proceso de calificación de operadores de importancia vital"
+    url: "https://anci.gob.cl/noticias/anci-finaliza-el-primer-proceso-de-calificacion-de-operadores-de-importancia-vital/"
+    accessedOn: "2026-12-26"
+  - type: oficial
+    title: "Resolución Exenta 187 de 2026, ANCI (Diario Oficial)"
+    url: "https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/24/44507/01/2842835.pdf"
+    accessedOn: "2026-12-26"
 ---
 
 ## Contexto
@@ -61,18 +84,30 @@ La norma se organiza en torno a cuatro pilares: institucionalidad (ANCI y CSIRT 
 
 ## Disposiciones clave
 
-La **Agencia Nacional de Ciberseguridad** ejerce competencias de regulación técnica, fiscalización y sanción. Convive con el CSIRT Nacional (operativo, dentro de la Subsecretaría del Interior) y con CSIRT sectoriales (Defensa, Hacienda).
+La **Agencia Nacional de Ciberseguridad** ejerce competencias de regulación técnica, fiscalización y sanción. El CSIRT Nacional forma parte de la propia ANCI (artículo 24) y se coordina con el CSIRT de la Defensa Nacional y los equipos sectoriales.
 
-La identificación de **operadores de importancia vital** se hace mediante decreto supremo, escuchando a los reguladores sectoriales. La ley los sujeta a deberes reforzados: implementación de marco de gobernanza, designación de delegado de ciberseguridad, planes de continuidad y reporte sin demora indebida.
+La identificación de **operadores de importancia vital** se hace mediante resolución de la Dirección de la ANCI, con informe de los organismos sectoriales y consulta pública, y se revisa al menos cada tres años (artículos 5 y 6). La ley los sujeta a deberes reforzados: implementación de marco de gobernanza, designación de delegado de ciberseguridad, planes de continuidad y reporte en plazos breves.
 
 ## Comentario editorial
 
 La ley acierta en crear una institucionalidad unificada y técnicamente competente, evitando la dispersión sectorial. El principal desafío de implementación es la **coordinación interagencial**: ANCI, CSIRT Nacional, Subsecretaría de Telecomunicaciones, CMF, Superintendencia de Electricidad y Combustibles, y reguladores sectoriales, todos con competencias parciales.
 
-El marco de notificación de incidentes adopta el estándar internacional de "sin demora indebida", pero la reglamentación define plazos de 3 horas para alerta temprana y 72 horas para notificación completa, lo que es exigente comparado con otros marcos regionales.
+El marco de notificación de incidentes adopta el estándar internacional de "sin demora indebida", pero la propia ley define plazos de 3 horas para la alerta temprana y 72 horas para la actualización del reporte (24 horas para un OIV cuyo servicio esencial se vea afectado), lo que es exigente comparado con otros marcos regionales.
 
-Una limitación es que la ley no aborda en profundidad la **ciberseguridad ofensiva del Estado** ni la rendición de cuentas en operaciones de inteligencia, materia que probablemente requerirá una reforma futura específica.
+Una limitación es que la ley no aborda en profundidad la **ciberseguridad ofensiva del Estado**, que solo excluye como respuesta a incidentes (artículo 3), ni la rendición de cuentas en operaciones de inteligencia, materia que probablemente requerirá una reforma futura específica.
 
 ## Articulación con otras normas
 
 La Ley 21.663 se articula con la Ley 21.459 de Delitos Informáticos (Convenio de Budapest) y, en su régimen de incidentes que comprometan datos personales, con la Ley 21.719 cuando esta última entre en plena vigencia.
+
+## Reglamentos e implementación
+
+- **Decretos N° 275 y 276** (D.O. 12 de febrero de 2025): comité interministerial y consejo multisectorial.
+- **Decreto N° 483** (D.O. 21 de febrero de 2025): estructura interna de la ANCI.
+- **Decreto N° 295** (D.O. 1 de marzo de 2025): reporte de incidentes.
+- **Decreto N° 285** (D.O. 13 de marzo de 2025): calificación de operadores de importancia vital.
+- **Decreto N° 293** (D.O. 11 de abril de 2025): Red de Conectividad Segura del Estado.
+- **Decreto N° 2 del Ministerio de Defensa Nacional** (D.O. 31 de diciembre de 2025): ciberseguridad de la Defensa.
+- **Instrucciones Generales N° 3 y 4 de la ANCI** (D.O. 26 de diciembre de 2025): delegado de ciberseguridad y contención de incidentes de los operadores de importancia vital.
+
+El primer proceso de calificación terminó con la Resolución Exenta N° 187 de la ANCI, de 21 de julio de 2026 (D.O. 24 de julio de 2026), que aprobó la nómina final de su segunda etapa con 239 instituciones. En total hay 1.154 operadores de importancia vital.
