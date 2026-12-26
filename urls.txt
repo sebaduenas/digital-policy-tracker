@@ -1,6 +1,5 @@
 cl_do https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php?date=18-11-2026
 cl_proy https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=16821-19
-cl_vot https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionesXAnno?prmAnno=2026
 br_congresso https://www.congressonacional.leg.br/materias/ultimas-leis-publicadas
 br_normas https://normas.leg.br/
 br_legin https://www2.camara.leg.br/atividade-legislativa/legislacao
