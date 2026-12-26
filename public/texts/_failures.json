@@ -1,17 +1,5 @@
 [
   {
-    "slug": "ar/comunicacion-bcra-a-7783-ciberresiliencia",
-    "source": "https://www.argentina.gob.ar/normativa/nacional/comunicaci%C3%B3n-7783-2023-387703/texto",
-    "reason": "no_norm_text",
-    "details": "portada de la norma, sin su texto"
-  },
-  {
-    "slug": "ar/decreto-577-2017-comite-ciberseguridad",
-    "source": "https://www.argentina.gob.ar/normativa/nacional/decreto-577-2017-277518",
-    "reason": "no_norm_text",
-    "details": "resumen, sin el texto"
-  },
-  {
     "slug": "ar/decreto-892-2017-firma-digital-remota",
     "source": "https://www.argentina.gob.ar/normativa/nacional/decreto-892-2017-285801",
     "reason": "no_norm_text",
@@ -30,12 +18,6 @@
     "details": "19 chars and 0 PDF links"
   },
   {
-    "slug": "br/anpd-resolucao-4-2023-sancoes",
-    "source": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-regulamento-de-dosimetria/Resolucaon4CDANPD24.02.2023.pdf",
-    "reason": "no_norm_text",
-    "details": "página de descarga del PDF"
-  },
-  {
     "slug": "br/plano-brasileiro-ia-2024-2028",
     "source": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/plano-brasileiro-de-inteligencia-artificial",
     "reason": "no_norm_text",
@@ -48,20 +30,8 @@
     "details": "23 chars and 0 PDF links"
   },
   {
-    "slug": "cl/decreto-100-norma-tecnica-sitios-web",
-    "source": "https://www.bcn.cl/leychile/navegar?idNorma=252158",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
-  },
-  {
     "slug": "cl/decreto-142-interceptacion-telecomunicaciones",
     "source": "https://www.bcn.cl/leychile/navegar?idNorma=242261",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
-  },
-  {
-    "slug": "cl/decreto-368-neutralidad-red",
-    "source": "https://www.bcn.cl/leychile/navegar?idNorma=1023845",
     "reason": "no_norm_text",
     "details": "texto vacío o casi vacío"
   },
@@ -132,12 +102,6 @@
     "details": "texto vacío o casi vacío"
   },
   {
-    "slug": "cl/ley-19799-firma-electronica",
-    "source": "https://www.bcn.cl/leychile/navegar?idNorma=196640",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
-  },
-  {
     "slug": "cl/ley-19913-uaf",
     "source": "https://www.bcn.cl/leychile/navegar?idNorma=219119",
     "reason": "no_norm_text",
@@ -158,12 +122,6 @@
   {
     "slug": "cl/ley-20285-transparencia",
     "source": "https://www.bcn.cl/leychile/navegar?idNorma=276363",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
-  },
-  {
-    "slug": "cl/ley-20471-portabilidad-numerica",
-    "source": "https://www.bcn.cl/leychile/navegar?idNorma=1020620",
     "reason": "no_norm_text",
     "details": "texto vacío o casi vacío"
   },
@@ -226,18 +184,6 @@
     "source": "https://www.bcn.cl/leychile/navegar?idNorma=1209272",
     "reason": "no_norm_text",
     "details": "texto vacío o casi vacío"
-  },
-  {
-    "slug": "cl/politica-nacional-ciberseguridad-2023-2028",
-    "source": "https://anci.gob.cl/pncs-2023-2028/",
-    "reason": "no_norm_text",
-    "details": "página de presentación, sin la política"
-  },
-  {
-    "slug": "cl/politica-nacional-ia-2024-2030",
-    "source": "https://www.minciencia.gob.cl/areas/inteligencia-artificial/politica-nacional-de-inteligencia-artificial/",
-    "reason": "no_norm_text",
-    "details": "página de presentación, sin la política"
   },
   {
     "slug": "cl/proyecto-imitaciones-digitales-ia-boletin-17795-19",
@@ -321,22 +267,10 @@
     "details": "página de descarga del PDF"
   },
   {
-    "slug": "do/decreto-527-21-agenda-digital-2030",
-    "source": "https://presidencia.gob.do/decretos/527-21",
-    "reason": "no_norm_text",
-    "details": "página de descarga del PDF"
-  },
-  {
     "slug": "do/decreto-54-21-ogtic",
     "source": "https://presidencia.gob.do/decretos/54-21",
     "reason": "no_norm_text",
     "details": "página de descarga del PDF"
-  },
-  {
-    "slug": "do/ley-172-proteccion-datos",
-    "source": "https://www.bancentral.gov.do/a/d/4154-ley-no-17213-sobre-proteccion-de-datos-de-caracter-personal",
-    "reason": "no_norm_text",
-    "details": "otra página del Banco Central"
   },
   {
     "slug": "do/proyecto-ley-ciberseguridad-2024",
@@ -361,18 +295,6 @@
     "source": "https://www.wipo.int/wipolex/es/text/439410",
     "reason": "no_norm_text",
     "details": "portada de WIPO Lex"
-  },
-  {
-    "slug": "ec/ley-comercio-electronico-firmas-mensajes-datos",
-    "source": "https://www.gob.ec/regulaciones/ley-comercio-electronico-firmas-mensajes-datos",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
-  },
-  {
-    "slug": "ec/ley-organica-proteccion-datos-personales",
-    "source": "https://www.gob.ec/regulaciones/ley-organica-proteccion-datos-personales",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
   },
   {
     "slug": "ec/ley-organica-transparencia-acceso-informacion",
@@ -554,46 +476,10 @@
     "details": "PDF escaneado: solo se leyeron los encabezados"
   },
   {
-    "slug": "pe/decreto-legislativo-1182-geolocalizacion",
-    "source": "https://busquedas.elperuano.pe/normaslegales/decreto-legislativo-que-regula-el-uso-de-los-datos-derivados-decreto-legislativo-n-1182-1268121-1",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
-  },
-  {
     "slug": "pe/decreto-legislativo-1412-gobierno-digital",
     "source": "https://busquedas.elperuano.pe/dispositivo/NL/1691026-1",
     "reason": "no_pdf_link_in_landing",
     "details": "162 chars and 0 PDF links"
-  },
-  {
-    "slug": "pe/decreto-legislativo-1614-modifica-delitos-informaticos",
-    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2246611-13",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
-  },
-  {
-    "slug": "pe/decreto-supremo-016-2024-reglamento-pdp",
-    "source": "https://busquedas.elperuano.pe/dispositivo/SE/2349653-1",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
-  },
-  {
-    "slug": "pe/decreto-supremo-029-2021-reglamento-gobierno-digital",
-    "source": "https://busquedas.elperuano.pe/normaslegales/decreto-supremo-que-aprueba-el-reglamento-del-decreto-legisl-decreto-supremo-n-029-2021-pcm-1929103-3/",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
-  },
-  {
-    "slug": "pe/decreto-supremo-052-2008-reglamento-firma-digital",
-    "source": "https://www.gob.pe/institucion/pcm/normas-legales/292462-052-2008-pcm",
-    "reason": "no_norm_text",
-    "details": "página de descarga del PDF"
-  },
-  {
-    "slug": "pe/decreto-supremo-082-2024-firma-digital-sector-publico",
-    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2312893-1",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
   },
   {
     "slug": "pe/decreto-supremo-098-2025-modifica-reglamento-gobierno-digital",
@@ -602,46 +488,10 @@
     "details": "página de descarga del PDF"
   },
   {
-    "slug": "pe/decreto-supremo-115-2025-reglamento-ia",
-    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2436426-1",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
-  },
-  {
-    "slug": "pe/decreto-supremo-126-2025-reglamento-marco-confianza-digital",
-    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2455024-1",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
-  },
-  {
-    "slug": "pe/decreto-urgencia-007-2020-marco-confianza-digital",
-    "source": "https://busquedas.elperuano.pe/normaslegales/decreto-de-urgencia-que-aprueba-el-marco-de-confianza-digita-decreto-de-urgencia-n-007-2020-1844001-2/",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
-  },
-  {
-    "slug": "pe/ley-29733-proteccion-datos-personales",
-    "source": "https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/243470-29733",
-    "reason": "no_norm_text",
-    "details": "página de descarga del PDF"
-  },
-  {
     "slug": "pe/ley-30096-delitos-informaticos",
     "source": "https://busquedas.elperuano.pe/normaslegales/ley-de-delitos-informaticos-ley-n-30096-1003117-1/",
     "reason": "no_pdf_link_in_landing",
     "details": "141 chars and 0 PDF links"
-  },
-  {
-    "slug": "pe/ley-30999-ciberdefensa",
-    "source": "https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/5192995-30999",
-    "reason": "no_norm_text",
-    "details": "página de descarga del PDF"
-  },
-  {
-    "slug": "pe/ley-31814-promocion-ia",
-    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2192926-1",
-    "reason": "no_norm_text",
-    "details": "texto vacío o casi vacío"
   },
   {
     "slug": "py/estrategia-nacional-ciberseguridad-2025-2028",

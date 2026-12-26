@@ -20,12 +20,19 @@
     "bytes": 39557,
     "notes": "Extraído desde HTML; puede incluir navegación/pie del sitio"
   },
+  "ar/comunicacion-bcra-a-7783-ciberresiliencia": {
+    "source": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A7783.pdf",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 55725,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
+  },
   "ar/decreto-165-1994-software-bases-datos": {
-    "source": "https://www.argentina.gob.ar/normativa/nacional/decreto-165-1994-9729/texto",
+    "source": "https://www.argentina.gob.ar/normativa/nacional/9729/texto",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:52:38.788Z",
-    "bytes": 5242,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 4180,
+    "notes": "Extraído de la página oficial"
   },
   "ar/decreto-182-2019-reglamento-firma-digital": {
     "source": "https://www.boletinoficial.gob.ar/detalleAviso/primera/203048/20190312",
@@ -33,6 +40,13 @@
     "fetchedAt": "2026-06-03T05:52:37.253Z",
     "bytes": 12510,
     "notes": "Extraído desde HTML; puede incluir navegación/pie del sitio"
+  },
+  "ar/decreto-577-2017-comite-ciberseguridad": {
+    "source": "https://www.boletinoficial.gob.ar/detalleAviso/primera/168225/20170731",
+    "sourceType": "html",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 9566,
+    "notes": "Extraído de la página oficial"
   },
   "ar/decreto-743-2024-firma-digital-biometrica": {
     "source": "https://www.boletinoficial.gob.ar/detalleAviso/primera/312489/20240820",
@@ -44,9 +58,9 @@
   "ar/disposicion-11-aaip-medidas-seguridad": {
     "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/120120/norma.htm",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:53:51.009Z",
-    "bytes": 14431,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 14682,
+    "notes": "Extraído de la página oficial"
   },
   "ar/disposicion-ssti-2-2023-ia-fiable": {
     "source": "https://www.argentina.gob.ar/normativa/nacional/disposici%C3%B3n-2-2023-384656/texto",
@@ -58,16 +72,16 @@
   "ar/ley-11723-derecho-autor": {
     "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/40000-44999/42755/texact.htm",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:53:51.042Z",
-    "bytes": 54005,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 53124,
+    "notes": "Extraído de la página oficial"
   },
   "ar/ley-24240-defensa-consumidor": {
     "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:53:51.316Z",
-    "bytes": 67880,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 66952,
+    "notes": "Extraído de la página oficial"
   },
   "ar/ley-25036-software-bases-datos": {
     "source": "https://www.wipo.int/wipolex/es/legislation/details/85",
@@ -77,53 +91,53 @@
     "notes": "Extraído desde HTML; puede incluir navegación/pie del sitio"
   },
   "ar/ley-25326-proteccion-datos-personales": {
-    "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/norma.htm",
+    "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:53:51.713Z",
-    "bytes": 38678,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 41253,
+    "notes": "Extraído de la página oficial"
   },
   "ar/ley-25506-firma-digital": {
-    "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/70000-74999/70749/norma.htm",
+    "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/70000-74999/70749/texact.htm",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:53:52.085Z",
-    "bytes": 35419,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 35630,
+    "notes": "Extraído de la página oficial"
   },
   "ar/ley-25520-inteligencia-nacional": {
-    "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/70000-74999/70496/norma.htm",
+    "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/70000-74999/70496/texact.htm",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:53:52.294Z",
-    "bytes": 32214,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 79264,
+    "notes": "Extraído de la página oficial"
   },
   "ar/ley-26032-internet-libertad-expresion": {
     "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/105000-109999/107145/norma.htm",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:53:52.546Z",
-    "bytes": 1082,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 1096,
+    "notes": "Extraído de la página oficial"
   },
   "ar/ley-26388-delitos-informaticos": {
     "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/141790/norma.htm",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:53:52.756Z",
-    "bytes": 8299,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 8574,
+    "notes": "Extraído de la página oficial"
   },
   "ar/ley-26522-servicios-comunicacion-audiovisual": {
-    "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/155000-159999/158649/norma.htm",
+    "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/155000-159999/158649/texact.htm",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:53:53.222Z",
-    "bytes": 315722,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 300754,
+    "notes": "Extraído de la página oficial"
   },
   "ar/ley-26904-grooming": {
     "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/220000-224999/223586/norma.htm",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:53:53.226Z",
-    "bytes": 1034,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 959,
+    "notes": "Extraído de la página oficial"
   },
   "ar/ley-26951-registro-no-llame": {
     "source": "https://www.argentina.gob.ar/normativa/nacional/ley-26951-233066/texto",
@@ -133,18 +147,18 @@
     "notes": "Extraído desde HTML; puede incluir navegación/pie del sitio"
   },
   "ar/ley-27078-argentina-digital": {
-    "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/239771/norma.htm",
+    "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/239771/texact.htm",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:53:53.647Z",
-    "bytes": 72354,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 74983,
+    "notes": "Extraído de la página oficial"
   },
   "ar/ley-27275-acceso-informacion": {
-    "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/norma.htm",
+    "source": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:53:53.941Z",
-    "bytes": 41564,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 41862,
+    "notes": "Extraído de la página oficial"
   },
   "ar/ley-27411-convencion-budapest": {
     "source": "https://www.boletinoficial.gob.ar/detalleAviso/primera/176168/20171215",
@@ -284,6 +298,13 @@
     "fetchedAt": "2026-06-03T05:54:01.085Z",
     "bytes": 14363,
     "notes": "Extraído desde HTML; puede incluir navegación/pie del sitio"
+  },
+  "br/anpd-resolucao-4-2023-sancoes": {
+    "source": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-regulamento-de-dosimetria/Resolucaon4CDANPD24.02.2023.pdf/@@display-file/file",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 36477,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
   },
   "br/decreto-10222-estrategia-digital": {
     "source": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10222.htm",
@@ -487,6 +508,48 @@
     "fetchedAt": "2026-06-03T05:54:07.382Z",
     "bytes": 52137,
     "notes": "Extraído desde HTML; puede incluir navegación/pie del sitio"
+  },
+  "cl/decreto-100-norma-tecnica-sitios-web": {
+    "source": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=252158",
+    "sourceType": "text",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 13635,
+    "notes": "Extraído de la página oficial"
+  },
+  "cl/decreto-368-neutralidad-red": {
+    "source": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1023845",
+    "sourceType": "text",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 19947,
+    "notes": "Extraído de la página oficial"
+  },
+  "cl/ley-19799-firma-electronica": {
+    "source": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=196640",
+    "sourceType": "text",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 28221,
+    "notes": "Extraído de la página oficial"
+  },
+  "cl/ley-20471-portabilidad-numerica": {
+    "source": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1020620",
+    "sourceType": "text",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 7094,
+    "notes": "Extraído de la página oficial"
+  },
+  "cl/politica-nacional-ciberseguridad-2023-2028": {
+    "source": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/12/04/43717/01/2415658.pdf",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 61747,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
+  },
+  "cl/politica-nacional-ia-2024-2030": {
+    "source": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1210664",
+    "sourceType": "text",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 106092,
+    "notes": "Extraído de la página oficial"
   },
   "co/conpes-3975-politica-nacional-ia": {
     "source": "https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/3975.pdf",
@@ -709,6 +772,13 @@
     "fetchedAt": "2026-06-03T05:54:40.008Z",
     "bytes": 17631
   },
+  "do/decreto-527-21-agenda-digital-2030": {
+    "source": "https://www.consultoria.gov.do/api/document/3398623",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 39550,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
+  },
   "do/estrategia-nacional-ia": {
     "source": "https://agendadigital.gob.do/wp-content/uploads/2023/10/Final_ENIA-Estrategia-Nacional-de-Inteligencia-Artificial-de-la-Republica-Dominicana-.pdf",
     "sourceType": "pdf",
@@ -726,6 +796,13 @@
     "sourceType": "pdf",
     "fetchedAt": "2026-06-04T05:08:04.795Z",
     "bytes": 196369
+  },
+  "do/ley-172-proteccion-datos": {
+    "source": "https://www.senadord.gob.do/transparencia/wp-content/uploads/wpfd/preview_files/Ley-172-13-sobre-proteccion-de-datos-personales-de-fecha-13-de-diciembre-de-2013(607ad71bd13d4b0cef54dfaf6995c650).pdf",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 106844,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
   },
   "do/ley-200-04-acceso-informacion": {
     "source": "https://www.hacienda.gob.do/wp-content/uploads/2023/12/ley_200-04-1.pdf",
@@ -776,11 +853,25 @@
     "fetchedAt": "2026-06-03T05:54:50.815Z",
     "bytes": 215358
   },
+  "ec/ley-comercio-electronico-firmas-mensajes-datos": {
+    "source": "https://www.gob.ec/sites/default/files/regulations/2018-10/LEY%20DE%20COMERCIO%20ELECTRONICO%2C%20FIRMAS%20Y%20MENSAJES%20DE%20DATOS.pdf",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 55317,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
+  },
   "ec/ley-organica-comunicacion-2013": {
     "source": "https://www.arcotel.gob.ec/wp-content/uploads/downloads/2013/07/ley_organica_comunicacion.pdf",
     "sourceType": "pdf",
     "fetchedAt": "2026-06-03T05:54:54.162Z",
     "bytes": 167261
+  },
+  "ec/ley-organica-proteccion-datos-personales": {
+    "source": "https://www.gob.ec/sites/default/files/regulations/2022-08/Ley-Org%C3%A1nica-Protecci%C3%B3n-Datos-Personales.pdf",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 140007,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
   },
   "ec/ley-organica-telecomunicaciones-2015": {
     "source": "https://www.arcotel.gob.ec/wp-content/uploads/2015/10/ley-organica-de-telecomunicaciones.pdf",
@@ -1036,6 +1127,90 @@
     "fetchedAt": "2026-06-04T05:10:02.764Z",
     "bytes": 91800
   },
+  "pe/decreto-legislativo-1182-geolocalizacion": {
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/ELbU51XwKZ0BUE-ySjkLCg/*/1268121-3.pdf",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 15682,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
+  },
+  "pe/decreto-legislativo-1614-modifica-delitos-informaticos": {
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2246611-13",
+    "sourceType": "html",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 6812,
+    "notes": "Extraído de la página oficial"
+  },
+  "pe/decreto-supremo-016-2024-reglamento-pdp": {
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/67-RZusSqtdBYg5FrDDvoc/*/2349653-1.pdf",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 152000,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
+  },
+  "pe/decreto-supremo-029-2021-reglamento-gobierno-digital": {
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/1929103-3",
+    "sourceType": "html",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 259390,
+    "notes": "Extraído de la página oficial"
+  },
+  "pe/decreto-supremo-052-2008-reglamento-firma-digital": {
+    "source": "https://cdn.www.gob.pe/uploads/document/file/357172/DS_052-2008-PCM.pdf?v=1567454895",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 145897,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
+  },
+  "pe/decreto-supremo-082-2024-firma-digital-sector-publico": {
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2312893-1",
+    "sourceType": "html",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 18954,
+    "notes": "Extraído de la página oficial"
+  },
+  "pe/decreto-supremo-115-2025-reglamento-ia": {
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2436426-1",
+    "sourceType": "html",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 73587,
+    "notes": "Extraído de la página oficial"
+  },
+  "pe/decreto-supremo-126-2025-reglamento-marco-confianza-digital": {
+    "source": "https://busquedas.elperuano.pe/dispositivo/EX/2455024-1",
+    "sourceType": "html",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 72916,
+    "notes": "Extraído de la página oficial"
+  },
+  "pe/decreto-urgencia-007-2020-marco-confianza-digital": {
+    "source": "https://busquedas.elperuano.pe/api/archivo/file/0j6EVa_1KEM88FyWzMr-3v/*/1844001-2.pdf",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 23761,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
+  },
+  "pe/ley-29733-proteccion-datos-personales": {
+    "source": "https://cdn.www.gob.pe/uploads/document/file/272360/Ley%20N%C2%BA%2029733.pdf.pdf?v=1618338779",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 52874,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
+  },
+  "pe/ley-30999-ciberdefensa": {
+    "source": "https://cdn.www.gob.pe/uploads/document/file/5858841/5192995-ley-n-30999.pdf?v=1707919507",
+    "sourceType": "pdf",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 7638,
+    "notes": "Extraído del PDF oficial; puede perder tablas o formato"
+  },
+  "pe/ley-31814-promocion-ia": {
+    "source": "https://busquedas.elperuano.pe/dispositivo/NL/2192926-1",
+    "sourceType": "html",
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 7160,
+    "notes": "Extraído de la página oficial"
+  },
   "py/ley-1328-derecho-autor": {
     "source": "https://www.bacn.gov.py/leyes-paraguayas/908/ley-n-1328-derecho-de-autor-y-derechos-conexos",
     "sourceType": "html",
@@ -1164,86 +1339,86 @@
   "uy/decreto-414-2009-reglamento-pdp": {
     "source": "https://www.impo.com.uy/bases/decretos/414-2009",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:56:38.482Z",
-    "bytes": 27960,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 27475,
+    "notes": "Extraído de la página oficial"
   },
   "uy/decreto-66-2025-marco-ciberseguridad": {
     "source": "https://www.impo.com.uy/bases/decretos/66-2025",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:56:38.228Z",
-    "bytes": 29106,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 29542,
+    "notes": "Extraído de la página oficial"
   },
   "uy/ley-17296-ursec": {
     "source": "https://www.impo.com.uy/bases/leyes/17296-2001/70",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:56:39.880Z",
-    "bytes": 1488,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 1339,
+    "notes": "Extraído de la página oficial"
   },
   "uy/ley-17616-derecho-autor-reforma": {
     "source": "https://www.impo.com.uy/bases/leyes/17616-2003",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:56:42.828Z",
-    "bytes": 8883,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 8598,
+    "notes": "Extraído de la página oficial"
   },
   "uy/ley-18331-proteccion-datos-personales": {
     "source": "https://www.impo.com.uy/bases/leyes/18331-2008",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:56:44.197Z",
-    "bytes": 56689,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 55639,
+    "notes": "Extraído de la página oficial"
   },
   "uy/ley-18381-acceso-informacion-publica": {
     "source": "https://www.impo.com.uy/bases/leyes/18381-2008",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:56:43.729Z",
-    "bytes": 25787,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 25194,
+    "notes": "Extraído de la página oficial"
   },
   "uy/ley-18600-firma-electronica": {
     "source": "https://www.impo.com.uy/bases/leyes/18600-2009",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:56:43.497Z",
-    "bytes": 35936,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 35186,
+    "notes": "Extraído de la página oficial"
   },
   "uy/ley-19307-servicios-comunicacion-audiovisual": {
     "source": "https://www.impo.com.uy/bases/leyes/19307-2014",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:56:57.426Z",
-    "bytes": 24051,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 23636,
+    "notes": "Extraído de la página oficial"
   },
   "uy/ley-19580-violencia-genero-digital": {
     "source": "https://www.impo.com.uy/bases/leyes/19580-2017",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:56:50.857Z",
-    "bytes": 99718,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 98068,
+    "notes": "Extraído de la página oficial"
   },
   "uy/ley-19670-transferencias-datos": {
     "source": "https://www.impo.com.uy/bases/leyes/19670-2018",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:57:05.523Z",
-    "bytes": 279958,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 280946,
+    "notes": "Extraído de la página oficial"
   },
   "uy/ley-19924-rendicion-cuentas-ciberseguridad": {
     "source": "https://www.impo.com.uy/bases/leyes/19924-2020",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:57:26.223Z",
-    "bytes": 468245,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 462963,
+    "notes": "Extraído de la página oficial"
   },
   "uy/ley-20327-ciberdelincuencia": {
     "source": "https://www.impo.com.uy/bases/leyes/20327-2024",
     "sourceType": "html",
-    "fetchedAt": "2026-06-03T05:56:54.205Z",
-    "bytes": 10803,
-    "notes": "Al extraerlo se perdieron tildes, eñes u otros signos: coteja con la fuente oficial"
+    "fetchedAt": "2026-12-26T06:10:00.000Z",
+    "bytes": 10516,
+    "notes": "Extraído de la página oficial"
   },
   "ve/ley-especial-delitos-informaticos": {
     "source": "https://www.oas.org/juridico/spanish/mesicic3_ven_anexo18.pdf",
