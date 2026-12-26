@@ -147,8 +147,9 @@ def br_camara(red: Red, desde: date, hasta: date):
         inicio = fin + timedelta(1)
 
 
-BR_TEMAS = ["inteligência artificial", "dados pessoais", "plataformas digitais", "redes sociais", "internet", "cibernética", "telecomunicações",
-            "ativos virtuais", "pagamento eletrônico", "direitos autorais", "assinatura eletrônica", "crianças ambiente digital"]
+BR_TEMAS = {"inteligência artificial": "ia", "dados pessoais": "pdp", "plataformas digitais": "plataformas", "redes sociais": "plataformas", "internet": "plataformas",
+            "cibernética": "ciberseguridad", "telecomunicações": "telecom", "ativos virtuais": "fintech", "pagamento eletrônico": "fintech",
+            "direitos autorais": "propiedad-intelectual", "assinatura eletrônica": "identidad-digital", "crianças ambiente digital": "menores-online"}
 
 
 def br_movimientos(red: Red, desde: date, hasta: date):
@@ -171,7 +172,7 @@ def br_movimientos(red: Red, desde: date, hasta: date):
     if not aprobados:
         return
     vistos = set()
-    for tema in BR_TEMAS:
+    for tema, area in BR_TEMAS.items():
         q = urllib.parse.urlencode([("siglaTipo", s) for s in ("PL", "PLP", "PEC", "MPV")] + [
             ("keywords", tema), ("dataInicio", desde), ("dataFim", hasta), ("itens", 100), ("ordem", "DESC"), ("ordenarPor", "id")])
         for p in json.loads(red.texto(f"{base}/proposicoes?{q}"))["dados"]:
@@ -179,7 +180,7 @@ def br_movimientos(red: Red, desde: date, hasta: date):
             if (v := aprobados.get(str(p["id"]))) and n not in vistos:
                 vistos.add(n)
                 yield {"titulo": f"{n}. {limpio(p.get('ementa'))}", "numero": n, "tipo": "proyecto", "organismo": "Câmara dos Deputados",
-                       "fecha": (v.get("data") or str(hasta))[:10], "movimiento": limpio(v.get("descricao"))[:200],
+                       "fecha": (v.get("data") or str(hasta))[:10], "movimiento": limpio(v.get("descricao"))[:200], "areas_fuente": [area],
                        "url": f"https://www.camara.leg.br/propostas-legislativas/{p['id']}"}
 
 

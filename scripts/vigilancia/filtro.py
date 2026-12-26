@@ -254,7 +254,8 @@ def clasificar(item: dict, catalogo: dict[str, list[tuple[str, str, str, str]]])
     titulo, organismo = item.get("titulo", ""), item.get("organismo", "")
     n = normalizar(titulo)
     tipo = item.get("tipo") or tipo_de(titulo, item.get("numero", ""))
-    areas = areas_de(titulo)
+    # Algunas fuentes ya clasifican por tema; sirve cuando la ementa no lo dice.
+    areas = areas_de(titulo) or item.get("areas_fuente", [])
     reg = regulador(organismo, titulo)
     propias = {c[:2] for c in numeros_citados(item.get("numero", ""))}
     afectadas = buscar_en_catalogo({c for c in numeros_citados(titulo) if c[:2] not in propias}, catalogo.get(item["cc"], []), n)
