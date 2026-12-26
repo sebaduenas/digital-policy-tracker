@@ -13,7 +13,8 @@ export async function generateStaticParams() {
   const data = await getIndex();
   const tags = new Set<string>();
   data.forEach((d) => d.tags.forEach((t) => tags.add(t)));
-  return Array.from(tags).map((tag) => ({ tag: encodeURIComponent(tag) }));
+  // Next codifica el parámetro: codificarlo aquí rompe las etiquetas con tilde.
+  return Array.from(tags).map((tag) => ({ tag }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
