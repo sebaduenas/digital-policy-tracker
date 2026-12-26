@@ -125,9 +125,9 @@ export default function MetodologiaPage() {
           catálogo se cargó entre el 22 de mayo y el 3 de junio de 2026.{" "}
           {hayRevisiones() && (
             <>
-              El 26 de diciembre de 2026 se contrastaron las fichas existentes y
-              se agregaron normas que faltaban; la fecha de la última revisión
-              de cada país aparece en <Link href="/paises">Países</Link>.{" "}
+              La revisión posterior se publica país por país: los países ya
+              revisados muestran la fecha en{" "}
+              <Link href="/paises">Países</Link>.{" "}
             </>
           )}
           Los cambios publicados están en{" "}
