@@ -1,0 +1,137 @@
+{
+ "paginas": 1668,
+ "fuentes": {
+  "ec_asamblea": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 15,
+   "seg": 2
+  },
+  "cl_mensajes": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 78,
+   "seg": 3
+  },
+  "br_anpd": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 4,
+   "seg": 3
+  },
+  "co_proyectos": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 364,
+   "seg": 3
+  },
+  "do_decretos": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 69,
+   "seg": 5
+  },
+  "cl_mociones": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 896,
+   "seg": 7
+  },
+  "bo_leyes": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 112,
+   "seg": 15
+  },
+  "sv_boletin": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 353,
+   "seg": 30
+  },
+  "bo_decretos": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 288,
+   "seg": 34
+  },
+  "uy_urcdp": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 140,
+   "seg": 53
+  },
+  "br_bcb": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 294,
+   "seg": 71
+  },
+  "pe_peruano": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 23406,
+   "seg": 151
+  },
+  "co_mintic": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 61,
+   "seg": 189
+  },
+  "co_crc": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 291,
+   "seg": 203
+  },
+  "br_camara": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 6821,
+   "seg": 236
+  },
+  "uy_ursec": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 400,
+   "seg": 194
+  },
+  "uy_agesic": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 2,
+   "seg": 13
+  },
+  "ec_registro": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 13015,
+   "seg": 323
+  },
+  "mx_dof": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 23121,
+   "seg": 499
+  },
+  "ar_boletin": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 1364,
+   "seg": 849
+  },
+  "cl_diario": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 3870,
+   "seg": 1075
+  },
+  "uy_impo": {
+   "desde": "2026-01-01",
+   "hasta": "2026-12-25",
+   "items": 5659,
+   "seg": 3168
+  }
+ }
+}
