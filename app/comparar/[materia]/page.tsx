@@ -47,8 +47,9 @@ export default async function MateriaPage({ params }: PageProps) {
           {libro.nombre}, pregunta por pregunta
         </h1>
         <p className="mt-3 max-w-2xl leading-relaxed text-fg-muted">
-          {libro.preguntas.length} preguntas en 20 países. Cada respuesta lleva el
-          artículo, una cita y el enlace a la norma. Datos consultados hasta el{" "}
+          {libro.preguntas.length} preguntas en 20 países. Cada dato lleva su
+          artículo, una cita y el enlace a la norma, y se distingue lo que la norma no
+          regula de lo que no se pudo verificar. Datos consultados hasta el{" "}
           {fechaCorta(libro.fechaCorte)}.
         </p>
         <a

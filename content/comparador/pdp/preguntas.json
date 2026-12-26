@@ -114,7 +114,7 @@
       "id": "multa-maxima",
       "titulo": "Multa máxima",
       "pregunta": "¿Cuál es la multa más alta por infringir la ley de datos?",
-      "resumen": "Entre las que se pueden convertir a dólares, va de unos US$ 61 en Argentina a unos US$ 8,9 millones en Brasil. Ecuador la fija solo como porcentaje de los ingresos, sin tope en monto.",
+      "resumen": "Entre las que se pueden convertir a dólares, va de unos US$ 61 en Argentina a unos US$ 8,9 millones en Brasil. Ecuador la fija solo como porcentaje de los ingresos, sin tope en monto.",
       "tipo": "multa",
       "unidadOrden": "USD",
       "definicion": "Tope de la multa no penal por una infracción, impuesta por la autoridad o, si no la hay, por un juez civil, aplicable a un responsable privado.",
