@@ -248,6 +248,11 @@ def resumen(cola: dict, alertas: list[dict], estado: dict, hoy: str) -> str:
     return "\n".join(lineas)
 
 
+def leida_hoy(estado: dict, hoy: str) -> bool:
+    """¿Ya hubo hoy una lectura de todas las fuentes? Las parciales no cuentan."""
+    return any(c["fecha"] == hoy and c["fuentes_ok"] + c["fuentes_mal"] >= len(lectores.FUENTES) for c in estado["corridas"])
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Lee fuentes oficiales y actualiza la cola de candidatos.")
     ap.add_argument("--datos", type=Path, required=True)
@@ -255,6 +260,7 @@ def main() -> int:
     ap.add_argument("--hasta", type=date.fromisoformat, default=datetime.now(timezone.utc).date())
     ap.add_argument("--fuentes")
     ap.add_argument("--pendientes", action="store_true", help="solo las fuentes que fallaron en la última lectura")
+    ap.add_argument("--si-falta", action="store_true", help="no lee si hoy ya se leyeron todas las fuentes")
     ap.add_argument("--tope", type=int, default=200, help="máximo de páginas de la corrida")
     ap.add_argument("--sin-red", action="store_true", help="solo recalcula alertas y resumen")
     args = ap.parse_args()
@@ -262,6 +268,9 @@ def main() -> int:
     args.datos.mkdir(parents=True, exist_ok=True)
     hoy = str(args.hasta)
     estado = leer_json(args.datos / "estado.json", {"fuentes": {}, "corridas": []})
+    if args.si_falta and leida_hoy(estado, hoy):
+        print("la lectura de hoy ya está hecha")
+        return 0
     cola = {c["id"]: c for c in leer_json(args.datos / "candidatos.json", {"candidatos": []})["candidatos"]}
     seguimiento = leer_json(args.datos / "proyectos.json", {})
     fichas = catalogo.leer_fichas()

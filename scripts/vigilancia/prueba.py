@@ -49,6 +49,11 @@ assert len(cola) == 2, "el proyecto que avanza entra a la cola"
 
 # alertas
 fichas = [{"id": "cl-1", "cc": "cl", "titulo": "Ley 1", "estado": "vigencia-diferida", "vigencia": "2026-01-01", "cambio": ""}]
+# el respaldo del lunes no relee si ya hubo una lectura completa ese día
+total = len(lectores.FUENTES)
+corridas = [{"fecha": "2026-06-01", "fuentes_ok": total - 1, "fuentes_mal": 1}, {"fecha": "2026-06-08", "fuentes_ok": 1, "fuentes_mal": 0}]
+assert vigilar.leida_hoy({"corridas": corridas}, "2026-06-01") and not vigilar.leida_hoy({"corridas": corridas}, "2026-06-08") and not vigilar.leida_hoy({"corridas": []}, "2026-06-01")
+
 estado = {"fuentes": {"mx_dof": {"error": "caída", "error_desde": "2026-05-01"}}, "corridas": [], "primera_corrida": "2026-01-01"}
 tipos = {a["tipo"] for a in vigilar.calcular_alertas(estado, {}, fichas, date(2026, 6, 1))}
 assert tipos >= {"vigencia-cumplida", "fuente-caida", "pais-sin-novedades"}, tipos
