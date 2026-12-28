@@ -1,0 +1,36 @@
+diff --git a/content/regulations/br/mp-1394-2026-prohibicion-apuestas.mdx b/content/regulations/br/mp-1394-2026-prohibicion-apuestas.mdx
+index ace4139..569c038 100644
+--- a/content/regulations/br/mp-1394-2026-prohibicion-apuestas.mdx
++++ b/content/regulations/br/mp-1394-2026-prohibicion-apuestas.mdx
+@@ -43,7 +43,7 @@ relatedRegulations:
+   - br-12965
+   - br-lei-15211
+ editor: "Policy Tracker LATAM"
+-lastUpdated: "2026-12-26T00:00:00Z"
++lastUpdated: "2026-12-28T00:00:00Z"
+ version: "1.0.0"
+ confidenceLevel: bajo
+ hasCriticalAnalysis: false
+@@ -56,12 +56,22 @@ sources:
+     title: "Tramitación de la MP 1.394/2026 en la Cámara de Diputados"
+     url: "https://www.camara.leg.br/mpemdia/mp?ano=2026&id=1394"
+     accessedOn: "2026-12-26"
++  - type: doctrina
++    title: "Portaria SPA/MF N° 3.715/2026, extracto (Contadores CNT)"
++    url: "https://www.contadores.cnt.br/legislacoes/portaria-spa-mf-no-3715-de-15-12-2026.html"
++    accessedOn: "2026-12-28"
++  - type: prensa
++    title: "Atlas Público: el Ministerio de Hacienda fija el 15 de febrero de 2027 como plazo para los operadores"
++    url: "https://atlaspublico.com.br/noticias/secretaria-de-premios-e-apostas-fixa-15-de-fevereiro-de-112638"
++    accessedOn: "2026-12-28"
+ ---
+ 
+ ## Transición
+ 
+ Los operadores debían retirar sus sitios y aplicaciones en diez días y devolver los saldos a los apostadores por medio de los bancos (artículos 7 a 9). El operador que no asegura los recursos o no informa los saldos arriesga una multa diaria de R$ 200.000 (artículo 8).
+ 
++La Portaria SPA/MF 3.715, del 15 de diciembre de 2026, dio a los operadores con autorización extinguida hasta el 15 de febrero de 2027 para cumplir sus obligaciones regulatorias, contables y de información pendientes. El texto oficial de esta portaria no se pudo leer; el dato proviene de fuentes secundarias.
++
+ ## Normas que modifica
+ 
+ Deroga gran parte de la Lei 14.790/2023, que había regulado estas apuestas, y el capítulo V de la Lei 13.756/2018 (artículo 29).

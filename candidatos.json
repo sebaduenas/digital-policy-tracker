@@ -560,7 +560,7 @@
   {
    "id": "br-43a15a759f",
    "cc": "br",
-   "estado": "nuevo",
+   "estado": "borrador",
    "clase": "candidato",
    "prioridad": 2,
    "tipo": "resolucion",
@@ -577,7 +577,8 @@
    "fuentes": [
     "br_bcb"
    ],
-   "detectado": "2026-12-26"
+   "detectado": "2026-12-26",
+   "borrador": "borradores/br/resolucao-bcb-639-2026-limites-pagos-nocturnos.mdx"
   },
   {
    "id": "br-e7fd3268d8",
@@ -734,7 +735,7 @@
   {
    "id": "co-0beb8a03eb",
    "cc": "co",
-   "estado": "nuevo",
+   "estado": "borrador",
    "clase": "candidato",
    "prioridad": 2,
    "tipo": "resolucion",
@@ -751,7 +752,8 @@
    "fuentes": [
     "co_crc"
    ],
-   "detectado": "2026-12-26"
+   "detectado": "2026-12-26",
+   "borrador": "borradores/co/resolucion-crc-8465-2026-internet-fijo-residencial.mdx"
   },
   {
    "id": "co-70f123c06b",
@@ -1240,7 +1242,7 @@
   {
    "id": "mx-ba3d7c9dd7",
    "cc": "mx",
-   "estado": "nuevo",
+   "estado": "borrador",
    "clase": "revisar",
    "prioridad": 3,
    "tipo": "resolucion",
@@ -1257,7 +1259,8 @@
    "fuentes": [
     "mx_dof"
    ],
-   "detectado": "2026-12-26"
+   "detectado": "2026-12-26",
+   "borrador": "borradores/mx/disposiciones-cnbv-digitalizacion-archivos-2026.mdx"
   },
   {
    "id": "mx-c4d51319f9",
@@ -1919,7 +1922,7 @@
   {
    "id": "pe-37090375d8",
    "cc": "pe",
-   "estado": "nuevo",
+   "estado": "borrador",
    "clase": "candidato",
    "prioridad": 1,
    "tipo": "decreto",
@@ -1936,7 +1939,8 @@
    "fuentes": [
     "pe_peruano"
    ],
-   "detectado": "2026-12-26"
+   "detectado": "2026-12-26",
+   "borrador": "borradores/pe/decreto-supremo-053-2026-re-depa.mdx"
   },
   {
    "id": "pe-5186e75ae4",
@@ -2141,7 +2145,7 @@
   {
    "id": "pe-135dba5c04",
    "cc": "pe",
-   "estado": "nuevo",
+   "estado": "borrador",
    "clase": "candidato",
    "prioridad": 1,
    "tipo": "decreto",
@@ -2158,7 +2162,8 @@
    "fuentes": [
     "pe_peruano"
    ],
-   "detectado": "2026-12-26"
+   "detectado": "2026-12-26",
+   "borrador": "borradores/pe/decreto-supremo-023-2026-mtc-numeracion-llamadas.mdx"
   },
   {
    "id": "pe-21d6e7118d",
