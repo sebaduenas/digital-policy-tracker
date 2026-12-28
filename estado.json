@@ -1,190 +1,190 @@
 {
  "fuentes": {
   "ar_boletin": {
-   "leido_hasta": "2026-12-26",
-   "items": 499,
+   "leido_hasta": "2026-12-28",
+   "items": 263,
    "error": "",
    "error_desde": "",
-   "ultimo_item": "2026-12-24",
-   "con_items": "2026-12-26"
+   "ultimo_item": "2026-12-28",
+   "con_items": "2026-12-28"
   },
   "bo_leyes": {
-   "leido_hasta": "2026-12-26",
-   "items": 14,
+   "leido_hasta": "2026-12-28",
+   "items": 7,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-23",
-   "con_items": "2026-12-26"
+   "con_items": "2026-12-28"
   },
   "br_bcb": {
-   "leido_hasta": "2026-12-26",
-   "items": 23,
+   "leido_hasta": "2026-12-28",
+   "items": 4,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-23",
-   "con_items": "2026-12-26"
+   "con_items": "2026-12-28"
   },
   "br_anpd": {
-   "leido_hasta": "2026-12-26",
+   "leido_hasta": "2026-12-28",
    "items": 2,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-21",
-   "con_items": "2026-12-26"
+   "con_items": "2026-12-28"
   },
   "br_camara": {
-   "leido_hasta": "2026-12-26",
-   "items": 604,
+   "leido_hasta": "2026-12-28",
+   "items": 124,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-22",
-   "con_items": "2026-12-26"
+   "con_items": "2026-12-28"
   },
   "cl_diario": {
-   "leido_hasta": "2026-12-26",
-   "items": 73,
+   "leido_hasta": "2026-12-28",
+   "items": 52,
    "error": "",
    "error_desde": "",
-   "ultimo_item": "2026-12-23",
-   "con_items": "2026-12-26"
+   "ultimo_item": "2026-12-28",
+   "con_items": "2026-12-28"
   },
   "cl_mensajes": {
-   "leido_hasta": "2026-12-26",
-   "items": 1,
+   "leido_hasta": "2026-12-28",
+   "items": 0,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-21",
    "con_items": "2026-12-26"
   },
   "co_crc": {
-   "leido_hasta": "2026-12-26",
+   "leido_hasta": "2026-12-28",
    "items": 3,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-24",
-   "con_items": "2026-12-26"
+   "con_items": "2026-12-28"
   },
   "co_mintic": {
-   "leido_hasta": "2026-12-26",
+   "leido_hasta": "2026-12-28",
    "items": 3,
    "error": "",
    "error_desde": "",
-   "ultimo_item": "2026-12-26",
-   "con_items": "2026-12-26"
+   "ultimo_item": "2026-12-28",
+   "con_items": "2026-12-28"
   },
   "co_leyes": {
-   "leido_hasta": "2026-12-26",
+   "leido_hasta": "2026-12-28",
    "items": 0,
    "error": "",
    "error_desde": ""
   },
   "do_decretos": {
-   "leido_hasta": "2026-12-26",
+   "leido_hasta": "2026-12-28",
    "items": 0,
    "error": "",
    "error_desde": ""
   },
   "ec_registro": {
-   "leido_hasta": "2026-12-26",
-   "items": 182,
+   "leido_hasta": "2026-12-28",
+   "items": 97,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-24",
-   "con_items": "2026-12-26"
+   "con_items": "2026-12-28"
   },
   "ec_asamblea": {
-   "leido_hasta": "2026-12-26",
+   "leido_hasta": "2026-12-28",
    "items": 0,
    "error": "",
    "error_desde": ""
   },
   "mx_dof": {
-   "leido_hasta": "2026-12-26",
-   "items": 695,
+   "leido_hasta": "2026-12-28",
+   "items": 385,
    "error": "",
    "error_desde": "",
-   "ultimo_item": "2026-12-24",
-   "con_items": "2026-12-26"
+   "ultimo_item": "2026-12-28",
+   "con_items": "2026-12-28"
   },
   "pa_gaceta": {
-   "leido_hasta": "2026-12-26",
-   "items": 133,
+   "leido_hasta": "2026-12-28",
+   "items": 0,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-24",
    "con_items": "2026-12-26"
   },
   "pe_peruano": {
-   "leido_hasta": "2026-12-26",
-   "items": 749,
+   "leido_hasta": "2026-12-28",
+   "items": 388,
    "error": "",
    "error_desde": "",
-   "ultimo_item": "2026-12-26",
-   "con_items": "2026-12-26"
+   "ultimo_item": "2026-12-28",
+   "con_items": "2026-12-28"
   },
   "sv_boletin": {
-   "leido_hasta": "2026-12-26",
+   "leido_hasta": "2026-12-28",
    "items": 52,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-11-13",
-   "con_items": "2026-12-26"
+   "con_items": "2026-12-28"
   },
   "uy_impo": {
-   "leido_hasta": "2026-12-26",
-   "items": 59,
+   "leido_hasta": "2026-12-28",
+   "items": 49,
    "error": "",
    "error_desde": "",
-   "ultimo_item": "2026-12-24",
-   "con_items": "2026-12-26"
+   "ultimo_item": "2026-12-28",
+   "con_items": "2026-12-28"
   },
   "uy_urcdp": {
-   "leido_hasta": "2026-12-26",
+   "leido_hasta": "2026-12-28",
    "items": 0,
    "error": "",
    "error_desde": ""
   },
   "cl_mociones": {
-   "leido_hasta": "2026-12-26",
-   "items": 26,
+   "leido_hasta": "2026-12-28",
+   "items": 5,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-22",
-   "con_items": "2026-12-26"
+   "con_items": "2026-12-28"
   },
   "co_proyectos": {
-   "leido_hasta": "2026-12-26",
+   "leido_hasta": "2026-12-28",
    "items": 364,
    "error": "",
    "error_desde": "",
-   "ultimo_item": "2026-12-26",
-   "con_items": "2026-12-26"
+   "ultimo_item": "2026-12-28",
+   "con_items": "2026-12-28"
   },
   "uy_ursec": {
-   "leido_hasta": "2026-12-26",
-   "items": 2,
+   "leido_hasta": "2026-12-28",
+   "items": 1,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-22",
-   "con_items": "2026-12-26"
+   "con_items": "2026-12-28"
   },
   "bo_decretos": {
-   "leido_hasta": "2026-12-26",
-   "items": 10,
+   "leido_hasta": "2026-12-28",
+   "items": 0,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-21",
    "con_items": "2026-12-26"
   },
   "uy_agesic": {
-   "leido_hasta": "2026-12-26",
+   "leido_hasta": "2026-12-28",
    "items": 0,
    "error": "",
    "error_desde": ""
   },
   "br_movimientos": {
-   "leido_hasta": "2026-12-26",
-   "items": 4,
+   "leido_hasta": "2026-12-28",
+   "items": 0,
    "error": "",
    "error_desde": "",
    "ultimo_item": "2026-12-16",
@@ -211,6 +211,16 @@
    "nuevos": 0,
    "seguimiento": 0,
    "descartados": 59
+  },
+  {
+   "fecha": "2026-12-28",
+   "paginas": 71,
+   "fuentes_ok": 25,
+   "fuentes_mal": 0,
+   "leidos": 1799,
+   "nuevos": 5,
+   "seguimiento": 0,
+   "descartados": 1709
   }
  ],
  "primera_corrida": "2026-12-26"

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-28",
  "candidatos": [
   {
    "id": "ar-8619470dca",
@@ -251,6 +251,27 @@
     "ar_boletin"
    ],
    "detectado": "2026-12-26"
+  },
+  {
+   "id": "ar-a7f83cca2b",
+   "cc": "ar",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "Decreto 1529/2026. CONTRATOS. Aprobación",
+   "numero": "Decreto 1529/2026",
+   "organismo": "CONTRATOS",
+   "fecha": "2026-12-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352330/20261224",
+   "fuentes": [
+    "ar_boletin"
+   ],
+   "detectado": "2026-12-28",
+   "detalle": "<> CONTRATOS Decreto 1529/2026 DECTO-2026-1529-APN-PTE - Aprobación. table tr td {border: 1px solid grey; border-spacing: 0px; border-collapse: collapse; padding: 5px; font-size: 12px; text-align: center;} Ciudad de Buenos Aires, 23/12/2026 VISTO el Expediente N° EX-2026-113654033-APN-DGDA#MEC y el Modelo de Contrato de Préstamo CAF destinado a la ejecución del “Proyecto de Modernización de la Línea B de Subterráneos de la Ciudad Autónoma de Buenos Aires (CABA)” Fase I, propuesto para ser suscripto entre la CIUDAD AUTÓNOMA DE BUENOS AIRES y la CORPORACIÓN ANDINA DE FOMENTO (CAF), y CONSIDERANDO: Que mediante el Modelo de Contrato de Préstamo CAF citado en el Visto la CORPORACIÓN ANDINA DE FO"
   },
   {
    "id": "bo-5d3c4f3bf8",
@@ -643,6 +664,28 @@
     "cl_diario"
    ],
    "detectado": "2026-12-26"
+  },
+  {
+   "id": "cl-31c45817ad",
+   "cc": "cl",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Extracto Solicitud de Empresa Nacional de Telecomunicaciones S.A. de modificar la resolución N° 59/2019 sobre límites a la tenencia de espectro radioeléctrico",
+   "numero": "Extracto Solicitud de Empresa Nacional de Telecomunicaciones S.A. de modificar l",
+   "organismo": "TRIBUNAL DE DEFENSA DE LA LIBRE COMPETENCIA",
+   "fecha": "2026-12-28",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/28/44634/01/2925494.pdf",
+   "fuentes": [
+    "cl_diario"
+   ],
+   "detectado": "2026-12-28"
   },
   {
    "id": "co-53a683f458",
@@ -1433,6 +1476,48 @@
    "detectado": "2026-12-26"
   },
   {
+   "id": "mx-c6dbac740f",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "circular",
+   "titulo": "Circular 17/2026 dirigida a las instituciones de crédito, las sociedades financieras de objeto múltiple reguladas que mantengan vínculos patrimoniales con instituciones de crédito y la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, relativa a las Modificaciones a la Circular 3/2012 (Anexo 20).",
+   "numero": "",
+   "organismo": "BANCO DE MEXICO",
+   "fecha": "2026-12-28",
+   "areas": [
+    "fintech"
+   ],
+   "afecta": [],
+   "motivo": "circular del banco central sin materia en el título",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809065&fecha=28/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-28"
+  },
+  {
+   "id": "mx-c7f32a359a",
+   "cc": "mx",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "acuerdo",
+   "titulo": "Acuerdo por el que se da a conocer la actualización de los montos establecidos en los artículos 1067 Bis fracción II, 1253 fracción VI, 1339, 1340, 1390 Bis 33 y 1390 Ter 1 del Código de Comercio.",
+   "numero": "",
+   "organismo": "SECRETARIA DE ECONOMIA",
+   "fecha": "2026-12-28",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ley o decreto cuyo título no revela la materia",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809033&fecha=28/12/2026",
+   "fuentes": [
+    "mx_dof"
+   ],
+   "detectado": "2026-12-28"
+  },
+  {
    "id": "pa-38f20cad41",
    "cc": "pa",
    "estado": "nuevo",
@@ -2074,6 +2159,28 @@
     "pe_peruano"
    ],
    "detectado": "2026-12-26"
+  },
+  {
+   "id": "pe-21d6e7118d",
+   "cc": "pe",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "decreto",
+   "titulo": "DECRETO SUPREMO N° 019-2026-VIVIENDA. Decreto Supremo que modifica el Reglamento de Protección Ambiental para proyectos vinculados a las actividades de Vivienda Urbanismo Construcción y Saneamiento aprobado por Decreto Supremo N° 015-2012-VIVIENDA",
+   "numero": "DECRETO SUPREMO N° 019-2026-VIVIENDA",
+   "organismo": "VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO",
+   "fecha": "2026-12-24",
+   "areas": [],
+   "afecta": [
+    "pe-ds-019-2026-mtc-5g"
+   ],
+   "motivo": "mismo número que una ficha: comprobar si es la misma",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586748-4",
+   "fuentes": [
+    "pe_peruano"
+   ],
+   "detectado": "2026-12-28"
   },
   {
    "id": "pe-d489d9fb22",

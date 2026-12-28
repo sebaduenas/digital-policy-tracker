@@ -1,6 +1,6 @@
-# Revisión de normas nuevas, 2026-12-26
+# Revisión de normas nuevas, 2026-12-28
 
-48 candidatos por revisar y 62 de baja prioridad.
+49 candidatos por revisar y 66 de baja prioridad.
 
 ## Prioridad alta
 
@@ -38,6 +38,7 @@
 - **BR** 2026-12-18 [Resolução BCB N° 639. Altera a Resolução BCB nº 142, de 23 de setembro de 2021, que dispõe sobre procedimentos e controles para prevenção de fraudes na prestação de serviços de pag](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=639) `br-43a15a759f`
 - **BR** 2026-12-18 [Instrução Normativa BCB N° 798. Divulga a versão 2.11.0 do Manual de Padrões para Iniciação do Pix, que compõe o Regulamento do Pix.](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=798) `br-e7fd3268d8`
 - **BR** 2026-12-21 [Resolução CD/ANPD nº 37, de 21 de dezembro de 2026. Aprova a Agenda Regulatória da Agência Nacional de Proteção de Dados (ANPD) para o biênio 2027-2028.](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=196) `br-6ad987a0a7`
+- **CL** 2026-12-28 [Extracto Solicitud de Empresa Nacional de Telecomunicaciones S.A. de modificar la resolución N° 59/2019 sobre límites a la tenencia de espectro radioeléctrico](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/28/44634/01/2925494.pdf) `cl-31c45817ad`
 - **CO** 2026-12-24 [Resolución CRC 8465 de 2026. "Por la cual se revisan y redefinen los mercados de internet fijo residencial y se dictan otras disposiciones"](https://www.crcom.gov.co/sites/default/files/normatividad/00008465.pdf) `co-0beb8a03eb`
 - **EC** 2026-12-16 [MPCEI-SC-2025-0287-R Se aprueba y se oficializa con el carácter de voluntario el Informe Técnico Ecuatoriano ITE INEN-ISO/IEC TR 23844, Tecnología de la información para el aprendi](https://www.registroficial.gob.ec/tercer-suplemento-no-430/) `ec-8db20d0ddf`
 - **EC** 2026-12-18 [SPDP-SPD-2026-0055-R Se expide la Normativa general para el tratamiento de datos personales relativos a la salud y su ciclo de vida en los sectores público y privado](https://www.registroficial.gob.ec/segundo-suplemento-no-432/) `ec-c125565052`
