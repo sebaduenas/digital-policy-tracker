@@ -4,7 +4,12 @@ name: Revisión semanal de normas
 
 on:
   schedule:
+    # GitHub a veces atrasa u omite una tarea programada (pasó el 28-12-2026),
+    # así que el lunes hay tres horarios. El primero que corre lee; los demás no
+    # hacen nada si la lectura del día ya está.
     - cron: "17 9 * * 1" # lunes, 06:17 en Chile (05:17 en invierno)
+    - cron: "43 10 * * 1"
+    - cron: "23 11 * * 1"
     - cron: "17 9 * * 2" # martes: solo reintenta las fuentes que fallaron el lunes
   workflow_dispatch:
     inputs:
@@ -47,7 +52,10 @@ jobs:
           args=(--datos ../datos)
           [ -n "$DESDE" ] && args+=(--desde "$DESDE")
           [ -n "$FUENTES" ] && args+=(--fuentes "$FUENTES")
-          [ "$CRON" = "17 9 * * 2" ] && args+=(--pendientes)
+          case "$CRON" in
+            "17 9 * * 2") args+=(--pendientes) ;;
+            *"* * 1") args+=(--si-falta) ;;
+          esac
           python3 scripts/vigilancia/vigilar.py "${args[@]}"
       - name: Guardar la cola
         if: always() && steps.leer.outcome != 'skipped'
