@@ -1,6 +1,6 @@
 # Revisión semanal de normas nuevas
 
-Cada lunes se leen las fuentes oficiales, se filtra lo que trata las materias del
+Cada semana se leen las fuentes oficiales, se filtra lo que trata las materias del
 sitio y queda una cola por revisar. **Ninguna norma se publica sin la aprobación
 del editor.**
 
@@ -19,7 +19,7 @@ fuentes oficiales → filtro → cola → clasificación y borrador → aprobaci
 | `scripts/vigilancia/vigilar.py` | Corrida semanal: cola y alertas de atraso |
 | `scripts/vigilancia/cola.py` | Revisión: ver, descartar, guardar borrador y publicar |
 | `scripts/vigilancia/prueba.py` | Comprobaciones sin red |
-| `.github/workflows/revision-semanal.yml` | Lunes a las 09:17 UTC, con respaldo a las 10:43 y 11:23 por si GitHub omite un horario. El martes reintenta solo lo que falló. También a mano desde Actions |
+| `.github/workflows/revision-semanal.yml` | Domingo a las 18:17 UTC, para que la cola esté el lunes temprano aunque GitHub se atrase varias horas. El lunes hay respaldo a las 09:17, 10:43 y 11:23, que no lee si ya hubo una lectura completa ese día o el anterior. El martes reintenta solo lo que falló. También a mano desde Actions |
 
 Los resultados viven en la rama `vigilancia-datos`, separada de `main` para no
 gatillar despliegues: `candidatos.json`, `proyectos.json`, `estado.json`,
@@ -78,7 +78,7 @@ movimiento en 24 meses y revisión asistida pendiente. Si más de la mitad de la
 fuentes falla, la tarea termina en rojo y GitHub avisa por correo.
 
 GitHub apaga las tareas programadas tras 60 días sin actividad en el
-repositorio, y a veces atrasa u omite un horario. Si el lunes no corrió ninguno, se lanza a mano desde Actions. La rutina semanal comprueba que la última corrida tenga menos de 8 días.
+repositorio, y a veces atrasa u omite un horario. Si entre el domingo y el lunes no corrió ninguno, se lanza a mano desde Actions. La rutina semanal comprueba que la última corrida tenga menos de 8 días.
 
 ## Pauta para clasificar y redactar
 

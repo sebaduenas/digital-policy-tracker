@@ -49,10 +49,12 @@ assert len(cola) == 2, "el proyecto que avanza entra a la cola"
 
 # alertas
 fichas = [{"id": "cl-1", "cc": "cl", "titulo": "Ley 1", "estado": "vigencia-diferida", "vigencia": "2026-01-01", "cambio": ""}]
-# el respaldo del lunes no relee si ya hubo una lectura completa ese día
+# el respaldo no relee si hubo una lectura completa ese día o el anterior
 total = len(lectores.FUENTES)
-corridas = [{"fecha": "2026-06-01", "fuentes_ok": total - 1, "fuentes_mal": 1}, {"fecha": "2026-06-08", "fuentes_ok": 1, "fuentes_mal": 0}]
-assert vigilar.leida_hoy({"corridas": corridas}, "2026-06-01") and not vigilar.leida_hoy({"corridas": corridas}, "2026-06-08") and not vigilar.leida_hoy({"corridas": []}, "2026-06-01")
+corridas = [{"fecha": "2026-05-31", "fuentes_ok": total - 1, "fuentes_mal": 1}, {"fecha": "2026-06-07", "fuentes_ok": 1, "fuentes_mal": 0}]
+for dia, esperado in [(date(2026, 5, 31), True), (date(2026, 6, 1), True), (date(2026, 6, 2), False), (date(2026, 6, 7), False), (date(2026, 6, 8), False)]:
+    assert vigilar.leida_hace_poco({"corridas": corridas}, dia) is esperado, dia
+assert not vigilar.leida_hace_poco({"corridas": []}, date(2026, 6, 1))
 
 estado = {"fuentes": {"mx_dof": {"error": "caída", "error_desde": "2026-05-01"}}, "corridas": [], "primera_corrida": "2026-01-01"}
 tipos = {a["tipo"] for a in vigilar.calcular_alertas(estado, {}, fichas, date(2026, 6, 1))}
