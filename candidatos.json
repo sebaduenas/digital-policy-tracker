@@ -492,7 +492,7 @@
   {
    "id": "br-ac5d4a88d7",
    "cc": "br",
-   "estado": "nuevo",
+   "estado": "publicado",
    "clase": "cambio",
    "prioridad": 2,
    "tipo": "resolucion",
@@ -511,7 +511,9 @@
    "fuentes": [
     "br_bcb"
    ],
-   "detectado": "2026-12-26"
+   "detectado": "2026-12-26",
+   "decision": "Cambio incorporado a la ficha br-res-bcb-520. Aprobación: 'Sí, publica todo eso', Sebastián, 2027-01-01",
+   "decidido": "2027-01-01"
   },
   {
    "id": "br-bda67c4abf",
@@ -560,7 +562,7 @@
   {
    "id": "br-43a15a759f",
    "cc": "br",
-   "estado": "borrador",
+   "estado": "publicado",
    "clase": "candidato",
    "prioridad": 2,
    "tipo": "resolucion",
@@ -578,7 +580,9 @@
     "br_bcb"
    ],
    "detectado": "2026-12-26",
-   "borrador": "borradores/br/resolucao-bcb-639-2026-limites-pagos-nocturnos.mdx"
+   "borrador": "borradores/br/resolucao-bcb-639-2026-limites-pagos-nocturnos.mdx",
+   "decision": "'Sí, publica todo eso', Sebastián, 2027-01-01 (normas 1 a 4 de la lista del 28-12-2026 y cambios a BCB 520 y LFPC)",
+   "decidido": "2027-01-01"
   },
   {
    "id": "br-e7fd3268d8",
@@ -1242,7 +1246,7 @@
   {
    "id": "mx-ba3d7c9dd7",
    "cc": "mx",
-   "estado": "borrador",
+   "estado": "publicado",
    "clase": "revisar",
    "prioridad": 3,
    "tipo": "resolucion",
@@ -1260,7 +1264,9 @@
     "mx_dof"
    ],
    "detectado": "2026-12-26",
-   "borrador": "borradores/mx/disposiciones-cnbv-digitalizacion-archivos-2026.mdx"
+   "borrador": "borradores/mx/disposiciones-cnbv-digitalizacion-archivos-2026.mdx",
+   "decision": "'Sí, publica todo eso', Sebastián, 2027-01-01 (normas 1 a 4 de la lista del 28-12-2026 y cambios a BCB 520 y LFPC)",
+   "decidido": "2027-01-01"
   },
   {
    "id": "mx-c4d51319f9",
@@ -1393,7 +1399,7 @@
   {
    "id": "mx-3ecd6c1ab9",
    "cc": "mx",
-   "estado": "nuevo",
+   "estado": "publicado",
    "clase": "cambio",
    "prioridad": 1,
    "tipo": "acuerdo",
@@ -1410,7 +1416,9 @@
    "fuentes": [
     "mx_dof"
    ],
-   "detectado": "2026-12-26"
+   "detectado": "2026-12-26",
+   "decision": "Cambio incorporado a la ficha mx-lfpc. Aprobación: 'Sí, publica todo eso', Sebastián, 2027-01-01",
+   "decidido": "2027-01-01"
   },
   {
    "id": "mx-a1b3662b63",
@@ -1459,7 +1467,7 @@
   {
    "id": "mx-d3fb6cd6b2",
    "cc": "mx",
-   "estado": "nuevo",
+   "estado": "publicado",
    "clase": "cambio",
    "prioridad": 1,
    "tipo": "decreto",
@@ -1476,7 +1484,9 @@
    "fuentes": [
     "mx_dof"
    ],
-   "detectado": "2026-12-26"
+   "detectado": "2026-12-26",
+   "decision": "Cambio incorporado a la ficha mx-lfpc. Aprobación: 'Sí, publica todo eso', Sebastián, 2027-01-01",
+   "decidido": "2027-01-01"
   },
   {
    "id": "mx-c6dbac740f",
@@ -1922,7 +1932,7 @@
   {
    "id": "pe-37090375d8",
    "cc": "pe",
-   "estado": "borrador",
+   "estado": "publicado",
    "clase": "candidato",
    "prioridad": 1,
    "tipo": "decreto",
@@ -1940,7 +1950,9 @@
     "pe_peruano"
    ],
    "detectado": "2026-12-26",
-   "borrador": "borradores/pe/decreto-supremo-053-2026-re-depa.mdx"
+   "borrador": "borradores/pe/decreto-supremo-053-2026-re-depa.mdx",
+   "decision": "'Sí, publica todo eso', Sebastián, 2027-01-01 (normas 1 a 4 de la lista del 28-12-2026 y cambios a BCB 520 y LFPC)",
+   "decidido": "2027-01-01"
   },
   {
    "id": "pe-5186e75ae4",
@@ -2145,7 +2157,7 @@
   {
    "id": "pe-135dba5c04",
    "cc": "pe",
-   "estado": "borrador",
+   "estado": "publicado",
    "clase": "candidato",
    "prioridad": 1,
    "tipo": "decreto",
@@ -2163,7 +2175,9 @@
     "pe_peruano"
    ],
    "detectado": "2026-12-26",
-   "borrador": "borradores/pe/decreto-supremo-023-2026-mtc-numeracion-llamadas.mdx"
+   "borrador": "borradores/pe/decreto-supremo-023-2026-mtc-numeracion-llamadas.mdx",
+   "decision": "'Sí, publica todo eso', Sebastián, 2027-01-01 (normas 1 a 4 de la lista del 28-12-2026 y cambios a BCB 520 y LFPC)",
+   "decidido": "2027-01-01"
   },
   {
    "id": "pe-21d6e7118d",

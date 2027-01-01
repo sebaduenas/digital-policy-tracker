@@ -1,6 +1,6 @@
 # Primera lista semanal, 28 de diciembre de 2026
 
-Nada de esto está publicado. La numeración es la de la lista enviada al editor.
+El 1 de enero de 2027 se publicaron las normas 1 a 4 y los cambios a `br-res-bcb-520` y `mx-lfpc`, aprobados por el editor. Siguen sin publicar la 5 y el cambio a `br-mp-1394`. La numeración es la de la lista enviada al editor.
 
 ## Normas nuevas
 
