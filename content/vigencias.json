@@ -582,9 +582,41 @@
         "fuenteTipo": "oficial",
         "verificado": "2026-12-26",
         "nota": "El Banco Central debe definir la forma del envío."
+      },
+      {
+        "id": "h4",
+        "tipo": "etapa",
+        "fecha": "2027-02-15",
+        "que": "El capital suscrito en dinero se paga completo y de inmediato",
+        "base": "Artículo 18, modificado por la Resolução BCB 638/2026",
+        "fuente": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=638",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-28"
       }
     ],
     "noConfirmado": "El artículo de vigencia, el que fija el plazo para pedir autorización y el texto vigente en el sitio del Banco Central. Las reglas de la Resolução BCB 589 salen de la minuta oficial del Voto 108/2026; una fuente secundaria confirma que se dictó con esas fechas."
+  },
+  {
+    "slug": "br/resolucao-bcb-639-2026-limites-pagos-nocturnos",
+    "general": {
+      "fecha": "2027-03-01",
+      "base": "Artículo 3",
+      "fuente": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-28"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "etapa",
+        "fecha": "2027-01-01",
+        "que": "Las instituciones informan los límites a sus clientes y les permiten adoptarlos antes, hasta el 28 de febrero de 2027",
+        "base": "Artículos 2 y 3",
+        "fuente": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-28"
+      }
+    ]
   },
   {
     "slug": "cl/decreto-22-2026-declaracion-jurada-telecomunicaciones",
@@ -2172,6 +2204,30 @@
     "hitos": []
   },
   {
+    "slug": "mx/disposiciones-cnbv-digitalizacion-archivos-2026",
+    "general": {
+      "fecha": "2026-12-19",
+      "base": "Transitorio primero",
+      "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5808107",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-28"
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-12-19",
+        "que": "Los bancos que microfilman o graban terminan de ajustar manuales, sistemas y controles",
+        "base": "Transitorio segundo",
+        "fuente": "https://sidof.segob.gob.mx/notas/docFuente/5808107",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-28",
+        "calculada": true,
+        "nota": "Doce meses desde la entrada en vigor, el 19 de diciembre de 2026."
+      }
+    ]
+  },
+  {
     "slug": "mx/disposiciones-redes-medios-disposicion-2026",
     "general": {
       "fecha": "2026-12-03",
@@ -2706,6 +2762,47 @@
       }
     ],
     "noConfirmado": "Las disposiciones finales del decreto en fuente oficial. Las fechas vienen de un suplemento de El Peruano y de otras fuentes secundarias que coinciden en el mes."
+  },
+  {
+    "slug": "pe/decreto-supremo-023-2026-mtc-numeracion-llamadas",
+    "general": {
+      "fecha": "2026-12-25",
+      "base": "Artículo 11 de la Ley 29158",
+      "fuente": "https://www.congreso.gob.pe/Docs/DGP/DIDP/files/descentralizacion/29158.pdf",
+      "fuenteTipo": "oficial",
+      "verificado": "2026-12-28",
+      "nota": "El decreto no fija una fecha propia: rige desde el día siguiente a su publicación."
+    },
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "plazo",
+        "fecha": "2027-12-25",
+        "que": "Operadoras, demás obligados y entidades públicas terminan de adecuarse",
+        "base": "Primera disposición complementaria final",
+        "fuente": "https://busquedas.elperuano.pe/dispositivo/NL/2586748-5",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-28",
+        "calculada": true,
+        "nota": "365 días calendario desde la entrada en vigencia, el 25 de diciembre de 2026."
+      }
+    ]
+  },
+  {
+    "slug": "pe/decreto-supremo-053-2026-re-depa",
+    "hitos": [
+      {
+        "id": "h1",
+        "tipo": "condicionada",
+        "condicion": "60 días después de que el Perú deposite su instrumento de adhesión o cuando todos los países parte aprueben los términos de esa adhesión, lo que ocurra más tarde",
+        "que": "El acuerdo obliga al Perú",
+        "base": "Artículo 16.4 del acuerdo",
+        "fuente": "https://www.mti.gov.sg/-/media/MTI/Microsites/DEAs/Digital-Economy-Partnership-Agreement/Text-of-the-DEPA.pdf",
+        "fuenteTipo": "oficial",
+        "verificado": "2026-12-28"
+      }
+    ],
+    "noConfirmado": "La fecha de entrada en vigor para el Perú. El decreto ordena a la Cancillería publicarla."
   },
   {
     "slug": "pe/decreto-supremo-082-2024-firma-digital-sector-publico",
