@@ -1404,6 +1404,18 @@
    "fecha": "2026-12-26"
   }
  ],
+ "br/resolucao-bcb-520-2025-ativos-virtuais": [
+  {
+   "cambios": [
+    {
+     "ahora": "Se agrega la Resolução BCB 638: desde el 15-feb-2027 el capital suscrito en dinero se paga completo y de inmediato",
+     "antes": "Hasta la Resolução BCB 589",
+     "campo": "Modificaciones"
+    }
+   ],
+   "fecha": "2027-01-01"
+  }
+ ],
  "br/resolucao-conjunta-bcb-cmn-1-2020-open-banking": [
   {
    "cambios": [
@@ -4317,6 +4329,23 @@
     }
    ],
    "fecha": "2026-12-26"
+  }
+ ],
+ "mx/ley-federal-proteccion-consumidor": [
+  {
+   "cambios": [
+    {
+     "ahora": "23-dic-2026, sobre seguros de gastos médicos; no cambia el comercio electrónico",
+     "antes": "12-dic-2025",
+     "campo": "Última reforma"
+    },
+    {
+     "ahora": "Montos vigentes durante 2027 (arts. 126, 127, 128 y 128 Bis)",
+     "antes": "Sin montos",
+     "campo": "Multas"
+    }
+   ],
+   "fecha": "2027-01-01"
   }
  ],
  "mx/ley-federal-telecomunicaciones-radiodifusion": [

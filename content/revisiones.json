@@ -20,9 +20,9 @@
  "BR": {
   "conDatosPendientes": 26,
   "fecha": "2026-12-26",
-  "fichas": 56,
+  "fichas": 57,
   "noConfirmadas": 0,
-  "oficial": 56,
+  "oficial": 57,
   "secundaria": 0,
   "sinRevisar": 0
  },
@@ -110,9 +110,9 @@
  "MX": {
   "conDatosPendientes": 22,
   "fecha": "2026-12-26",
-  "fichas": 39,
+  "fichas": 40,
   "noConfirmadas": 0,
-  "oficial": 36,
+  "oficial": 37,
   "secundaria": 3,
   "sinRevisar": 0
  },
@@ -137,9 +137,9 @@
  "PE": {
   "conDatosPendientes": 27,
   "fecha": "2026-12-26",
-  "fichas": 36,
+  "fichas": 38,
   "noConfirmadas": 0,
-  "oficial": 35,
+  "oficial": 37,
   "secundaria": 1,
   "sinRevisar": 0
  },
