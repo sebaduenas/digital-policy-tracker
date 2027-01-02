@@ -1,5 +1,6 @@
 # Lee las fuentes oficiales una vez por semana y actualiza la cola de normas
-# por revisar en la rama `vigilancia-datos`. No toca las fichas ni el sitio.
+# por revisar en la rama `vigilancia-datos`. Después anota ahí qué cambió en
+# /calendario y /proyectos. No toca las fichas ni el sitio.
 name: Revisión semanal de normas
 
 on:
@@ -59,6 +60,20 @@ jobs:
             *"* * 0"|*"* * 1") args+=(--si-falta) ;;
           esac
           python3 scripts/vigilancia/vigilar.py "${args[@]}"
+      # Si este paso falla o se pasa de tiempo, la cola se guarda igual. El martes
+      # no corre (solo se reintentan fuentes) y el domingo corre siempre. Usa las
+      # páginas que dejó libres la lectura, para no pasar de 200 entre las dos.
+      - name: Revisar el calendario y los proyectos
+        if: always() && steps.leer.outcome != 'skipped' && github.event.schedule != '17 9 * * 2'
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          CRON: ${{ github.event.schedule }}
+        run: |
+          libres=$((200 - $(jq '.corridas[-1].paginas // 0' ../datos/estado.json)))
+          args=(--datos ../datos --tope $((libres < 90 ? libres : 90)))
+          case "$CRON" in *"* * 0") ;; *) args+=(--si-falta) ;; esac
+          python3 scripts/vistas/revisar.py "${args[@]}"
       - name: Guardar la cola
         if: always() && steps.leer.outcome != 'skipped'
         run: |

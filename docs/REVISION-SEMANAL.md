@@ -19,11 +19,13 @@ fuentes oficiales → filtro → cola → clasificación y borrador → aprobaci
 | `scripts/vigilancia/vigilar.py` | Corrida semanal: cola y alertas de atraso |
 | `scripts/vigilancia/cola.py` | Revisión: ver, descartar, guardar borrador y publicar |
 | `scripts/vigilancia/prueba.py` | Comprobaciones sin red |
+| `scripts/vistas/revisar.py` | Después de leer las fuentes, compara /calendario y /proyectos con lo que muestran los congresos. Si falla, la cola se guarda igual. Detalle en `content/README-vigencias-tramitacion.md` |
 | `.github/workflows/revision-semanal.yml` | Domingo a las 18:17 UTC, para que la cola esté el lunes temprano aunque GitHub se atrase varias horas. El lunes hay respaldo a las 09:17, 10:43 y 11:23, que no lee si ya hubo una lectura completa ese día o el anterior. El martes reintenta solo lo que falló. También a mano desde Actions |
 
 Los resultados viven en la rama `vigilancia-datos`, separada de `main` para no
 gatillar despliegues: `candidatos.json`, `proyectos.json`, `estado.json`,
-`alertas.json`, `descartes-muestra.json`, `borradores/` y `RESUMEN.md`.
+`alertas.json`, `descartes-muestra.json`, `borradores/`, `RESUMEN.md`,
+`vistas.json` y `RESUMEN-VISTAS.md`.
 
 ## Criterio de inclusión
 
