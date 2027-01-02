@@ -1,0 +1,134 @@
+{
+ "anatel_res.html": {
+  "url": "https://informacoes.anatel.gov.br/legislacao/resolucoes",
+  "error": "NoPermitido('https://informacoes.anatel.gov.br/legislacao/resolucoes')",
+  "code": null,
+  "seg": 0.2
+ },
+ "anatel_2026.html": {
+  "url": "https://informacoes.anatel.gov.br/legislacao/resolucoes/2026",
+  "error": "NoPermitido('https://informacoes.anatel.gov.br/legislacao/resolucoes/2026')",
+  "code": null,
+  "seg": 0.0
+ },
+ "anatel_gov.html": {
+  "url": "https://www.gov.br/anatel/pt-br/regulado/regulamentacao",
+  "error": "<HTTPError 404: 'Not Found'>",
+  "code": 404,
+  "seg": 1.8
+ },
+ "cam_busca.html": {
+  "url": "https://www.camara.leg.br/legislacao/busca?ano=2026&tipo=Decreto&ordem=data",
+  "bytes": 87470,
+  "seg": 2.4
+ },
+ "cam_destaques.html": {
+  "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/destaques",
+  "bytes": 50212,
+  "seg": 3.0
+ },
+ "lexml_sru.xml": {
+  "url": "https://www.lexml.gov.br/busca/SRU?operation=searchRetrieve&version=1.1&maximumRecords=20&query=urn%20any%20%22federal%20decreto%202026%22",
+  "error": "NoPermitido('https://www.lexml.gov.br/busca/SRU?operation=searchRetrieve&version=1.1&maximumRecords=20&query=urn%20any%20%22federal%20decreto%202026%22')",
+  "code": null,
+  "seg": 3.1
+ },
+ "sen_tipos.xml": {
+  "url": "https://legis.senado.leg.br/dadosabertos/legislacao/tiposNorma",
+  "error": "NoPermitido('https://legis.senado.leg.br/dadosabertos/legislacao/tiposNorma')",
+  "code": null,
+  "seg": 3.1
+ },
+ "sen_lei.json": {
+  "url": "https://legis.senado.leg.br/dadosabertos/legislacao/lista.json?tipo=LEI&ano=2026",
+  "error": "NoPermitido('https://legis.senado.leg.br/dadosabertos/legislacao/lista.json?tipo=LEI&ano=2026')",
+  "code": null,
+  "seg": 0.0
+ },
+ "sen_lei.xml": {
+  "url": "https://legis.senado.leg.br/dadosabertos/legislacao/lista?tipo=LEI&ano=2026",
+  "error": "NoPermitido('https://legis.senado.leg.br/dadosabertos/legislacao/lista?tipo=LEI&ano=2026')",
+  "code": null,
+  "seg": 0.0
+ },
+ "sen_dec.json": {
+  "url": "https://legis.senado.leg.br/dadosabertos/legislacao/lista.json?tipo=DEC&ano=2026",
+  "error": "NoPermitido('https://legis.senado.leg.br/dadosabertos/legislacao/lista.json?tipo=DEC&ano=2026')",
+  "code": null,
+  "seg": 0.0
+ },
+ "sen_swagger.json": {
+  "url": "https://legis.senado.leg.br/dadosabertos/v3/api-docs",
+  "error": "NoPermitido('https://legis.senado.leg.br/dadosabertos/v3/api-docs')",
+  "code": null,
+  "seg": 0.0
+ },
+ "sen_norma.html": {
+  "url": "https://legis.senado.leg.br/norma/",
+  "error": "NoPermitido('https://legis.senado.leg.br/norma/')",
+  "code": null,
+  "seg": 0.0
+ },
+ "cam_norma.json": {
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?codSituacao=1140&dataInicio=2026-12-01&dataFim=2026-12-31&itens=100&ordem=DESC&ordenarPor=id",
+  "bytes": 41157,
+  "seg": 3.2
+ },
+ "cvm_res.html": {
+  "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes.html",
+  "bytes": 77424,
+  "seg": 3.2
+ },
+ "normas_leg.html": {
+  "url": "https://normas.leg.br/",
+  "bytes": 66586,
+  "seg": 3.8
+ },
+ "spa.html": {
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa/legislacao/apostas",
+  "bytes": 191491,
+  "seg": 3.3
+ },
+ "cong_ultimas.html": {
+  "url": "https://www.congressonacional.leg.br/materias/ultimas-leis-publicadas",
+  "bytes": 169752,
+  "seg": 5.8
+ },
+ "cam_legis.html": {
+  "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao",
+  "bytes": 59842,
+  "seg": 4.0
+ },
+ "iti.html": {
+  "url": "https://www.gov.br/iti/pt-br/assuntos/legislacao/resolucoes",
+  "bytes": 297657,
+  "seg": 3.7
+ },
+ "cong_mpv.html": {
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias",
+  "bytes": 75148,
+  "seg": 3.6
+ },
+ "cam_dec.html": {
+  "url": "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13201-9-dezembro-2026-800454-publicacaooriginal-182464-pe.html",
+  "bytes": 101358,
+  "seg": 2.7
+ },
+ "anpd.html": {
+  "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd",
+  "bytes": 329879,
+  "seg": 3.8
+ },
+ "planalto4.html": {
+  "url": "https://www4.planalto.gov.br/legislacao/",
+  "error": "ConnectionResetError(104, 'Connection reset by peer')",
+  "code": null,
+  "seg": 15.4
+ },
+ "planalto.html": {
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm",
+  "error": "ConnectionResetError(104, 'Connection reset by peer')",
+  "code": null,
+  "seg": 19.2
+ }
+}

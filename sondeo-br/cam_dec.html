@@ -1,0 +1,909 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br" xml:lang="pt-br">
+<head>
+
+    <meta http-equiv="Content-Type" content="text/html charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="apple-itunes-app" content="app-id=1049343067" />
+    <meta name="google-play-app" content="app-id=br.leg.camara.infolegmovel" />
+    <script>
+      (function () {
+        let initialized = false;
+        let loading = false;
+
+        function ensureBody(callback) {
+          if (document.body) {
+            callback();
+          } else {
+            setTimeout(() => ensureBody(callback), 50);
+          }
+        }
+
+        function loadScript() {
+          if (loading || window.VLibras) return;
+          loading = true;
+
+          ensureBody(() => {
+            const s = document.createElement("script");
+            s.src = "https://vlibras.gov.br/app/vlibras-plugin.js";
+            s.onload = initVLibras;
+            document.body.appendChild(s);
+          });
+        }
+
+        function initVLibras() {
+          if (initialized || !window.VLibras) return;
+
+          ensureBody(() => {
+            if (!document.querySelector("[vw]")) {
+              const container = document.createElement("div");
+              container.innerHTML = `
+              <div vw class="enabled">
+                <div vw-access-button class="active"></div>
+                <div vw-plugin-wrapper>
+                  <div class="vw-plugin-top-wrapper"></div>
+                </div>
+              </div>
+            `;
+              document.body.appendChild(container);
+            }
+
+            (new window.VLibras.Widget(
+              "https://vlibras.gov.br/app",
+              "https://vlibras.gov.br/config/camara.json",
+            ),
+              $("body").append(
+                '<aside><div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div></aside>',
+              ));
+            initialized = true;
+
+            injectCSS();
+            if (!window.location.pathname.includes("/comissoes")) {
+              bindButton();
+            }
+          });
+        }
+
+        function injectCSS() {
+          if (document.getElementById("vlibras-style")) return;
+          const style = document.createElement("style");
+          style.id = "vlibras-style";
+          style.innerHTML = `
+          [vw-access-button] { display: none !important; }
+          div[vw] { z-index: 999999 !important; }
+        `;
+          document.head.appendChild(style);
+        }
+
+        function bindButton() {
+          const btn = document.getElementById("meu-botao-vlibras");
+          if (!btn) {
+            setTimeout(bindButton, 300);
+            return;
+          }
+
+          btn.onclick = function (e) {
+            e.preventDefault();
+            const original = document.querySelector("[vw-access-button]");
+            if (original) original.click();
+          };
+        }
+
+        // OBSERVA MUTA&#199;&#213;ES DO DOM (ESSENCIAL NO PLONE)
+        const observer = new MutationObserver(() => {
+          if (!document.querySelector("[vw]") && !initialized) {
+            loadScript();
+          }
+        });
+
+        observer.observe(document.documentElement, {
+          childList: true,
+          subtree: true,
+        });
+
+        window.addEventListener("load", loadScript);
+      })();
+    </script>
+
+    <title>Portal da Câmara dos Deputados</title>
+  <style type="text/css">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/member-cachekey-46bb2e0fc9968a457e63f356c0ff3900.css);</style><style type="text/css">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/portlets-cachekey-8a45f49b338591ae0c9c8a91f261dc78.css);</style><style type="text/css" media="screen">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/deprecated-cachekey-32595b622b36f2eee9478f07796d4f67.css);</style><style type="text/css" media="screen">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/resourceplone.app.discussion.stylesheetsdiscussion-cachekey-5b23f388acd88bdb65020b51a5a278fb.css);</style><style type="text/css">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/elements-cachekey-57e40a70bd8192a6f63782abff5c2748.css);</style><style type="text/css" media="all">@import url(https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/ploneCustom-cachekey-7fb44e17264e070fccf4e31d9f2ada1c.css);</style><link rel="stylesheet" type="text/css" href="https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/themecamara.leg.viradadigitalcsslibsbootstrap-datetimepicker.min-cachekey-ab2d257c1b49d2d194633e2ecb4564a2.css" /><link rel="stylesheet" type="text/css" href="https://www.camara.leg.br/tema/global/camara-custom.css" /><link rel="stylesheet" type="text/css" href="https://www2.camara.leg.br/portal_css/camara_leg_viradadigital/++theme++camara.leg.viradadigital/css/all.min.css" /><link rel="apple-touch-icon" sizes="180x180" href="https://www.camara.leg.br/tema/apple-touch-icon.png" /><link rel="icon" type="image/png" sizes="32x32" href="https://www.camara.leg.br/tema/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="16x16" href="https://www.camara.leg.br/tema/favicon-16x16.png" /><link rel="manifest" href="https://www.camara.leg.br/tema/site.webmanifest" /><link rel="mask-icon" href="https://www.camara.leg.br/tema/safari-pinned-tab.svg" color="#009e49" /><link rel="search" href="http://www2.camara.leg.br/busca-geral" title="Buscar neste site" /><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/resourceplone.app.jquery-cachekey-3fa72abea58e1799bd3b0bc237335d45.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/styleswitcher-cachekey-9178d2d1bc80488214ac8d40a46c7bdf.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/impressaoIframes-cachekey-7de901cf3c737563606c12fa53b7a321.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/GoogleAnalyticsTracker.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/kss-bbb-cachekey-df10a37e7aa4176c3b122c2e3b0ee128.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/inline_validation-cachekey-35d4d75a94cdb17b403a636871dd92cb.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljsbootstrap.min-cachekey-c15df71e2ec454087fe4c4eab0ce9d3e.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsmoment.min-cachekey-860514b918ea422f7e82fa48125015c4.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsmoment-pt-br-cachekey-0aafba4fb000126f1ed0f6701186de00.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsbootstrap-datetimepicker.min-cachekey-fac2884b384d9c99236b26d0746facc4.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljslibsjquery.maskedinput.min-cachekey-e2f8b2523378532cc132594675b6dc6f.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljsacoes-tema-cachekey-a0084cf69f1785571a18f6a58a4986ac.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitaljscorrecoes-bootstrap-tema-cachekey-bd4c19550531506aa59d8b0aa7e8d6c5.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitalvendorjquery.mmenu.all-cachekey-f0e297313e30d6b2b2c2588ef23b5ef2.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitaljsvd_correcoes-cachekey-52a3614631388ad9e07bf35264bc73d5.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitaljsmmenu-correcoes-cachekey-8e45cc1e451978774afbfe2f5f1e95cf.js"></script><script type="text/javascript" src="https://www2.camara.leg.br/portal_javascripts/camara_leg_viradadigital/themecamara.leg.viradadigitalviradadigitaljsselecao-idioma-cachekey-998dbb210e1353a5d7f94011740ee16c.js"></script><meta name="msapplication-TileColor" content="#00a300" /><meta name="msapplication-TileImage" content="https://www.camara.leg.br/tema/mstile-144x144.png" /><meta name="theme-color" content="#009e49" /><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /><link rel="canonical" href="" /><script type="text/javascript">
+          $("link[rel='canonical']").attr("href", window.location.href);
+        </script>
+
+
+
+
+
+
+
+<title>DECRETO Nº 13.201, DE 9 DE DEZEMBRO DE 2026 - Publicação Original - Portal Câmara dos Deputados</title>
+
+<meta name="description" content="Publicação de Decreto: Institui a Política de Governança de Dados do Poder Executivo Federal e dispõe sobre as diretrizes para a interoperabilidade e o compartilhamento de dados, sobre os registros de referência e sobre os dados em ambiente externo, no âmbito dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional." />
+
+<!-- CSS do portal-tema: necessário para o botão de compartilhamento -->
+<link rel="stylesheet" type="text/css" href="https://www.camara.leg.br/tema/global/camara-custom.css" />
+
+<!-- Coloque aqui sua referência ao CSS local -->
+<link rel="stylesheet" type="text/css" href="../../../_css/legislacao-v1.css" />
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T3NRZN7V');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Coloque aqui seu javascript -->
+<!-- script type="text/javascript" src="caminho-e-nome-do-arquivo.js"></script -->
+
+</head>
+<body>
+    <header class="l-cabecalho-portal" role="banner" id="portal-header">
+        <ul aria-label="Acesso direto" class="acesso-direto">
+          <!-- Links para saltar diretamente para &#225;reas importantes da p&#225;gina accesskey 2 = conte&#250;do e 3 = navega&#231;&#227;o -->
+          <li>
+            <a class="acesso-direto__link" href="#main-content" accesskey="2">Ir ao conteúdo</a>
+          </li>
+          <li>
+            <a class="acesso-direto__link" href="#main-nav" accesskey="3">Ir à navegação principal</a>
+          </li>
+        </ul>
+
+        <!--[if lte IE 9]>
+          <p class="browserupgrade">
+            Voc&#234; est&#225; usando um navegador <strong>defasado</strong>. Por favor,
+            <a href="https://browsehappy.com/">atualize seu navegador</a> para
+            melhorar sua experi&#234;ncia e sua seguran&#231;a.
+          </p>
+        <![endif]-->
+
+        <div class="nav-top">
+          <div class="container nav-top--container">
+            <a href="https://www2.camara.leg.br" class="logo-camara" accesskey="1"><span class="sr-only">Página inicial</span></a>
+
+            <div class="nav-top__palacio"></div>
+
+            <div class="nav-top__menu-superior">
+              <ul aria-label="Ferramentas de apoio" class="links-apoio">
+                <li class="links-apoio__item links-apoio__item--vlibras">
+                  <a id="meu-botao-vlibras" href="javascript:void(0);">
+                    <span>
+                      <img src="https://www.camara.leg.br/tema/assets/images/ico-vlibras-branco.png" alt="Ativar VLibras" width="28px" height="30px" />
+                    </span>
+                  </a>
+                </li>
+                <li class="links-apoio__item links-apoio__item--acessibilidade">
+                  <a href="https://www2.camara.leg.br/acessibilidade/recursos-de-acessibilidade" accesskey="0">Acessibilidade</a>
+                </li>
+                <li class="links-apoio__item links-apoio__item--faleconosco">
+                  <a href="https://www.camara.leg.br/fale-conosco" accesskey="9">Fale Conosco</a>
+                </li>
+              </ul>
+
+              <ul class="orgaos-parceiros" aria-label="Órgãos parceiros">
+                <li class="orgaos-parceiros__item orgaos-parceiros__item--congresso">
+                  <a href="http://www.congressonacional.leg.br"><span>Congresso</span></a>
+                </li>
+                <li class="orgaos-parceiros__item orgaos-parceiros__item--senado">
+                  <a href="http://www.senado.leg.br"><span>Senado</span></a>
+                </li>
+              </ul>
+
+              <div class="lista-idiomas">
+                <button class="botao-idioma-topo" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-offset="4,0">
+                  <span class="botao-idioma-topo__sigla">PT</span>
+                </button>
+
+                <ul class="dropdown-menu dropdown-menu-right l-lista-idiomas" aria-label="Idioma">
+                  <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/english" class="idioma-topo">
+                      <span class="idioma-topo__bandeira idioma-topo__bandeira--ingles" aria-hidden="true"></span>
+                      <span class="idioma-topo__nome">English</span>
+                      <span class="idioma-topo__sigla">EN</span>
+                    </a>
+                  </li>
+                  <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/espanol" class="idioma-topo">
+                      <span class="idioma-topo__bandeira idioma-topo__bandeira--espanhol" aria-hidden="true"></span>
+                      <span class="idioma-topo__nome">Español</span>
+                      <span class="idioma-topo__sigla">ES</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="home-camara-menu">
+    <nav class="menu-global navbar navbar-expand-lg" role="navigation" aria-label="Navegação principal" id="menuglobal">
+      <div class="container menu-global--container">
+      
+
+        <a href="https://www.camara.leg.br" class="logo-camara" accesskey="1">
+          <span class="sr-only">Página inicial</span>
+        </a>
+
+      
+        
+        <!-- icone menu -->
+        <button class="menu-global--btnmenu navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarportal" aria-controls="navbarportal" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="menu-global--icon"></span>
+        </button>
+
+        <!-- icone busca -->
+        <button class="menu-global--btnsearch" type="button" data-toggle="collapse" data-target="#buscaportal" aria-controls="buscaportal" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="fa fa-search"></span>
+        </button>
+
+        <div class="navbar-collapse hidden-sm hidden-md hidden-xs" id="navbarportal">
+          <ul title="Navegação Principal" id="main-nav" class="navbar-nav">
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-temas nav-link dropdown-toggle" id="temas">Assuntos</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="temas">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/agropecuaria">Agropecuária</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/cidades-e-transportes">Cidades e transportes</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/ciencia-tecnologia-e-comunicacoes">Ciência, tecnologia e comunicações</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/consumidor">Consumidor</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/direitos-humanos">Direitos humanos</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/economia">Economia</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/educacao-cultura-e-esportes">Educação, cultura e esportes</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/meio-ambiente-e-energia">Meio ambiente e energia</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/politica-e-administracao-publica">Política e administração pública</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/relacoes-exteriores">Relações exteriores</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/saude">Saúde</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/seguranca">Segurança</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assuntos/trabalho-previdencia-e-assistencia">Trabalho, previdência e assistência</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-institucional nav-link dropdown-toggle" id="institucional">Institucional</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="institucional">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/agenda">Agenda</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/transparencia/servicos-ao-cidadao">Serviços</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/a-camara/estruturaadm/mesa/presidencia">Presidência</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/biblioteca-e-publicacoes/">Biblioteca e publicações</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/escola-da-camara/">Escola da Câmara</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/papel-e-estrutura/">Papel e estrutura</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/historia-e-arquivo/">História e arquivo</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/a-camara/visiteacamara">Visite</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-deputados nav-link dropdown-toggle" id="deputados">Deputados</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="deputados">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/deputados/quem-sao">Quem são</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/deputados/liderancas-e-bancadas-partidarias">Lideranças e bancadas</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/deputados/frentes-e-grupos-parlamentares">Frentes e grupos parlamentares</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-atvlegislativa nav-link dropdown-toggle" id="atvlegislativa">Atividade Legislativa</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="atvlegislativa">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada">Propostas legislativas</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/plenario">Plenário</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/comissoes">Comissões</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/sessoesereunioes">Sessões e reuniões</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/atividade-legislativa/estudos-e-notas-tecnicas">Estudos legislativos</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/atividade-legislativa/orcamento-da-uniao">Orçamento da União</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/legislacao">Legislação</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/entenda-o-processo-legislativo/">Entenda o processo legislativo</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/atividade-legislativa/participe">Participe</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-comunicacao nav-link dropdown-toggle" id="comunicacao">Comunicação</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="comunicacao">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/noticias">Agência Câmara de Notícias</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/radio">Rádio Câmara</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/tv">TV Câmara</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/banco-imagens">Banco de Imagens</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/assessoria-de-imprensa">Assessoria de Imprensa</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/comprove">Comprove uma notícia</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+            
+              
+                <li class="nav-item dropdown">
+                  <a href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="menu-global__item-transprestcontas nav-link dropdown-toggle" id="transprestcontas">Transparência e prestação de contas</a>
+
+                  
+                    <ul class="dropdown-menu" aria-labelledby="transprestcontas">
+                      <li class="dropdown-item">
+                        <a href="https://www.camara.leg.br/transparencia/">Transparência</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://www2.camara.leg.br/transparencia/prestacao-de-contas">Prestação de contas</a>
+                      </li>
+                      <li class="dropdown-item">
+                        <a href="https://dadosabertos.camara.leg.br/">Dados abertos</a>
+                      </li>
+                    </ul>
+                  
+                </li>
+              
+            
+          </ul>
+          <div class="outras-opcoes-menu-usuario hidden-md hidden-lg">
+            <ul aria-label="Ferramentas de apoio" class="links-apoio links-apoio--menu-mobile">
+              <li class="links-apoio__item links-apoio__item--acessibilidade">
+                <a href="https://www2.camara.leg.br/acessibilidade/recursos-de-acessibilidade" accesskey="0">Acessibilidade</a>
+              </li>
+              <li class="links-apoio__item links-apoio__item--faleconosco">
+                <a href="https://www.camara.leg.br/fale-conosco" accesskey="9">Fale Conosco</a>
+              </li>
+            </ul>
+          </div>
+          <div class="lista-idiomas hidden-md hidden-lg">
+            <button id="botao-idioma-topo" class="botao-idioma-topo" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-offset="4,0">
+                <span class="botao-idioma-topo__sigla">PT</span>
+            </button>
+        
+            <ul class="dropdown-menu-right l-lista-idiomas " aria-label="Idioma">
+                <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/english" class="idioma-topo">
+                        <span class="idioma-topo__bandeira idioma-topo__bandeira--ingles" aria-hidden="true"></span>
+                        <span class="idioma-topo__nome">English</span>
+                        <span class="idioma-topo__sigla">EN</span>
+                    </a>
+                </li>
+                <li class="l-lista-idiomas__item">
+                    <a href="https://www2.camara.leg.br/espanol" class="idioma-topo">
+                        <span class="idioma-topo__bandeira idioma-topo__bandeira--espanhol" aria-hidden="true"></span>
+                        <span class="idioma-topo__nome">Español</span>
+                        <span class="idioma-topo__sigla">ES</span>            
+                    </a>
+                </li>
+            </ul>
+        </div>
+        </div>
+
+
+        <div class="collapse box-search" id="buscaportal">
+          <form role="search" accesskey="4" class="box-search__busca form-inline" action="https://www.camara.leg.br/busca-geral">
+            <label for="termo" class="sr-only box-search__label">Pesquise no Portal da Câmara</label>
+            <input class="form-control box-search__campo" type="search" name="termo" id="termo" placeholder="Buscar" aria-label="Search" />
+          </form>
+        </div>
+      </div>
+    </nav>
+  </div>
+      </header>
+
+    <div class="breadcrumbs-marcacao">
+        <div class="container">
+            <nav aria-label="Onde estou">
+                <ol class="breadcrumb portal-breadcrumbs">
+                    <li class="breadcrumb-item"><a href="//www.camara.leg.br">Início</a></li>
+                    
+	<li class='breadcrumb-item'><a href='http://www2.camara.gov.br/atividade-legislativa'>Atividade Legislativa</a></li>
+    <li class='breadcrumb-item'><a href='http://www2.camara.gov.br/atividade-legislativa/legislacao'>Legislação</a></li>
+
+                    <li class="breadcrumb-item active" aria-current="page">Esta página</li>
+                </ol>
+            </nav>
+        </div>
+        
+        <div class="container-fluid p-0">
+            <div id="menu-secoes-internas" class="menu-secoes-internass">
+                <div id="portal-mainsection">
+                    <div class="l-identificacao-landing">
+                        <div class="container">
+                            <h1 class="titulo-landing">Legislação</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="marcacao-conteudo-portal" class="conteudo-portal container nopadding-right nopadding-left">
+        <div class="coluna-centro col-md-12">
+
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T3NRZN7V"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id="portal-column-content">
+	<div id="portal-content-wrapper">
+		<div class="documentContent">
+			<div id="content">
+	
+				<h2 class="documentFirstHeading">Legislação Informatizada - DECRETO Nº 13.201, DE 9 DE DEZEMBRO DE 2026 - Publicação Original</h2>
+
+			<div class="g-contexto-compartilhamento g-contexto-compartilhamento--extendido g-impressao">
+				<!-- Elemento propositalmente vazio, preenchido pelo JS de compartilhamento do portal -->
+			</div>
+				<div class="vejaTambem">
+			    	<p>Veja também:</p>
+			    	<ul>
+                                    <li>
+                                        <a href="decreto-13201-9-dezembro-2026-800454-norma-pe.html">Dados da Norma</a>
+                                    </li>
+                                </ul>
+			    </div>	
+                                
+
+					<h1>DECRETO Nº 13.201, DE 9 DE DEZEMBRO DE 2026</h1>
+				
+				<div class="textoNorma">
+				
+						<p class="ementa">
+							Institui a Política de Governança de Dados do Poder Executivo Federal e dispõe sobre as diretrizes para a interoperabilidade e o compartilhamento de dados, sobre os registros de referência e sobre os dados em ambiente externo, no âmbito dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional.
+						</p>
+				
+						<div class="texto">
+							<P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<STRONG>O PRESIDENTE DA REPÚBLICA</STRONG>, no uso das atribuições que lhe confere o art. 84, <I>caput</I>, incisos IV e VI, alínea "<EM>a</EM>", da Constituição, e tendo em vista o disposto na Lei nº 12.527, de 18 de novembro de 2011, no art. 11 da Lei nº 13.444, de 11 de maio de 2017, na Lei nº 13.709, de 14 de agosto de 2018, na Lei nº 13.726, de 8 de outubro de 2018, e na Lei nº 14.129, de 29 de março de 2021, </P>
+<P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<STRONG>DECRETA:</STRONG> <BR></P>
+<CENTER>CAPÍTULO I <BR>DISPOSIÇÕES GERAIS </CENTER><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 1º&nbsp;Este Decreto: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - institui a Política de Governança de Dados do Poder Executivo Federal; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - dispõe sobre: <BR><BR>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>a)</I></TD>
+<TD>as diretrizes para a interoperabilidade e o compartilhamento de dados; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>b)</I></TD>
+<TD>os registros de referência; e </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>c)</I></TD>
+<TD>os dados em ambiente externo. </TD></TR></TBODY></TABLE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º O disposto neste Decreto aplica-se aos órgãos e às entidades da administração pública federal direta, autárquica e fundacional. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º As empresas públicas e as sociedades de economia mista federais, incluídas suas subsidiárias e controladas, que prestem serviço público ou que operacionalizem políticas públicas observarão o disposto no Capítulo IV quanto à execução do serviço público ou da política pública, resguardada a legislação de proteção ao sigilo industrial e de mercado na hipótese de explorarem atividade econômica. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º O disposto neste Decreto abrange a governança dos dados acessíveis e dos não acessíveis ao público, registrados em meio físico ou digital, estruturados ou não, protegidos por hipótese de sigilo ou com restrição de operação com dados previstos em legislação específica, armazenados em bases de dados dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional, ou por eles contratadas, resguardadas as disposições legais específicas aplicáveis a cada categoria. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 2º&nbsp;Para fins do disposto neste Decreto, considera-se: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - governança de dados - conjunto de princípios, diretrizes, políticas, papéis e responsabilidades que orientam e monitoram a gestão de dados no órgão ou na entidade, com vistas a garantir qualidade, segurança, integridade, disponibilidade e uso ético dos dados ao longo de seu ciclo de vida; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - gestão de dados - conjunto de processos, procedimentos e controles para o planejamento, a organização, o desenvolvimento, a implementação e a manutenção do uso de dados no órgão ou na entidade, que abrange o gerenciamento dos dados ao longo de todo o seu ciclo de vida, da coleta ao descarte, em conformidade com os princípios, as diretrizes, as políticas e os demais instrumentos estabelecidos pela governança de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - operação com dados - toda atividade executada com dados, inclusive com dados pessoais; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - curadoria de dados - execução e manutenção de processos, procedimentos e práticas para assegurar que os dados e os metadados estejam organizados, documentados, disponíveis, acessíveis, compreensíveis e com qualidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - recebedor de dados - órgão ou entidade que acessa ou utiliza os dados, em conformidade com as regras de compartilhamento de dados e as necessidades e as finalidades específicas informadas, a partir de decisão favorável à solicitação de interoperabilidade e compartilhamento de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - cedente de dados - órgão ou entidade ao qual compete a decisão sobre o pedido, realizado pelo solicitante de dados, de compartilhamento de dados sob sua gestão para o atendimento das necessidades e das finalidades específicas informadas; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - ambiente externo - infraestrutura tecnológica, física ou lógica, situada fora dos limites organizacionais da administração pública federal direta, autárquica e fundacional e das pessoas jurídicas de direito privado que possuam capital integralmente constituído pelo Poder Público federal; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VIII - ambiente internacional - infraestrutura tecnológica, física ou lógica, situada fora do território brasileiro ou submetida a jurisdição diversa da brasileira. <BR><BR>
+<CENTER>CAPÍTULO II <BR>DA POLÍTICA DE GOVERNANÇA DE DADOS </CENTER><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 3º&nbsp;Fica instituída a Política de Governança de Dados no âmbito dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 4º&nbsp;São objetivos da Política de Governança de Dados: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - instituir padrão para a implementação e a manutenção de mecanismos, instâncias e práticas de governança de dados no âmbito dos órgãos e das entidades, nos termos do disposto no art. 47 da Lei nº 14.129, de 29 de março de 2021; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - estabelecer diretrizes para que os órgãos e as entidades implementem a governança de dados de forma integrada, com observância às boas práticas das diferentes áreas de conhecimento de gestão de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - orientar a elaboração e a implementação de políticas internas de governança de dados e de estratégias internas de dados, alinhadas aos princípios e às diretrizes estabelecidos neste Decreto; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - promover o uso estratégico de dados para a melhoria das políticas públicas e dos serviços prestados à sociedade, com decisões fundamentadas em evidências; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - orientar os processos de interoperabilidade e de compartilhamento de dados entre os órgãos e as entidades, inclusive por meio da definição de padrões, de requisitos e de responsabilidades para a implementação de mecanismos que assegurem a disponibilidade, a qualidade, a segurança e a proteção dos dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - resguardar a segurança, a disponibilidade e a integridade dos dados governamentais de interferências que afetem a soberania nacional; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - promover a estruturação e a qualificação de dados para o uso responsável por sistemas de inteligência artificial. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 5º&nbsp;São princípios da Política de Governança de Dados: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - o reconhecimento dos dados como ativos estratégicos, inclusive de soberania nacional; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - o reconhecimento da governança de dados como base estruturante para a adoção e o uso responsável da inteligência artificial; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - a operação com dados de forma ética, com observância a não discriminação, promoção da cidadania, inclusão social, digital e econômica, responsabilidade, equidade, confiança, proteção de dados, privacidade e veracidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - a garantia da segurança dos dados e da infraestrutura que os suporta, por meio de medidas que previnam acessos, usos e divulgações não autorizados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - a implementação de mecanismos de registro, rastreamento e auditabilidade, com vistas a possibilitar a detecção, a análise, a resposta e a responsabilização diante de incidentes de segurança que envolvam destruição, perda, alteração ou divulgação não autorizada de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - a garantia da integridade e da melhoria contínua da qualidade dos dados ao longo de todo o seu ciclo de vida, para assegurar sua exatidão, completude, consistência e confiabilidade, prevenir alterações não autorizadas ou acidentais e fortalecer a confiança no seu uso; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - a garantia da disponibilidade dos dados, para que estejam acessíveis, atualizados, utilizáveis e recuperáveis de forma tempestiva e contínua pelos usuários, processos e sistemas autorizados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VIII - a garantia da autenticidade dos dados, para a correta identificação e verificação de sua origem; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IX - a previsão e a adoção de medidas de continuidade e recuperação para a restauração tempestiva de dados, sistemas e serviços críticos na hipótese de incidentes ou falhas que comprometam sua disponibilidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;X - o uso de metadados para a localização e a descoberta dos dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XI - a disponibilização, a transparência e a promoção de meios de acesso e uso dos dados para o fortalecimento das políticas e dos serviços públicos, observados os sigilos e as restrições de acesso previstos na legislação; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XII - a observância aos princípios e às diretrizes da política de dados abertos nas operações com dados de acesso público; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XIII - a promoção do reúso de dados, sempre que possível e adequado à sua natureza, finalidade e atualidade, de forma a evitar coletas redundantes e facilitar a interoperabilidade e o compartilhamento de dados, nos termos do disposto na legislação; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XIV - a gestão governada do ciclo de vida dos dados em todas as suas etapas; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XV - o alinhamento da governança de dados com as metas institucionais, para que o uso dos dados contribua para a consecução dos objetivos institucionais; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XVI - a proteção de dados pessoais. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 6º&nbsp;A estrutura da Política de Governança de Dados é composta pelos seguintes órgãos e entidades: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - a Secretaria de Governo Digital do Ministério da Gestão e da Inovação em Serviços Públicos; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - o Comitê Central de Governança de Dados; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - os órgãos e as entidades de que trata o art. 1º, § 1º. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 7º&nbsp;Compete à Secretaria de Governo Digital: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - induzir a cultura de dados nos órgãos e nas entidades de que trata o art. 1º, § 1º; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - acompanhar as ações relativas à governança e à gestão de dados de que trata o art. 6º, <I>caput</I>, inciso I, alínea "c", do Decreto nº 12.198, de 24 de setembro de 2024; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - fornecer orientações, elaborar guias e criar modelos e metodologias para a implementação dos programas de governança de dados, das políticas internas de governança de dados e das estratégias de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - acompanhar e avaliar os resultados dos programas de dados e, quando couber, propor melhorias; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - estabelecer e monitorar indicadores de mensuração periódica do nível de maturidade da governança e da gestão de dados no âmbito dos órgãos e das entidades de que trata o art. 1º, § 1º; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - promover ações contínuas de capacitação, conscientização e disseminação de boas práticas sobre governança e gestão de dados, inclusive de dados pessoais; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - propor ao Comitê Central de Governança de Dados a edição de atos normativos relacionados à governança de dados, à interoperabilidade, ao compartilhamento de dados e às demais disciplinas de gestão de dados; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VIII - propor ao Comitê Central de Governança de Dados a criação de registros de referência de que trata o art. 39. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 8º&nbsp;Ato da Ministra de Estado da Gestão e da Inovação em Serviços Públicos instituirá o Comitê Central de Governança de Dados, órgão colegiado de caráter deliberativo, com funcionamento independente e plural. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Compete ao Comitê Central de Governança de Dados: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - estabelecer normas, padrões, parâmetros, procedimentos, diretrizes e orientações para a operacionalização da governança, da interoperabilidade e do compartilhamento de dados e das áreas de conhecimento de gestão de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - instituir os registros de referência de que trata o art. 39, em comum acordo com os respectivos cedentes de dados, e estabelecer as regras e as diretrizes para a sua utilização; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - exercer outras competências estabelecidas no ato de que trata o <I>caput</I>. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º O Comitê Central de Governança de Dados será composto por: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - doze representantes de órgãos ou entidades da administração pública federal; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - três representantes de organizações da sociedade civil. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º Cada membro do Comitê Central de Governança de Dados terá um suplente, que o substituirá em suas ausências e seus impedimentos. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º A composição e a forma de funcionamento do Comitê Central de Governança de Dados serão estabelecidas no ato de que trata o <I>caput</I>. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 5º A escolha dos representantes de que trata o inciso II do § 2º ocorrerá por meio de processo seletivo público realizado pelo Comitê Central de Governança de Dados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 6º Os representantes de que trata o inciso II do § 2º deverão ter conhecimento comprovado em governança e gestão de dados, inclusive de tratamento de dados pessoais. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 7º Serão convidados a participar do Comitê Central de Governança de Dados um representante titular e um representante suplente: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - do Conselho Nacional de Justiça;&nbsp;<BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - do Senado Federal; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - da Câmara dos Deputados; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - do Comitê Gestor da Internet no Brasil. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 8º Os membros convidados do Comitê Central de Governança de Dados de que trata o § 7º terão direito a voto exclusivamente nas deliberações relativas à gestão e ao tratamento de dados pessoais. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 9º O disposto no inciso I do § 1º deverá observar a legislação relativa à matéria de cada dimensão de gestão de dados objeto de normatização, inclusive aquela editada pelos órgãos e pelas entidades reguladoras. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 10. O Comitê Central de Governança de Dados será presidido por representante do Ministério da Gestão e da Inovação em Serviços Públicos. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 9º&nbsp;Compete aos órgãos e às entidades de que trata o art. 1º, § 1º: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - estabelecer o modelo interno de governança de dados, nos termos do disposto no art. 10; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - implementar o Programa de Governança de Dados, nos termos do disposto no art. 24. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 10.&nbsp;O modelo interno de governança de dados a ser implantado pelos órgãos e pelas entidades da administração pública federal direta, autárquica e fundacional conterá, no mínimo: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - instância estratégica; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - executivo de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - curadores corporativos; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - curadores de dados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 11.&nbsp;A instância estratégica será constituída por comitê de nível estratégico, instituído no âmbito da Política Interna de Governança de Dados, de que trata o art. 25, <I>caput</I>, inciso I. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Nos órgãos e nas entidades que já tenham instituído o Comitê de Governança Digital, nos termos do disposto no art. 5º do Decreto nº 12.198, de 24 de setembro de 2024, será a ele atribuída, preferencialmente, a função de instância estratégica. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 12.&nbsp;A instância estratégica será composta, no mínimo, por: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - um representante da Secretaria-Executiva do órgão ou da unidade decisória estratégica equivalente, que a coordenará; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - um representante de cada unidade diretamente subordinada à autoridade máxima do Ministério ou da entidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - um representante da unidade de tecnologia da informação e comunicação; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - o executivo de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - o encarregado pelo tratamento de dados pessoais; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - a autoridade de que trata o art. 40 da Lei nº 12.527, de 18 de novembro de 2011, designada no âmbito do órgão ou da entidade. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>O encarregado pelo tratamento de dados pessoais: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - não terá direito a voto nas deliberações da instância estratégica; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - orientará e prestará apoio técnico ao comitê de nível estratégico de que trata o art. 11 nas deliberações relativas a temas relacionados ao tratamento de dados pessoais. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 13.&nbsp;Compete à instância estratégica, no âmbito do órgão ou da entidade: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - supervisionar e fazer cumprir as diretrizes estabelecidas na Política Interna de Governança de Dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - resolver conflitos internos relacionados à curadoria, ao compartilhamento e ao acesso a dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - deliberar sobre as alterações na Política Interna de Governança de Dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - aprovar políticas internas de gestão de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - supervisionar a elaboração e a execução do Plano de Dados Abertos, de que trata o Decreto nº 8.777, de 11 de maio de 2016; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - aprovar a Estratégia de Dados e o Plano de Implementação do Programa de Governança de Dados, de que trata o art. 25, <I>caput</I>, incisos II e III. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>A supervisão de que trata o inciso V do <I>caput</I> será em articulação com a unidade organizacional do órgão ou da entidade integrante do Sistema de Integridade, Transparência e Acesso à Informação da Administração Pública Federal - Sitai, nos termos do disposto no art. 5º, <I>caput</I>, inciso II, do Decreto nº 11.529, de 16 de maio de 2023. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 14.&nbsp;O executivo de dados é o agente público responsável pela implementação e pela manutenção do Programa de Governança de Dados no âmbito do órgão ou da entidade. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º São requisitos para a designação do executivo de dados: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - ser escolhido dentre servidores ou empregados públicos ou militares de carreira; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - exercer Cargo Comissionado Executivo - CCE ou Função Comissionada Executiva - FCE, dentre os cargos em comissão e funções de confiança existentes nas estruturas regimentais ou nos estatutos dos órgãos e das entidades: <BR><BR>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>a)</I></TD>
+<TD>de nível 13 ou superior, ou equivalente, para órgãos; e </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>b)</I></TD>
+<TD>de nível 10 ou superior, ou equivalente, para entidades; </TD></TR></TBODY></TABLE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - ser designado pela autoridade máxima do órgão ou da entidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - ter acesso à alta administração e às unidades organizacionais do órgão ou da entidade; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - não estar vinculado à unidade de administração dos recursos de tecnologia da informação e comunicação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º No prazo de quinze dias, contado da data de designação do executivo de dados, sua identificação e suas informações de contato serão: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - divulgadas publicamente no sítio eletrônico do órgão ou da entidade; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - encaminhadas à Secretaria de Governo Digital. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 15.&nbsp;São atribuições do executivo de dados: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - elaborar e propor à instância estratégica o Programa de Governança de Dados do órgão ou da entidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - coordenar a implementação e a operacionalização do Programa de Governança de Dados de forma multidisciplinar, colaborativa e alinhada aos objetivos estratégicos do órgão ou da entidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - estabelecer e monitorar os indicadores de desempenho para avaliar a evolução da implementação do Programa de Governança de Dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - coordenar a elaboração da Estratégia de Dados no âmbito do órgão ou da entidade, de forma multidisciplinar, colaborativa e alinhada às diretrizes estabelecidas pela Secretaria de Governo Digital e pelo Comitê Central de Governança de Dados, e submetê-la à aprovação da instância estratégica;<BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - acompanhar a implementação da Estratégia de Dados no âmbito do órgão ou da entidade e enviar relatórios periódicos à instância estratégica; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - promover a catalogação de dados por meio de metadados do órgão ou da entidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - promover a atuação colaborativa e integrada dos curadores de dados do órgão ou da entidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VIII - apoiar os demais componentes do modelo interno de governança de dados na correta interpretação e aplicação das normas, processos, políticas e diretrizes relativas à governança de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IX - coordenar a elaboração de políticas, diretrizes, manuais e orientações relacionados à gestão de dados de forma multidisciplinar e colaborativa com os demais componentes do modelo interno de governança de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;X - monitorar e zelar pelo cumprimento da Política Interna de Governança de Dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XI - zelar pela adoção de padrões éticos e de transparência na governança de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XII - coordenar a elaboração do Plano de Dados Abertos do órgão ou da entidade, nos termos do disposto na legislação; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XIII - atuar em articulação com a unidade organizacional do órgão ou da entidade integrante do Sitai, nos termos do disposto no art. 5º, <I>caput</I>, inciso II, do Decreto nº 11.529, de 16 de maio de 2023; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XIV - assegurar a execução das iniciativas relacionadas à governança e à gestão de dados constantes dos Planos de Transformação Digital previstos no art. 6º do Decreto nº 12.198, de 24 de setembro de 2024; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XV - atuar como ponto focal perante a Secretaria de Governo Digital quanto à implementação do Programa de Governança de Dados do órgão ou da entidade; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;XVI - articular-se com o encarregado pelo tratamento de dados pessoais nas ações que envolvam o tratamento de dados pessoais na implementação do Programa de Governança de Dados, com vistas à observância aos princípios e aos direitos previstos na Lei nº 13.709, de 14 de agosto de 2018, e ao respeito às atribuições legais e à autonomia técnica do encarregado. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 16.&nbsp;O curador corporativo é o servidor, o empregado público ou o militar de carreira responsável pela gestão e pela tomada de decisões no âmbito da curadoria de um ou mais conjuntos de dados de uma unidade organizacional do órgão ou da entidade. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 17.&nbsp;São atribuições do curador corporativo: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - ser responsável pela tomada de decisão em relação aos dados sob sua responsabilidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - distribuir as atividades de curadoria de dados entre os curadores de dados da unidade organizacional; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - representar a unidade organizacional nos assuntos relativos à curadoria <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - orientar a unidade de tecnologia da informação e comunicação, com vistas à aplicação das regras institucionais de governança de dados nos processos, nas iniciativas e nos sistemas. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 18.&nbsp;Os curadores de dados são os servidores, os empregados públicos ou os militares de carreira que exercem a curadoria de dados no âmbito de uma unidade organizacional do órgão ou da entidade. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>É facultado aos órgãos e às entidades instituir, no âmbito de suas políticas internas de governança de dados, fórum de curadores de dados, com o objetivo de compartilhar boas práticas e experiências, unificar entendimentos e elaborar propostas relacionadas à curadoria de dados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 19.&nbsp;São atribuições dos curadores de dados: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - criar e manter atualizada a catalogação de dados por meio de metadados no âmbito da sua unidade, nos termos do disposto na legislação; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - categorizar os dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - zelar pela proteção dos dados pessoais sob sua curadoria, nos termos do disposto na legislação, observadas as orientações do encarregado pelo tratamento de dados pessoais, a natureza dos dados pessoais e o volume das operações; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - apoiar a correta interpretação dos dados sob sua curadoria, com vistas à consistência semântica, à interoperabilidade e ao uso adequado pelos usuários internos, pela administração pública e pela sociedade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - acompanhar o ciclo de vida dos dados, com vistas à sua gestão eficiente e à conformidade com a legislação e as orientações institucionais; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - fomentar o reúso dos dados sob sua curadoria; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - incorporar o uso dos registros de referência previstos na Lei nº 14.129, de 29 de março de 2021, nas operações com dados realizadas sob sua curadoria; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VIII - gerir a qualidade dos dados sob sua curadoria, com vistas à manutenção de sua precisão, completude e conformidade com a legislação e as necessidades institucionais e regulatórias; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IX - apoiar a elaboração de processos, procedimentos e práticas de curadoria de dados no âmbito de sua unidade organizacional; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;X - zelar pelo uso ético e responsável dos dados sob sua responsabilidade. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 20.&nbsp;O encarregado pelo tratamento de dados pessoais não poderá exercer cumulativamente as atribuições do executivo de dados, dos curadores corporativos e dos curadores de dados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 21.&nbsp;Os componentes do modelo interno de governança de dados de que trata o art. 10 e o encarregado pelo tratamento de dados pessoais atuarão de forma coordenada, observadas as suas respectivas atribuições. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 22.&nbsp;Os órgãos e as entidades de que trata o art. 1º, § 1º, poderão ampliar o modelo interno de governança de dados, no âmbito de suas políticas internas de governança de dados, de acordo com suas necessidades específicas, de forma fundamentada, desde que observado o disposto neste Decreto, mediante: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - o acréscimo de atribuições a componentes existentes; ou <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - a criação de outros componentes. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 23.&nbsp;As unidades de administração dos recursos de tecnologia da informação e comunicação coordenarão, planejarão, articularão e controlarão as ações relativas aos recursos de tecnologia da informação e comunicação, com vistas ao cumprimento do Programa de Governança de Dados do órgão ou da entidade, sem prejuízo do disposto no Decreto nº 7.579, de 11 de outubro de 2011. <BR><BR>
+<CENTER>CAPÍTULO III <BR>DO PROGRAMA DE GOVERNANÇA DE DADOS </CENTER><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 24.&nbsp;Fica instituído o Programa de Governança de Dados como um conjunto de ações estratégicas para a implementação, a consolidação e a melhoria contínua da governança e da gestão de dados no âmbito do órgão ou da entidade para a consecução de seus objetivos institucionais. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 25.&nbsp;Os órgãos e as entidades de que trata o art. 1º, § 1º, implementarão o Programa de Governança de Dados, que contemplará, no mínimo, os seguintes instrumentos: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - Política Interna de Governança de Dados - ato normativo que estabelecerá conjunto de diretrizes, papéis, responsabilidades, padrões e práticas para orientar, direcionar, avaliar e monitorar a gestão dos dados sob a responsabilidade do órgão ou da entidade; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - Estratégia de Dados - instrumento de planejamento em nível estratégico, alinhado aos objetivos e às metas institucionais, que estabelecerá plano de ações de gerenciamento, utilização e proteção dos ativos de dados com vistas à consecução dos objetivos estratégicos do órgão ou da entidade; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - Plano de Implementação do Programa de Governança de Dados - instrumento que definirá as ações, o cronograma e os responsáveis pela execução da Estratégia de Dados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Os instrumentos de que trata o <I>caput</I> serão divulgados em transparência ativa nos sítios eletrônicos oficiais dos órgãos e das entidades de que trata o art. 1º, § 1º. <BR><BR>
+<CENTER>CAPÍTULO IV <BR>DA INTEROPERABILIDADE E DO COMPARTILHAMENTO DE DADOS </CENTER><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 26.&nbsp;A interoperabilidade e o compartilhamento de dados entre os órgãos e as entidades da administração pública federal direta, autárquica e fundacional observarão o disposto no art. 1º, § 3º, e ainda: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - serão realizados com a finalidade de atendimento do interesse público no exercício de competências legais, na prestação de serviços públicos ou na execução de políticas públicas; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - deverão ocorrer de forma mais ampla possível, com vistas ao reúso dos dados, observados as restrições legais, os requisitos de segurança da informação estabelecidos pelo Gabinete de Segurança Institucional da Presidência da República, o disposto na Lei nº 13.709, de 14 de agosto de 2018, e a regulamentação da Agência Nacional de Proteção de Dados - ANPD, quando aplicável; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - terão os seguintes objetivos: <BR><BR>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>a)</I></TD>
+<TD>simplificar a oferta de serviços públicos; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>b)</I></TD>
+<TD>aumentar a eficiência e promover o desenvolvimento de soluções inovadoras no âmbito do serviço público; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>c)</I></TD>
+<TD>auxiliar na formulação, na implementação, na avaliação e no monitoramento de políticas públicas, inclusive em colaboração com instituições de ensino e pesquisa; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>d)</I></TD>
+<TD>possibilitar a análise das condições de acesso e de manutenção de benefícios sociais e fiscais; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>e)</I></TD>
+<TD>colaborar para a redução dos custos de acesso a dados, inclusive com o reaproveitamento de recursos de infraestrutura de tecnologia da informação e comunicação por vários órgãos e entidades; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>f)</I></TD>
+<TD>eliminar exigências desnecessárias ao usuário quanto à apresentação de informações e documentos comprobatórios prescindíveis; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>g)</I></TD>
+<TD>fomentar a atuação integrada entre os órgãos e as entidades federais e os entes federativos, a fim de apoiar a execução de políticas públicas e a prestação de serviços públicos; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>h)</I></TD>
+<TD>promover a geração de valor público no uso de dados; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>i)</I></TD>
+<TD>aumentar a eficiência, a eficácia e a efetividade das ações da administração pública federal; e </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>j)</I></TD>
+<TD>fomentar o desenvolvimento científico e tecnológico. </TD></TR></TBODY></TABLE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Para cumprimento do disposto no <I>caput</I>, o compartilhamento de dados será realizado preferencialmente por meio da interoperabilidade. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 27.&nbsp;A interoperabilidade e o compartilhamento de dados de que trata o art. 26 observarão os sigilos, as restrições de acesso, os requisitos de segurança, as regras e os princípios relacionados à gestão de dados e às demais disposições relativas à intimidade, à privacidade e à segurança e à proteção de dados, inclusive dos dados pessoais, previstas na legislação e nas orientações dos órgãos e das entidades competentes. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º A interoperabilidade e o compartilhamento de dados pessoais abrangerão apenas os dados pessoais minimamente necessários para a realização das finalidades de que trata o art. 26, <I>caput</I>, inciso I, e: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - observarão os princípios e os parâmetros estabelecidos na Lei nº 13.709, de 14 de agosto de 2018, especialmente o disposto no art. 6º e no Capítulo IV da referida Lei; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - assegurarão o pleno exercício dos direitos dos titulares previstos na Lei nº 13.709, de 14 de agosto de 2018; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - observarão as regulações, as orientações e os padrões de interoperabilidade da ANPD, nos termos do disposto no art. 40 da Lei nº 13.709, de 14 de agosto de 2018, quando aplicáveis; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - observarão os requisitos de segurança da informação, estabelecidos pelo Gabinete de Segurança Institucional. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Os órgãos e as entidades da administração pública federal direta, autárquica e fundacional, observadas as disposições do art. 1º, § 3º, adotarão meios técnicos concretos, acessíveis e auditáveis, aptos a assegurar o cumprimento do disposto no § 1º, quando a interoperabilidade e o compartilhamento envolverem dados pessoais ou dados protegidos por sigilo legal específico, tais como sigilo fiscal, bancário ou de outra natureza prevista em lei, em conformidade com a legislação aplicável e com as normas e as orientações dos órgãos competentes. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º A interoperabilidade e o compartilhamento de dados pessoais ocorrerão, sempre que possível, mediante a aplicação prévia de técnicas de anonimização ou pseudonimização, nos termos do disposto na Lei nº 13.709, de 14 de agosto de 2018. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 28.&nbsp;Os dados relativos a certidões e documentos comprobatórios sob a gestão dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional deverão estar disponíveis por meio de mecanismos de interoperabilidade. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 29.&nbsp;O Comitê Central de Governança de Dados editará, nos termos do disposto no art. 8º, § 1º, inciso I, as normas e os padrões obrigatórios para a operacionalização da interoperabilidade e do compartilhamento de dados entre os órgãos e as entidades da administração pública federal direta, autárquica e fundacional, observado o disposto no art. 1º, § 3º. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>O cedente de dados poderá editar normas complementares àquelas editadas nos termos do disposto no <I>caput</I>, desde que motivado por situações em que se façam estritamente necessárias, com transparência quanto à motivação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 30.&nbsp;Fica dispensada a celebração de convênio, acordo de cooperação técnica ou instrumentos congêneres para a efetivação do compartilhamento de dados entre os órgãos e as entidades da administração pública federal direta, autárquica e fundacional, observado o disposto nos art. 1º, § 3º, art. 27 e art. 29. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 31.&nbsp;Sem prejuízo da observância ao disposto em legislação específica, a interoperabilidade e o compartilhamento de dados com os Estados, o Distrito Federal e os Municípios ocorrerão nos termos do disposto nos art. 26, art. 27 e art. 29 e nas normas editadas pelo Comitê Central de Governança de Dados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 32.&nbsp;São atribuições do recebedor de dados: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - divulgar, em transparência ativa, as informações de que trata o art. 23, <I>caput</I>, inciso I, da Lei nº 13.709, de 14 de agosto de 2018, inclusive aquelas relativas ao tratamento dos dados pessoais recebidos por meio da interoperabilidade e do compartilhamento de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - observar, em relação aos dados recebidos sujeitos a sigilo ou restrição de acesso, os deveres de sigilo, as restrições de acesso e a auditabilidade aplicáveis ao cedente de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - notificar o cedente de dados sobre a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante associado aos dados recebidos, pessoais ou que estejam sob sigilo ou sob restrição de acesso, sem prejuízo da observância ao disposto no art. 48 da Lei nº 13.709, de 14 de agosto de 2018, em regulamentação da ANPD e em atos normativos específicos; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - notificar o cedente de dados sobre indícios de problemas de qualidade dos dados recebidos. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>O recebedor de dados não poderá compartilhar com outros órgãos ou entidades os dados não acessíveis ao público a que tiver acesso, exceto mediante autorização prévia e expressa do cedente de dados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 33.&nbsp;São atribuições do cedente de dados: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - divulgar, em transparência ativa: <BR><BR>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>a)</I></TD>
+<TD>as informações de que trata o art. 23, <I>caput</I>, inciso I, da Lei nº 13.709, de 14 de agosto de 2018; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>b)</I></TD>
+<TD>as solicitações de interoperabilidade e de compartilhamento de dados recebidas e suas respectivas decisões de deferimento ou indeferimento, após a conclusão da avaliação; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>c)</I></TD>
+<TD>os mecanismos de interoperabilidade disponibilizados; e </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>d)</I></TD>
+<TD>os registros de referência sob sua responsabilidade; </TD></TR></TBODY></TABLE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - apoiar e fomentar a disponibilização de mecanismos de interoperabilidade que atendam às necessidades dos recebedores de dados na execução de políticas e na prestação de serviços públicos, com vistas à otimização do reúso de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - assegurar o cumprimento dos direitos previstos pela Lei nº 13.709, de 14 de agosto de 2018, em relação aos dados pessoais objeto de compartilhamento; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - avaliar e decidir fundamentadamente sobre a solicitação de interoperabilidade e de compartilhamento de dados, observadas: <BR><BR>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>a)</I></TD>
+<TD>as normas e os procedimentos estabelecidos pelo Comitê Central de Governança de Dados para a decisão de interoperabilidade e de compartilhamento de dados; </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>b)</I></TD>
+<TD>a conformidade com a Lei nº 13.709, de 14 de agosto de 2018, na hipótese de a solicitação de interoperabilidade e compartilhamento de dados incluir dados pessoais; e </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>c)</I></TD>
+<TD>a legislação sobre sigilo ou restrição de acesso a dados, na hipótese de dados sujeitos a sigilo ou com restrição de acesso; </TD></TR></TBODY></TABLE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - avaliar a notificação do recebedor de dados sobre indícios de problemas de qualidade dos dados fornecidos; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - zelar pela qualidade dos dados disponibilizados por mecanismos de interoperabilidade; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VII - disponibilizar canal eletrônico específico, de acesso simplificado e gratuito, para o interessado requerer: <BR><BR>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>a)</I></TD>
+<TD>informações sobre solicitações e decisões de interoperabilidade e compartilhamento de dados; e </TD></TR></TBODY></TABLE>
+<TABLE>
+<TBODY>
+<TR>
+<TD width=20></TD>
+<TD vAlign=UP width=30 align=right><I>b)</I></TD>
+<TD>correção de dados constantes nos registros de referência sob sua governança, observados os prazos e os procedimentos estabelecidos na legislação e nas regulamentações aplicáveis. </TD></TR></TBODY></TABLE><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 34.&nbsp;Os órgãos e as entidades solicitantes, recebedores e cedentes de dados manterão registro das solicitações e das decisões sobre interoperabilidade e compartilhamento de dados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Os cedentes de dados informarão à Secretaria de Governo Digital sobre as solicitações e as decisões de que trata o <I>caput</I>. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º A Secretaria de Governo Digital editará as normas para a operacionalização do disposto no <I>caput</I>. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 35.&nbsp;A operacionalização da interoperabilidade e do compartilhamento de dados entre os órgãos e as entidades da administração pública federal direta, autárquica e fundacional não ensejará vantagens financeiras ou econômicas para o cedente de dados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>É admitida apenas a cobrança dos custos necessários para a operacionalização e a manutenção dos mecanismos de interoperabilidade utilizados. <BR><BR>
+<CENTER>CAPÍTULO V<BR>DA INTEROPERABILIDADE E DO COMPARTILHAMENTO ESTRATÉGICOS DE DADOS </CENTER><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 36.&nbsp;O Ministério da Gestão e da Inovação em Serviços Públicos estabelecerá e informará ao Comitê Executivo do Comitê Interministerial para Transformação Digital a relação de interoperabilidades e de compartilhamentos estratégicos de dados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Consideram-se estratégicos as interoperabilidades e os compartilhamentos de dados de alto impacto na execução, na qualificação e nos resultados de políticas públicas ou de serviços públicos. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º A relação de que trata o <I>caput</I> tem como objetivos: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - estabelecer a prioridade para o recebedor e o cedente de dados, quanto ao disposto no art. 33, <I>caput</I>, inciso II; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - agilizar a interoperabilidade e o compartilhamento de dados para prestação de serviços públicos de alto impacto para a sociedade. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 3º A relação de que trata o <I>caput</I> e os critérios utilizados para seu estabelecimento serão divulgados em transparência ativa pelo Ministério da Gestão e da Inovação em Serviços Públicos. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 4º A implementação dos mecanismos de interoperabilidade e compartilhamento estratégicos de dados será monitorada pelo Comitê Executivo do Comitê Interministerial para Transformação Digital. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 5º O cedente de dados disponibilizará mecanismos de interoperabilidade e de compartilhamento estratégico de dados que viabilizem a implementação da relação de que trata o <I>caput</I> no prazo de sessenta dias, contado da data de sua divulgação pelo Ministério, admitida a prorrogação por igual período, mediante justificativa apresentada à Secretaria de Governo Digital, e informará ao Ministério da Gestão e da Inovação em Serviços Públicos sobre a disponibilização. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 37.&nbsp;A Secretaria de Governo Digital apoiará a elaboração da relação de que trata o art. 36 por meio: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - da prospecção e da apresentação de sugestões de interoperabilidades e de compartilhamentos estratégicos de dados; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - da articulação entre os órgãos e as entidades envolvidas. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 38.&nbsp;As interoperabilidades e os compartilhamentos estratégicos de dados observarão o disposto no Capítulo IV. <BR><BR>
+<CENTER>CAPÍTULO VI<BR>DOS REGISTROS DE REFERÊNCIA </CENTER><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 39.&nbsp;Os registros de referência, nos termos do disposto na Lei nº 14.129, de 29 de março de 2021, constituem a fonte de dados padronizada a ser utilizada, obrigatoriamente, pelos órgãos e pelas entidades da administração pública federal direta, autárquica e fundacional, observado o disposto no art. 1º, § 3º, na prestação de serviços públicos e na gestão e na operacionalização de políticas públicas. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Os registros de referência serão acessados por meio de mecanismos de interoperabilidade, observado o disposto no Capítulo IV. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 40.&nbsp;São objetivos dos registros de referência: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - estabelecer fonte de dados íntegra, precisa e reutilizável a ser acessada por meio de mecanismos de interoperabilidade, com vistas ao compartilhamento de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - aumentar a eficiência e reduzir os custos das operações internas dos sistemas de informação dos recebedores e dos cedentes de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - assegurar que o acesso digital aos registros de referência seja considerado suficiente e equivalente à apresentação de documentos físicos, sempre que aplicável, de modo a eliminar a exigência de fornecimento repetido das mesmas informações pelo titular a cada solicitação de serviço público; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - promover a transparência sobre os dados que serão utilizados como referência para fins de compartilhamento, inclusive com o detalhamento dos atributos que os compõem; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - reduzir a incidência de erros e fraudes na prestação de serviços e na gestão de políticas públicas. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 41.&nbsp;O cedente de dados será responsável pela qualidade e pela integridade dos dados sob sua gestão que forem incluídos em registros de referência. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 42.&nbsp;Compete à Secretaria de Governo Digital, em relação aos registros de referência no âmbito dos órgãos e das entidades da administração pública direta, autárquica e fundacional, observado o disposto no art. 1º, § 3º: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - promover a utilização dos registros de referência; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - receber e analisar propostas para a instituição, a atualização e a melhoria contínua dos registros de referência e submetê-las à apreciação do Comitê Central de Governança de Dados. <BR><BR>
+<CENTER>CAPÍTULO VII <BR>DOS DADOS EM AMBIENTE EXTERNO </CENTER><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 43.&nbsp;As informações classificadas em grau de sigilo, nos termos do disposto na Lei nº 12.527, de 18 de novembro de 2011, serão operadas de acordo com o disposto no Decreto nº 7.845, de 14 de novembro de 2012, e nas normas e nos procedimentos de segurança estabelecidos pelo Gabinete de Segurança Institucional. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>A operação de informações classificadas decorrente de acordo, tratado, contrato ou qualquer outro ato internacional observará as disposições dos respectivos instrumentos. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 44.&nbsp;Os dados governamentais geridos pelos órgãos e pelas entidades da administração pública federal direta, autárquica e fundacional não deverão ser hospedados em ambiente externo. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Somente poderão ser realizados a hospedagem e o processamento dos dados de que trata o <I>caput</I> em ambiente externo, inclusive internacional, quando respeitadas as seguintes condições: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - os dados não possuírem restrição de acesso; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - houver decisão fundamentada do Comitê de Governança Digital do órgão ou da entidade, acompanhada de análise de riscos, inclusive quanto à preservação da soberania nacional e da segurança da informação, observado o disposto na legislação; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - existirem cópias de segurança no território nacional. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 45.&nbsp;Ato do Secretário de Governo Digital disporá sobre a hospedagem e o processamento em ambiente externo e estabelecerá as regras de transição para a sua implementação. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 46.&nbsp;Ato do Ministro de Estado Chefe do Gabinete de Segurança Institucional disporá sobre a implementação de requisitos de segurança da informação na hospedagem e no processamento dos dados de que trata o art. 44. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 47.&nbsp;O disposto no art. 44 aplica-se aos contratos firmados após cento e oitenta dias da data de publicação deste Decreto. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>O prazo previsto no <I>caput</I> poderá ser prorrogado a critério da Secretaria de Governo Digital. <BR><BR>
+<CENTER>CAPÍTULO VIII <BR>DISPOSIÇÕES FINAIS </CENTER><BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 48.&nbsp;Ato da Ministra de Estado da Gestão e da Inovação em Serviços Públicos instituirá o Comitê Central de Governança de Dados de que trata o art. 8º, no prazo de sessenta dias, contado da data de entrada em vigor deste Decreto. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>O Comitê Central de Governança de Dados de que trata o art. 21 do Decreto nº 10.046, de 9 de outubro de 2019, permanecerá em funcionamento até a instituição do Comitê referido no <I>caput</I>, quando será extinto. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 49.&nbsp;Os órgãos e as entidades de que trata o art. 1º, § 1º, iniciarão os seus Programas de Governança de Dados, considerados os seguintes prazos, contados da data de entrada em vigor deste Decreto: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - até trinta dias para designar os seus executivos de dados; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - até noventa dias para instituir grupo de trabalho técnico multidisciplinar para a elaboração de suas Políticas Internas de Governança de Dados; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - até cento e vinte dias para a autoridade máxima publicar a respectiva Política Interna de Governança de Dados. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<I>Parágrafo único. </I>Os prazos previstos no <I>caput</I> poderão ser prorrogados, por igual período, a critério da Secretaria de Governo Digital. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 50.&nbsp;O Comitê Central de Governança de Dados editará, considerados os seguintes prazos, contados da data de sua instituição, as resoluções sobre: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - até noventa dias, as especificações complementares do programa de governança de dados de que tratam os art. 24 e art. 25; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - até cento e vinte dias, as normas necessárias à operacionalização da interoperabilidade e do compartilhamento de dados de que trata o art. 29; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - até cento e vinte dias, a catalogação de dados e metadados aplicável aos órgãos e às entidades de que trata o art. 1º, § 1º. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 1º Os órgãos e as entidades da administração pública federal direta, autárquica e fundacional, observado o disposto no art. 1º, § 3º, terão o prazo de um ano, contado da publicação de cada norma editada nos termos do disposto no inciso II do <I>caput</I>, para adequar seus procedimentos e suas normas sobre interoperabilidade e compartilhamento de dados, observado o disposto no art. 29, parágrafo único. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;§ 2º Os prazos previstos no <I>caput</I> e no § 1º poderão ser prorrogados a critério da Secretaria de Governo Digital. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 51.&nbsp;A Advocacia-Geral da União, na hipótese de controvérsia a respeito da abrangência, do enquadramento ou do instituto jurídico aplicável a temas inerentes à governança, à interoperabilidade e ao compartilhamento de dados, quando aplicáveis limitações em razão de sigilo legal, poderá assessorar os órgãos e as entidades da administração pública federal direta, autárquica e fundacional, observado o disposto no art. 1º, § 3º, e determinar, por meio de parecer jurídico, a interpretação a ser seguida. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 52.&nbsp;O Decreto nº 8.777, de 11 de maio de 2016, passa a vigorar com as seguintes alterações: <BR><BR>
+<DIR>"Art. 3º&nbsp;................................................................................................................<BR>............................................................................................................................. <BR><BR><I>Parágrafo único. </I>A implementação da Política de Dados Abertos ocorrerá em conformidade com a Política de Governança de Dados, de que trata o Decreto nº 13.201, de 9 de dezembro de 2026." (NR)<BR><BR>"Art. 5º&nbsp;................................................................................................................. <BR><BR>§ 5º Os padrões e a gestão dos demais aspectos tecnológicos da INDA deverão estar, no que couber, em conformidade com a Política de Governança de Dados, de que trata o Decreto nº 13.201, de 9 de dezembro de 2026." (NR)</DIR>
+<P>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 53.&nbsp;Aplica-se ao Comitê Central de Governança de Dados o disposto no art. 41, parágrafo único, inciso IV, do Decreto nº 12.002, de 22 de abril de 2024. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 54.&nbsp;Ficam revogados: <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I - o art. 1º do Decreto nº 9.903, de 8 de julho de 2019, na parte em que altera o § 5º do art. 5º do Decreto nº 8.777, de 11 de maio de 2016; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;II - o Decreto nº 10.046, de 9 de outubro de 2019; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;III - o art. 12 do Decreto nº 10.332, de 28 de abril de 2020; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IV - o Decreto nº 10.403, de 19 de junho de 2020; <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;V - o Decreto nº 11.266, de 25 de novembro de 2022; e <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VI - o Decreto nº 11.574, de 20 de junho de 2023. <BR><BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Art. 55.&nbsp;Este Decreto entra em vigor na data de sua publicação. </P>
+<P>&nbsp;&nbsp;&nbsp; Brasília, 9 de dezembro de 2026; 205º da Independência e 138º da República. </P>
+<P>LUIZ INÁCIO LULA DA SILVA <BR>Esther Dweck </P>
+						</div>
+					    
+				</div>
+				
+
+                                            <br>
+                                            <div class="rodapeTexto">
+                                                <div class="texto">
+                                                    Este texto não substitui o original publicado no Diário Oficial da União - Seção 1 de 10/12/2026
+                                                </div>
+                                            </div>
+
+					<br><br>
+					<div class="publicacoesTI">
+                                            <strong>Publicação:</strong>
+                                            <ul class="listaMarcada">
+                                                    <li>
+                                                        
+                                                        Diário Oficial da União - Seção 1
+                                                         - 10/12/2026, Página 2 
+                                                        
+                                                        (Publicação Original)
+                                                        
+                                                    </li>
+                                            </ul>
+					</div>
+
+
+
+			</div> <!-- content // -->
+		</div> <!-- documentContent // -->
+	</div> <!-- portal-content-wrapper // -->
+</div> <!-- portal-column-content // --> 
+
+<!-- JS do portal-tema: necessário para o botão de compartilhamento -->
+<script type="text/javascript" src="https://www.camara.leg.br/tema/global/vendor-bundle.js"></script>
+<script type="text/javascript" src="https://www.camara.leg.br/tema/global/camara-bundle.js"></script>
+
+</div></div>
+<div class="js-mmenu-container">
+      
+
+      
+      
+
+      
+
+      <footer role="contentinfo" class="rodape-portal">
+        <!-- Coloque aqui o endere&#231;o e demais informa&#231;&#245;es de assinatura -->
+        <address class="rodape-portal-info">
+          <div class="container">
+            <div class="rodape-portal-info__nome">
+              <p>
+                <strong id="legislaturaRodape">57ª Legislatura - 4ª Sessão Legislativa Ordinária</strong>
+              </p>
+            </div>
+
+            <div class="l-rodape-info">
+              <div class="l-rodape-info__local rodape-portal-info__texto">
+                <span class="rodape-info">Câmara dos Deputados - Palácio do Congresso Nacional - Praça
+                  dos Três Poderes</span>
+                <span class="rodape-info">Brasília - DF - Brasil - CEP 70160-900</span>
+                <span class="rodape-info"><span class="rodape-info__destaque">CNPJ:</span>
+                  00.530.352/0001-59</span>
+              </div>
+
+              <div class="l-rodape-info__telefones rodape-portal-info__texto">
+                <ul class="list-unstyled" aria-label="Número para contato e horário de atendimento">
+                  <li>
+                    <span class="rodape-info__destaque">Disque-Câmara:</span>
+                    <a href="tel:0800-0-619-619">0800-0-619-619</a>, das 8h às
+                    20h
+                  </li>
+                  <li>
+                    <span class="rodape-info__destaque">Atendimento por WhatsApp:</span>
+                    <a href="https://wa.me//556132160000?text">(61) 3216-0000</a>, das 8h às 19h
+                  </li>
+                  <li>
+                    <span class="rodape-info__destaque">Atendimento presencial:</span>
+                    das 9h às 19h
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="acesso-provedor text-right">
+              <a title="Autenticar-se no site" href="/login_form">
+                <i class="fas fa-lock" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </address>
+        <!-- Coloque aqui a lista de redes sociais da C&#226;mara -->
+        <div class="rodape-portal-links rodape-portal-links--redes-sociais">
+          <div class="container">
+            <ul class="rodape-portal-links__lista" aria-label="Câmara nas redes sociais">
+              <li class="rodape-portal-links__item">
+                <a href="https://whatsapp.com/channel/0029Va2fexI3gvWgfMs6Fv31" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--whatsapp" aria-hidden="true"></span>
+                  <span class="sr-only">Whatsapp</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://t.me/CamaradosDeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--telegram" aria-hidden="true"></span>
+                  <span class="sr-only">Telegram</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.facebook.com/camaradeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--facebook" aria-hidden="true"></span>
+                  <span class="sr-only">Facebook</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://twitter.com/camaradeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--twitter" aria-hidden="true"></span>
+                  <span class="sr-only">X</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.youtube.com/channel/UC-ZkSRh-7UEuwXJQ9UMCFJA" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--youtube" aria-hidden="true"></span>
+                  <span class="sr-only">Youtube</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://tiktok.com/@camaradosdeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--tiktok" aria-hidden="true"></span>
+                  <span class="sr-only">Tiktok</span>
+                </a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.instagram.com/camaradeputados" class="rodape-portal-links__link">
+                  <span class="g-social-icon-outline g-social-icon-outline--instagram" aria-hidden="true"></span>
+                  <span class="sr-only">Instagram</span>
+                </a>
+              </li>
+              <li class="rodape-portal-links__item">
+                  <a href="https://www.threads.com/@camaradosdeputados" class="rodape-portal-links__link">
+                      <span class="g-social-icon-outline g-social-icon-outline--threads" aria-hidden="true"></span>
+                      <span class="sr-only">Threads</span>
+                  </a>
+              </li>
+              <li class="rodape-portal-links__item">
+                  <a href="https://bsky.app/profile/camara.leg.br" class="rodape-portal-links__link">
+                      <span class="g-social-icon-outline g-social-icon-outline--bluesky" aria-hidden="true"></span>
+                      <span class="sr-only">Bluesky</span>
+                  </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- Coloque aqui a lista de links de apoio do rodap&#233; -->
+        <div class="rodape-portal-links rodape-portal-links--apoio">
+          <div class="container">
+            <ul class="rodape-portal-links__lista" aria-label="Links de apoio">
+              <li class="rodape-portal-links__item">
+                <a href="https://www2.camara.leg.br/sobre-o-portal" class="rodape-portal-links__link">Sobre o portal</a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www2.camara.leg.br/termo-de-uso-e-politica-de-privacidade" class="rodape-portal-links__link">Termos de uso</a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www2.camara.leg.br/aplicativos/" class="rodape-portal-links__link">Aplicativos</a>
+              </li>
+
+              <li class="rodape-portal-links__item">
+                <a href="https://www.camara.leg.br/extranet" class="rodape-portal-links__link">Extranet</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+
+      <div class="barra-carregando" style="display: none">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title">Carregando</h5>
+            </div>
+            <div class="modal-body">
+              <p>Por favor, aguarde.</p>
+              <div class="progress">
+                <div class="progress-bar progress-bar-striped active" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100" style="width: 100%">
+                  <span class="sr-only"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
