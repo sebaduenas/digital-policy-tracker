@@ -1,134 +1,110 @@
 {
- "anatel_res.html": {
-  "url": "https://informacoes.anatel.gov.br/legislacao/resolucoes",
-  "error": "NoPermitido('https://informacoes.anatel.gov.br/legislacao/resolucoes')",
+ "anatel_old.html": {
+  "url": "https://www.anatel.gov.br/legislacao/",
+  "error": "NoPermitido('https://www.anatel.gov.br/legislacao/')",
   "code": null,
   "seg": 0.2
  },
- "anatel_2026.html": {
-  "url": "https://informacoes.anatel.gov.br/legislacao/resolucoes/2026",
-  "error": "NoPermitido('https://informacoes.anatel.gov.br/legislacao/resolucoes/2026')",
-  "code": null,
-  "seg": 0.0
+ "tse.html": {
+  "url": "https://www.tse.jus.br/legislacao/compilada/res/2026",
+  "bytes": 130696,
+  "seg": 0.6
  },
- "anatel_gov.html": {
-  "url": "https://www.gov.br/anatel/pt-br/regulado/regulamentacao",
-  "error": "<HTTPError 404: 'Not Found'>",
-  "code": 404,
-  "seg": 1.8
+ "exp_dec_dic.bin": {
+  "url": "https://www.camara.leg.br/legislacao/busca/exportar?geral=&ano=2026&ordenacao=data:DESC&abrangencia=&tipo=Decreto&origem=&situacao=&numero=&dataInicio=2026-12-15&dataFim=2026-12-31",
+  "error": "<HTTPError 400: 'Bad Request'>",
+  "code": 400,
+  "seg": 1.9
  },
- "cam_busca.html": {
-  "url": "https://www.camara.leg.br/legislacao/busca?ano=2026&tipo=Decreto&ordem=data",
-  "bytes": 87470,
-  "seg": 2.4
+ "camdados_norma.json": {
+  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=MPV&dataApresentacaoInicio=2026-09-20&dataApresentacaoFim=2026-10-15&itens=100",
+  "bytes": 2834,
+  "seg": 2.1
  },
- "cam_destaques.html": {
-  "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/destaques",
-  "bytes": 50212,
-  "seg": 3.0
+ "anatel_news.html": {
+  "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias",
+  "bytes": 438699,
+  "seg": 3.4
  },
- "lexml_sru.xml": {
-  "url": "https://www.lexml.gov.br/busca/SRU?operation=searchRetrieve&version=1.1&maximumRecords=20&query=urn%20any%20%22federal%20decreto%202026%22",
-  "error": "NoPermitido('https://www.lexml.gov.br/busca/SRU?operation=searchRetrieve&version=1.1&maximumRecords=20&query=urn%20any%20%22federal%20decreto%202026%22')",
-  "code": null,
+ "exp_dec.bin": {
+  "url": "https://www.camara.leg.br/legislacao/busca/exportar?geral=&ano=2026&ordenacao=data:DESC&abrangencia=&tipo=Decreto&origem=&situacao=&numero=",
+  "bytes": 202680,
   "seg": 3.1
  },
- "sen_tipos.xml": {
-  "url": "https://legis.senado.leg.br/dadosabertos/legislacao/tiposNorma",
-  "error": "NoPermitido('https://legis.senado.leg.br/dadosabertos/legislacao/tiposNorma')",
-  "code": null,
+ "sgd.html": {
+  "url": "https://www.gov.br/governodigital/pt-br/legislacao",
+  "bytes": 170237,
   "seg": 3.1
  },
- "sen_lei.json": {
-  "url": "https://legis.senado.leg.br/dadosabertos/legislacao/lista.json?tipo=LEI&ano=2026",
-  "error": "NoPermitido('https://legis.senado.leg.br/dadosabertos/legislacao/lista.json?tipo=LEI&ano=2026')",
-  "code": null,
-  "seg": 0.0
+ "b_recientes.html": {
+  "url": "https://www.camara.leg.br/legislacao/busca?geral=&ano=2026&ordenacao=data:DESC&abrangencia=Legisla%C3%A7%C3%A3o%20Federal&tipo=&origem=&situacao=&numero=",
+  "bytes": 105627,
+  "seg": 2.9
  },
- "sen_lei.xml": {
-  "url": "https://legis.senado.leg.br/dadosabertos/legislacao/lista?tipo=LEI&ano=2026",
-  "error": "NoPermitido('https://legis.senado.leg.br/dadosabertos/legislacao/lista?tipo=LEI&ano=2026')",
-  "code": null,
-  "seg": 0.0
- },
- "sen_dec.json": {
-  "url": "https://legis.senado.leg.br/dadosabertos/legislacao/lista.json?tipo=DEC&ano=2026",
-  "error": "NoPermitido('https://legis.senado.leg.br/dadosabertos/legislacao/lista.json?tipo=DEC&ano=2026')",
-  "code": null,
-  "seg": 0.0
- },
- "sen_swagger.json": {
-  "url": "https://legis.senado.leg.br/dadosabertos/v3/api-docs",
-  "error": "NoPermitido('https://legis.senado.leg.br/dadosabertos/v3/api-docs')",
-  "code": null,
-  "seg": 0.0
- },
- "sen_norma.html": {
-  "url": "https://legis.senado.leg.br/norma/",
-  "error": "NoPermitido('https://legis.senado.leg.br/norma/')",
-  "code": null,
-  "seg": 0.0
- },
- "cam_norma.json": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?codSituacao=1140&dataInicio=2026-12-01&dataFim=2026-12-31&itens=100&ordem=DESC&ordenarPor=id",
-  "bytes": 41157,
-  "seg": 3.2
- },
- "cvm_res.html": {
-  "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes.html",
-  "bytes": 77424,
-  "seg": 3.2
- },
- "normas_leg.html": {
-  "url": "https://normas.leg.br/",
-  "bytes": 66586,
-  "seg": 3.8
- },
- "spa.html": {
-  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa/legislacao/apostas",
-  "bytes": 191491,
-  "seg": 3.3
- },
- "cong_ultimas.html": {
-  "url": "https://www.congressonacional.leg.br/materias/ultimas-leis-publicadas",
-  "bytes": 169752,
-  "seg": 5.8
- },
- "cam_legis.html": {
-  "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao",
-  "bytes": 59842,
-  "seg": 4.0
- },
- "iti.html": {
-  "url": "https://www.gov.br/iti/pt-br/assuntos/legislacao/resolucoes",
-  "bytes": 297657,
-  "seg": 3.7
- },
- "cong_mpv.html": {
-  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias",
-  "bytes": 75148,
-  "seg": 3.6
- },
- "cam_dec.html": {
-  "url": "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13201-9-dezembro-2026-800454-publicacaooriginal-182464-pe.html",
-  "bytes": 101358,
+ "sgd_geral.html": {
+  "url": "https://www.gov.br/governodigital/pt-br/legislacao/geral",
+  "bytes": 156786,
   "seg": 2.7
  },
- "anpd.html": {
-  "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd",
-  "bytes": 329879,
-  "seg": 3.8
+ "b_fechas.html": {
+  "url": "https://www.camara.leg.br/legislacao/busca?geral=&ano=&abrangencia=&tipo=&origem=&situacao=&numero=&dataInicio=2026-12-15&dataFim=2026-12-31&ordenacao=data:DESC",
+  "error": "<HTTPError 400: 'Bad Request'>",
+  "code": 400,
+  "seg": 2.3
  },
- "planalto4.html": {
-  "url": "https://www4.planalto.gov.br/legislacao/",
-  "error": "ConnectionResetError(104, 'Connection reset by peer')",
-  "code": null,
-  "seg": 15.4
+ "gsi.html": {
+  "url": "https://www.gov.br/gsi/pt-br/seguranca-da-informacao-e-cibernetica/legislacao",
+  "bytes": 147205,
+  "seg": 2.8
  },
- "planalto.html": {
-  "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm",
-  "error": "ConnectionResetError(104, 'Connection reset by peer')",
-  "code": null,
-  "seg": 19.2
+ "b_fechas2.html": {
+  "url": "https://www.camara.leg.br/legislacao/busca?geral=&ano=&abrangencia=&tipo=&origem=&situacao=&numero=&dataInicio=15/12/2026&dataFim=31/12/2026&ordenacao=data:DESC",
+  "bytes": 101571,
+  "seg": 2.7
+ },
+ "b_lei.html": {
+  "url": "https://www.camara.leg.br/legislacao/busca?geral=&ano=2026&ordenacao=data:DESC&abrangencia=&tipo=Lei%20Ordin%C3%A1ria&origem=&situacao=&numero=",
+  "bytes": 86528,
+  "seg": 2.8
+ },
+ "robots https://informacoes.anatel.gov.br": {
+  "error": "<HTTPError 423: 'Locked'>",
+  "seg": 0
+ },
+ "robots https://www.lexml.gov.br": {
+  "txt": "User-Agent: *\nAllow: /*******************.js\nAllow: /*******************.css\nAllow: /*******************.jpg\nAllow: /*******************.ico\nAllow: /*******************.png\nAllow: /*******************.txt\nDisallow: /busca/\nDisallow: /doc/\nDisallow: /linker/\nAllow: /urn\nAllow: /sru\nCrawl-delay: 5\n \n# OpenAI SearchBot \u2013 allow but slow down more\nUser-agent: OAI-SearchBot\nAllow: /urn\nAllow: /sru\nCrawl-delay: 10\n \n# Python Requests \u2013 block completely (almost never respects robots.txt, but good to declare)\nUser-agent: Python-Requests\nDisallow: /\nAllow: /urn\nAllow: /sru\nCrawl-delay: 5\n",
+  "seg": 0
+ },
+ "robots https://legis.senado.leg.br": {
+  "error": "<HTTPError 403: 'Forbidden'>",
+  "seg": 0
+ },
+ "robots https://www.camara.leg.br": {
+  "txt": "# ==========================================\n# 1. BLOQUEIO DE BOTS DE INTELIG\u00caNCIA ARTIFICIAL (LLMs)\n# Evita que o conte\u00fado do site seja usado para treinar IAs.\n# ==========================================\nUser-agent: GPTBot\nUser-agent: ChatGPT-User\nUser-agent: Google-Extended\nUser-agent: anthropic-ai\nUser-agent: Claude-Web\nUser-agent: Omgilibot\nUser-agent: Omgili\nUser-agent: FacebookBot\nUser-agent: CCBot\nUser-agent: PerplexityBot\nDisallow: /wp-admin*\nDisallow: /config*\nDisallow: /tmp*\nDisallow: /admin*\nDisallow: /login*\nDisallow: /private*\nDisallow: /comentarios/*\nDisallow: /comentarios?*\nDisallow: /sileg/prop_lista*\nDisallow: /internet/sileg/prop_lista*\nDisallow: /sileg/Prop_lista*\nDisallow: /internet/sileg/Prop_lista*\nDisallow: /*arvore-de-apensados\nDisallow: /proposicoesWeb/prop_arvore_tramitacoes\nDisallow: /sileg/prop_arvore_tramitacoes\nDisallow: /internet/deputado/Dep_Lista*\nDisallow: /agenda?*\nDisallow: /transparencia/recursos-humanos/remuneracao/*\nDisallow: /transparencia/recursos-humanos/contratos-terceirizacao?*\nDisallow: /transparencia/recursos-humanos/funcionarios?*\nDisallow: /transparencia/gastos-parlamentares?*\nDisallow: /transparencia/resultados-legislativos?*\nDisallow: /receitas-e-despesas/despesas*\nDisallow: /receitas-e-despesas/cartao-de-pagamentos?*\nDisallow: /licitacoes-e-contratos/contratos?*\nDisallow: /licitacoes-e-contratos/licitacoes?*\nDisallow: /licitacoes-e-contratos/compras-diretas?*\nDisallow: /evento-legislativo/*?*a=*&*t=*\nDisallow: /deputados/*/*",
+  "seg": 0
+ },
+ "robots https://www2.camara.leg.br": {
+  "txt": "User-Agent: *\nDisallow: /*search_form$\nDisallow: /*sendto_form$\nDisallow: /*login_form\nDisallow: /*folder_factories$\nDisallow: /*folder_contents$\nDisallow: /agencia-app\nDisallow: /cota-parlametar$\nDisallow: /missao-oficial$\nDisallow: /internet/comissao/index/mista/orca/*\nDisallow: /adrian\nDisallow: /aeltonfreitas\nDisallow: /aguinaldoribeiro\nDisallow: /alexandresantos\nDisallow: /alexcanziani\nDisallow: /alinecorrea\nDisallow: /amauriteixeira\nDisallow: /anaarraes\nDisallow: /andreiazito\nDisallow: /andrevargas\nDisallow: /andrezacharow\nDisallow: /angelaportela\nDisallow: /antonialucia\nDisallow: /antoniobrito\nDisallow: /antoniobulhoes\nDisallow: /antoniocarlosbiffi\nDisallow: /antoniocarlosmendesthame\nDisallow: /antonioimbassahy\nDisallow: /antonioroberto\nDisallow: /ariostoholanda\nDisallow: /arnaldofariadesa\nDisallow: /arthuroliveiramaia\nDisallow: /assiscarvalho\nDisallow: /betomansur\nDisallow: /brunoaraujo\nDisallow: /carlailepedrosa\nDisallow: /carlosalbertolereia\nDisallow: /carlosbezerra\nDisallow: /carlosbrandao\nDisallow: /carlosmagno\nDisallow: /carlosroberto\nDisallow: /carlossouza\nDisallow: /celiarocha\nDisallow: /celsomaldaner\nDisallow: /cesarhalum\nDisallow: /chicoalencar\nDisallow: /chicodangelo\nDisallow: /chicodasverduras\nDisallow: /claudiocajado\nDisallow: /claudioputy\nDisallow: /cleberverde\nDisallow: /dalvafigueiredo\nDisallow: /danrlei\nDisallow: /davialcolumbre\nDisallow: /davialvessilvajunior\nDisallow: /delegadoprotogenes\nDisallow: /devanirribeiro\nDisallow: /dilceusperafico\nDisallow: ",
+  "seg": 0
+ },
+ "robots https://www.gov.br": {
+  "txt": "Sitemap: https://www.gov.br/sitemap.xml.gz\n\n# Define access-restrictions for robots/spiders\n# http://www.robotstxt.org/wc/norobots.html\n\n# By default we allow robots to access all areas of our site \n# already accessible to anonymous users\n\nUser-agent: Yandex\nDisallow: /ebserh\nDisallow: /mre\n\n# Add Googlebot-specific syntax extension to exclude forms \n# that are repeated for each piece of content in the site \n# the wildcard is only supported by Googlebot\n# http://www.google.com/support/webmasters/bin/answer.py?answer=40367&ctx=sibling\n\n# User-Agent: Googlebot\n\nUser-Agent: *\nDisallow: /economia/pt-br/internet/*\nDisallow: /*sendto_form$\nDisallow: /*folder_factories$\nDisallow: /ebserh/*?\nDisallow: /ebserh/*atct_album_view$\nDisallow: /ebserh/*folder_summary_view$\nDisallow: /ebserh/*login_form$\nDisallow: /ebserh/*mail_password_form$\nDisallow: /ebserh/@@search\nDisallow: /ebserh/*search_rss$\nDisallow: /ebserh/*summary_view$\nDisallow: /ebserh/*thumbnail_view$\nDisallow: /ebserh/*view$\nDisallow: /ebserh/*@@download/file$\nDisallow: /ebserh/*portal_javascripts*\nDisallow: /ebserh/*portal_css*\nDisallow: /ebserh/*++theme++*\nDisallow: /ebserh/*++resource++*\nDisallow: /ebserh/*@@configuracoes_view*\nDisallow: /ebserh/*.css$\nDisallow: /ebserh/*.gif$\nDisallow: /ebserh/*.jpeg$\nDisallow: /ebserh/*.jpg$\nDisallow: /ebserh/*.JPG$\nDisallow: /ebserh/*.js$\nDisallow: /ebserh/*.pdf$\nDisallow: /ebserh/*.png$\nDisallow: /ebserh/*.zip$\nDisallow: /mre/*?\nDisallow: /mre/*atct_album_view$\nDisallow: /mre/*folder_s",
+  "seg": 0
+ },
+ "robots https://www.anatel.gov.br": {
+  "error": "<HTTPError 423: 'Locked'>",
+  "seg": 0
+ },
+ "robots https://www.tse.jus.br": {
+  "txt": "User-agent: *\nDisallow: /*?\nDisallow: /*atct_album_view$\nDisallow: /*folder_factories$\nDisallow: /*folder_summary_view$\nDisallow: /*login_form$\nDisallow: /*mail_password_form$\nDisallow: /*search\nDisallow: /*search_rss\nDisallow: /*searchRSS\nDisallow: /*updated_search\nDisallow: /*sendto_form$\nDisallow: /institucional/sala-de-imprensa/sintonia/\nDisallow: /arquivos\nDisallow: /eleicoes/eleicoes-2018/jec2018\nDisallow: /o-tse/sistemas/codigo-fonte-de-sistemas-corporativos-auditse\nDisallow: /*list-subjects$\nDisallow: /*search-es$\nDisallow: /*advanced-search$\nDisallow: /*search-codigo-eleitoral$\nDisallow: /*monocraticas-search$\nDisallow: /*rss\nSitemap: /sitemap.xml.gz\n",
+  "seg": 0
+ },
+ "robots https://conteudo.cvm.gov.br": {
+  "txt": "User-agent: *\nDisallow: /apoio\nDisallow: /jornalistas\nDisallow: /teste\n\n# URLs espec\u00edficas desindexadas por conta do processo SEI 00783.001156/2020-08\nDisallow: /export/sites/cvm/legislacao/deliberacoes/anexos/0200/noindex\nDisallow: /legislacao/deliberacoes/deli0200/deli233.html\n\n# URLs espec\u00edficas desindexadas por conta do processo SEI 19957.007944/2024-12\nDisallow: /export/sites/cvm/decisoes/anexos/2015/20150505/9636.pdf\nDisallow: /export/sites/cvm/decisoes/anexos/2015/20150901/9813.pdf\n\nSitemap: http://www.cvm.gov.br/sitemap.xml\n",
+  "seg": 0
+ },
+ "robots https://www.congressonacional.leg.br": {
+  "txt": "User-Agent: *\nDisallow:/dados\nSitemap: https://www.congressonacional.leg.br/sitemap.xml",
+  "seg": 0
  }
 }
