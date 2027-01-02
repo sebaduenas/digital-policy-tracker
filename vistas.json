@@ -1,0 +1,211 @@
+{
+ "actualizado": "2027-01-02",
+ "revisiones": [
+  {
+   "fecha": "2027-01-02",
+   "leidos": 22,
+   "abiertos": 0
+  }
+ ],
+ "lecturas": {
+  "ar/ley-27847-super-rigi": {
+   "fecha": "2026-12-22",
+   "estado": "Giros del Expediente a Comisiones COMISIÓN FECHA DE INGRESO FECHA DE EGRESO DE PRESUPUESTO Y HACIENDA ORDEN DE GIRO: 1 13-07-2026 20-11-2026 DE ECONOMÍA NACIONAL E INVERSIÓN ORDEN DE GIRO: 2 13-07-2026 20-11-2026 DE LEGISLACIÓN GENERAL ORDEN DE GIRO: 3 13-07-2026 20-11-2026 Resoluciones SENADO FECHA DE SANCION: 18-12-2026 SANCION: APROBO COMENTARIO: CON MODIFICACIONES NOTA:VUELVE A DIP. DIPUTADOS FECHA DE SANCION: 22-12-2026 SANCION: APROBO SANCION DE LEY FECHA DE SANCION: 22-12-2026 NUMERO DE LEY: 27847 OBSERVACIONES 20/11/2026: DISID. SDORA JURI- SDOR KRONEBERGER- SDOR GALARETTO Órdenes del Día NÚMERO DE FECHA ESTADO ANEXO 530/26 20-11-2026 APROBADA CON MODIF. Sin Anexo Texto Definitivo Le",
+   "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/6.26/CD/PL",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "ar/proyecto-pe-193-26-sociedades-automatizadas": {
+   "fecha": "2026-07-16",
+   "estado": "Giros del Expediente a Comisiones COMISIÓN FECHA DE INGRESO FECHA DE EGRESO DE LEGISLACIÓN GENERAL ORDEN DE GIRO: 1 11-06-2026 ",
+   "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/193.26/PE/PL",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "ar/proyecto-pe-367-26-acuerdo-estados-unidos": {
+   "fecha": "2026-12-17",
+   "estado": "Giros del Expediente a Comisiones COMISIÓN FECHA DE INGRESO FECHA DE EGRESO DE RELACIONES EXTERIORES Y CULTO ORDEN DE GIRO: 1 02-12-2026 10-12-2026 OBSERVACIONES 10-12-2026 - DICT. EN DISIDENCIA SDORES. GOERLING LARA Y SUAREZ. DICT. EN DISIDENCIA PARCIAL SDORA. LOSADA. Órdenes del Día NÚMERO DE FECHA ESTADO ANEXO 576/26 10-12-2026 PENDIENTE Sin Anexo ",
+   "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/367.26/PE/PL",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "ar/proyecto-s-2044-26-juego-ilegal": {
+   "fecha": "2026-12-29",
+   "estado": "Giros del Expediente a Comisiones COMISIÓN FECHA DE INGRESO FECHA DE EGRESO DE SALUD ORDEN DE GIRO: 1 29-12-2026 DE LEGISLACIÓN GENERAL ORDEN DE GIRO: 2 29-12-2026 DE JUSTICIA Y ASUNTOS PENALES ORDEN DE GIRO: 3 29-12-2026 Resoluciones SENADO FECHA DE SANCION: 26-11-2026 SANCION: APROBO COMENTARIO: S/TABLAS C/MODIFICACIONES NOTA:PASA A DIP. DIPUTADOS FECHA DE SANCION: 22-12-2026 SANCION: MODIFICO Sanción HSN Texto Original 501339 Media Sanción de Diputados 502104 Institucional Presidencia Autoridades - Organigrama Dependencias del Senado Constitución Nacional Constitución Nacional original de 1853 Reglamento del Senado Enviá tu CV Prensa Noticias Galería de fotos Información para medios AGEND",
+   "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2044.26/S/PL",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "br/pl-2331-2022-streaming": {
+   "fecha": "2026-12-14",
+   "estado": "Apresentação de Proposição. Apresentação do DOC n. 2163/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1848/2026 comunica remessa de Projeto de Lei à sanção\".",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2432409",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "br/pl-2338-marco-da-ia": {
+   "fecha": "2026-12-21",
+   "estado": "Encerramentos. Aguardando Deliberação. Matéria não apreciada em face do encerramento da Ordem do Dia.",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2487262",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "br/pl-2630-fake-news": {
+   "fecha": "2024-04-24",
+   "estado": "Apresentação de Requerimento. Pronta para Pauta. Apresentação do REQ n. 1358/2024 (Requerimento de Apensação), pelo Deputado Pastor Henrique Vieira (PSOL/RJ -Fdr PSOL-REDE), que \"Requer, nos termos regimentais, a apensação do Projeto de Lei nº 847, de 2019 ao Projeto d",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2256735",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "br/pl-4675-2025-mercados-digitais": {
+   "fecha": "2026-12-18",
+   "estado": "Apresentação de Proposição. Aguardando Apreciação pelo Senado Federal. Apresentação do DOC n. 2269/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"OFSF 1957/2026, que comunica a remessa de Projeto de Lei à sanção\".",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2562481",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "br/pl-4932-2023-segregacion-criptoactivos": {
+   "fecha": "2026-12-18",
+   "estado": "Apresentação de Proposição. Aguardando Apreciação pelo Senado Federal. Apresentação do DOC n. 2268/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"OFSF 1910/2026, que comunica a remessa de Projeto de Lei à sanção\".",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2395230",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "co/proyecto-ley-025-2026-ia": {
+   "fecha": "",
+   "estado": "Trámite en Comisión",
+   "url": "https://www.camara.gov.co/inteligencia-artificial-2/",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "co/proyecto-ley-047-2024-semiconductores": {
+   "fecha": "",
+   "estado": "Sanción Presidencial. Gacetas: 304/2026, 584/2026, 707/2026, 730/2026",
+   "url": "https://www.camara.gov.co/fomento-industria-electronica-y-semiconductores-041/",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "co/proyecto-ley-083-2026-redes-sociales-menores": {
+   "fecha": "",
+   "estado": "Trámite en Comisión. Gacetas: 1363/2026, 1436/2026",
+   "url": "https://www.camara.gov.co/regulacion-de-redes-sociales",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "co/proyecto-ley-282-2026-reforma-datos": {
+   "fecha": "",
+   "estado": "Trámite en Comisión",
+   "url": "https://www.camara.gov.co/proteccion-de-datos-personales/",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "cr/proyecto-23097-reforma-pdp": {
+   "fecha": "2024-10-14",
+   "estado": "Archivado. Último registro: Aprobado",
+   "url": "https://delfino.cr/asamblea/proyecto/23097",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "cr/proyecto-23736-transporte-plataformas": {
+   "fecha": "2026-08-03",
+   "estado": "Dictaminado. Último registro: Texto actualizado",
+   "url": "https://delfino.cr/asamblea/proyecto/23736",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "cr/proyecto-23771-regulacion-ia": {
+   "fecha": "2024-09-12",
+   "estado": "Dictaminado. Último registro: Texto sustitutivo",
+   "url": "https://delfino.cr/asamblea/proyecto/23771",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "cr/proyecto-23919-promocion-responsable-ia": {
+   "fecha": "2025-03-06",
+   "estado": "Dictaminado. Último registro: Texto sustitutivo",
+   "url": "https://delfino.cr/asamblea/proyecto/23919",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "cr/proyecto-24007-ciberseguridad": {
+   "fecha": "2023-07-31",
+   "estado": "Archivado. Último registro: Criterio Servicios Técnicos",
+   "url": "https://delfino.cr/asamblea/proyecto/23292",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "cr/proyecto-24484-implementacion-ia": {
+   "fecha": "2025-10-23",
+   "estado": "Dictaminado. Último registro: Texto sustitutivo",
+   "url": "https://delfino.cr/asamblea/proyecto/24484",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "cr/proyecto-25336-menores-plataformas-digitales": {
+   "fecha": "2026-09-01",
+   "estado": "Dictaminado. Último registro: Criterio Servicios Técnicos",
+   "url": "https://delfino.cr/asamblea/proyecto/25336",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "mx/minuta-datos-personales-menores-2026": {
+   "fecha": "",
+   "estado": "Pendiente",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/senclave.htm",
+   "leido": "2027-01-02",
+   "fallas": 0
+  },
+  "mx/minuta-transparencia-precios-plataformas-2026": {
+   "fecha": "2026-12-08",
+   "estado": "08-Dic-2026 --- Votación en lo general y en lo particular Pendiente Senado",
+   "url": "https://www.diputados.gob.mx/LeyesBiblio/iniclave.htm",
+   "leido": "2027-01-02",
+   "fallas": 0
+  }
+ },
+ "avisos": {
+  "do/proyecto-ley-administracion-digital-2026": {
+   "leido": "2027-01-02"
+  },
+  "do/proyecto-ley-ciberseguridad-2024": {
+   "leido": "2027-01-02"
+  },
+  "do/proyecto-ley-criptoactivos-2026": {
+   "leido": "2027-01-02"
+  },
+  "do/proyecto-ley-inteligencia-artificial-2024": {
+   "leido": "2027-01-02"
+  },
+  "do/proyecto-ley-pantallas-menores-2026": {
+   "leido": "2027-01-02"
+  },
+  "do/proyecto-ley-proteccion-datos-2026": {
+   "leido": "2027-01-02"
+  },
+  "ec/proyecto-ley-cedula-digital-2026": {
+   "leido": "2027-01-02"
+  },
+  "ec/proyecto-ley-ia-gobernanza-2026": {
+   "leido": "2027-01-02"
+  },
+  "ec/proyecto-ley-menores-redes-sociales-2026": {
+   "leido": "2027-01-02"
+  },
+  "pe/proyecto-ley-447-2026-violencia-digital-ia": {
+   "leido": "2027-01-02"
+  },
+  "pe/proyecto-ley-498-2026-menores-entornos-digitales": {
+   "leido": "2027-01-02"
+  },
+  "py/proyecto-infraestructuras-criticas": {
+   "leido": "2027-01-02"
+  },
+  "py/proyecto-inteligencia-artificial-senado": {
+   "leido": "2027-01-02"
+  },
+  "py/proyecto-redes-sociales-menores-16": {
+   "leido": "2027-01-02"
+  }
+ },
+ "hallazgos": []
+}

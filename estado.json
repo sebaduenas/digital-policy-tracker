@@ -271,6 +271,16 @@
    "nuevos": 17,
    "seguimiento": 0,
    "descartados": 184
+  },
+  {
+   "fecha": "2027-01-02",
+   "paginas": 1,
+   "fuentes_ok": 1,
+   "fuentes_mal": 0,
+   "leidos": 1,
+   "nuevos": 0,
+   "seguimiento": 0,
+   "descartados": 0
   }
  ],
  "primera_corrida": "2026-12-26"
