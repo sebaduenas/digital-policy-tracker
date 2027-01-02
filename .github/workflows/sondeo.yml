@@ -8,11 +8,11 @@ permissions:
 jobs:
   sondeo:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get install -y -qq poppler-utils >/dev/null
-      - run: timeout 5400 python3 cosecha.py
+      - run: timeout 1500 python3 sondeo_br.py
       - if: always()
         run: |
           git config user.name "github-actions[bot]"
