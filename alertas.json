@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2027-01-02",
  "alertas": [
   {
    "tipo": "proyecto-detenido",
@@ -10,6 +10,21 @@
    "tipo": "proyecto-detenido",
    "cc": "cr",
    "texto": "Proyecto Ley IA Exp. 23.771 (Costa Rica): proyecto sin movimiento registrado desde 2024-09-12 [cr-proy-23771]"
+  },
+  {
+   "tipo": "vigencia-cumplida",
+   "cc": "ht",
+   "texto": "Nouveau Code Pénal (Haïti): figura con vigencia diferida, pero su fecha (2027-01-01) ya pasó [ht-code-penal-2025]"
+  },
+  {
+   "tipo": "vigencia-cumplida",
+   "cc": "pe",
+   "texto": "Circular BCRP 0026-2026 Aceptación de pagos (Perú): figura con vigencia diferida, pero su fecha (2027-01-01) ya pasó [pe-bcrp-0026-2026-aceptacion-pagos]"
+  },
+  {
+   "tipo": "vigencia-cumplida",
+   "cc": "pe",
+   "texto": "Res. SBS 1747-2026 Banking as a Service (Perú): figura con vigencia diferida, pero su fecha (2026-12-30) ya pasó [pe-sbs-1747-2026-baas]"
   },
   {
    "tipo": "proyecto-detenido",

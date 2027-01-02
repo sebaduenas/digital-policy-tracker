@@ -189,6 +189,46 @@
    "error_desde": "",
    "ultimo_item": "2026-12-16",
    "con_items": "2026-12-26"
+  },
+  "br_legislacao": {
+   "leido_hasta": "2027-01-02",
+   "items": 191,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-29",
+   "con_items": "2027-01-02"
+  },
+  "br_apostas": {
+   "leido_hasta": "2027-01-02",
+   "items": 1,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-11-06",
+   "con_items": "2027-01-02"
+  },
+  "br_cvm": {
+   "leido_hasta": "2027-01-02",
+   "items": 5,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-24",
+   "con_items": "2027-01-02"
+  },
+  "br_tse": {
+   "leido_hasta": "2027-01-02",
+   "items": 3,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-17",
+   "con_items": "2027-01-02"
+  },
+  "br_iti": {
+   "leido_hasta": "2027-01-02",
+   "items": 1,
+   "error": "",
+   "error_desde": "",
+   "ultimo_item": "2026-12-11",
+   "con_items": "2027-01-02"
   }
  },
  "corridas": [
@@ -221,6 +261,16 @@
    "nuevos": 5,
    "seguimiento": 0,
    "descartados": 1709
+  },
+  {
+   "fecha": "2027-01-02",
+   "paginas": 6,
+   "fuentes_ok": 5,
+   "fuentes_mal": 0,
+   "leidos": 201,
+   "nuevos": 17,
+   "seguimiento": 0,
+   "descartados": 184
   }
  ],
  "primera_corrida": "2026-12-26"

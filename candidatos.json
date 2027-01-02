@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2027-01-02",
  "candidatos": [
   {
    "id": "ar-8619470dca",
@@ -374,6 +374,258 @@
    "detectado": "2026-12-26"
   },
   {
+   "id": "br-4fbe947461",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Instrução Normativa SPA/MF N° 32, de 6 de novembro de 2026 - Dispõe sobre os procedimentos para movimentação dos recursos vinculados à reserva financeira prevista no art. 9º da Portaria Normativa SPA/MF nº 615, de 16 de abril de 2024 , pelos agentes operadores alcançados pela Medida Provisória nº 1.394, de 25 de setembro de 2026 .",
+   "numero": "Instrução Normativa SPA/MF N° 32",
+   "organismo": "Secretaria de Prêmios e Apostas",
+   "fecha": "2026-11-06",
+   "areas": [
+    "plataformas"
+   ],
+   "afecta": [
+    "br-mp-1394"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www.in.gov.br/en/web/dou/-/instrucao-normativa-spa/mf-n-32-de-6-de-novembro-de-2026-743556300",
+   "fuentes": [
+    "br_apostas"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-78bf19947b",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "Resolução CVM 250. Altera a Resolução CVM nº 19, de 25 de fevereiro de 2021.",
+   "numero": "Resolução CVM 250/2026",
+   "organismo": "Comissão de Valores Mobiliários (CVM)",
+   "fecha": "2026-11-09",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ementa que no revela la materia",
+   "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol250.html",
+   "fuentes": [
+    "br_cvm"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-88353369fe",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "Resolução CVM 251. Altera a Resolução CVM nº 9, de 27 de outubro de 2020.",
+   "numero": "Resolução CVM 251/2026",
+   "organismo": "Comissão de Valores Mobiliários (CVM)",
+   "fecha": "2026-11-09",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ementa que no revela la materia",
+   "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol251.html",
+   "fuentes": [
+    "br_cvm"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-3cf37595a1",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "RESOLUÇÃO Nº 23.783. Dispõe sobre a transformação de cargos em comissão e de funções comissionadas do Quadro de Pessoal do Tribunal Superior Eleitoral; altera a sua estrutura orgânica; e dá outras providências.",
+   "numero": "RESOLUÇÃO Nº 23.783/2026",
+   "organismo": "Tribunal Superior Eleitoral",
+   "fecha": "2026-12-01",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ementa que no revela la materia",
+   "url": "https://www.tse.jus.br/legislacao/compilada/res/2026/resolucao-no-23-783-de-1o-de-dezembro-de-2026",
+   "fuentes": [
+    "br_tse"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-e67b4265d5",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "Resolução CVM 252. Altera as Resoluções CVM nº 17, de 9 de fevereiro de 2021, CVM nº 80, de 29 de março de 2022, CVM nº 86, de 31 de março de 2022, e CVM nº 160, de 13 de julho de 2022.",
+   "numero": "Resolução CVM 252/2026",
+   "organismo": "Comissão de Valores Mobiliários (CVM)",
+   "fecha": "2026-12-01",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ementa que no revela la materia",
+   "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol252.html",
+   "fuentes": [
+    "br_cvm"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-3d8e9bb9ee",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Emenda Constitucional nº 142, de 2026. Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103- B, 130-A e 144 da Constituição Federal e o art. 76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à Constituição Federal e os arts. 139 e 140 ao Ato das Disposições Constitucionais Transitórias; e dá outras providências.",
+   "numero": "Emenda Constitucional nº 142/2026",
+   "organismo": "Congresso Nacional",
+   "fecha": "2026-12-03",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ementa que no revela la materia",
+   "url": "https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-142-3-dezembro-2026-800376-norma-pl.html",
+   "fuentes": [
+    "br_legislacao"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-a5ca1b54cc",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "cambio",
+   "prioridad": 1,
+   "tipo": "medida-provisoria",
+   "titulo": "Medida Provisória nº 1.405, de 3 de Dezembro de 2026. Altera a Lei nº 14.600, de 19 de junho de 2023, para criar o Ministério da Segurança Pública e transformar o Ministério da Justiça e Segurança Pública em Ministério da Justiça; a Lei nº 9.883, de 7 de dezembro de 1999, para integrar a Agência Brasileira de Inteligência ao Ministério da Justiça; a Lei nº 7.560, de 19 de dezembro de 1986, para dispor sobre o Fundo Nacional Antidrogas; a Lei nº 11.343, de 23 de agosto de 2006, para dispor sobre o Sistema Nacional de Políticas Públicas sobre Drogas; a Lei nº 9.008, de 21 de março de 1995, para ",
+   "numero": "Medida Provisória nº 1.405/2026",
+   "organismo": "Presidência da República",
+   "fecha": "2026-12-03",
+   "areas": [],
+   "afecta": [
+    "br-9883"
+   ],
+   "motivo": "menciona una norma con ficha",
+   "url": "https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1405-3-dezembro-2026-800382-norma-pe.html",
+   "fuentes": [
+    "br_legislacao"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-e19c715ee4",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "Resolução CVM 253. Altera a Resolução CVM nº 251, de 5 de novembro de 2026.",
+   "numero": "Resolução CVM 253/2026",
+   "organismo": "Comissão de Valores Mobiliários (CVM)",
+   "fecha": "2026-12-03",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ementa que no revela la materia",
+   "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol253.html",
+   "fuentes": [
+    "br_cvm"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-0b9b3a11f8",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "ley-complementaria",
+   "titulo": "Lei Complementar nº 240, de 4 de Dezembro de 2026. Altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações (Fust), e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
+   "numero": "Lei Complementar nº 240/2026",
+   "organismo": "Congresso Nacional",
+   "fecha": "2026-12-04",
+   "areas": [
+    "telecom"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-240-4-dezembro-2026-800390-norma-pl.html",
+   "fuentes": [
+    "br_legislacao"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-641d465fb4",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Lei nº 15.579, de 9 de Dezembro de 2026. Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), para fixar em 20 (vinte) anos o prazo prescricional de pretensão de reparação civil das vítimas de crimes contra a dignidade sexual de crianças e adolescentes.",
+   "numero": "Lei nº 15.579/2026",
+   "organismo": "Congresso Nacional",
+   "fecha": "2026-12-09",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ementa que no revela la materia",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15579-9-dezembro-2026-800451-norma-pl.html",
+   "fuentes": [
+    "br_legislacao"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-4c6e55b7f5",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 2,
+   "tipo": "resolucion",
+   "titulo": "Resolução CG ICP-Brasil nº 221. Prorroga o prazo definido no art. 14 da Resolução CG ICP-Brasil nº 211, de 31 de outubro de 2024.",
+   "numero": "Resolução nº 221/2026",
+   "organismo": "Comitê Gestor da ICP-Brasil",
+   "fecha": "2026-12-11",
+   "areas": [
+    "identidad-digital"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://repositorio.iti.gov.br/resolucoes/Resolucao221_altera_Resolucao_211.htm",
+   "fuentes": [
+    "br_iti"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-f8668f77b0",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "ley",
+   "titulo": "Emenda Constitucional nº 143, de 2026. Altera a Constituição Federal para dispor sobre a transparência remuneratória, o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor, a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte, o programa permanente de aperfeiçoamento da gestão de benefícios, a criação pela União de Fundo de Investimentos Estruturantes, a instituição do Conselho Federal de Governança Fiscal, o mecanism",
+   "numero": "Emenda Constitucional nº 143/2026",
+   "organismo": "Congresso Nacional",
+   "fecha": "2026-12-11",
+   "areas": [
+    "plataformas"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-143-11-dezembro-2026-800475-norma-pl.html",
+   "fuentes": [
+    "br_legislacao"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
    "id": "br-123949f569",
    "cc": "br",
    "estado": "nuevo",
@@ -585,6 +837,26 @@
    "decidido": "2027-01-01"
   },
   {
+   "id": "br-9145d364d5",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley-complementaria",
+   "titulo": "Lei Complementar nº 242, de 18 de Dezembro de 2026. Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributos no fornecimento",
+   "numero": "Lei Complementar nº 242/2026",
+   "organismo": "Congresso Nacional",
+   "fecha": "2026-12-18",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ementa que no revela la materia",
+   "url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-242-18-dezembro-2026-800535-norma-pl.html",
+   "fuentes": [
+    "br_legislacao"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
    "id": "br-e7fd3268d8",
    "cc": "br",
    "estado": "nuevo",
@@ -649,6 +921,90 @@
     "br_anpd"
    ],
    "detectado": "2026-12-26"
+  },
+  {
+   "id": "br-0cd0df001e",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "resolucion",
+   "titulo": "Resolução CVM 254. Altera o Anexo A à Resolução CVM nº 19, de 25 de fevereiro de 2021, para incluir exame de certificação no rol de exames reconhecidos para o exercício da atividade de consultoria de valores mobiliários.",
+   "numero": "Resolução CVM 254/2026",
+   "organismo": "Comissão de Valores Mobiliários (CVM)",
+   "fecha": "2026-12-24",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ementa que no revela la materia",
+   "url": "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol254.html",
+   "fuentes": [
+    "br_cvm"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-6923f2848f",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "ley",
+   "titulo": "Lei nº 15.611, de 28 de Dezembro de 2026. Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do acesso à internet, com fins educacionais, aos estabelecimentos de ensino, aos alunos e aos professores da rede pública de ensino dos Estados, do Distrito Federal e dos Municípios, em virtude da calamidade pública decorrente da covid-19.",
+   "numero": "Lei nº 15.611/2026",
+   "organismo": "Congresso Nacional",
+   "fecha": "2026-12-28",
+   "areas": [
+    "plataformas"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15611-28-dezembro-2026-800597-norma-pl.html",
+   "fuentes": [
+    "br_legislacao"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-e2a1fb9bd1",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "revisar",
+   "prioridad": 3,
+   "tipo": "ley",
+   "titulo": "Lei nº 15.605, de 28 de Dezembro de 2026. Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização de sustentação oral no julgamento de habeas corpus e no de agravo interno interposto contra decisão monocrática que extinguir habeas corpus ou lhe negar seguimento.",
+   "numero": "Lei nº 15.605/2026",
+   "organismo": "Congresso Nacional",
+   "fecha": "2026-12-28",
+   "areas": [],
+   "afecta": [],
+   "motivo": "ementa que no revela la materia",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15605-28-dezembro-2026-800591-norma-pl.html",
+   "fuentes": [
+    "br_legislacao"
+   ],
+   "detectado": "2027-01-02"
+  },
+  {
+   "id": "br-e1479761c3",
+   "cc": "br",
+   "estado": "nuevo",
+   "clase": "candidato",
+   "prioridad": 1,
+   "tipo": "ley",
+   "titulo": "Lei nº 15.616, de 29 de Dezembro de 2026. Dispõe sobre a oferta de serviços de vídeo sob demanda ao mercado brasileiro e cria nova modalidade de Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine).",
+   "numero": "Lei nº 15.616/2026",
+   "organismo": "Congresso Nacional",
+   "fecha": "2026-12-29",
+   "areas": [
+    "propiedad-intelectual"
+   ],
+   "afecta": [],
+   "motivo": "materia en el título",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15616-29-dezembro-2026-800611-norma-pl.html",
+   "fuentes": [
+    "br_legislacao"
+   ],
+   "detectado": "2027-01-02"
   },
   {
    "id": "cl-4c18ddd9c8",
