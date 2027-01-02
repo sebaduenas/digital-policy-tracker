@@ -291,7 +291,8 @@ def main() -> int:
         muestra = cuenta.pop("muestra_descartes")
         fallas = len(nombres) - len(leido)
         estado["corridas"] = (estado["corridas"] + [{"fecha": hoy, "paginas": red.paginas, "fuentes_ok": len(leido), "fuentes_mal": fallas, **cuenta}])[-60:]
-        guardar_json(args.datos / "descartes-muestra.json", {"fecha": hoy, "nota": "Muestra al azar de lo descartado, para medir cuánto se escapa", "items": muestra})
+        if len(nombres) == len(lectores.FUENTES):  # una lectura parcial no reemplaza la muestra de la semana
+            guardar_json(args.datos / "descartes-muestra.json", {"fecha": hoy, "nota": "Muestra al azar de lo descartado, para medir cuánto se escapa", "items": muestra})
         guardar_json(args.datos / "proyectos.json", seguimiento)
         print(json.dumps(estado["corridas"][-1], ensure_ascii=False))
     alertas = calcular_alertas(estado, cola, fichas, args.hasta)
