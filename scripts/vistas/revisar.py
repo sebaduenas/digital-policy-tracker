@@ -119,7 +119,7 @@ def a_mano(fuentes: dict, lecturas: dict, hoy: date) -> list[tuple[str, str]]:
     return r
 
 
-def leer_fuentes(fuentes: dict, publicados: dict, datos: dict, red, hoy: date) -> None:
+def leer_fuentes(fuentes: dict, publicados: dict, datos: dict, red, hoy: date, limite: float = float("inf")) -> None:
     """Lee cada fuente y anota hallazgos. Una falla no detiene a las demás."""
     conocidos = {h["id"] for h in datos["hallazgos"]}
 
@@ -129,7 +129,11 @@ def leer_fuentes(fuentes: dict, publicados: dict, datos: dict, red, hoy: date) -
             datos["hallazgos"].append(h | {"detectado": str(hoy), "estado": "abierto"})
 
     paginas: dict[tuple, list | Exception] = {}
-    for slug, f in fuentes.items():
+    # Primero lo que lleva más tiempo sin leerse: un corte no deja siempre a los mismos fuera.
+    for slug, f in sorted(fuentes.items(), key=lambda x: datos["lecturas"].get(x[0], {}).get("leido", "")):
+        if time.monotonic() > limite:
+            raise TopeAlcanzado("se acabó el tiempo de la corrida")
+        print(time.strftime("%H:%M:%S"), slug, file=sys.stderr, flush=True)
         pub = publicados.get(slug)
         if f.get("lector") and pub:
             antes = datos["lecturas"].get(slug)
@@ -225,6 +229,7 @@ def main() -> int:
     ap.add_argument("--hoy", type=date.fromisoformat, default=None)
     ap.add_argument("--sin-red", action="store_true")
     ap.add_argument("--tope", type=int, default=90)
+    ap.add_argument("--minutos", type=float, default=6, help="tiempo máximo de lectura; lo que falte queda para la próxima")
     a = ap.parse_args()
     hoy = a.hoy or date.fromisoformat(time.strftime("%Y-%m-%d", time.gmtime()))
     fuentes = leer(AQUI / "fuentes.json", {})
@@ -237,7 +242,7 @@ def main() -> int:
     corte = ""
     if not a.sin_red:
         try:
-            leer_fuentes(fuentes, pub, datos, Red(tope=a.tope, pausa=1.5, plazo=40), hoy)
+            leer_fuentes(fuentes, pub, datos, Red(tope=a.tope, pausa=1.5, plazo=25), hoy, time.monotonic() + a.minutos * 60)
         except TopeAlcanzado as e:
             corte = str(e)
     fs = fichas()
