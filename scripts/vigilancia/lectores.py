@@ -238,6 +238,118 @@ def br_anpd(red: Red, desde: date, hasta: date):
                    "fecha": fecha, "url": html.unescape(url[1]) if url else ""}
 
 
+MESES_PT = {m: i for i, m in enumerate("janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split(), 1)} | {"marco": 3}
+# Estas páginas se actualizan días o semanas después de la publicación. Se relee
+# más atrás de la ventana; la cola reconoce lo que ya tenía y no lo repite.
+BR_ATRASO_LEYES, BR_ATRASO_PAGINAS = 14, 45
+
+
+def fecha_pt(texto: str) -> str:
+    """Primera fecha escrita en portugués ("2 de outubro de 2026", "24.12.2026") como AAAA-MM-DD."""
+    if m := re.search(r"(?i)(\d{1,2})[º°]? de (\w+) de (\d{4})", texto):
+        if mes := MESES_PT.get(m[2].lower()):
+            return f"{m[3]}-{mes:02d}-{int(m[1]):02d}"
+    if m := re.search(r"\b(\d\d)[./](\d\d)[./](\d{4})\b", texto):
+        return f"{m[3]}-{m[2]}-{m[1]}"
+    return ""
+
+
+BR_RANGOS = {"Lei": "ley", "Lei Complementar": "ley-complementaria", "Medida Provisória": "medida-provisoria", "Decreto": "decreto",
+             "Decreto Legislativo": "decreto-legislativo", "Emenda Constitucional": "ley"}
+
+
+def br_legislacao(red: Red, desde: date, hasta: date):
+    """Leyes, medidas provisorias, decretos y enmiendas, en la base de legislación
+    de la Cámara. La descarga entrega hasta 300 normas; si se llega a ese número
+    se parte la ventana para no perder ninguna."""
+    pendientes = [(desde - timedelta(BR_ATRASO_LEYES), hasta)]
+    while pendientes:
+        a, b = pendientes.pop()
+        q = urllib.parse.urlencode({"geral": "", "ano": "", "ordenacao": "data:DESC", "abrangencia": "Legislação Federal", "tipo": "", "origem": "",
+                                    "situacao": "", "numero": "", "dataInicio": f"{a:%d/%m/%Y}", "dataFim": f"{b:%d/%m/%Y}"})
+        t = red.texto(f"https://www.camara.leg.br/legislacao/busca/exportar?{q}")
+        normas = re.findall(r'<li>\s*<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>(.*?)</li>', t, re.S)
+        if len(normas) >= 300 and b > a:
+            medio = a + (b - a) // 2
+            pendientes += [(a, medio), (medio + timedelta(1), b)]
+            continue
+        for url, nombre, resto in normas:
+            nombre = limpio(nombre)
+            rango = BR_RANGOS.get(re.split(r" n[º°o.]", nombre)[0])
+            if not rango:
+                continue  # actos internos de la Cámara y del Senado
+            # Los decretos legislativos no traen el día en el nombre, pero sí en la dirección.
+            fecha = fecha_pt(nombre) or fecha_pt(" de ".join(re.findall(r"-(\d{1,2})-(\w+)-(\d{4})-", url)[0]) if re.search(r"-\d{1,2}-\w+-\d{4}-", url) else "") or str(b)
+            ementa = re.sub(r"^.*?Ementa:\s*", "", limpio(re.split(r"Situa[cç][aã]o:", resto)[0]))
+            yield {"titulo": f"{nombre}. {ementa}", "numero": f"{nombre.split(',')[0]}/{fecha[:4]}", "tipo": rango, "numero_unico": True,
+                   "organismo": "Congresso Nacional" if rango in ("ley", "ley-complementaria", "decreto-legislativo") else "Presidência da República",
+                   "fecha": fecha, "url": html.unescape(url)}
+
+
+def br_apostas(red: Red, desde: date, hasta: date):
+    """Portarias e instrucciones de la Secretaría de Premios y Apuestas."""
+    t = red.texto("https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa/legislacao/apostas")
+    for li in re.findall(r"<li[^>]*>(.*?)</li>", t, re.S):
+        texto = limpio(li)
+        # Leyes, decretos y resoluciones del Banco Central llegan por su propia fuente.
+        m = re.match(r"(?i)((?:portaria|instru[cç][aã]o normativa)[^,]{3,90}), (?:de )?\d", texto)
+        fecha = fecha_pt(texto[:200])
+        if m and str(desde - timedelta(BR_ATRASO_PAGINAS)) <= fecha <= str(hasta):
+            url = re.search(r'href="([^"]+)"', li)
+            yield {"titulo": texto, "numero": m[1], "tipo": "resolucion", "organismo": "Secretaria de Prêmios e Apostas", "fecha": fecha,
+                   "areas_fuente": ["plataformas"], "url": html.unescape(url[1]) if url else ""}
+
+
+def br_cvm(red: Red, desde: date, hasta: date):
+    """Últimas resoluciones del regulador del mercado de valores."""
+    base = "https://conteudo.cvm.gov.br"
+    t = red.texto(f"{base}/legislacao/resolucoes.html")
+    for url, nombre, resto in re.findall(r'<a href="(/legislacao/resolucoes/resol\d+\.html)"[^>]*><b>(.*?)</b></a>(.*?)</li>', t[t.find("Mais Recentes"):], re.S):
+        detalle = re.search(r"<div>(.*?)</div>", resto, re.S)
+        detalle = limpio(detalle[1] if detalle else "")
+        fecha = fecha_pt(detalle[detalle.find("(Publicada"):]) if "(Publicada" in detalle else ""
+        if str(desde - timedelta(BR_ATRASO_PAGINAS)) <= fecha <= str(hasta):
+            yield {"titulo": f"{limpio(nombre)}. {detalle.split('(Publicada')[0].strip()}", "numero": f"{limpio(nombre)}/{fecha[:4]}", "tipo": "resolucion",
+                   "ementa_completa": True, "organismo": "Comissão de Valores Mobiliários (CVM)", "fecha": fecha, "url": base + url}
+
+
+def br_iti(red: Red, desde: date, hasta: date):
+    """Resoluciones del comité de la infraestructura de firma digital (ICP-Brasil)."""
+    t = red.texto("https://www.gov.br/iti/pt-br/assuntos/legislacao/resolucoes")
+    for fila in re.findall(r"<tr[^>]*>(.*?)</tr>", t, re.S):
+        c = re.findall(r"<td[^>]*>(.*?)</td>", fila, re.S)
+        if len(c) < 3:
+            continue
+        nombre, detalle = limpio(c[0]), limpio(c[2])
+        pub = re.search(r"D\.? ?O\.? ?U\.?,? (?:de )?(.{8,30})", detalle)
+        fecha = fecha_pt(pub[1]) if pub else ""
+        if str(desde - timedelta(BR_ATRASO_PAGINAS)) <= fecha <= str(hasta):
+            url = re.search(r'href="([^"]+)"', c[0])
+            yield {"titulo": f"{nombre.replace('Resolução', 'Resolução CG ICP-Brasil')}. {detalle.split('Este texto não substitui')[0].strip()}", "numero": f"{nombre}/{fecha[:4]}",
+                   "tipo": "resolucion", "organismo": "Comitê Gestor da ICP-Brasil", "fecha": fecha, "areas_fuente": ["identidad-digital"], "url": html.unescape(url[1]) if url else ""}
+
+
+def br_tse(red: Red, desde: date, hasta: date):
+    """Resoluciones del Tribunal Superior Electoral: las de propaganda fijan
+    reglas sobre inteligencia artificial y plataformas."""
+    inicio = desde - timedelta(BR_ATRASO_PAGINAS)
+    for anio in range(inicio.year, hasta.year + 1):
+        try:
+            t = red.texto(f"https://www.tse.jus.br/legislacao/compilada/res/{anio}")
+        except OSError as err:
+            if getattr(err, "code", 0) == 404 and anio == hasta.year:
+                return  # la página del año se crea con la primera resolución
+            raise
+        for fila in re.findall(r"<tr[^>]*>(.*?)</tr>", t, re.S):
+            c = re.findall(r"<td[^>]*>(.*?)</td>", fila, re.S)
+            url = re.search(r'href="([^"]+)"', c[0]) if len(c) > 1 else None
+            fecha = fecha_pt(limpio(c[0])) if url else ""
+            if url and str(inicio) <= fecha <= str(hasta):
+                nombre = limpio(c[0]).split(",")[0]
+                yield {"titulo": f"{nombre}. {limpio(c[1])}", "numero": f"{nombre}/{anio}", "tipo": "resolucion", "ementa_completa": True, "organismo": "Tribunal Superior Eleitoral",
+                       "fecha": fecha, "url": html.unescape(url[1])}
+
+
 # -------------------------------------------------------------------- Chile
 def cl_diario(red: Red, desde: date, hasta: date):
     base = "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php"
@@ -612,6 +724,11 @@ FUENTES: dict[str, tuple] = {f.__name__: (f, nombre, dias_vacia) for f, nombre, 
     (bo_decretos, "Gaceta Oficial de Bolivia, decretos", 30),
     (br_bcb, "Banco Central de Brasil, normativos", 21),
     (br_anpd, "ANPD de Brasil, regulaciones", 120),
+    (br_legislacao, "Cámara de Diputados de Brasil, leyes y decretos publicados", 21),
+    (br_apostas, "Secretaría de Premios y Apuestas de Brasil", 90),
+    (br_cvm, "CVM de Brasil, resoluciones", 75),
+    (br_iti, "ICP-Brasil, resoluciones", 240),
+    (br_tse, "Tribunal Superior Electoral de Brasil, resoluciones", 120),
     (br_camara, "Cámara de Diputados de Brasil, proyectos", 30),
     (br_movimientos, "Cámara de Diputados de Brasil, proyectos aprobados en votación", 60),
     (cl_diario, "Diario Oficial de Chile, normas generales", 10),
