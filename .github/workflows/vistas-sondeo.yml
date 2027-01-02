@@ -1,0 +1,15 @@
+# Prueba temporal: qué páginas de los congresos admiten lectura automática.
+# Solo lee; no guarda nada en el repositorio.
+name: sondeo de proyectos (temporal)
+on:
+  push:
+    branches: [vistas-sondeo]
+permissions:
+  contents: read
+jobs:
+  sondeo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: timeout 800 python3 scripts/vistas/sondeo.py
