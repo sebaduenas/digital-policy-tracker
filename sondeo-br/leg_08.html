@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title></title>
+		<script>
+		window.onload = function() {
+				var styleBody;
+				var minhaTabela = document.getElementById('impressaoPDF').innerHTML;
+
+				// var style = "<style>";
+				// style = style + "table {width: 100%;font: 20px Calibri;}";
+				// style = style + "table, th, td {border: solid 1px #DDD; border-collapse: collapse;";
+				// style = style + "padding: 2px 3px;}";
+				// style = style + "</style>";
+
+				styleBody = '<style> body{font-size:14px !important; line-height: 1.7;font-family: Helvetica Neue,Helvetica,Helvetica,Arial,sans-serif;color: rgb(33,33,33);}</style>';
+
+				// styleBody = '<style> body{font-size:10px !important; line-height: 1.7;font-family: Helvetica Neue,Helvetica,Helvetica,Arial,sans-serif;color: rgb(33,33,33);margin: 20px!important;}</style>';
+
+				// CRIA UM OBJETO WINDOW
+				var win = window.open('', '', 'height=700,width=700');
+
+				win.document.write('<html><head>');
+				win.document.write(styleBody);
+				win.document.write('</head>');
+				win.document.write('<body>');
+				win.document.write(minhaTabela);
+				win.document.write('</body></html>');
+				win.document.close();
+				win.print();
+			}
+		</script>
+		<meta charset="utf-8">
+	</head>
+
+<body>
+
+        <div id="impressaoPDF" style="display: none;">
+            <ul class="busca-resultados">
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13108-31-agosto-2026-799872-norma-pe.html">Decreto nº 13.108, de 31 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Regulamenta a Lei nº 8.078, de 11 de setembro de 1990 - Código de Defesa do Consumidor, quanto a medidas de proteção do consumidor na comercialização de ingressos para eventos no território nacional.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13109-31-agosto-2026-799873-norma-pe.html">Decreto nº 13.109, de 31 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Estabelece medidas destinadas a garantir o acesso à água potável e a proteção da saúde dos consumidores em eventos abertos ao público.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-235-27-agosto-2026-799870-norma-pl.html">Lei Complementar nº 235, de 27 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Dispõe sobre regras para renúncias de receita com o objetivo de mitigar os impactos econômicos causados pelo choque no mercado internacional de energia decorrente do conflito no Oriente Médio e excepcionaliza os benefícios tributários destinados à Política Nacional de Minerais Críticos e Estratégicos, ao Programa de Desenvolvimento da Indústria de Fertilizantes e à realização da Copa do Mundo Feminina, e dá outras providências.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13107-26-agosto-2026-799869-norma-pe.html">Decreto nº 13.107, de 26 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Altera o Decreto nº 11.341, de 1º de janeiro de 2023, que aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério dos Direitos Humanos e da Cidadania, e remaneja e transforma cargos em comissão e funções de confiança.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-350-24-agosto-2026-799830-norma-pl.html">Decreto Legislativo nº 350, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária dos Moradores e Pescadores da Vila Mariano para executar serviço de radiodifusão comunitária no Município de Banabuiú, Estado do Ceará.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-340-24-agosto-2026-799820-norma-pl.html">Decreto Legislativo nº 340, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária Cultural de Tocantins para executar serviço de radiodifusão comunitária no Município de Tocantins, Estado de Minas Gerais.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-365-24-agosto-2026-799845-norma-pl.html">Decreto Legislativo nº 365, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a concessão outorgada à Rádio Clube de Canela Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Canela, Estado do Rio Grande do Sul.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-348-24-agosto-2026-799828-norma-pl.html">Decreto Legislativo nº 348, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga permissão à Universidade Federal do Recôncavo da Bahia - UFRB para explorar serviço de radiodifusão sonora em frequência modulada no Município de Muritiba, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1387-24-agosto-2026-799812-norma-pe.html">Medida Provisória nº 1.387, de 24 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de R$ 7.000.000.000,00, para o fim que especifica.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1388-24-agosto-2026-799813-norma-pe.html">Medida Provisória nº 1.388, de 24 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 3.152.000.000,00, para o fim que especifica.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-373-24-agosto-2026-799853-norma-pl.html">Decreto Legislativo nº 373, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação Comunitária do Distrito de Angico - ASDA para executar serviço de radiodifusão comunitária no Município de Mairi, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-381-24-agosto-2026-799861-norma-pl.html">Decreto Legislativo nº 381, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação de Proteção ao Adolescente de Itacaré para executar serviço de radiodifusão comunitária no Município de Itacaré, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atoprtm/2026/atodopresidentedamesa-82-24-agosto-2026-799810-norma-cn.html">Ato do Presidente da Mesa nº 82, de 24 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Prorroga o prazo de vigência da Medida Provisória nº 1.375, de 3 de julho de 2026, que &quot;Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os art. 52 a art. 54 da referida Lei, e transforma cargos efetivos vagos&quot;, pelo período de sessenta dias.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-357-24-agosto-2026-799837-norma-pl.html">Decreto Legislativo nº 357, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada à Rede Centro Oeste de Rádio e Televisão Ltda. para explorar serviço de radiodifusão sonora em frequência modulada no Município de Campo Grande, Estado de Mato Grosso do Sul.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-366-24-agosto-2026-799846-norma-pl.html">Decreto Legislativo nº 366, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação Comunitária dos Moradores do Bairro do Santo Antônio para executar serviço de radiodifusão comunitária no Município de Candeias, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-375-24-agosto-2026-799855-norma-pl.html">Decreto Legislativo nº 375, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada ao Conselho Comunitário dos Moradores e Amigos de Botumirim para executar serviço de radiodifusão comunitária no Município de Botumirim, Estado de Minas Gerais.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-343-24-agosto-2026-799823-norma-pl.html">Decreto Legislativo nº 343, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a concessão outorgada à Rádio Araucária Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Lages, Estado de Santa Catarina.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-351-24-agosto-2026-799831-norma-pl.html">Decreto Legislativo nº 351, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação Radiodifusão Comunitária de Barro Alto para executar serviço de radiodifusão comunitária no Município de Barro Alto, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-359-24-agosto-2026-799839-norma-pl.html">Decreto Legislativo nº 359, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação de Desenvolvimento Econômico e Social de Cândido Sales para executar serviço de radiodifusão comunitária no Município de Cândido Sales, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-361-24-agosto-2026-799841-norma-pl.html">Decreto Legislativo nº 361, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação de Desenvolvimento Social e Comunicação Popular de Paraipaba para executar serviço de radiodifusão comunitária no Município de Paraipaba, Estado do Ceará.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-362-24-agosto-2026-799842-norma-pl.html">Decreto Legislativo nº 362, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada à Rádio Tempo FM Ltda. para explorar serviço de radiodifusão sonora em frequência modulada no Município de Juazeiro do Norte, Estado do Ceará.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-364-24-agosto-2026-799844-norma-pl.html">Decreto Legislativo nº 364, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Cultural Comunitária de Pedreiras para executar serviço de radiodifusão comunitária no Município de Pedreiras, Estado do Maranhão.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-367-24-agosto-2026-799847-norma-pl.html">Decreto Legislativo nº 367, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada à Moriá FM Ltda. para explorar serviço de radiodifusão sonora em frequência modulada no Município de Iguaraçu, Estado do Paraná.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-369-24-agosto-2026-799849-norma-pl.html">Decreto Legislativo nº 369, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária Radiovida de Botuporã (ACRB) para executar serviço de radiodifusão comunitária no Município de Botuporã, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-349-24-agosto-2026-799829-norma-pl.html">Decreto Legislativo nº 349, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a concessão outorgada à Rádio Cultura de Lorena Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Lorena, Estado de São Paulo.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-347-24-agosto-2026-799827-norma-pl.html">Decreto Legislativo nº 347, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga permissão à Fundação Brito Junior de Rádio e TV Educativa para explorar serviço de radiodifusão sonora em frequência modulada no Município de Itajaí, Estado de Santa Catarina.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-336-24-agosto-2026-799816-norma-pl.html">Decreto Legislativo nº 336, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a concessão outorgada à Rádio Cultura de Apucarana Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Apucarana, Estado do Paraná.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-346-24-agosto-2026-799826-norma-pl.html">Decreto Legislativo nº 346, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada à Rádio Caiobá Ltda. para explorar serviço de radiodifusão sonora em frequência modulada no Município de Curitiba, Estado do Paraná.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-363-24-agosto-2026-799843-norma-pl.html">Decreto Legislativo nº 363, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada à TV Eldorado Catarinense Ltda., transferida por ocasião de cisão à Rádio Cidade FM de Tubarão Ltda., para explorar serviço de radiodifusão sonora em frequência modulada no Município de Tubarão, Estado de Santa Catarina.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-383-24-agosto-2026-799863-norma-pl.html">Decreto Legislativo nº 383, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Cultural Comunitária de Itainópolis - ACCI para executar serviço de radiodifusão comunitária no Município de Itainópolis, Estado do Piauí.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-353-24-agosto-2026-799833-norma-pl.html">Decreto Legislativo nº 353, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária Transviçosa de Radiodifusão para executar serviço de radiodifusão comunitária no Município de Nova Viçosa, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atoprtm/2026/atodopresidentedamesa-80-24-agosto-2026-799808-norma-cn.html">Ato do Presidente da Mesa nº 80, de 24 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Prorroga o prazo de vigência da Medida Provisória nº 1.373, de 29 de junho de 2026, que &quot;Institui o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes e dá outras providências&quot;, pelo período de sessenta dias.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13106-24-agosto-2026-799815-norma-pe.html">Decreto nº 13.106, de 24 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Regulamenta o art. 79, caput, inciso IV, da Lei nº 14.133, de 1º de abril de 2021, para dispor sobre o Sistema de Compras Expressas.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-338-24-agosto-2026-799818-norma-pl.html">Decreto Legislativo nº 338, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Beneficente dos Moradores de Correguinho - ABEMOC para executar serviço de radiodifusão comunitária no Município de Bela Cruz, Estado do Ceará.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-339-24-agosto-2026-799819-norma-pl.html">Decreto Legislativo nº 339, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária e Cultural para o Progresso de Maranguape para executar serviço de radiodifusão comunitária no Município de Maranguape, Estado do Ceará.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-341-24-agosto-2026-799821-norma-pl.html">Decreto Legislativo nº 341, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Novo Milênio de Desenvolvimento e Radiodifusão Comunitária para executar serviço de radiodifusão comunitária no Município de Casca, Estado do Rio Grande do Sul.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-345-24-agosto-2026-799825-norma-pl.html">Decreto Legislativo nº 345, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária Cultural Aracatiense para executar serviço de radiodifusão comunitária no Município de Aracati, Estado do Ceará.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-352-24-agosto-2026-799832-norma-pl.html">Decreto Legislativo nº 352, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação dos Moradores da Zona Oeste de Bandeirantes para executar serviço de radiodifusão comunitária no Município de Bandeirantes, Estado do Paraná.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-356-24-agosto-2026-799836-norma-pl.html">Decreto Legislativo nº 356, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga permissão ao Sistema de Comunicação Sol Ltda. para explorar serviço de radiodifusão sonora em frequência modulada no Município de Beruri, Estado do Amazonas.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-371-24-agosto-2026-799851-norma-pl.html">Decreto Legislativo nº 371, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação de Radiodifusão Comunitária Chapéu de Couro para executar serviço de radiodifusão comunitária no Município de Governador Newton Bello, Estado do Maranhão.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-378-24-agosto-2026-799858-norma-pl.html">Decreto Legislativo nº 378, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária de Desenvolvimento Artístico e Cultural de Corumbá - ACODAC para executar serviço de radiodifusão comunitária no Município de Corumbá, Estado de Mato Grosso do Sul.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-379-24-agosto-2026-799859-norma-pl.html">Decreto Legislativo nº 379, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária Eldorado para o Desenvolvimento Social Cultural e Artístico de Castro Alves para executar serviço de radiodifusão comunitária no Município de Castro Alves, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1386-24-agosto-2026-799811-norma-pe.html">Medida Provisória nº 1.386, de 24 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Dispõe sobre a prorrogação excepcional dos prazos de suspensão de tributos previstos no regime aduaneiro especial de drawback suspensão, de que trata o art. 12 da Lei nº 11.945, de 4 de junho de 2009, para atos concessórios cujo cumprimento dos compromissos de exportação seja comprovadamente afetado pela aplicação de tarifas adicionais, diferenciadas por país de origem, sobre exportações brasileiras aos Estados Unidos da América.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-372-24-agosto-2026-799852-norma-pl.html">Decreto Legislativo nº 372, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação Comunitária de Comunicação e Cultura de São Romão para executar serviço de radiodifusão comunitária no Município de São Romão, Estado de Minas Gerais.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-360-24-agosto-2026-799840-norma-pl.html">Decreto Legislativo nº 360, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a concessão outorgada à Rádio Clube de Canoinhas Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Canoinhas, Estado de Santa Catarina.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/lei/2026/lei-15491-24-agosto-2026-799806-norma-pl.html">Lei nº 15.491, de 24 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Institui a campanha de saúde pública Junho Vermelho, para estimular o desenvolvimento pelo poder público de ações de incentivo à doação de sangue.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-368-24-agosto-2026-799848-norma-pl.html">Decreto Legislativo nº 368, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária Cultural de Tanque Novo para executar serviço de radiodifusão comunitária no Município de Tanque Novo, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-377-24-agosto-2026-799857-norma-pl.html">Decreto Legislativo nº 377, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga permissão ao Instituto Federal de Educação, Ciência e Tecnologia do Paraná para explorar serviço de radiodifusão sonora em frequência modulada no Município de Telêmaco Borba, Estado do Paraná.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-376-24-agosto-2026-799856-norma-pl.html">Decreto Legislativo nº 376, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária Um Novo Amanhã para executar serviço de radiodifusão comunitária no Município de Natal, Estado do Rio Grande do Norte.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-355-24-agosto-2026-799835-norma-pl.html">Decreto Legislativo nº 355, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a concessão outorgada originalmente à Rádio Placar Ltda., posteriormente transferida à Rádio Canyon Ltda., para explorar serviço de radiodifusão sonora em onda média, adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Ortigueira, Estado do Paraná.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-354-24-agosto-2026-799834-norma-pl.html">Decreto Legislativo nº 354, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação de Comunicação Comunitária Tucumaense para executar serviço de radiodifusão comunitária no Município de Tucumã, Estado do Pará.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-380-24-agosto-2026-799860-norma-pl.html">Decreto Legislativo nº 380, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Água Boa Associação Comunitária - ABAC para executar serviço de radiodifusão comunitária no Município de Dourados, Estado de Mato Grosso do Sul.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-344-24-agosto-2026-799824-norma-pl.html">Decreto Legislativo nº 344, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga permissão ao Município de Esperantina (Prefeitura Municipal de Esperantina) para explorar serviço de radiodifusão sonora em frequência modulada no Município de Esperantina, Estado do Piauí.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atoprtm/2026/atodopresidentedamesa-79-24-agosto-2026-799807-norma-cn.html">Ato do Presidente da Mesa nº 79, de 24 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Prorroga o prazo de vigência da Medida Provisória nº 1.372, de 26 de junho de 2026, que &quot;Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 550.000.000,00, para o fim que especifica&quot;, pelo período de sessenta dias.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atoprtm/2026/atodopresidentedamesa-81-24-agosto-2026-799809-norma-cn.html">Ato do Presidente da Mesa nº 81, de 24 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Prorroga o prazo de vigência da Medida Provisória nº 1.374, de 30 de junho de 2026, que &quot;Autoriza a concessão de apoio financeiro, na forma de subvenção econômica, aos produtores independentes de cana-de-açúcar da Região Nordeste que sofreram prejuízos econômicos decorrentes da tributação adicional sobre exportações brasileiras impostas pelos Estados Unidos da América ou de eventos climáticos extremos, com o objetivo de preservar a renda, a produção e os empregos no setor sucroenergético, e altera a Lei nº 9.818, de 23 de agosto de 1999, a Lei nº 11.540, de 12 de novembro de 2007, a Lei nº 14.947, de 2 de agosto de 2024, e a Medida Provisória nº 1.353, de 30 de abril de 2026&quot;, pelo período de sessenta dias.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-374-24-agosto-2026-799854-norma-pl.html">Decreto Legislativo nº 374, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga permissão ao Instituto de Radiodifusão Educativa da Bahia (IRDEB) para explorar serviço de radiodifusão sonora em frequência modulada no Município de Senhor do Bonfim, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-382-24-agosto-2026-799862-norma-pl.html">Decreto Legislativo nº 382, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada à Rádio Regional Ltda. para explorar serviço de radiodifusão sonora em frequência modulada no Município de Santo Amaro da Imperatriz, Estado de Santa Catarina.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13105-24-agosto-2026-799814-norma-pe.html">Decreto nº 13.105, de 24 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Altera o Decreto nº 11.343, de 1º de janeiro de 2023, que aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério do Esporte, e remaneja e transforma cargos em comissão e funções de confiança.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-337-24-agosto-2026-799817-norma-pl.html">Decreto Legislativo nº 337, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada ao Centro Social José Paulino para executar serviço de radiodifusão comunitária no Município de Jaçanã, Estado do Rio Grande do Norte.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-342-24-agosto-2026-799822-norma-pl.html">Decreto Legislativo nº 342, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária Popular de Jaguaruana para executar serviço de radiodifusão comunitária no Município de Jaguaruana, Estado do Ceará.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-358-24-agosto-2026-799838-norma-pl.html">Decreto Legislativo nº 358, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Cultural Nova Palma para executar serviço de radiodifusão comunitária no Município de Nova Palma, Estado do Rio Grande do Sul.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-370-24-agosto-2026-799850-norma-pl.html">Decreto Legislativo nº 370, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Rádio Comunitária Zabelê FM para executar serviço de radiodifusão comunitária no Município de Remanso, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13104-21-agosto-2026-799805-norma-pe.html">Decreto nº 13.104, de 21 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Promulga o Acordo sobre Comércio Eletrônico do Mercosul, firmado pela República Federativa do Brasil, em Montevidéu, em 29 de abril de 2021.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13102-21-agosto-2026-799802-norma-pe.html">Decreto nº 13.102, de 21 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Transforma Funções Gratificadas Específicas de Instituição de Ensino e Cargos de Direção.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13103-21-agosto-2026-799803-norma-pe.html">Decreto nº 13.103, de 21 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Promulga a Emenda ao Protocolo de Montevidéu sobre o Comércio de Serviços do Mercosul, firmada pela República Federativa do Brasil, em Bento Gonçalves, em 5 de dezembro de 2019.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13100-18-agosto-2026-799800-norma-pe.html">Decreto nº 13.100, de 18 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Declara luto oficial pelo falecimento de Laurinda de Jesus Cardoso Balleroni, Laura Cardoso, atriz brasileira.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13101-18-agosto-2026-799801-norma-pe.html">Decreto nº 13.101, de 18 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Declara luto oficial pelo falecimento de Nilcedes Soares de Magalhães, Glória Menezes, atriz brasileira.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/lei/2026/lei-15490-17-agosto-2026-799799-norma-pl.html">Lei nº 15.490, de 17 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Altera a Lei nº 14.293, de 4 de janeiro de 2022, que dispõe sobre o Programa de Venda em Balcão (ProVB); e a Lei nº 8.171, de 17 de janeiro de 1991, para dispor sobre a realização de leilões públicos destinados à formação de estoques.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atoprtm/2026/atodopresidentedamesa-78-14-agosto-2026-799777-norma-cn.html">Ato do Presidente da Mesa nº 78, de 14 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Prorroga o prazo de vigência da Medida Provisória nº 1.371, de 22 de junho de 2026, que &quot;Altera a Medida Provisória nº 1.354, de 30 de abril de 2026, que abre crédito extraordinário em favor de Encargos Financeiros da União e de Operações Oficiais de Crédito, para dar nova redação ao título de ação orçamentária constante de seu Anexo&quot;, pelo período de sessenta dias.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-34-14-agosto-2026-799789-norma-pl.html">Resolução nº 34, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Estado de Mato Grosso do Sul a contratar operação de crédito externo com o Banco Interamericano de Desenvolvimento (BID), com garantia da União, no valor de US$ 80.000.000,00 (oitenta milhões de dólares dos Estados Unidos da América), de principal.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-36-14-agosto-2026-799791-norma-pl.html">Resolução nº 36, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Município de Belo Horizonte, Estado de Minas Gerais, a contratar operação de crédito externo com o Banco Interamericano de Desenvolvimento (BID), com garantia da União, no valor de US$ 204.000.000,00 (duzentos e quatro milhões de dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-42-14-agosto-2026-799797-norma-pl.html">Resolução nº 42, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Estado do Pará a contratar, nos termos do art. 52, incisos V, VII e VIII, da Constituição Federal, operação de crédito externo por contingência, com o Banco Interamericano de Desenvolvimento (BID), com garantia da União, no valor de até US$ 15.000.000,00 (quinze milhões de dólares dos Estados Unidos da América), de principal.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-25-14-agosto-2026-799780-norma-pl.html">Resolução nº 25, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o Contrato de Reestruturação de Dívida firmado em 7 e 8 de julho de 2004 entre a República Federativa do Brasil e o Estado Plurinacional da Bolívia, no valor de US$ 50.828.244,64 (cinquenta milhões, oitocentos e vinte e oito mil, duzentos e quarenta e quatro dólares dos Estados Unidos da América e sessenta e quatro centavos), para reescalonamento da dívida oficial com o Brasil, e convalida os atos praticados.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-24-14-agosto-2026-799779-norma-pl.html">Resolução nº 24, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza a República Federativa do Brasil, no interesse do Ministério da Fazenda, a contratar operação de crédito externo com o Banco Interamericano de Desenvolvimento (BID), no valor de até US$ 1.000.000.000,00 (um bilhão de dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-35-14-agosto-2026-799790-norma-pl.html">Resolução nº 35, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Município de Petrolina, Estado de Pernambuco, a contratar operação de crédito externo com o Fundo Financeiro para o Desenvolvimento da Bacia do Prata (Fonplata), com garantia da União, no valor de US$ 20.000.000,00 (vinte milhões de dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-23-14-agosto-2026-799778-norma-pl.html">Resolução nº 23, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza a República Federativa do Brasil, no interesse do Ministério de Desenvolvimento, Indústria, Comércio e Serviços, a contratar operação de crédito externo com o Banco Interamericano de Desenvolvimento (BID), no valor de US$ 100.000.000,00 (cem milhões de dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-39-14-agosto-2026-799794-norma-pl.html">Resolução nº 39, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Município de Maceió, Estado de Alagoas, a contratar operação de crédito externo com o New Development Bank (NDB), com garantia da União, no valor de US$ 150.000.000,00 (cento e cinquenta milhões de dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-40-14-agosto-2026-799795-norma-pl.html">Resolução nº 40, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Estado de Sergipe a contratar operação de crédito externo com o Banco Internacional para Reconstrução e Desenvolvimento (Bird), com garantia da União, no valor de até US$ 41.800.000,00 (quarenta e um milhões e oitocentos mil dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-26-14-agosto-2026-799781-norma-pl.html">Resolução nº 26, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Banco do Nordeste do Brasil (BNB) a contratar operações de crédito externo com o Banco Interamericano de Desenvolvimento (BID) e com o Climate Investiment Fund (CIF), com garantia da União, no valor total de até US$ 67.000.000,00 (sessenta e sete milhões de dólares dos Estados Unidos da América), de principal.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-37-14-agosto-2026-799792-norma-pl.html">Resolução nº 37, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Banco de Desenvolvimento de Minas Gerais S.A. (BDMG) a contratar operação de crédito externo com o Banco Interamericano de Desenvolvimento (BID), com garantia da União, no valor de até US$ 100.000.000,00 (cem milhões de dólares dos Estados Unidos da América), de principal.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-38-14-agosto-2026-799793-norma-pl.html">Resolução nº 38, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Município de Águas Lindas de Goiás, Estado de Goiás, a contratar operação de crédito externo com a Corporação Andina de Fomento (CAF), com garantia da União, no valor de US$ 50.000.000,00 (cinquenta milhões de dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-41-14-agosto-2026-799796-norma-pl.html">Resolução nº 41, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Estado de Sergipe a contratar operação de crédito externo com o Banco Internacional para Reconstrução e Desenvolvimento (Bird), com garantia da União, no valor de US$ 100.000.000,00 (cem milhões de dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-30-14-agosto-2026-799785-norma-pl.html">Resolução nº 30, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Município de Salvador, Estado da Bahia, a contratar operação de crédito externo com o Banco Internacional para Reconstrução e Desenvolvimento (Bird), com garantia da União, no valor de US$ 120.000.000,00 (cento e vinte milhões de dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-32-14-agosto-2026-799787-norma-pl.html">Resolução nº 32, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Município de Salvador, Estado da Bahia, a contratar operação de crédito externo com o Banco Interamericano de Desenvolvimento (BID), com garantia da União, no valor de US$ 70.000.000,00 (setenta milhões de dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/lei/2026/lei-15488-14-agosto-2026-799775-norma-pl.html">Lei nº 15.488, de 14 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Abre crédito extraordinário em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 305.000.000,00 (trezentos e cinco milhões de reais), para o fim que especifica.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/lei/2026/lei-15489-14-agosto-2026-799776-norma-pl.html">Lei nº 15.489, de 14 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Abre crédito extraordinário em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 75.344.207,00 (setenta e cinco milhões, trezentos e quarenta e quatro mil, duzentos e sete reais), para o fim que especifica.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-31-14-agosto-2026-799786-norma-pl.html">Resolução nº 31, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Estado da Paraíba a contratar operação de crédito externo com o Banco Internacional para Reconstrução e Desenvolvimento (Bird), com garantia da União, no valor de US$ 50.000.000,00 (cinquenta milhões de dólares dos Estados Unidos da América), de principal.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-33-14-agosto-2026-799788-norma-pl.html">Resolução nº 33, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Município de Maracanaú, Estado do Ceará, a contratar operação de crédito externo com a Corporação Andina de Fomento (CAF), com garantia da União, no valor de até US$ 60.000.000,00 (sessenta milhões de dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13099-14-agosto-2026-799798-norma-pe.html">Decreto nº 13.099, de 14 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Altera o Decreto nº 11.802, de 28 de novembro de 2023, que regulamenta o Programa de Aquisição de Alimentos - PAA, instituído pela Lei nº 14.628, de 20 de julho de 2023.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-29-13-agosto-2026-799784-norma-pl.html">Resolução nº 29, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Município de São Paulo, Estado de São Paulo, a contratar operação de crédito externo com o Banco Internacional para Reconstrução e Desenvolvimento (Bird), com garantia da União, no valor de US$ 248.300.000,00 (duzentos e quarenta e oito milhões e trezentos mil dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13098-13-agosto-2026-799774-norma-pe.html">Decreto nº 13.098, de 13 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Institui os símbolos representativos da Polícia Penal Federal e dispõe sobre a identificação de seus servidores.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-27-13-agosto-2026-799782-norma-pl.html">Resolução nº 27, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Município de São Paulo, Estado de São Paulo, a contratar operação de crédito externo com o Banco Interamericano de Desenvolvimento (BID), com garantia da União, no valor de US$ 248.300.000,00 (duzentos e quarenta e oito milhões e trezentos mil dólares dos Estados Unidos da América).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-28-13-agosto-2026-799783-norma-pl.html">Resolução nº 28, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Autoriza o Município de São Paulo, Estado de São Paulo, a contratar operação de crédito externo com o Banco Interamericano de Desenvolvimento (BID), com garantia da União, no valor de US$ 205.300.000,00 (duzentos e cinco milhões e trezentos mil dólares dos Estados Unidos da América), de principal.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1384-12-agosto-2026-799768-norma-pe.html">Medida Provisória nº 1.384, de 12 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência Social, Família e Combate à Fome, no valor de R$ 924.985.960,00, para os fins que especifica.</p>
+                        <p><span class="bold color-gray">Situação: </span>Convertida em Lei</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1385-12-agosto-2026-799769-norma-pe.html">Medida Provisória nº 1.385, de 12 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Abre crédito extraordinário, em favor do Ministério das Cidades e de Encargos Financeiros da União, no valor de R$ 3.500.000.000,00, para os fins que especifica.</p>
+                        <p><span class="bold color-gray">Situação: </span>Sem Eficácia</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13096-12-agosto-2026-799772-norma-pe.html">Decreto nº 13.096, de 12 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Regulamenta a Lei nº 14.948, de 2 de agosto de 2024, que institui o marco legal do hidrogênio de baixa emissão de carbono, dispõe sobre a Política Nacional do Hidrogênio de Baixa Emissão de Carbono, institui incentivos para a indústria do hidrogênio de baixa emissão de carbono, e institui o Regime Especial de Incentivos para a Produção de Hidrogênio de Baixa Emissão de Carbono - Rehidro, e a Lei nº 14.990, de 27 de setembro de 2024, que institui o Programa de Desenvolvimento do Hidrogênio de Baixa Emissão de Carbono - PHBC.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13095-12-agosto-2026-799771-norma-pe.html">Decreto nº 13.095, de 12 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Regulamenta os art. 26 a art. 29 da Lei nº 14.993, de 8 de outubro de 2024, quanto às condições para o exercício das atividades de captura, de transporte por meio de dutos e de estocagem geológica de dióxido de carbono.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13097-12-agosto-2026-799773-norma-pe.html">Decreto nº 13.097, de 12 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Regulamenta a abertura do mercado de energia elétrica para os consumidores atendidos em tensão inferior a 2,3 kV e o suprimento de última instância, de que tratam o art. 4º, o art. 15, o art. 15-C e o art. 15-D da Lei nº 9.074, de 7 de julho de 1995, e dá outras providências.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1383-12-agosto-2026-799767-norma-pe.html">Medida Provisória nº 1.383, de 12 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00, para o fim que especifica.</p>
+                        <p><span class="bold color-gray">Situação: </span>Convertida em Lei</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13094-12-agosto-2026-799770-norma-pe.html">Decreto nº 13.094, de 12 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Regulamenta o Programa Nacional de Combustível Sustentável de Aviação, de que trata a Lei nº 14.993, de 8 de outubro de 2024.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13093-11-agosto-2026-799761-norma-pe.html">Decreto nº 13.093, de 11 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Revoga o Decreto nº 59.417, de 26 de outubro de 1966, que dispõe sobre a realização dos seguros de órgãos do Poder Público.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-330-10-agosto-2026-799754-norma-pl.html">Decreto Legislativo nº 330, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária Progressiva de Serrinha dos Pintos para executar serviço de radiodifusão comunitária no Município de Serrinha dos Pintos, Estado do Rio Grande do Norte.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-335-10-agosto-2026-799759-norma-pl.html">Decreto Legislativo nº 335, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária São Francisco de Assis para executar serviço de radiodifusão comunitária no Município de Abelardo Luz, Estado de Santa Catarina.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-312-10-agosto-2026-799736-norma-pl.html">Decreto Legislativo nº 312, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação de Radiodifusão Comunitária de Angical para executar serviço de radiodifusão comunitária no Município de Angical, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-307-10-agosto-2026-799731-norma-pl.html">Decreto Legislativo nº 307, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada ao Sistema Lageado de Comunicação Ltda. para explorar serviço de radiodifusão sonora em frequência modulada no Município de Rurópolis, Estado do Pará.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-331-10-agosto-2026-799755-norma-pl.html">Decreto Legislativo nº 331, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Cultural Serra para executar serviço de radiodifusão comunitária no Município de Tangará da Serra, Estado de Mato Grosso.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atodecpm/2026/atodeclaratoriodopresidentedamesa-68-10-agosto-2026-799706-norma-cn.html">Ato Declaratório do Presidente da Mesa nº 68, de 10 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Encerra o prazo de vigência da Medida Provisória nº 1.342, de 17 de março de 2026, que &quot;Abre crédito extraordinário em favor do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome e do Ministério das Cidades; de Encargos Financeiros da União; e de Operações Oficiais de Crédito, no valor de R$ 1.305.000.000,00, para os fins que especifica&quot;.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atoprtm/2026/atodopresidentedamesa-76-10-agosto-2026-799714-norma-cn.html">Ato do Presidente da Mesa nº 76, de 10 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Prorroga o prazo de vigência da Medida Provisória nº 1.370, de 19 de junho de 2026, que &quot;Altera a Lei nº 12.871, de 22 de outubro de 2013, a Lei nº 3.268, de 30 de setembro de 1957, a Lei nº 6.932, de 7 de julho de 1981, a Lei nº 13.959, de 18 de dezembro de 2019, e a Lei nº 10.861, de 14 de abril de 2004, para dispor sobre o Exame Nacional de Avaliação da Formação Médica&quot;, pelo período de sessenta dias.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-294-10-agosto-2026-799718-norma-pl.html">Decreto Legislativo nº 294, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação de Radiodifusão Comunitária de Ipecaetá para executar serviço de radiodifusão comunitária no Município de Ipecaetá, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-306-10-agosto-2026-799730-norma-pl.html">Decreto Legislativo nº 306, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a concessão outorgada ao Sistema Plug de Comunicações Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Paranaíta, Estado de Mato Grosso.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-313-10-agosto-2026-799737-norma-pl.html">Decreto Legislativo nº 313, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária de Jitaúna para executar serviço de radiodifusão comunitária no Município de Jitaúna, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-317-10-agosto-2026-799741-norma-pl.html">Decreto Legislativo nº 317, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação de Comunicação Comunitária Vida Nova para executar serviço de radiodifusão comunitária no Município de Porto Ferreira, Estado de São Paulo.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-325-10-agosto-2026-799749-norma-pl.html">Decreto Legislativo nº 325, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a concessão outorgada à Sociedade Barrabugrense de Comunicação Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Barra do Bugres, Estado de Mato Grosso.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-333-10-agosto-2026-799757-norma-pl.html">Decreto Legislativo nº 333, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada à Sesal - Comunicação e Informática Ltda., atualmente denominada Rádio e Televisão Canal 29 do Paraná Ltda., para explorar serviço de radiodifusão sonora em frequência modulada no Município de Ponta Grossa, Estado do Paraná.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-304-10-agosto-2026-799728-norma-pl.html">Decreto Legislativo nº 304, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária Cultural Frutalense para executar serviço de radiodifusão comunitária no Município de Frutal, Estado de Minas Gerais.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-319-10-agosto-2026-799743-norma-pl.html">Decreto Legislativo nº 319, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação Comunitária de Comunicação Social e Educacional de Capivari ACSEC para executar serviço de radiodifusão comunitária no Município de Capivari, Estado de São Paulo.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-311-10-agosto-2026-799735-norma-pl.html">Decreto Legislativo nº 311, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação da Comunidade de Janaíba de Radiodifusão para executar serviço de radiodifusão comunitária no Município de Verdelândia, Estado de Minas Gerais.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-297-10-agosto-2026-799721-norma-pl.html">Decreto Legislativo nº 297, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação Comunitária para o Desenvolvimento Artístico e Cultural de Guanambi para executar serviço de radiodifusão comunitária no Município de Guanambi, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-299-10-agosto-2026-799723-norma-pl.html">Decreto Legislativo nº 299, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária de Desenvolvimento Artístico e Cultural de Caracol para executar serviço de radiodifusão comunitária no Município de Caracol, Estado de Mato Grosso do Sul.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atodecpm/2026/atodeclaratoriodopresidentedamesa-69-10-agosto-2026-799707-norma-cn.html">Ato Declaratório do Presidente da Mesa nº 69, de 10 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Encerra o prazo de vigência da Medida Provisória nº 1.344, de 19 de março de 2026, que &quot;Abre crédito extraordinário, em favor do Ministério de Minas e Energia, no valor de R$ 10.000.000.000,00, para os fins que especifica&quot;.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atoprtm/2026/atodopresidentedamesa-74-10-agosto-2026-799712-norma-cn.html">Ato do Presidente da Mesa nº 74, de 10 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Prorroga o prazo de vigência da ;Medida Provisória nº 1.368, de 18 de junho de 2026, que &quot;Abre crédito extraordinário, em favor do Ministério de Portos e Aeroportos, no valor de R$ 8.000.000.000,00, para o fim que especifica&quot;, pelo período de sessenta dias.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-292-10-agosto-2026-799716-norma-pl.html">Decreto Legislativo nº 292, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária em Defesa do Desenvolvimento de Wanderley para executar serviço de radiodifusão comunitária no Município de Wanderley, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-296-10-agosto-2026-799720-norma-pl.html">Decreto Legislativo nº 296, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação Comunitária de Radiodifusão Ponta da Serra FM para executar serviço de radiodifusão comunitária no Município de Betânia do Piauí, Estado do Piauí.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atoprtm/2026/atodopresidentedamesa-75-10-agosto-2026-799713-norma-cn.html">Ato do Presidente da Mesa nº 75, de 10 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Prorroga o prazo de vigência da Medida Provisória nº 1.369, de 18 de junho de 2026, que &quot;Altera a Lei nº 15.201, de 9 de setembro de 2025, que institui o Programa de Gerenciamento de Benefícios no âmbito do Instituto Nacional do Seguro Social e do Departamento de Perícia Médica Federal da Secretaria de Regime Geral de Previdência Social do Ministério da Previdência Social&quot;, ;pelo período de sessenta dias.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atodecpm/2026/atodeclaratoriodopresidentedamesa-77-10-agosto-2026-799715-norma-cn.html">Ato Declaratório do Presidente da Mesa nº 77, de 10 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Encerra o prazo de vigência da Medida Provisória nº 1.349, de 7 de abril de 2026, que &quot;Institui o Regime Emergencial de Abastecimento Interno de Combustíveis e altera a Medida Provisória nº 1.340, de 12 de março de 2026, a Lei nº 9.847, de 26 de outubro de 1999, e a Lei nº 12.462, de 4 de agosto de 2011&quot;.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-321-10-agosto-2026-799745-norma-pl.html">Decreto Legislativo nº 321, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária de Voluntários e Casais de Jardinópolis - ACVOLCAJA para executar serviço de radiodifusão comunitária no Município de Jardinópolis, Estado de São Paulo.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-323-10-agosto-2026-799747-norma-pl.html">Decreto Legislativo nº 323, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação Comunitária e Cultural de Caxambu do Sul - Acocas para executar serviço de radiodifusão comunitária no Município de Caxambu do Sul, Estado de Santa Catarina.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-328-10-agosto-2026-799752-norma-pl.html">Decreto Legislativo nº 328, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a concessão outorgada à Rádio Mirante do Maranhão Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Imperatriz, Estado do Maranhão.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-329-10-agosto-2026-799753-norma-pl.html">Decreto Legislativo nº 329, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a concessão outorgada à Rádio Piratininga de Piraju Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Piraju, Estado de São Paulo.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-308-10-agosto-2026-799732-norma-pl.html">Decreto Legislativo nº 308, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada ao Sistema Interativa de Comunicação Ltda., posteriormente transferida à Rádio Cidade FM de Araranguá Ltda., para explorar serviço de radiodifusão sonora em frequência modulada no Município de Araranguá, Estado de Santa Catarina.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-314-10-agosto-2026-799738-norma-pl.html">Decreto Legislativo nº 314, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Sociedade Beneficente Francisca Alves de Almeida para executar serviço de radiodifusão comunitária no Município de Acopiara, Estado do Ceará.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-316-10-agosto-2026-799740-norma-pl.html">Decreto Legislativo nº 316, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Batataense Cultural - ABC para executar serviço de radiodifusão comunitária no Município de Batatais, Estado de São Paulo.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-320-10-agosto-2026-799744-norma-pl.html">Decreto Legislativo nº 320, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada à Rádio Regional Comunicação Ltda. para explorar serviço de radiodifusão sonora em frequência modulada no Município de Ribeirão Preto, Estado de São Paulo.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-332-10-agosto-2026-799756-norma-pl.html">Decreto Legislativo nº 332, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada à Rádio FM 103 Ltda. para explorar serviço de radiodifusão sonora em frequência modulada no Município de Maravilha, Estado de Santa Catarina.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atodecpm/2026/atodeclaratoriodopresidentedamesa-70-10-agosto-2026-799708-norma-cn.html">Ato Declaratório do Presidente da Mesa nº 70, de 10 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Encerra o prazo de vigência da Medida Provisória nº 1.346, de 27 de março de 2026, que &quot;Abre crédito extraordinário, em favor do Ministério do Desenvolvimento Agrário e Agricultura Familiar e de Operações Oficiais de Crédito, no valor de R$ 20.429.000,00, para os fins que especifica&quot;.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atoprtm/2026/atodopresidentedamesa-72-10-agosto-2026-799710-norma-cn.html">Ato do Presidente da Mesa nº 72, de 10 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Prorroga o prazo de vigência da Medida Provisória nº 1.366, de 12 de junho de 2026, que &quot;Altera a Lei nº 12.087, de 11 de novembro de 2009, que dispõe sobre a participação da União em fundos garantidores de risco de crédito para microempresas, pequenas e médias empresas e para produtores rurais e suas cooperativas; a Lei nº 13.999, de 18 de maio de 2020, que institui o Programa Nacional de Apoio às Microempresas e Empresas de Pequeno Porte - Pronampe; a Lei nº 14.947, de 2 de agosto de 2024, que dispõe sobre a criação do Fundo de Investimento em Infraestrutura Social - FIIS; a Medida Provisória nº 1.359, de 19 de maio de 2026, que autoriza a União a destinar recursos para disponibilizar linhas de financiamento reembolsável a profissionais de transporte remunerado privado individual de passageiros, taxistas e cooperativas de taxistas, para aquisição de veículos automotores novos que atendam a critérios de sustentabilidade ambiental, social e econômica, e a Lei nº 9.998, de 17 de agosto de 2000, que institui o Fundo de Universalização dos Serviços de Telecomunicações&quot;, pelo período de sessenta dias.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-293-10-agosto-2026-799717-norma-pl.html">Decreto Legislativo nº 293, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Assistencial Rio de Contas para executar serviço de radiodifusão comunitária no Município de Jequié, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-303-10-agosto-2026-799727-norma-pl.html">Decreto Legislativo nº 303, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação Cultural e Comunitária A Voz da Cidade para executar serviço de radiodifusão comunitária no Município de Andaraí, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-305-10-agosto-2026-799729-norma-pl.html">Decreto Legislativo nº 305, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação Cultural e Comunitária Fênix para executar serviço de radiodifusão comunitária no Município de Várzea Paulista, Estado de São Paulo.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-322-10-agosto-2026-799746-norma-pl.html">Decreto Legislativo nº 322, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Movimento Comunitário Rádio Regional Itamaracá FM para executar serviço de radiodifusão comunitária no Município de Ipaussu, Estado de São Paulo.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-326-10-agosto-2026-799750-norma-pl.html">Decreto Legislativo nº 326, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a concessão outorgada à Rádio Sociedade Catarinense Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Joaçaba, Estado de Santa Catarina.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-302-10-agosto-2026-799726-norma-pl.html">Decreto Legislativo nº 302, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação de Comunicação Alto Astral FM para executar serviço de radiodifusão comunitária no Município de Belo Horizonte, Estado de Minas Gerais.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-315-10-agosto-2026-799739-norma-pl.html">Decreto Legislativo nº 315, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada à Rádio Meridional da Bahia Ltda. para explorar serviço de radiodifusão sonora em frequência modulada no Município de Itabuna, Estado da Bahia.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-295-10-agosto-2026-799719-norma-pl.html">Decreto Legislativo nº 295, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação Comunitária do Povoado Km 17 de Codó - ACOPOC para executar serviço de radiodifusão comunitária no Município de Codó, Estado do Maranhão.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13092-10-agosto-2026-799705-norma-pe.html">Decreto nº 13.092, de 10 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Regulamenta os art. 1º a art. 3º da Medida Provisória nº 1.374, de 30 de junho de 2026, que autorizam a concessão de subvenção econômica aos produtores independentes de cana-de-açúcar da Região Nordeste que sofreram prejuízos econômicos decorrentes da tributação adicional sobre exportações brasileiras impostas pelos Estados Unidos da América ou de eventos climáticos extremos na safra 2025/2026.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-298-10-agosto-2026-799722-norma-pl.html">Decreto Legislativo nº 298, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização ao Instituto Técnico de Capacitação Humana - INTECH para executar serviço de radiodifusão comunitária no Município de Paço do Lumiar, Estado do Maranhão.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-309-10-agosto-2026-799733-norma-pl.html">Decreto Legislativo nº 309, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga permissão à Sociedade Montessionense de Radiodifusão Ltda. para explorar serviço de radiodifusão sonora em frequência modulada no Município de Monte Sião, Estado de Minas Gerais.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-310-10-agosto-2026-799734-norma-pl.html">Decreto Legislativo nº 310, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga permissão à Fundação Pedro Tavares Maia para explorar serviço de radiodifusão sonora em frequência modulada no Município de Santa Cruz do Capibaribe, Estado de Pernambuco.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-327-10-agosto-2026-799751-norma-pl.html">Decreto Legislativo nº 327, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Amigos de Arari - A.A.A. para executar serviço de radiodifusão comunitária no Município de Arari, Estado do Maranhão.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-301-10-agosto-2026-799725-norma-pl.html">Decreto Legislativo nº 301, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização ao Conselho Comunitário de Desenvolvimento Social de Erechim (CODESE) para executar serviço de radiodifusão comunitária no Município de Erechim, Estado do Rio Grande do Sul.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atodecpm/2026/atodeclaratoriodopresidentedamesa-71-10-agosto-2026-799709-norma-cn.html">Ato Declaratório do Presidente da Mesa nº 71, de 10 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Encerra o prazo de vigência da Medida Provisória nº 1.347, de 27 de março de 2026, que &quot;Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 285.000.000,00, para o fim que especifica&quot;.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/atoprtm/2026/atodopresidentedamesa-73-10-agosto-2026-799711-norma-cn.html">Ato do Presidente da Mesa nº 73, de 10 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Prorroga o prazo de vigência da Medida Provisória nº 1.367, de 12 de junho de 2026, que &quot;Abre crédito extraordinário, em favor do Ministério do Meio Ambiente e Mudança do Clima, no valor de R$ 337.483.432,00, para os fins que especifica&quot;, pelo período de sessenta dias.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-300-10-agosto-2026-799724-norma-pl.html">Decreto Legislativo nº 300, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga autorização à Associação Beneficente e Cultural do Distrito de Roldão - ABCDR para executar serviço de radiodifusão comunitária no Município de Morada Nova, Estado do Ceará.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-318-10-agosto-2026-799742-norma-pl.html">Decreto Legislativo nº 318, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a permissão outorgada à Fundação Claret para explorar serviço de radiodifusão sonora em frequência modulada no Município de Batatais, Estado de São Paulo.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-324-10-agosto-2026-799748-norma-pl.html">Decreto Legislativo nº 324, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que outorga permissão ao Instituto Federal de Educação, Ciência e Tecnologia do Maranhão para explorar serviço de radiodifusão sonora em frequência modulada no Município de Barreirinhas, Estado do Maranhão.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decleg/2026/decretolegislativo-334-10-agosto-2026-799758-norma-pl.html">Decreto Legislativo nº 334, de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Aprova o ato que renova a autorização outorgada à Associação Comunitária de Comunicação e Cultura de Pouso Redondo para executar serviço de radiodifusão comunitária no Município de Pouso Redondo, Estado de Santa Catarina.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/lei/2026/lei-15486-6-agosto-2026-799702-norma-pl.html">Lei nº 15.486, de 6 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Altera a Lei nº 8.036, de 11 de maio de 1990, para prorrogar o prazo de aplicação de recursos do Fundo de Garantia do Tempo de Serviço em operações de crédito destinadas às entidades hospitalares filantrópicas e às instituições sem fins lucrativos; e dispõe sobre a aplicação do § 2º do art. 38 da Lei Complementar nº 187, de 16 de dezembro de 2021.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-234-6-agosto-2026-799704-norma-pl.html">Lei Complementar nº 234, de 6 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Altera a Lei Complementar nº 141, de 13 de janeiro de 2012, para permitir que o serviço de atendimento pré-hospitalar dos corpos de bombeiros militares dos Estados e do Distrito Federal perceba emendas parlamentares destinadas às ações e serviços públicos de saúde.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/lei/2026/lei-15487-6-agosto-2026-799703-norma-pl.html">Lei nº 15.487, de 6 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Institui medidas de enfrentamento e repressão ao crime de violência sexual contra criança ou adolescente, inclusive no ambiente digital e com uso de inteligência artificial; e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), e a Lei nº 12.850, de 2 de agosto de 2013 (Lei de Combate ao Crime Organizado), para recrudescer o tratamento penal aos criminosos sexuais.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/lei/2026/lei-15485-5-agosto-2026-799699-norma-pl.html">Lei nº 15.485, de 5 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Altera a Lei nº 13.703, de 8 de agosto de 2018, para dispor sobre a obrigatoriedade de cadastramento da operação de transporte e a geração do Código Identificador da Operação de Transporte (CIOT) e sobre medidas administrativas para o cumprimento da Política Nacional de Pisos Mínimos do Transporte Rodoviário de Cargas, a Lei nº 10.666, de 8 de maio de 2003, a Lei nº 11.442, de 5 de janeiro de 2007, a Lei nº 13.103, de 2 de março de 2015, e a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro); e dá outras providências.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13091-5-agosto-2026-799700-norma-pe.html">Decreto nº 13.091, de 5 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Institui o Conselho Interministerial do Plano Brasil Soberano, de que trata o art. 3º, § 13, da Lei nº 15.473, de 22 de julho de 2026.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/lei/2026/lei-15484-4-agosto-2026-799698-norma-pl.html">Lei nº 15.484, de 4 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Regulamenta o regime de relevância das questões de direito federal infraconstitucional para admissão dos recursos especiais no Superior Tribunal de Justiça e altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/lei/2026/lei-15483-4-agosto-2026-799697-norma-pl.html">Lei nº 15.483, de 4 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Inscreve o nome de Frei Orlando no Livro dos Heróis e Heroínas da Pátria.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13090-4-agosto-2026-799695-norma-pe.html">Decreto nº 13.090, de 4 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Altera o Decreto nº 11.353, de 1º de janeiro de 2023, que aprova a Estrutura Regimental e o Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Ministério do Planejamento e Orçamento, e remaneja e transforma cargos em comissão e funções de confiança.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/lei/2026/lei-15482-4-agosto-2026-799696-norma-pl.html">Lei nº 15.482, de 4 de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Cria a Rota Turística do Vale da Felicidade, no Estado do Rio Grande do Sul.</p>
+                        <p><span class="bold color-gray">Situação: </span>Não consta revogação expressa</p>
+                    </li>
+                    <li>
+                        <a target="_blank" href="https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1382-1-agosto-2026-799693-norma-pe.html">Medida Provisória nº 1.382, de 1º de Agosto de 2026</a>
+                        <p><span class="bold color-gray">Ementa:</span> Altera a Lei nº 14.042, de 19 de agosto de 2020, para autorizar a União a aumentar a sua participação no Fundo Garantidor para Investimentos - FGI; altera a Lei nº 13.999, de 18 de maio de 2020, para autorizar a União a aumentar a sua participação no Fundo Garantidor de Operações - FGO; altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para autorizar a combinação de recursos das instituições financeiras habilitadas com os destinados pela União, para viabilizar as operações de crédito no âmbito do Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes; altera a Medida Provisória nº 1.355, de 4 de maio de 2026, para ampliar o prazo de execução das ações de educação financeira adotadas pelas instituições financeiras participantes do Programa Extraordinário de Reequilíbrio Financeiro das Famílias - Novo Desenrola Brasil; e altera a Lei nº 11.977, de 7 de julho de 2009, e a Lei nº 14.620, de 13 de julho de 2023, para dispor sobre o Programa Minha Casa, Minha Vida.</p>
+                        <p><span class="bold color-gray">Situação: </span>Sem Eficácia</p>
+                    </li>
+            </ul>
+        </div>
+</body>
+
+</html>
