@@ -14,7 +14,9 @@ export const metadata: Metadata = {
 
 export default async function CalendarioPage() {
   const eventos = await getEventos();
-  const revisado = eventos.map((e) => e.verificado).sort().at(-1);
+  const verificadas = eventos.map((e) => e.verificado).sort();
+  const primera = verificadas[0];
+  const ultima = verificadas.at(-1);
 
   return (
     <div className="container max-w-4xl py-10">
@@ -26,10 +28,12 @@ export default async function CalendarioPage() {
           Qué norma empieza a regir y cuándo, con el artículo o la fuente que fija
           cada fecha.
         </p>
-        {revisado && (
+        {ultima && (
           <p className="mt-2 max-w-2xl text-sm text-fg-muted">
-            Última revisión de datos: {fechaLarga(revisado)}. Los cambios
-            posteriores a esa fecha pueden no estar aquí.
+            {primera === ultima
+              ? `Fechas verificadas el ${fechaLarga(ultima)}.`
+              : `Fechas verificadas entre el ${fechaLarga(primera)} y el ${fechaLarga(ultima)}; cada una indica la suya.`}{" "}
+            Los cambios posteriores pueden no estar aquí.
           </p>
         )}
       </header>
