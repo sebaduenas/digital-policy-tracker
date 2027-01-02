@@ -65,4 +65,6 @@ with tempfile.TemporaryDirectory() as tmp:
         subprocess.run([sys.executable, str(rv.AQUI / "revisar.py"), "--datos", tmp, "--sin-red", "--hoy", "2027-01-03"], check=True, capture_output=True)
     d = json.loads((Path(tmp) / "vistas.json").read_text())
     assert len(d["hallazgos"]) == 1 and d["hallazgos"][0]["estado"] == "cerrado" and len(d["revisiones"]) == 2
+    subprocess.run([sys.executable, str(rv.AQUI / "revisar.py"), "--datos", tmp, "--sin-red", "--si-falta", "--hoy", "2027-01-04"], check=True, capture_output=True)
+    assert len(json.loads((Path(tmp) / "vistas.json").read_text())["revisiones"]) == 2
 print("vistas: todo en orden")

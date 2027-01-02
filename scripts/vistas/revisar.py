@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Revisión semanal de /calendario y /proyectos.
 
-    python3 scripts/vistas/revisar.py --datos RUTA [--hoy F] [--sin-red] [--tope N]
+    python3 scripts/vistas/revisar.py --datos RUTA [--hoy F] [--sin-red] [--si-falta]
 
 Compara lo publicado en content/tramitacion.json y content/vigencias.json con
 las fuentes que se pueden leer solas, y arma la lista de lo que hay que mirar a
@@ -229,6 +229,7 @@ def main() -> int:
     ap.add_argument("--datos", type=Path, required=True)
     ap.add_argument("--hoy", type=date.fromisoformat, default=None)
     ap.add_argument("--sin-red", action="store_true")
+    ap.add_argument("--si-falta", action="store_true", help="no hace nada si ya hubo una revisión hoy o ayer (horarios de respaldo)")
     ap.add_argument("--tope", type=int, default=90)
     ap.add_argument("--minutos", type=float, default=6, help="tiempo máximo de lectura; lo que falte queda para la próxima")
     a = ap.parse_args()
@@ -238,6 +239,9 @@ def main() -> int:
     vigencias = leer(RAIZ / "content" / "vigencias.json", [])
     pub = {p["slug"]: p for p in proyectos}
     datos = {"actualizado": "", "revisiones": [], "lecturas": {}, "avisos": {}, "hallazgos": []} | leer(a.datos / "vistas.json", {})
+    if a.si_falta and datos["revisiones"] and (hoy - dia(datos["revisiones"][-1]["fecha"])).days <= 1:
+        print("Calendario y proyectos: ya se revisaron hoy o ayer.")
+        return 0
     verificado = {h["slug"]: h["verificado"] for h in sorted(fechas_publicadas(vigencias), key=lambda h: h["verificado"])} | {s: p["verificado"] for s, p in pub.items()}
     cerrar_resueltos(datos, verificado, hoy)
     corte = ""
