@@ -54,6 +54,18 @@ Estos dos archivos agregan lo que no cabe en la ficha. Se enlazan por `slug` y u
 - Si la ficha se actualizó después de `verificado`, se muestran los datos de la ficha y la etapa queda "por clasificar" hasta que se revise esta entrada.
 - Sin `ingreso` o `movimiento`, la página dice que la fecha está sin confirmar.
 
+## Revisión semanal
+
+`scripts/vistas/revisar.py` compara estos datos con las fuentes que se pueden leer solas y reparte en semanas lo que se mira a mano. `scripts/vistas/fuentes.json` dice, para cada proyecto, de dónde se lee y cada cuánto:
+
+- `lector` e `id`: la tramitación se lee sola;
+- `avisos` y `palabras`: se buscan noticias del congreso con esas palabras;
+- `mano`: `semanal`, `mensual` o `trimestral`, con la dirección en `donde`.
+
+Un proyecto nuevo en `tramitacion.json` necesita su entrada ahí; `python3 scripts/vistas/prueba.py` avisa si falta. El resultado queda en la rama `vigilancia-datos` (`vistas.json` y `RESUMEN-VISTAS.md`) y no cambia nada publicado.
+
+Cada cambio de fecha o de etapa se publica solo con aprobación del editor. Al aplicarlo, `verificado` pasa al día en que se abrió la fuente, también en las entradas que se miraron y siguen igual: de ese campo salen las fechas de verificación que muestran las páginas. Un proyecto aprobado o archivado cambia de etapa y no se quita.
+
 ## Comprobación
 
 `python3 scripts/validar_vigencias.py` revisa formato, fechas y coherencia con las fichas.

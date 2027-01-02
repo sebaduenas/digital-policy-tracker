@@ -161,13 +161,10 @@ def avisos_py(red, _):
     return enlaces(red.texto("https://diputados.gov.py/noticias/noticias"), r"/noticias/noticias/\d")
 
 
-def avisos_do(red, palabras):
-    r = []
-    for b in ("https://www.senadord.gob.do", "https://camaradediputados.gob.do"):
-        q = urllib.parse.urlencode({"search": palabras, "per_page": 10, "_fields": "date,link,title"})
-        for p in json.loads(red.texto(f"{b}/wp-json/wp/v2/posts?{q}")):
-            r.append({"titulo": limpio(html.unescape(p["title"]["rendered"]))[:220], "url": p["link"], "fecha": p["date"][:10]})
-    return r
+def avisos_do(red, _):
+    # Los dos sitios piden dos minutos entre páginas: se lee solo la portada.
+    return (enlaces(red.texto("https://www.senadord.gob.do/"), r"senadord\.gob\.do/[\w-]{25}")
+            + enlaces(red.texto("https://camaradediputados.gob.do/"), r"/single-post/|camaradediputados\.gob\.do/[\w-]{25}"))
 
 
 def avisos_ht(red, _):

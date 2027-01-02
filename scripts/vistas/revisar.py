@@ -128,7 +128,7 @@ def leer_fuentes(fuentes: dict, publicados: dict, datos: dict, red, hoy: date, l
             conocidos.add(h["id"])
             datos["hallazgos"].append(h | {"detectado": str(hoy), "estado": "abierto"})
 
-    paginas: dict[tuple, list | Exception] = {}
+    paginas: dict[str, list | Exception] = {}
     # Primero lo que lleva más tiempo sin leerse: un corte no deja siempre a los mismos fuera.
     for slug, f in sorted(fuentes.items(), key=lambda x: datos["lecturas"].get(x[0], {}).get("leido", "")):
         if time.monotonic() > limite:
@@ -149,20 +149,21 @@ def leer_fuentes(fuentes: dict, publicados: dict, datos: dict, red, hoy: date, l
                 anotar(h)
             datos["lecturas"][slug] = ahora | {"leido": str(hoy), "fallas": 0}
         if f.get("avisos"):
-            # La búsqueda dominicana recibe la palabra; las demás son un listado único.
-            llave = (f["avisos"], f["palabras"] if f["avisos"] == "do" else "")
+            llave = f["avisos"]
             if llave not in paginas:
                 try:
-                    paginas[llave] = lp.AVISOS[f["avisos"]](red, f["palabras"])
+                    paginas[llave] = lp.AVISOS[llave](red, f["palabras"])
                 except TopeAlcanzado:
                     raise
                 except Exception as e:  # noqa: BLE001
                     paginas[llave] = e
             lista = paginas[llave]
-            datos["avisos"][slug] = {"leido": str(hoy)} if isinstance(lista, list) else {"error": f"{type(lista).__name__}: {lista}"[:160], "intento": str(hoy)}
+            datos["avisos"][slug] = {"leido": str(hoy)} if isinstance(lista, list) else datos["avisos"].get(slug, {}) | {
+                "error": f"{type(lista).__name__}: {lista}"[:160], "intento": str(hoy)}
+            usada = (pub.get("movimiento") or {}).get("fuente") if pub else ""
             desde = pub["verificado"] if pub else str(hoy - timedelta(14))
             for a in lista if isinstance(lista, list) else []:
-                if re.search(f["palabras"], a["titulo"], re.I) and (not a["fecha"] or a["fecha"] >= desde):
+                if re.search(f["palabras"], a["titulo"], re.I) and a["url"] != usada and (not a["fecha"] or a["fecha"] >= desde):
                     anotar({"id": huella(slug, a["url"]), "slug": slug, "tipo": "noticia", "fecha": a["fecha"], "publicado": "", "antes": "", "ahora": a["titulo"], "url": a["url"]})
 
 
