@@ -57,7 +57,7 @@
  "mx/iniciativa-ley-federal-ciberseguridad": {"mano": "mensual", "donde": "gaceta.diputados.gob.mx y senado.gob.mx"},
  "mx/iniciativa-ley-federal-ia": {"mano": "mensual", "donde": "gaceta.diputados.gob.mx y senado.gob.mx"},
  "mx/minuta-datos-personales-menores-2026": {"lector": "mx_minutas", "id": "senclave CS-LXVI-III-1P-19"},
- "mx/minuta-delitos-inteligencia-artificial-2026": {"lector": "mx_minutas", "id": "iniclave CD-LXVI-II-2P-132"},
+ "mx/minuta-delitos-inteligencia-artificial-2026": {"mano": "mensual", "donde": "gaceta.diputados.gob.mx y senado.gob.mx"},
  "mx/minuta-transparencia-precios-plataformas-2026": {"lector": "mx_minutas", "id": "iniclave CD-LXVI-III-1P-160"},
  "pa/proyecto-426-proteccion-digital-menores": {"mano": "mensual", "donde": "asamblea.gob.pa (actas del pleno)"},
  "pa/proyecto-487-ley-marco-fintech": {"mano": "mensual", "donde": "asamblea.gob.pa (actas del pleno)"},
@@ -66,10 +66,9 @@
  "pe/proyecto-ley-498-2026-menores-entornos-digitales": {"avisos": "pe", "palabras": "entornos? digital|defensa del consumidor", "mano": "mensual", "donde": "comunicaciones.congreso.gob.pe"},
  "py/proyecto-infraestructuras-criticas": {"avisos": "py", "palabras": "infraestructuras? cr[ií]tica|ciberseguridad", "mano": "mensual", "donde": "diputados.gov.py y senado.gov.py"},
  "py/proyecto-inteligencia-artificial-senado": {"avisos": "py", "palabras": "inteligencia artificial", "mano": "mensual", "donde": "diputados.gov.py y senado.gov.py"},
- "py/proyecto-redes-sociales-menores-16": {"avisos": "py", "palabras": "redes sociales|plataformas? digital", "mano": "mensual", "donde": "diputados.gov.py y senado.gov.py"},
+ "py/proyecto-redes-sociales-menores-16": {"avisos": "py", "palabras": "redes sociales", "mano": "mensual", "donde": "diputados.gov.py y senado.gov.py"},
  "uy/ley-competitividad-finanzas-abiertas": {"mano": "semanal", "donde": "gub.uy/presidencia/institucional/normativa y parlamento.gub.uy"},
  "uy/proyecto-imagenes-sexuales-falsas-ia": {"mano": "mensual", "donde": "gub.uy/presidencia/institucional/normativa y parlamento.gub.uy"},
  "ve/proyecto-ley-inteligencia-artificial": {"mano": "mensual", "donde": "asambleanacional.gob.ve"},
- "ve/proyecto-reforma-ley-contra-el-odio": {"mano": "mensual", "donde": "asambleanacional.gob.ve"},
- "ht/code-penal-2025": {"avisos": "ht", "palabras": "code p[eé]nal|codes p[eé]na|proc[eé]dure p[eé]nale"}
+ "ve/proyecto-reforma-ley-contra-el-odio": {"mano": "mensual", "donde": "asambleanacional.gob.ve"}
 }

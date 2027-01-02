@@ -24,8 +24,6 @@ assert lp.leer_mx_minutas(T, "CS-LXVI-III-1P-19")["estado"] == "Pendiente"
 assert lp.leer_co_camara("<b>Estado</b> Trámite en Comisión <b>Estado</b> Trámite en Comisión Título Por la cual. Gaceta 1217/2026")["estado"] == "Trámite en Comisión. Gacetas: 1217/2026"
 x = lp.leer_cr_delfino("Tipo Proyecto de Ley Estado Dictaminado Comisión De Gobierno Presentado 3 de mayo de 2023 Textos 3 de mayo de 2023 Texto base 3 de agosto de 2026 Texto actualizado Propósito del Proyecto Ayuda Términos")
 assert x == {"fecha": "2026-08-03", "estado": "Dictaminado. Último registro: Texto actualizado"}, x
-x = lp.leer_rss("<item><title>Code pénal</title><link>https://a.b/c</link><pubDate>Fri, 01 Jan 2027 09:55:02 -0500</pubDate></item>")
-assert x[0]["fecha"] == "2027-01-01" and x[0]["url"] == "https://a.b/c"
 
 # comparación: solo avisa de lo que la página no tiene
 pub = {"verificado": "2026-12-26", "etapaLocal": "En comisión", "movimiento": {"fecha": "2026-12-21"}}

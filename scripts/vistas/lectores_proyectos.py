@@ -13,7 +13,6 @@ import html
 import json
 import re
 import urllib.parse
-from email.utils import parsedate_to_datetime
 
 MESES = {m: i for i, m in enumerate("enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(), 1)}
 MES3 = {m[:3]: i for m, i in MESES.items()}
@@ -95,20 +94,6 @@ def enlaces(t: str, patron: str) -> list[dict]:
     return r
 
 
-def leer_rss(t: str) -> list[dict]:
-    r = []
-    for it in re.findall(r"(?is)<item>(.*?)</item>", t):
-        def campo(n):
-            m = re.search(rf"(?is)<{n}[^>]*>(?:\s*<!\[CDATA\[)?(.*?)(?:\]\]>\s*)?</{n}>", it)
-            return limpio(html.unescape(m[1])) if m else ""
-        try:
-            fecha = str(parsedate_to_datetime(campo("pubDate")).date())
-        except (TypeError, ValueError):
-            fecha = ""
-        r.append({"titulo": (campo("title") + ". " + campo("description"))[:600], "url": campo("link"), "fecha": fecha})
-    return r
-
-
 # ----------------------------------------------------------------- con red
 def br_camara(red, i):
     return leer_br_camara(red.texto(f"https://dadosabertos.camara.leg.br/api/v2/proposicoes/{i}")) | {"url": f"https://www.camara.leg.br/propostas-legislativas/{i}"}
@@ -122,19 +107,7 @@ def ar_senado(red, i):
 def mx_minutas(red, i):
     lista, clave = i.split()
     u = f"https://www.diputados.gob.mx/LeyesBiblio/{lista}.htm"
-    try:
-        return leer_mx_minutas(red.texto(u, codificacion="cp1252"), clave) | {"url": u}
-    except ValueError:
-        # Las minutas de un año legislativo anterior pasan a una página propia.
-        t = red.texto(u, codificacion="cp1252")
-        anios = re.findall(rf'href="({lista}/lxvi_\d\.htm)"', t) or [f"{lista}/lxvi_2.htm"]
-        for a in dict.fromkeys(anios):
-            v = f"https://www.diputados.gob.mx/LeyesBiblio/{a}"
-            try:
-                return leer_mx_minutas(red.texto(v, codificacion="cp1252"), clave) | {"url": v}
-            except ValueError:
-                continue
-        raise
+    return leer_mx_minutas(red.texto(u, codificacion="cp1252"), clave) | {"url": u}
 
 
 def co_camara(red, u):
@@ -167,9 +140,5 @@ def avisos_do(red, _):
             + enlaces(red.texto("https://camaradediputados.gob.do/"), r"/single-post/|camaradediputados\.gob\.do/[\w-]{25}"))
 
 
-def avisos_ht(red, _):
-    return leer_rss(red.texto("https://www.haitilibre.com/rss-flash-fr.xml"))
-
-
 PROYECTOS = {f.__name__: f for f in (br_camara, ar_senado, mx_minutas, co_camara, cr_delfino)}
-AVISOS = {"ec": avisos_ec, "pe": avisos_pe, "py": avisos_py, "do": avisos_do, "ht": avisos_ht}
+AVISOS = {"ec": avisos_ec, "pe": avisos_pe, "py": avisos_py, "do": avisos_do}
