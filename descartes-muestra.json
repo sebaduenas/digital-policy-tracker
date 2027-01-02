@@ -1,5 +1,246 @@
 {
- "fecha": "2027-01-02",
+ "fecha": "2026-12-28",
  "nota": "Muestra al azar de lo descartado, para medir cuánto se escapa",
- "items": []
+ "items": [
+  {
+   "cc": "ec",
+   "titulo": "SEPS-IGT-IGJ-INFMR-DNILO-2026-0194 Se declara disuelta y liquidada a la Asociación de Servicios de Capacitación Financiera y Empresarial ASOFICAP, con domicilio en el cantón Otavalo, provincia de Imbabura",
+   "organismo": "POPULAR Y SOLIDARIA",
+   "fecha": "2026-12-24",
+   "url": "https://www.registroficial.gob.ec/quinto-suplemento-no-436/",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "mx",
+   "titulo": "INSTITUTO MEXICANO DEL SEGURO SOCIAL - REF:583882",
+   "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+   "fecha": "2026-12-22",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808789&fecha=22/12/2026",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "pe",
+   "titulo": "RESOLUCIÓN MINISTERIAL N° 741-2026-MTC/01.02. Disponen publicación del proyecto de Resolución Ministerial que aprueba los Términos de Referencia para elaborar el Programa de Adecuación y Manejo Ambiental (PAMA)",
+   "organismo": "TRANSPORTES Y COMUNICACIONES",
+   "fecha": "2026-12-23",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586158-1",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "co",
+   "titulo": "Proyecto de ley 311/26. POR MEDIO DEL CUAL SE PROHÍBE LA PARTICIPACIÓN ACCIONARIA DE LAS CORPORACIONES AUTÓNOMAS REGIONALES- CAR EN LAS EMPRESAS DE SERVICIOS PÚBLICOS DOMICILIARIOS",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-12-28",
+   "url": "https://leyes.senado.gov.co/",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "br",
+   "titulo": "PL 6872/2026. Altera a Lei nº 13.756, de 12 de dezembro de 2018, para estabelecer prioridade na aplicação de recursos do Fundo Nacional de Segurança Pública em projetos destinados à implantação e modernização de infraestrutura de segurança em pontos de parada do transporte público coletivo e institui o Programa Parada Segura para Mulheres.",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-22",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2668478",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "pe",
+   "titulo": "DECRETO SUPREMO N° 027-2026-MINEDU. Decreto Supremo que modifica el Anexo A: Subvenciones para Personas Jurídicas para el Año Fiscal 2026 de la Ley N° 32513 Ley de Presupuesto del Sector Público para el Año Fiscal 2026",
+   "organismo": "EDUCACIÓN",
+   "fecha": "2026-12-22",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585816-8",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "co",
+   "titulo": "Proyecto de ley 210/26. POR MEDIO DE LA CUAL SE FORTALECE LA PROTECCIÓN DE LOS USUARIOS, SE ROBUSTECEN LAS FUNCIONES DE INSPECCIÓN, VIGILANCIA Y CONTROL DE LA SUPERINTENDENCIA DE SERVICIOS PÚBLICO DOMICILIARIOS Y SE MODIFICAN Y ADICIONAN DISPOSICIONES DE LA LEY 142 DE 1994",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-12-28",
+   "url": "https://leyes.senado.gov.co/",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "pe",
+   "titulo": "RESOLUCIÓN MINISTERIAL N° 441-2026-JUS. Aprueban el Cuadragésimo Segundo Listado de Personas Beneficiarias civiles militares y policiales del Programa de Reparaciones Económicas (PRE)",
+   "organismo": "JUSTICIA Y DERECHOS HUMANOS",
+   "fecha": "2026-12-24",
+   "url": "https://busquedas.elperuano.pe/dispositivo/EX/2586859-1",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "co",
+   "titulo": "Proyecto de ley 289/26. POR MEDIO DE LA CUAL SE ADOPTAN MEDIDAS PARA PREVENIR Y SANCIONAR LAS OPERACIONES COORDINADAS E INAUTENTICAS EN PROCESOS ELECTORALES Y MECANISMOS DE PARTICIPACIÓN DEMOCRÁTICA.",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-12-28",
+   "url": "https://leyes.senado.gov.co/",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "ar",
+   "titulo": "Disposición Sintetizada 12777/2026. ENTE NACIONAL DE COMUNICACIONES",
+   "organismo": "ENTE NACIONAL DE COMUNICACIONES",
+   "fecha": "2026-12-28",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352406/20261228",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "br",
+   "titulo": "PLP 378/2026. Altera a Lei Complementar nº 224, de 26 de dezembro de 2025, para excluir da redução linear de incentivos e benefícios federais de natureza tributária a redução a 0 (zero) das alíquotas da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) e da Contribuição para o Financiamento da Seguridade Social (Cofins) de que trata o art. 2º da Lei nº 10.996, de 15 de dezembro de 2004, aplicável às operações destinadas à Zona Franca de Manaus.",
+   "organismo": "Câmara dos Deputados",
+   "fecha": "2026-12-22",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2668531",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "pe",
+   "titulo": "DECRETO SUPREMO N° 167-2026-PCM. Decreto Supremo que modifica el literal c) del numeral 33.3 del Artículo 33 del Reglamento del Decreto Legislativo N° 1565 Decreto Legislativo que aprueba la Ley General de Mejora de la Calidad Regulatoria aprobado por Decreto Supremo N° 023-2025-PCM",
+   "organismo": "PRESIDENCIA DEL CONSEJO DE MINISTROS",
+   "fecha": "2026-12-22",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585819-2",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Notificación 460/026.- Notifícase a los propietarios de los vehículos cuyas matrículas se determinan, que se constató la contravención a las normas vigentes de tránsito, por lo que correspondería la aplicación de una multa.",
+   "organismo": "INTENDENCIA DE CANELONES - DIRECCIÓN GENERAL DE TRÁNSITO Y / TRANSPORTE",
+   "fecha": "2026-12-28",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/28/indice.pdf",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "ec",
+   "titulo": "CDPIC-PREC-2026-0015-R Se aprueba el Cuadro General de Clasificación Documental (CGCD) y la Tabla de Plazos de Conservación Documental (TPCD)",
+   "organismo": "DE LA INFORMACIÓN Y COMUNICACIÓN",
+   "fecha": "2026-12-24",
+   "url": "https://www.registroficial.gob.ec/registro-oficial-no-436-20/",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "uy",
+   "titulo": "Comunicación Nº 2026/239.- EMPRESAS DE SEGUROS - Seguros de Renta Vitalicia - Tablas de mortalidad y de probabilidad de dejar beneficiarios aplicables al cálculo de la renta inicial por jubilación (Art. 101 de la Recopilación de Normas de Seguros y Reaseguros).",
+   "organismo": "ENTES AUTÓNOMOS / BANCO CENTRAL DEL URUGUAY - BCU",
+   "fecha": "2026-12-22",
+   "url": "https://www.impo.com.uy/diariooficial/2026/12/22/indice.pdf",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "pe",
+   "titulo": "RESOLUCIÓN N° 4040-2026-MP-FN. Aceptan renuncia de fiscal adjunta provincial provisional del Distrito Fiscal de Amazonas",
+   "organismo": "MINISTERIO PÚBLICO",
+   "fecha": "2026-12-24",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586545-9",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "pe",
+   "titulo": "RESOLUCIÓN ADMINISTRATIVA N° 000437-2026-CE-PJ. Prorrogan el funcionamiento de diversos órganos jurisdiccionales transitorios de descarga procesal y dictan otras disposiciones",
+   "organismo": "CONSEJO EJECUTIVO DEL PODER JUDICIAL",
+   "fecha": "2026-12-24",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586629-1",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "mx",
+   "titulo": "Tasas de interés interbancarias de equilibrio.",
+   "organismo": "BANCO DE MEXICO",
+   "fecha": "2026-12-28",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809063&fecha=28/12/2026",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "mx",
+   "titulo": "COMISION FEDERAL DE ELECTRICIDAD - REF:583893",
+   "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+   "fecha": "2026-12-22",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808734&fecha=22/12/2026",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "pe",
+   "titulo": "RESOLUCIÓN SUPREMA N° 348-2026-IN. Designan Prefecta Regional de La Libertad",
+   "organismo": "INTERIOR",
+   "fecha": "2026-12-24",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586751-6",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "mx",
+   "titulo": "SERVICIOS DE SALUD DEL INSTITUTO MEXICANO DEL SEGURO SOCIAL PARA EL BIENESTAR - REF:583796",
+   "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+   "fecha": "2026-12-22",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808748&fecha=22/12/2026",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "co",
+   "titulo": "Proyecto de ley 198/26. POR MEDIO DEL CUAL SE MODIFICA LA LEY 1508 DE 2012 Y SE DICTAN OTRAS DISPOSICIONES",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-12-28",
+   "url": "https://leyes.senado.gov.co/",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "ar",
+   "titulo": "Resolución General Conjunta 5939/2026. MINISTERIO DE ECONOMÍA DE LA PROVINCIA DE CÓRDOBA Y AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO. Régimen de Simplificación para Asociaciones Civiles y Fundaciones de Reducida Escala Económica",
+   "organismo": "MINISTERIO DE ECONOMÍA DE LA PROVINCIA DE CÓRDOBA Y AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
+   "fecha": "2026-12-23",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352285/20261223",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "mx",
+   "titulo": "COMISION FEDERAL DE ELECTRICIDAD - REF:583943",
+   "organismo": "CONVOCATORIAS PARA CONCURSOS DE ADQUISICIONES, ARRENDAMIENTOS, OBRAS Y SERVICIOS DEL SECTOR PUBLICO",
+   "fecha": "2026-12-24",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809007&fecha=24/12/2026",
+   "motivo": "acto particular o de gestión interna"
+  },
+  {
+   "cc": "ec",
+   "titulo": "00023-2026 Se reforma el Acuerdo Ministerial No. 00026-2025, que expide las Directrices para la implementación del médico residente asistencial y enfermera residente asistencial en los establecimientos de salud de la red pública integral de salud",
+   "organismo": "MINISTERIO DE SALUD PÚBLICA",
+   "fecha": "2026-12-22",
+   "url": "https://www.registroficial.gob.ec/registro-oficial-no-434-20/",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "co",
+   "titulo": "Proyecto de ley 009/26. POR MEDIO DE LA CUAL SE ESTABLECE LA ELIMINACIÓN PROGRESIVA DEL USO DE JAULAS PARA GALLINAS PONEDORAS EN LA PRODUCCIÓN DE HUEVOS PARA CONSUMO HUMANO Y SE REGULA PROCESO DE ETIQUETADO SEGÚN EL MÉTODO DE PRODUCCIÓN",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-12-28",
+   "url": "https://leyes.senado.gov.co/",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "cl",
+   "titulo": "Boletín 19009-01. Modifica el decreto ley N°3.557, para indemnizar a regantes y productores agrícolas por la interrupción del riego ante riesgo de contaminación de las aguas",
+   "organismo": "Congreso Nacional",
+   "fecha": "2026-12-22",
+   "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=19009-01",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "bo",
+   "titulo": "Ley N° 1814. Aprueba la ampliación del plazo de vigencia del Contrato de Asociación DGAJ-CTTO.MIN-094/2013, de 22 de abril de 2013, aprobado por Ley N° 386 de 2 de julio de 2013, publicada el 3 de julio de 2013, suscrito entre la Corporación Minera de Bolivia – COMIBOL, la Sociedad Minera Illapa S.A. y la Empresa Minera Sinchi Wayra S.A., por quince (15) años adicionales, estableciéndose su vigencia hasta el 2 de julio de 2043.",
+   "organismo": "",
+   "fecha": "2026-12-23",
+   "url": "http://www.gacetaoficialdebolivia.gob.bo/Norma/405095",
+   "motivo": "ley protocolar, presupuestaria o de alcance particular"
+  },
+  {
+   "cc": "pe",
+   "titulo": "RESOLUCIÓN N° 008-2026-PCM/SDOT. Aprueban Lineamientos para la elaboración del Estudio de Diagnóstico y Zonificación (EDZ)",
+   "organismo": "PRESIDENCIA DEL CONSEJO DE MINISTROS",
+   "fecha": "2026-12-25",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586940-1",
+   "motivo": "sin materia del sitio"
+  },
+  {
+   "cc": "co",
+   "titulo": "Proyecto de ley 204/26. POR MEDIO DE LA CUAL SE REGULA LA COMERCIALIZACIÓN, ACTIVACIÓN, REGISTRO Y USO DE TARJETAS SIM, FÍSICA O VIRTUAL O LA TECNOLOGÍA QUE LAS REMPLACE, Y SE DICTAN OTRAS DISPOSICIONES",
+   "organismo": "Congreso de la República",
+   "fecha": "2026-12-28",
+   "url": "https://leyes.senado.gov.co/",
+   "motivo": "sin materia del sitio"
+  }
+ ]
 }
