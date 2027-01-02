@@ -540,6 +540,19 @@
     "noConfirmado": "Si la Anatel ya dictó el reglamento: al 26 de diciembre de 2026 solo se halló la consulta pública, en prensa."
   },
   {
+    "slug": "br/pl-2331-2022-streaming",
+    "general": {
+      "fecha": "2027-12-29",
+      "base": "Artículo 18",
+      "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15616.htm",
+      "fuenteTipo": "oficial",
+      "verificado": "2027-01-01",
+      "calculada": true,
+      "nota": "La ley rige un año después de su publicación, del 29 de diciembre de 2026."
+    },
+    "hitos": []
+  },
+  {
     "slug": "br/resolucao-bcb-520-2025-ativos-virtuais",
     "general": {
       "fecha": "2026-02-02",
@@ -580,8 +593,8 @@
         "base": "Artículos 88, inciso III, 90-A y 90-B, según la Resolução BCB 589/2026",
         "fuente": "https://normativos.bcb.gov.br/Votos/BCB/2026108/Voto_do_BC_108_2026.pdf",
         "fuenteTipo": "oficial",
-        "verificado": "2026-12-26",
-        "nota": "El Banco Central debe definir la forma del envío."
+        "verificado": "2027-01-01",
+        "nota": "La Resolução BCB 629, de diciembre de 2026, fija la forma y el calendario del envío. La información pasa a ser diaria desde el 1 de agosto de 2027, salvo algunos saldos."
       },
       {
         "id": "h4",
@@ -1996,10 +2009,9 @@
     "slug": "hn/acuerdo-739-2026-facturacion-electronica",
     "general": {
       "fecha": "2027-01-06",
-      "fuente": "https://lexincorp.com/facturacion-electronica-en-honduras/",
-      "fuenteTipo": "secundaria",
-      "verificado": "2026-12-26",
-      "calculada": true,
+      "fuente": "https://www.sar.gob.hn/2026/12/sar-socializa-con-el-colegio-de-abogados-de-honduras-las-reformas-al-regimen-de-facturacion-y-la-implementacion-de-la-facturacion-electronica/",
+      "fuenteTipo": "oficial",
+      "verificado": "2027-01-01",
       "nota": "La norma dice «dentro de los treinta días calendario siguientes» a su publicación, el 7 de diciembre de 2026.",
       "base": "Artículo 4"
     },
@@ -2013,6 +2025,24 @@
         "fuente": "https://lexincorp.com/facturacion-electronica-en-honduras/",
         "fuenteTipo": "secundaria",
         "verificado": "2026-12-26"
+      },
+      {
+        "id": "h2",
+        "tipo": "etapa",
+        "fecha": "2027-01-06",
+        "que": "Los recibos por honorarios y las constancias de donación se emiten solo en línea",
+        "fuente": "https://consortiumlegal.com/2026/12/14/facturacion-electronica-honduras-acuerdo-739-2026/",
+        "fuenteTipo": "secundaria",
+        "verificado": "2027-01-01"
+      },
+      {
+        "id": "h3",
+        "tipo": "plazo",
+        "fecha": "2027-02-12",
+        "que": "Vence el plazo para dar de baja los recibos por honorarios y constancias impresos",
+        "fuente": "https://consortiumlegal.com/2026/12/14/facturacion-electronica-honduras-acuerdo-739-2026/",
+        "fuenteTipo": "secundaria",
+        "verificado": "2027-01-01"
       }
     ],
     "noConfirmado": "La Gaceta no se pudo leer; los datos vienen de un estudio jurídico y de la prensa."
@@ -2023,11 +2053,11 @@
       "fecha": "2027-01-01",
       "fuente": "https://www.juno7.ht/apm-report-code-penal-procedure-penale-haiti/",
       "fuenteTipo": "secundaria",
-      "verificado": "2026-12-26",
-      "nota": "Aplazada: antes era el 24 de diciembre de 2025. En diciembre de 2026 el consejo de la magistratura y una red de jueces pidieron otro aplazamiento, esta última hasta octubre de 2027. Hasta el 26 de diciembre no se halló ninguno aprobado."
+      "verificado": "2027-01-01",
+      "nota": "Aplazada: antes era el 24 de diciembre de 2025. En diciembre de 2026 varias asociaciones de jueces y de abogados pidieron otro aplazamiento. Al 1 de enero de 2027 no se halló ninguno aprobado ni una confirmación oficial de que ya rige."
     },
     "hitos": [],
-    "noConfirmado": "El decreto de aplazamiento en Le Moniteur. El PNUD confirma enero de 2027, sin día. Puede cambiar en los próximos días."
+    "noConfirmado": "El decreto de aplazamiento en Le Moniteur y la entrada en vigencia efectiva. El PNUD confirma enero de 2027, sin día."
   },
   {
     "slug": "mx/acuerdo-115-2026-reglas-antilavado-activos-virtuales",
@@ -2128,14 +2158,15 @@
       },
       {
         "id": "h9",
-        "tipo": "condicionada",
-        "condicion": "Seis meses después de la resolución que modifique los formatos oficiales",
+        "tipo": "etapa",
         "que": "Se deben enviar en 24 horas los avisos de operaciones sospechosas",
         "base": "Transitorio quinto",
-        "fuente": "https://www.cuatrecasas.com/resources/actividades-vulnerables-text-6a7b0ea186983639164220.pdf",
+        "fuente": "https://idconline.mx/corporativo/2026/09/25/formatos-pld-ajustes-clave-en-tus-actividades-vulnerables",
         "fuenteTipo": "secundaria",
-        "verificado": "2026-12-26",
-        "nota": "Las fuentes difieren: una cuenta desde la publicación de esa resolución y otra desde su entrada en vigencia."
+        "verificado": "2027-01-01",
+        "nota": "Seis meses desde el 1 de diciembre de 2026, cuando empezaron a regir los nuevos formatos, publicados el 24 de septiembre de 2026.",
+        "fecha": "2027-06-01",
+        "calculada": true
       }
     ],
     "noConfirmado": "El texto oficial de los transitorios. Se usaron dos resúmenes que coinciden, de Indetec y Cuatrecasas."
