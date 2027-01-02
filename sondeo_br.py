@@ -14,4 +14,7 @@ def correr(l):
         res[k]["seg"] = round(time.time() - t, 1)
 hs = [threading.Thread(target=correr, args=(g,)) for g in grupos.values()]
 [h.start() for h in hs]; [h.join() for h in hs]
+for h in ["https://informacoes.anatel.gov.br","https://www.lexml.gov.br","https://legis.senado.leg.br","https://www.camara.leg.br","https://www2.camara.leg.br","https://www.gov.br","https://www.anatel.gov.br","https://www.tse.jus.br","https://conteudo.cvm.gov.br","https://www.congressonacional.leg.br"]:
+    try: res["robots "+h] = {"txt": red._bajar(h + "/robots.txt").decode("utf-8","replace")[:1500], "seg": 0}
+    except Exception as e: res["robots "+h] = {"error": repr(e)[:150], "seg": 0}
 json.dump(res, open(sal / "_resumen.json", "w"), indent=1); print(json.dumps(res, indent=1))
