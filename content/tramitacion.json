@@ -129,7 +129,7 @@
   {
     "slug": "ar/proyecto-s-2044-26-juego-ilegal",
     "etapa": "primera-aprobacion",
-    "etapaLocal": "Aprobado por ambas cámaras con textos distintos",
+    "etapaLocal": "Aprobado con cambios por Diputados, en comisiones del Senado",
     "camaraActual": "Senado de la Nación",
     "ingreso": {
       "fecha": "2026-11-25",
@@ -137,13 +137,13 @@
       "fuenteTipo": "oficial"
     },
     "movimiento": {
-      "fecha": "2026-12-23",
-      "que": "Nueva entrada en el Senado, un día después de que Diputados lo modificó",
+      "fecha": "2026-12-29",
+      "que": "Pasó a las comisiones de Salud, Legislación General y Justicia y Asuntos Penales del Senado",
       "fuente": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2044.26/S/PL",
       "fuenteTipo": "oficial"
     },
-    "verificado": "2026-12-26",
-    "noConfirmado": "El expediente registra una entrada del 23-dic-2026 sin explicar su motivo; se interpreta como el regreso desde Diputados. No hay fecha para la votación final del Senado."
+    "verificado": "2027-01-01",
+    "noConfirmado": "No hay fecha para la votación final del Senado."
   },
   {
     "slug": "bo/anteproyecto-ley-proteccion-datos-personales",
@@ -196,27 +196,22 @@
   },
   {
     "slug": "br/pl-2331-2022-streaming",
-    "etapa": "aprobado",
-    "etapaLocal": "Remitido a sanción presidencial",
-    "camaraActual": "Presidencia de la República",
+    "etapa": "ley",
+    "etapaLocal": "Ley 15.616, con veto parcial pendiente en el Congreso",
+    "camaraActual": "Congreso Nacional, por el veto",
     "ingreso": {
       "fecha": "2022-08-23",
       "fuente": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154545",
       "fuenteTipo": "oficial"
     },
     "movimiento": {
-      "fecha": "2026-12-15",
-      "que": "El Senado lo envió a sanción presidencial",
-      "fuente": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663",
+      "fecha": "2026-12-29",
+      "que": "Se publicó como Ley 15.616, con veto parcial; rige un año después",
+      "fuente": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15616.htm",
       "fuenteTipo": "oficial"
     },
-    "proximo": {
-      "que": "Vence el plazo de sanción o veto",
-      "fecha": "2027-01-06",
-      "fuente": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171663"
-    },
-    "verificado": "2026-12-26",
-    "noConfirmado": "No se halló sanción ni veto en las búsquedas del 26-dic-2026."
+    "verificado": "2027-01-01",
+    "noConfirmado": "No se halló la fecha en que el Congreso votará el veto (VET 66/2026)."
   },
   {
     "slug": "br/pl-2338-marco-da-ia",
@@ -288,7 +283,7 @@
   {
     "slug": "br/pl-4752-2025-marco-ciberseguridad",
     "etapa": "comision",
-    "etapaLocal": "En la Comisión de Ciencia y Tecnología, con relator",
+    "etapaLocal": "En la Comisión de Ciencia y Tecnología, sin relator",
     "camaraActual": "Senado Federal",
     "ingreso": {
       "fecha": "2025-09-24",
@@ -296,12 +291,12 @@
       "fuenteTipo": "oficial"
     },
     "movimiento": {
-      "fecha": "2026-09-04",
-      "que": "Se recibieron tres enmiendas y pasaron al relator, senador Jorge Seif",
+      "fecha": "2026-12-22",
+      "que": "Terminó la relatoría del senador Jorge Seif por el fin de la legislatura; falta designar otro relator",
       "fuente": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170613",
       "fuenteTipo": "oficial"
     },
-    "verificado": "2026-12-26"
+    "verificado": "2027-01-01"
   },
   {
     "slug": "br/pl-4932-2023-segregacion-criptoactivos",
@@ -322,16 +317,15 @@
     "proximo": {
       "que": "Vence el plazo de sanción o veto",
       "fecha": "2027-01-11",
-      "fuente": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4932-2023",
-      "calculada": true
+      "fuente": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-4932-2023"
     },
-    "verificado": "2026-12-26",
-    "noConfirmado": "La página oficial no indica el plazo de sanción. No se halló sanción ni veto en las búsquedas del 26-dic-2026."
+    "verificado": "2027-01-01",
+    "noConfirmado": "No se halló sanción ni veto al 1-ene-2027."
   },
   {
     "slug": "cl/proyecto-direcciones-ip-boletin-16858",
     "etapa": "informe",
-    "etapaLocal": "Primer trámite, aprobado en general y de vuelta en comisión",
+    "etapaLocal": "Primer trámite, segundo informe aprobado en comisión",
     "camaraActual": "Cámara de Diputadas y Diputados",
     "ingreso": {
       "fecha": "2024-05-14",
@@ -339,12 +333,13 @@
       "fuenteTipo": "oficial"
     },
     "movimiento": {
-      "fecha": "2026-12-21",
-      "que": "El Ejecutivo renovó la urgencia simple",
-      "fuente": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=17466&prmBOLETIN=16858-15",
+      "fecha": "2026-12-22",
+      "que": "La Comisión de Obras Públicas, Transportes y Telecomunicaciones lo aprobó en segundo trámite reglamentario",
+      "fuente": "https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-52",
       "fuenteTipo": "oficial"
     },
-    "verificado": "2026-12-26"
+    "verificado": "2027-01-01",
+    "noConfirmado": "No se halló su votación en la Sala."
   },
   {
     "slug": "cl/proyecto-entornos-digitales-menores-boletin-18224-18",
@@ -770,17 +765,17 @@
     "camaraActual": "Senado de la República Dominicana",
     "ingreso": {
       "fecha": "2026-12-17",
-      "fuente": "https://eldinero.com.do/?p=392267",
-      "fuenteTipo": "secundaria"
+      "fuente": "https://www.senadord.gob.do/senado-de-la-republica-recibe-del-poder-ejecutivo-anteproyecto-de-ley-de-administracion-digital-del-estado/",
+      "fuenteTipo": "oficial"
     },
     "movimiento": {
       "fecha": "2026-12-17",
       "que": "Ingreso; sin movimiento posterior registrado",
-      "fuente": "https://eldinero.com.do/?p=392267",
-      "fuenteTipo": "secundaria"
+      "fuente": "https://www.senadord.gob.do/senado-de-la-republica-recibe-del-poder-ejecutivo-anteproyecto-de-ley-de-administracion-digital-del-estado/",
+      "fuenteTipo": "oficial"
     },
-    "verificado": "2026-12-26",
-    "noConfirmado": "La fecha es la de la nota de prensa; el depósito pudo ser ese día o poco antes. No se halló número de iniciativa ni envío a comisión."
+    "verificado": "2027-01-01",
+    "noConfirmado": "No se halló número de iniciativa ni envío a comisión."
   },
   {
     "slug": "do/proyecto-ley-ciberseguridad-2024",
@@ -1203,13 +1198,13 @@
       "fuenteTipo": "secundaria"
     },
     "movimiento": {
-      "fecha": "2026-12-17",
-      "que": "Quedó en la agenda de la sesión extraordinaria de Diputados del 21 de diciembre",
-      "fuente": "https://diputados.gov.py/noticias/noticias/3473",
+      "fecha": "2026-12-21",
+      "que": "Diputados levantó la sesión extraordinaria por falta de quórum; el proyecto no figura entre los puntos tratados",
+      "fuente": "https://diario-sesiones.diputados.gov.py/261221SE/index.htm",
       "fuenteTipo": "oficial"
     },
-    "verificado": "2026-12-26",
-    "noConfirmado": "Si Diputados lo votó, aprobó o postergó el 21-dic-2026: la prensa de esa sesión informa de otros proyectos y no lo menciona. El Senado le dio media sanción el 16-dic-2026."
+    "verificado": "2027-01-01",
+    "noConfirmado": "Cuándo volverá a la agenda: el receso llega hasta el 1-mar-2027, salvo sesiones extraordinarias. El Senado le dio media sanción el 16-dic-2026."
   },
   {
     "slug": "py/proyecto-inteligencia-artificial-senado",
@@ -1253,8 +1248,8 @@
   },
   {
     "slug": "uy/ley-competitividad-finanzas-abiertas",
-    "etapa": "aprobado",
-    "etapaLocal": "Sancionado, pendiente de promulgación",
+    "etapa": "ley",
+    "etapaLocal": "Promulgada como Ley 20.584",
     "camaraActual": "Poder Ejecutivo",
     "ingreso": {
       "fecha": "2026-06-01",
@@ -1263,17 +1258,13 @@
       "fuenteTipo": "oficial"
     },
     "movimiento": {
-      "fecha": "2026-12-15",
-      "que": "El Senado dio la aprobación final",
-      "fuente": "https://dplnews.com/uruguay-aprueba-sistema-finanzas-abiertas/",
-      "fuenteTipo": "secundaria"
+      "fecha": "2026-12-24",
+      "que": "El Poder Ejecutivo la promulgó como Ley 20.584",
+      "fuente": "https://www.gub.uy/presidencia/institucional/normativa?field_tipo_de_norma_target_id=275&year=all&month=all&field_tematica_target_id=All&field_publico_target_id=All",
+      "fuenteTipo": "oficial"
     },
-    "proximo": {
-      "que": "Vence el plazo de diez días del Poder Ejecutivo para observar la ley",
-      "fuente": "https://uruguay.justia.com/nacionales/constitucion-de-la-republica-de-uruguay/seccion-vii/capitulo-iii"
-    },
-    "verificado": "2026-12-26",
-    "noConfirmado": "No se halló promulgación, número ni publicación. No se conoce la fecha en que el Ejecutivo recibió la ley; el plazo podría estar por vencer. Tampoco el día de ingreso: el Gobierno presentó el proyecto en público el 10-jun-2026."
+    "verificado": "2027-01-01",
+    "noConfirmado": "Su fecha de vigencia y su publicación en el Diario Oficial. El texto promulgado no se pudo abrir. Tampoco el día de ingreso: el Gobierno presentó el proyecto en público el 10-jun-2026."
   },
   {
     "slug": "uy/proyecto-imagenes-sexuales-falsas-ia",
