@@ -57,7 +57,7 @@ AREAS: dict[str, re.Pattern] = {
         r"derechos? de autor(?:es)?", r"direitos? autora(?:l|is)", r"droits? d.auteur",
         r"propiedad (?:intelectual|industrial)", r"propriedade (?:intelectual|industrial)", r"propriete intellectuelle",
         r"patentes?\b(?! de (?:comercio|invalidez|circulacion|sanidad|navegacion|alcohol))",
-        r"cooperacion en materia de patentes", r"marcas? (?:comercia\w*|de fabrica|registradas?)",
+        r"cooperacion en materia de patentes", r"em materia de patentes", r"coproducao (?:cinematogra|audiovisua)\w*", r"marcas? (?:comercia\w*|de fabrica|registradas?)",
         r"derechos? conexos", r"gestion colectiva", r"obtenciones vegetales", r"programas? de computador\w*",
         r"software", r"\bcine\b", r"cinematogra\w*|audiovisua\w*", r"secretos? (?:industrial\w*|empresarial\w*|comercial\w*)"),
     "plataformas": _exp(
@@ -72,10 +72,10 @@ AREAS: dict[str, re.Pattern] = {
         r"apuestas? (?:deportivas? )?(?:en linea|online|electronic\w*|remot\w*|digita\w*|virtual\w*)", r"apuestas deportivas",
         r"apostas? (?:de quota fixa|online|eletronic\w*|virtua\w*)", r"juegos? (?:de azar )?(?:en linea|online|remotos|virtuales|de suerte y azar .{0,30}internet)",
         r"video ?juegos?", r"trabaj\w+ .{0,50}plataformas?", r"publicidad (?:digital|en internet|en linea)", r"influencers?|influenciador\w*",
-        r"patrones oscuros", r"streaming", r"teletrabajo", r"discurso de odio", r"imagenes? intimas?|contenido intimo"),
+        r"patrones oscuros", r"multimidia", r"streaming", r"teletrabajo", r"discurso de odio", r"imagenes? intimas?|contenido intimo"),
     "fintech": _exp(
         r"fintec\w*", r"tecnologia financiera", r"activos? (?:virtual\w*|digita\w*)", r"ativos? virtua\w*",
-        r"cripto\w*", r"moneda digital", r"moeda digital", r"tokeniz\w*", r"\btokens?\b", r"cadena de bloques|blockchain",
+        r"cripto\w*", r"moneda digital", r"moeda digital", r"tokeniz\w*", r"\btokens?\b", r"cadena de bloques|blockchain", r"registro distribuid\w*|\bdlt\b",
         r"(?:finanzas|banca|sistema de finanzas) abiertas?", r"open (?:finance|banking|insurance)",
         r"pagos? (?:digita\w*|electronic\w*|instantane\w*|inmediat\w*|movil\w*|en tiempo real|interoperable\w*)",
         r"pagamentos? (?:instantane\w*|digita\w*|eletronic\w*)", r"arranjos? de pagamento", r"instituic\w+ de pagamento",
@@ -89,7 +89,7 @@ AREAS: dict[str, re.Pattern] = {
         r"telecom\w*", r"espectro (?:radio\w*|electromagn\w*)?", r"radio ?electric\w*", r"radioeletric\w*", r"radiofrecuencia\w*|radiofrequencia\w*",
         r"bandas? de (?:frecuencia\w*|\d+)", r"faixas? de (?:radio)?frequencia", r"frecuencias?\b", r"atribucion de frecuencias",
         r"banda ancha", r"banda larga", r"\b[56] ?g\b", r"\bimt\b", r"fibra optica", r"cables? submarinos?", r"cabos? submarinos?",
-        r"satel\w*", r"neutralidad\w* (?:de|da) (?:la )?rede?", r"interconexion", r"telefoni\w*", r"telefon\w*", r"lineas? moviles?",
+        r"satel\w*", r"sistema de satelites", r"\bcelulares\b", r"comunicacoes ilicitas", r"neutralidad\w* (?:de|da) (?:la )?rede?", r"interconexion", r"telefoni\w*", r"telefon\w*", r"lineas? moviles?",
         r"servicios? moviles?", r"itinerancia|roaming", r"portabilidad\w* numerica", r"numeracion", r"television (?:digital|terrestre|abierta)", r"radiodifusi?on|radiodifusao",
         r"servicio universal", r"conectividad\w*", r"centros? de datos", r"data ?centers?", r"\btic\b", r"tecnologias? de (?:la )?informacion", r"tecnologias? da informacao",
         r"infraestructura (?:digital|de telecom\w*|pasiva)", r"\bantenas?\b", r"comunicaciones electronicas", r"redes (?:fijas|moviles|comunitarias)", r"imei\b|dispositivos? moviles?"),
@@ -97,12 +97,12 @@ AREAS: dict[str, re.Pattern] = {
         r"soberania (?:digital|tecnologica|de (?:los )?datos|de dados)", r"localizacion de datos", r"localizacao de dados",
         r"transferencias? (?:nacionales? e )?internaciona\w* de (?:datos|dados)", r"clausulas contractuales",
         r"flujos? (?:transfronterizos?|internacionales?) de datos", r"nube (?:publica|soberana|del estado|gubernamental)", r"(?:en la|computacion en) nube|computacao em nuvem|\bcloud\b",
-        r"cables? submarinos?", r"centros? de datos", r"semiconductores", r"nivel adecuado de proteccion|adequacao .{0,40}dados"),
+        r"cables? submarinos?", r"centros? de datos", r"semicondu[ct]\w*", r"nivel adecuado de proteccion|adequacao .{0,40}dados"),
     "identidad-digital": _exp(
         r"identidade? (?:digita\w*|electronic\w*)", r"identificacion (?:digital|electronica|biometrica)", r"cedula .{0,30}digital", r"documento .{0,30}identida\w* .{0,30}(?:digital|electronic\w*)",
         r"firmas? (?:electronic\w*|digita\w*)", r"assinaturas? (?:eletronic\w*|digita\w*)", r"signature electronique",
         r"certifica(?:dos?|cion|cao) digita\w*", r"certificados? electronicos?", r"\bicp-brasil\b", r"servicios de confianza", r"sellos? de tiempo",
-        r"gobierno (?:digital|electronico|abierto)", r"governo (?:digital|eletronico)", r"transformaci?on digital", r"transformacao digital",
+        r"gobierno (?:digital|electronico|abierto)", r"\w+\.gov\.br\b", r"governo (?:digital|eletronico)", r"transformaci?on digital", r"transformacao digital",
         r"interoperabilidade?", r"interconexion .{0,30}(?:informacion|registros)", r"soluci?on(?:es)? tecnologica", r"tramit\w+ (?:digital\w*|electronic\w*|en linea|administrativ\w*)", r"simplificacion .{0,40}(?:digital|tramites)",
         r"procedimientos? administrativos? electronicos?", r"notificacion(?:es)? electronicas?", r"expedientes? (?:electronicos?|digitales?)", r"folio electronico", r"registro civil",
         r"ventanilla unica", r"clave unica", r"registro nacional de poblacion", r"curp\b", r"plataforma unica de identidad", r"datos abiertos|dados abertos", r"gobernanza de (?:los )?datos|governanca de dados", r"firma manuscrita",
@@ -156,6 +156,10 @@ PARTICULAR = _exp(
     r"condiciones de referencia presentadas", r"consejos? de salarios?", r"prorrogase el plazo", r"deniegase", r"ampliacion de oficio de plazos", r"manual de organizacion", r"avoca conocimiento", r"derecho de peticion",
     r"(?:conforma|crea|integra)\w* (?:el|la|un|una) (?:comite|comision|grupo de trabajo) (?:de|para) .{0,40}(?:institucional|proteccion de datos|tecnologias|seguridad)", r"prohibe transitoriamente la comercializacion", r"retirar del comercio",
     r"delegan? (?:en|al?)\b", r"expropiacion", r"perfiles de puestos", r"compra directa", r"incorporacion de diversas autoridades", r"calificacion .{0,30}(?:fabricante|proveedor)", r"dia (?:nacional|internacional|de la|del)\b", r"semana nacional", r"declara (?:de interes (?:nacional|cultural|turistico)|monumento|huesped)", r"denominase|nomina .{0,20}(?:puente|calle|rodovia|trecho)")
+
+# Brasil otorga cada emisora de radio o televisión con un decreto propio, y el
+# Congreso la confirma con otro: son cientos al año y ninguno es norma general.
+EMISORA = re.compile(r"(?:outorga|renova|autoriza|transfere|perempta)\w*\b.{0,60}(?:concess|permiss|autorizac|outorga).{0,400}radiodifus|ato que (?:outorga|renova|autoriza)")
 
 # Leyes sin contenido regulatorio: homenajes, patrimonio, nombres, festividades,
 # préstamos, presupuesto y convenios de rutina.
@@ -254,14 +258,26 @@ TITULO_MUDO = _exp(
     r"en materia economica", r"modernizacion", r"desregulaci?on", r"medidas (?:urgentes|extraordinarias|para)", r"lavado de (?:dinero|activos)", r"codigo (?:penal|procesal|civil|de comercio|tributario|del trabajo)")
 
 
+# En Brasil la ementa describe lo que hace la norma. Solo queda en duda cuando
+# nombra un código o un paquete de medidas, o dice qué ley altera y no para qué.
+EMENTA_MUDA = _exp(r"codigo (?:penal|civil|de processo|eleitoral|tributario|de defesa do consumidor)", r"crimes?\b .{0,40}organizad\w*", r"lavagem de (?:dinheiro|capitais)", r"outras providencias", r"livre comercio|acordo .{0,20}de comercio",
+                   r"sistema financeiro", r"mercado de capitais|valores mobiliarios", r"(?:propaganda|pesquisas?|ilicitos) eleitora\w*", r"defesa da concorrencia", r"licitac\w+ e contrat\w+")
+SIN_PROPOSITO = re.compile(r"(?:^|\. )altera (?:a|o|as|os) (?!.*\b(?:para|a fim de|de modo a|com o objetivo)\b)")
+
+
+def ementa_muda(n: str, organismo: str = "") -> bool:
+    # El tribunal electoral altera a menudo sus reglas internas: de él solo interesa lo electoral.
+    return bool(EMENTA_MUDA.search(n) or "eleitoral" not in normalizar(organismo) and SIN_PROPOSITO.search(n))
+
+
 def numeros_citados(texto: str) -> set[tuple[str, str, str]]:
     """Normas citadas en el texto: (clase, número sin puntos, año o "")."""
     n = normalizar(texto)
     citas = set()
     for m in re.finditer(
-            r"\b(leyes|ley|lei|loi|decreto|dfl|resolucion|resolucao)\b[a-z° ,ºª/-]{0,40}?\s*(?:n[°ºo.]*\s*)?"
+            r"\b(leyes|ley|lei|loi|decreto|dfl|resolucion|resolucao|medida provisoria)\b[a-z° ,ºª/-]{0,40}?\s*(?:n[°ºo.]*\s*)?"
             r"(\d{1,3}(?:\.\d{3})+|\d{1,6})(?!\d)(?:\s*[-/]\s*(\d{4}|\d{2})\b)?(?:,?\s*(?:de|del)\s+(?:\d{1,2}[°º]?\s+de\s+[a-z]+\s+(?:de|del)\s+)?(\d{4}))?", n):
-        clase = "ley" if m[1][0] == "l" else "resolucion" if m[1].startswith("resol") else "decreto"
+        clase = "mp" if m[1][0] == "m" else "ley" if m[1][0] == "l" else "resolucion" if m[1].startswith("resol") else "decreto"
         anio = m[4] or m[3] or ""
         if len(m[2]) == 1 and not anio:
             continue
@@ -280,7 +296,7 @@ def buscar_en_catalogo(citas: set, catalogo: list[tuple[str, str, str, str]], ti
                 continue
             if anio and c_anio and anio != c_anio:
                 continue
-            if clase != "ley" and not (anio and c_anio):
+            if clase not in ("ley", "mp") and not (anio and c_anio):
                 continue
             if clase == "ley" and len(num) < 4 and not (anio and c_anio):
                 continue
@@ -300,13 +316,15 @@ def clasificar(item: dict, catalogo: dict[str, list[tuple[str, str, str, str]]])
     afectadas = buscar_en_catalogo({c for c in numeros_citados(titulo) if c[:2] not in propias}, catalogo.get(item["cc"], []), n)
     r = {"tipo": tipo, "areas": areas or ([reg] if reg else []), "afecta": afectadas}
     es_ley = tipo in LEYES
+    if item["cc"] == "br" and EMISORA.search(n):
+        return {**r, "decision": "descartado", "motivo": "concesión de una emisora"}
     if not es_ley and PARTICULAR.search(n):
         return {**r, "decision": "descartado", "motivo": "acto particular o de gestión interna"}
     suya = buscar_en_catalogo(numeros_citados(item.get("numero", "")), catalogo.get(item["cc"], []))
     if suya and tipo != "proyecto":
         # Los decretos y resoluciones repiten número entre organismos: esos se
         # dejan en prioridad baja para comprobar que sea la misma norma.
-        unica = es_ley and any(c[0] == "ley" for c in numeros_citados(item.get("numero", "")))
+        unica = item.get("numero_unico") or es_ley and any(c[0] == "ley" for c in numeros_citados(item.get("numero", "")))
         return {**r, "afecta": suya, "decision": "descartado" if unica else "revisar", "motivo": "ya tiene ficha" if unica else "mismo número que una ficha: comprobar si es la misma"}
     if CASUISTICOS.search(normalizar(organismo)) and not GENERAL.search(n):
         return {**r, "decision": "descartado", "motivo": "acto particular o de gestión interna"}
@@ -324,6 +342,10 @@ def clasificar(item: dict, catalogo: dict[str, list[tuple[str, str, str, str]]])
         return {**r, "decision": "candidato", "motivo": "norma de un regulador de la materia"}
     if es_ley and PROTOCOLAR.search(n):
         return {**r, "decision": "descartado", "motivo": "ley protocolar, presupuestaria o de alcance particular"}
+    if item["cc"] == "br":
+        # Aquí las leyes y las resoluciones de reguladores generales siguen la misma regla.
+        muda = (es_ley or item.get("ementa_completa")) and ementa_muda(n, organismo) and not PARTICULAR.search(n)
+        return {**r, "decision": "revisar" if muda else "descartado", "motivo": "ementa que no revela la materia" if muda else "sin materia del sitio"}
     if es_ley and not PARTICULAR.search(n) or (tipo in CENTRALES and TITULO_MUDO.search(n)):
         return {**r, "decision": "revisar", "motivo": "ley o decreto cuyo título no revela la materia"}
     return {**r, "decision": "descartado", "motivo": "sin materia del sitio"}

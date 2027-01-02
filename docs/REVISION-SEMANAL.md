@@ -58,7 +58,7 @@ Haití, Honduras, Nicaragua, Paraguay y Venezuela.
 
 Vacíos conocidos en países con lectura automática:
 
-- **Brasil:** el Diario Oficial y el Planalto no admiten lectores automáticos. Leyes y decretos federales se revisan en la reseña mensual del Planalto, dentro de la rutina. Anatel tampoco responde.
+- **Brasil:** leyes, decretos, medidas provisorias y enmiendas se leen en la base de legislación de la Cámara de Diputados, que las publica completas con unos días de atraso; por eso cada semana se releen 14 días más atrás. También se leen el Banco Central, la ANPD, la Secretaría de Premios y Apuestas, la CVM, la ICP-Brasil y el Tribunal Superior Electoral. Faltan la Anatel, cuyo portal de normas rechaza lectores automáticos, y los actos de la ANPD que no aparecen en su página de reglamentos: se revisan por búsqueda. El Diario Oficial, el Planalto, el Senado y LexML tampoco admiten esta lectura.
 - **Chile:** las normas de la CMF, la ANCI y el Banco Central que no pasan por el Diario Oficial se revisan por búsqueda.
 - **Colombia:** se leen leyes sancionadas, proyectos, MinTIC y CRC. Los decretos de otros ministerios, la SIC, la Superintendencia Financiera y el Banco de la República se revisan por búsqueda.
 - **República Dominicana:** la página de la Presidencia publica solo una parte de los decretos (69 en 2026). Las leyes y las resoluciones de INDOTEL se revisan por búsqueda.
@@ -144,3 +144,17 @@ demás (acuerdo 98%, kappa 0,95):
 normas la captura sube de 65 a 84 de 87, pero ese número ya no es una prueba
 independiente: la siguiente medición debe usar normas de 2027. La muestra semanal de
 descartes (`descartes-muestra.json`) sirve para eso.
+
+**Brasil, medición de enero de 2027.** Con las fuentes nuevas se cruzaron las normas
+brasileñas de todo 2026 que faltaban en el sitio (60, sin proyectos de ley) con lo que
+publican esas páginas.
+
+| Normas de 2026 | En la referencia | Pasaban antes | Pasan ahora |
+|---|---|---|---|
+| Centrales (leyes, decretos y medidas provisorias) | 20 | 0 | 20 |
+| Todas, con reguladores | 60 | 19 | 48 |
+
+- La base de la Cámara trajo sin saltos las leyes 15.322 a 15.621, los decretos 12.810 a 13.222 y las medidas provisorias 1.333 a 1.409.
+- Las 12 que faltan son cinco resoluciones de la Anatel, cuatro de la ANPD, una del Consejo Federal de Medicina y dos del Banco Central y el CMN cuya ementa no dice la materia.
+- Las fuentes nuevas suman cerca de 1,5 candidatos por semana, más uno de prioridad baja, y unas seis páginas.
+- El vocabulario se ajustó mirando estas mismas normas, así que el 20 de 20 mide la cobertura de las fuentes, pero no es una prueba independiente del filtro. La CVM muestra solo sus cinco resoluciones más recientes: la de octubre se comprobó en su propia página.
