@@ -100,7 +100,7 @@ def cosechar(nombres: list[str], estado: dict, red: Red, desde: date | None, has
     """Lee en paralelo, una hebra por sitio, y anota cómo le fue a cada fuente."""
     grupos: dict[str, list[str]] = {}
     for n in nombres:
-        sitio = {"br_movimientos": "br_camara", "cl_mociones": "cl_mensajes", "bo_decretos": "bo_leyes", "co_leyes": "co_proyectos",
+        sitio = {"br_movimientos": "br_camara", "br_apostas": "br_anpd", "br_iti": "br_anpd", "cl_mociones": "cl_mensajes", "bo_decretos": "bo_leyes", "co_leyes": "co_proyectos",
                  "uy_ursec": "uy_urcdp", "uy_agesic": "uy_urcdp"}.get(n, n)
         grupos.setdefault(sitio, []).append(n)
     leido: dict[str, list[dict]] = {}
